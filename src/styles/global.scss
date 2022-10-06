@@ -1,0 +1,73 @@
+@use './node_modules/animate.css/source/fading_entrances/fadeInRight.css';
+@use './node_modules/animate.css/source/fading_exits/fadeOutRight.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(
+    102.78deg,
+    #211c18 0%,
+    #211a16 59.38%,
+    #252219 100%
+  );
+  max-width: 1351px;
+  margin: auto;
+  overlay: hidden;
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    102.78deg,
+    #211c18 0%,
+    #211a16 59.38%,
+    #252219 100%
+  );
+}
+
+@layer components {
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+
+  .flex-between {
+    @apply flex justify-between items-center;
+  }
+
+  .btn-primary {
+    background: linear-gradient(
+      90deg,
+      #e9b873 0.19%,
+      #fedd8f 37.17%,
+      #b78d51 100.19%
+    );
+    color: #000000;
+    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3;
+
+    &:hover {
+      background: linear-gradient(
+        180deg,
+        #d8b871 0%,
+        #f6e195 52.08%,
+        #d8b871 100%
+      );
+    }
+
+    &:active {
+      background: linear-gradient(
+        90deg,
+        #e9b873 0.19%,
+        #fedd8f 37.17%,
+        #b78d51 100.19%
+      );
+      box-shadow: 0px 0px 4px 4px #ba965c inset;
+      outline: 2px solid #d8b566;
+    }
+
+    &.btn-small {
+      @apply px-4 text-sm;
+    }
+  }
+}

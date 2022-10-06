@@ -1,0 +1,63 @@
+@use './global.scss';
+
+@layer components {
+  .nav-wrapper {
+    @extend .hero-gradient;
+    @apply flex justify-center items-center w-full text-neutral-200;
+  }
+
+  .nav-container {
+    @apply flex justify-between items-center w-full z-10 relative;
+    @apply md:px-12 sm:px-10 px-6 py-6 lg:pt-10 pt-8 px-6;
+  }
+
+  .nav-item {
+    @apply mr-8;
+  }
+
+  .nav-item-last {
+    @apply mr-0;
+  }
+
+  .nav-overlay {
+    @apply absolute w-screen h-screen inset-0 flex justify-end;
+    transition: opacity 0.5s;
+    background: rgba(33, 33, 33, 0.85);
+    opacity: 85%;
+
+    .nav-overlay-background {
+      @apply w-fit h-fit md:min-w-[500px] min-w-full;
+      background-color: #000;
+    }
+
+    .nav-overlay-content {
+      @apply my-9;
+    }
+
+    .nav-overlay-header {
+      @apply flex-between mb-9 mx-10;
+    }
+
+    .nav-overlay-link {
+      @apply w-full hover:bg-[#111];
+
+      a {
+        @apply w-full inline-block px-10 py-4;
+      }
+    }
+
+    .navbar-overlay-btn {
+      @apply mx-10;
+    }
+
+    &.nav-overlay-animate-in {
+      animation-name: fadeInRight;
+      animation-duration: 0.3s;
+    }
+
+    &.nav-overlay-animate-out {
+      animation-name: fadeOutRight;
+      animation-duration: 0.3s;
+    }
+  }
+}

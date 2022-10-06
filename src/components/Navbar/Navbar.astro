@@ -1,0 +1,159 @@
+---
+import '@styles/navbar.scss';
+
+const links = [
+  {
+    name: 'Product',
+    link: '/product'
+  },
+  {
+    name: 'Security',
+    link: '/security'
+  },
+  {
+    name: 'How it Works',
+    link: '/how-it-works'
+  },
+  {
+    name: 'Features',
+    link: '/features'
+  },
+  {
+    name: 'About Us',
+    link: '/about'
+  }
+];
+---
+
+<div class="nav-wrapper">
+  <nav class="nav-container">
+    <a href="/">
+      <img
+        src="/assets/icons/logo_full.svg"
+        alt="Cypherock logo"
+        class="navbar-logo"
+      />
+    </a>
+
+    <div class="flex-center lg:flex hidden">
+      <ul class="flex-center">
+        {
+          links.map((elem, index) => (
+            <li
+              class={index === links.length - 1 ? 'nav-item-last' : 'nav-item'}
+            >
+              <a href={elem.link}>{elem.name}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <div class="flex-center">
+      <a
+        class="btn-primary lg:block hidden"
+        href="https://shop.cypherock.com/"
+        target="_blank"
+      >
+        Get Your Cypherock X1
+      </a>
+
+      <a
+        class="btn-primary btn-small lg:hidden md:block hidden mr-4"
+        href="https://shop.cypherock.com/"
+        target="_blank"
+      >
+        Buy Now
+      </a>
+
+      <img
+        src="/assets/icons/hamburger.svg"
+        alt="Hamburger Icon"
+        class="cursor-pointer lg:hidden block"
+        id="nav-ham"
+      />
+    </div>
+
+    <div
+      class="nav-overlay lg:hidden hidden animate__animated"
+      id="nav-overlay"
+    >
+      <div class="nav-overlay-background">
+        <div class="nav-overlay-content">
+          <div class="nav-overlay-header">
+            <a href="/">
+              <img
+                src="/assets/icons/logo.svg"
+                alt="Cypherock logo"
+                class="navbar-overlay-logo"
+              />
+            </a>
+
+            <img
+              src="/assets/icons/close.svg"
+              alt="Close Icon"
+              class="cursor-pointer lg:hidden block"
+              id="nav-close"
+            />
+          </div>
+
+          <ul class="mb-5">
+            {
+              links.map((elem, index) => (
+                <li class="nav-overlay-link">
+                  <a href={elem.link}>{elem.name}</a>
+                </li>
+              ))
+            }
+          </ul>
+
+          <a
+            class="btn-primary btn-small navbar-overlay-btn"
+            href="https://shop.cypherock.com/"
+            target="_blank"
+          >
+            Get Your Cypherock X1
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<script>
+  let isOpen = false;
+
+  const openBtn = document.getElementById('nav-ham');
+  const closeBtn = document.getElementById('nav-close');
+
+  function applyNavChange() {
+    const overlay = document.getElementById('nav-overlay');
+    if (isOpen) {
+      overlay.classList.remove('hidden');
+      overlay.classList.remove('nav-overlay-animate-out');
+
+      overlay.classList.add('flex');
+      overlay.classList.add('nav-overlay-animate-in');
+      /* overlay.classList.add('animate__fadeIn'); */
+    } else {
+      overlay.classList.remove('nav-overlay-animate-in');
+      /* overlay.classList.remove('animate__fadeIn'); */
+      overlay.classList.add('nav-overlay-animate-out');
+
+      setTimeout(() => {
+        overlay.classList.remove('flex');
+        overlay.classList.add('hidden');
+      }, 200);
+    }
+  }
+
+  openBtn.onclick = () => {
+    isOpen = true;
+    applyNavChange();
+  };
+
+  closeBtn.onclick = () => {
+    isOpen = false;
+    applyNavChange();
+  };
+</script>
