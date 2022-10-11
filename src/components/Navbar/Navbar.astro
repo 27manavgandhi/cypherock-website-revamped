@@ -51,7 +51,7 @@ const links = [
 
     <div class="flex-center">
       <a
-        class="btn-primary lg:block hidden"
+        class="btn btn-primary lg:block hidden"
         href="https://shop.cypherock.com/"
         target="_blank"
       >
@@ -59,7 +59,7 @@ const links = [
       </a>
 
       <a
-        class="btn-primary btn-small lg:hidden md:block hidden mr-4"
+        class="btn btn-primary btn-small lg:hidden md:block hidden mr-4"
         href="https://shop.cypherock.com/"
         target="_blank"
       >
@@ -75,46 +75,49 @@ const links = [
     </div>
 
     <div
-      class="nav-overlay lg:hidden hidden animate__animated"
-      id="nav-overlay"
+      class="nav-overlay-bg lg:hidden hidden animate__animated"
+      id="nav-overlay-bg"
     >
-      <div class="nav-overlay-background">
-        <div class="nav-overlay-content">
-          <div class="nav-overlay-header">
-            <a href="/">
-              <img
-                src="/assets/icons/logo.svg"
-                alt="Cypherock logo"
-                class="navbar-overlay-logo"
-              />
-            </a>
-
+    </div>
+    <div
+      class="nav-overlay-container lg:hidden hidden animate__animated"
+      id="nav-overlay-container"
+    >
+      <div class="nav-overlay-content">
+        <div class="nav-overlay-header">
+          <a href="/">
             <img
-              src="/assets/icons/close.svg"
-              alt="Close Icon"
-              class="cursor-pointer lg:hidden block"
-              id="nav-close"
+              src="/assets/icons/logo.svg"
+              alt="Cypherock logo"
+              class="navbar-overlay-logo"
             />
-          </div>
-
-          <ul class="mb-5">
-            {
-              links.map((elem, index) => (
-                <li class="nav-overlay-link">
-                  <a href={elem.link}>{elem.name}</a>
-                </li>
-              ))
-            }
-          </ul>
-
-          <a
-            class="btn-primary btn-small navbar-overlay-btn"
-            href="https://shop.cypherock.com/"
-            target="_blank"
-          >
-            Get Your Cypherock X1
           </a>
+
+          <img
+            src="/assets/icons/close.svg"
+            alt="Close Icon"
+            class="cursor-pointer lg:hidden block"
+            id="nav-close"
+          />
         </div>
+
+        <ul class="mb-5">
+          {
+            links.map((elem, index) => (
+              <li class="nav-overlay-link">
+                <a href={elem.link}>{elem.name}</a>
+              </li>
+            ))
+          }
+        </ul>
+
+        <a
+          class="btn btn-primary btn-small navbar-overlay-btn"
+          href="https://shop.cypherock.com/"
+          target="_blank"
+        >
+          Get Your Cypherock X1
+        </a>
       </div>
     </div>
   </nav>
@@ -127,22 +130,44 @@ const links = [
   const closeBtn = document.getElementById('nav-close');
 
   function applyNavChange() {
-    const overlay = document.getElementById('nav-overlay');
-    if (isOpen) {
-      overlay.classList.remove('hidden');
-      overlay.classList.remove('nav-overlay-animate-out');
+    const overlayBg = document.getElementById('nav-overlay-bg');
+    const overlayContainer = document.getElementById('nav-overlay-container');
+    const bodyTags = document.getElementsByTagName('body');
+    let body;
 
-      overlay.classList.add('flex');
-      overlay.classList.add('nav-overlay-animate-in');
-      /* overlay.classList.add('animate__fadeIn'); */
+    if (bodyTags && bodyTags.length > 0) {
+      body = bodyTags[0];
+    }
+
+    if (isOpen) {
+      overlayBg.classList.remove('hidden');
+      overlayBg.classList.remove('nav-overlay-animate-out');
+
+      overlayBg.classList.add('flex');
+      overlayBg.classList.add('nav-overlay-animate-in');
+
+      overlayContainer.classList.remove('hidden');
+      overlayContainer.classList.remove('nav-overlay-animate-out');
+
+      overlayContainer.classList.add('flex');
+      overlayContainer.classList.add('nav-overlay-animate-in');
+
+      body.classList.add('noscroll');
     } else {
-      overlay.classList.remove('nav-overlay-animate-in');
-      /* overlay.classList.remove('animate__fadeIn'); */
-      overlay.classList.add('nav-overlay-animate-out');
+      body.classList.remove('noscroll');
+
+      overlayBg.classList.remove('nav-overlay-animate-in');
+      overlayBg.classList.add('nav-overlay-animate-out');
+
+      overlayContainer.classList.remove('nav-overlay-animate-in');
+      overlayContainer.classList.add('nav-overlay-animate-out');
 
       setTimeout(() => {
-        overlay.classList.remove('flex');
-        overlay.classList.add('hidden');
+        overlayBg.classList.remove('flex');
+        overlayBg.classList.add('hidden');
+
+        overlayContainer.classList.remove('flex');
+        overlayContainer.classList.add('hidden');
       }, 200);
     }
   }

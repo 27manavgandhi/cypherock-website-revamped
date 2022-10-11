@@ -1,5 +1,6 @@
-@use './node_modules/animate.css/source/fading_entrances/fadeInRight.css';
-@use './node_modules/animate.css/source/fading_exits/fadeOutRight.css';
+@use './node_modules/animate.css/source/fading_entrances/fadeInDown.css';
+@use './node_modules/animate.css/source/fading_exits/fadeOutUp.css';
+@use './variables';
 
 @tailwind base;
 @tailwind components;
@@ -7,15 +8,12 @@
 
 body {
   font-family: 'DM Sans', sans-serif;
-  background: linear-gradient(
-    102.78deg,
-    #211c18 0%,
-    #211a16 59.38%,
-    #252219 100%
-  );
-  max-width: 1351px;
+  max-width: variables.$maxWidth;
   margin: auto;
-  overlay: hidden;
+
+  &.noscroll {
+    overflow: hidden;
+  }
 }
 
 .hero-gradient {
@@ -36,15 +34,27 @@ body {
     @apply flex justify-between items-center;
   }
 
+  .text-muted {
+    @apply text-cyNeutral;
+  }
+
+  .btn {
+    display: inline-block;
+    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3;
+
+    &.btn-small {
+      @apply px-4 text-sm;
+    }
+  }
+
   .btn-primary {
+    @apply text-cyText;
     background: linear-gradient(
       90deg,
       #e9b873 0.19%,
       #fedd8f 37.17%,
       #b78d51 100.19%
     );
-    color: #000000;
-    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3;
 
     &:hover {
       background: linear-gradient(
@@ -65,9 +75,29 @@ body {
       box-shadow: 0px 0px 4px 4px #ba965c inset;
       outline: 2px solid #d8b566;
     }
+  }
 
-    &.btn-small {
-      @apply px-4 text-sm;
+  .btn-secondary {
+    @apply text-cyTextLight;
+    background: transparent;
+
+    border: 1px solid #d8b871;
+
+    &:hover {
+      border: 1px solid #f3f1f2;
+
+      span {
+        background: linear-gradient(
+          90deg,
+          #e9b873 0.19%,
+          #fedd8f 37.17%,
+          #b78d51 100.19%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        text-fill-color: transparent;
+      }
     }
   }
 }
