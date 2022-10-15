@@ -1,0 +1,131 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/Hackable/index.astro component.
+  */
+@layer components {
+  .hero-hackable__wrapper {
+    background: #000;
+    @apply p-8;
+    @apply md:py-[64px] md:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+  }
+
+  .hero-hackable__container {
+    @apply mb-20;
+  }
+
+  .hero-hackable__heading-wrapper {
+    @apply flex-center flex-col;
+  }
+
+  .hero-hackable__heading-container {
+    @apply flex flex-col mb-0 ml-0;
+    @apply lg:ml-[-15%] lg:flex-row lg:items-end lg:mb-4;
+  }
+
+  .hero-hackable__heading-title {
+    background: linear-gradient(
+      90deg,
+      #e9b873 0.19%,
+      #fedd8f 37.17%,
+      #b78d51 100.19%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+
+    @apply text-[40px] mr-0 order-2 text-center;
+    @apply md:text-[56px];
+    @apply lg:order-1 lg:text-6xl lg:mr-4;
+  }
+
+  .hero-hackable__heading-title-image {
+    @apply h-[33px] w-auto order-1;
+    @apply lg:order-2;
+    @apply md:h-[69px];
+  }
+
+  .hero-hackable__subheading {
+    background: linear-gradient(
+      90deg,
+      #a2adb3 1.67%,
+      #f3f1f2 35.99%,
+      #bcc3c9 66.2%,
+      #dcdfe4 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+
+    @apply text-[40px] mr-0 text-center;
+    @apply md:text-[56px];
+    @apply lg:mr-[-15%] lg:text-6xl;
+  }
+
+  .hero-hackable__cards-wrapper {
+    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px];
+    @apply lg:flex-row;
+  }
+
+  .hero-hackable-card__container {
+    background: linear-gradient(0deg, #181611, #181611),
+      linear-gradient(
+        90deg,
+        rgba(167, 154, 120, 0) 67.75%,
+        #a79a78 83.58%,
+        rgba(167, 154, 120, 0) 99.08%
+      );
+
+    @apply flex-1 px-6 py-8 rounded-sm mb-2;
+    @apply md:px-8 md:py-16;
+    @apply lg:mr-2;
+
+    &:last-child {
+      @apply mr-0;
+    }
+  }
+
+  .hero-hackable-card__heading-wrapper {
+    @apply flex flex-col mb-6;
+    @apply md:flex-row;
+  }
+
+  .hero-hackable-card__heading-image {
+    @apply mr-0 w-[72px] h-auto mb-6;
+    @apply md:w-[inherit] md:mb-0 md:mr-8;
+  }
+
+  .hero-hackable-card__heading-text {
+    @apply text-[32px] mb-2;
+  }
+
+  .hero-hackable-card__heading-underline {
+    background: linear-gradient(
+      90deg,
+      #d1555b -0.24%,
+      rgba(209, 85, 91, 0) 101.19%
+    );
+
+    @apply w-[120px] h-[4px];
+  }
+
+  .hero-hackable-card__description {
+    color: #a9a39a;
+    @apply mb-8;
+  }
+
+  .hero-hackable-card__action-container {
+    @apply flex justify-end;
+  }
+
+  .hero-hackable-card__action-btn {
+    @apply underline;
+  }
+
+  .hero-hackable__action {
+    @apply flex-center;
+  }
+}

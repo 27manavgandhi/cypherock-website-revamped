@@ -1,13 +1,13 @@
-@use './node_modules/animate.css/source/fading_entrances/fadeInDown.css';
-@use './node_modules/animate.css/source/fading_exits/fadeOutUp.css';
-@use './variables';
+@use "./node_modules/animate.css/source/fading_entrances/fadeInDown.css";
+@use "./node_modules/animate.css/source/fading_exits/fadeOutUp.css";
+@use "./variables";
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
   max-width: variables.$maxWidth;
   margin: auto;
   overflow-x: hidden;
@@ -41,7 +41,7 @@ body {
 
   .btn {
     display: inline-block;
-    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3;
+    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3 text-center;
 
     &.btn-small {
       @apply px-4 text-sm;
@@ -80,24 +80,34 @@ body {
 
   .btn-secondary {
     @apply text-cyTextLight;
+
     background: transparent;
 
     border: 1px solid #d8b871;
+
+    span {
+      background: linear-gradient(
+        90deg,
+        #e9b873 0.19%,
+        #fedd8f 37.17%,
+        #b78d51 100.19%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
+    }
 
     &:hover {
       border: 1px solid #f3f1f2;
 
       span {
-        background: linear-gradient(
-          90deg,
-          #e9b873 0.19%,
-          #fedd8f 37.17%,
-          #b78d51 100.19%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        text-fill-color: transparent;
+        color: #fff;
+        background: inherit;
+        -webkit-background-clip: inherit;
+        -webkit-text-fill-color: inherit;
+        background-clip: inherit;
+        text-fill-color: inherit;
       }
     }
   }
