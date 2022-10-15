@@ -1,12 +1,16 @@
 ---
-import '@styles/home/index.scss';
+import "@styles/home/index.scss";
 
-import Layout from '@layouts/DefaultLayout.astro';
-import Hero from '@components/Home/Hero.astro';
+import Layout from "@layouts/DefaultLayout.astro";
+import Hero from "@components/Home/Hero.astro";
+import Banner from "@components/Home/Banner.astro";
+import Testimonial from "@components/Home/Testimonial/index.astro";
 ---
 
 <Layout title="Cypherock">
   <main>
     <Hero />
+    <Banner />
+    <Testimonial />
   </main>
 </Layout>

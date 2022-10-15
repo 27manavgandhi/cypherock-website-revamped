@@ -1,6 +1,6 @@
 {
   "parser": "@typescript-eslint/parser",
-  "extends": ["prettier", "plugin:astro/recommended"],
+  "extends": ["plugin:astro/recommended", "plugin:prettier/recommended"],
   "overrides": [
     {
       "files": ["*.astro"],
@@ -11,9 +11,8 @@
       }
     }
   ],
-  "plugins": ["prettier"],
   "rules": {
-    "prettier/prettier": ["error"]
+    "prettier/prettier": ["warn"]
   },
   "ignorePatterns": ["dist/", "public/"]
 }

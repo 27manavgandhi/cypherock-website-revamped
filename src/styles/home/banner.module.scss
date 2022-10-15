@@ -1,0 +1,76 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/banner.astro component.
+  */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@layer components {
+  .hero-banner__container {
+    @apply py-16;
+    @apply sm:py-12;
+    @apply lg:w-[80%] lg:mx-auto lg:flex lg:flex-center;
+  }
+
+  .hero-banner__title {
+    @apply hidden text-xl text-[#969C9C] text-center mb-8;
+    @apply sm:block;
+    @apply lg:mb-0 lg:mr-10 lg:min-w-max;
+  }
+
+  .hero-banner__scroll-container {
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+
+    @apply w-full;
+    @apply w-[inherit];
+
+    &:hover .hero-banner__content {
+      animation-play-state: paused;
+    }
+
+    &:after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      background: linear-gradient(
+        to right,
+        white,
+        rgba(white, 0) 80px,
+        rgba(white, 0) calc(100% - 80px),
+        white
+      );
+    }
+
+    .hero-banner__content {
+      display: flex;
+      position: relative;
+      animation: marquee 5s linear infinite;
+      justify-content: space-around;
+
+      // Debug: This is just to help see where the loop happens
+      // &:nth-of-type(1) { &, img { border:1px dashed red;  }}
+      // &:nth-of-type(2) { &, img { border:1px dashed blue; }}
+
+      // You may need this if there are too few images for the banner width
+      //min-width:100%;
+    }
+  }
+
+  .hero-banner__img {
+    @apply block mx-3 my-0 min-w-[30px] max-w-fit h-[30px];
+    @apply sm:mx-9 sm:min-w-[30px] sm:h-[30px];
+  }
+}

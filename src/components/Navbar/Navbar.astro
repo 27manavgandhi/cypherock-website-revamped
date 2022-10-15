@@ -1,27 +1,27 @@
 ---
-import '@styles/navbar.scss';
+import "@styles/navbar.scss";
 
 const links = [
   {
-    name: 'Product',
-    link: '/product'
+    name: "Product",
+    link: "/product",
   },
   {
-    name: 'Security',
-    link: '/security'
+    name: "Security",
+    link: "/security",
   },
   {
-    name: 'How it Works',
-    link: '/how-it-works'
+    name: "How it Works",
+    link: "/how-it-works",
   },
   {
-    name: 'Features',
-    link: '/features'
+    name: "Features",
+    link: "/features",
   },
   {
-    name: 'About Us',
-    link: '/about'
-  }
+    name: "About Us",
+    link: "/about",
+  },
 ];
 ---
 
@@ -40,7 +40,7 @@ const links = [
         {
           links.map((elem, index) => (
             <li
-              class={index === links.length - 1 ? 'nav-item-last' : 'nav-item'}
+              class={index === links.length - 1 ? "nav-item-last" : "nav-item"}
             >
               <a href={elem.link}>{elem.name}</a>
             </li>
@@ -103,7 +103,7 @@ const links = [
 
         <ul class="mb-5">
           {
-            links.map((elem, index) => (
+            links.map((elem) => (
               <li class="nav-overlay-link">
                 <a href={elem.link}>{elem.name}</a>
               </li>
@@ -126,13 +126,13 @@ const links = [
 <script>
   let isOpen = false;
 
-  const openBtn = document.getElementById('nav-ham');
-  const closeBtn = document.getElementById('nav-close');
+  const openBtn = document.getElementById("nav-ham");
+  const closeBtn = document.getElementById("nav-close");
 
   function applyNavChange() {
-    const overlayBg = document.getElementById('nav-overlay-bg');
-    const overlayContainer = document.getElementById('nav-overlay-container');
-    const bodyTags = document.getElementsByTagName('body');
+    const overlayBg = document.getElementById("nav-overlay-bg");
+    const overlayContainer = document.getElementById("nav-overlay-container");
+    const bodyTags = document.getElementsByTagName("body");
     let body;
 
     if (bodyTags && bodyTags.length > 0) {
@@ -140,34 +140,34 @@ const links = [
     }
 
     if (isOpen) {
-      overlayBg.classList.remove('hidden');
-      overlayBg.classList.remove('nav-overlay-animate-out');
+      overlayBg.classList.remove("hidden");
+      overlayBg.classList.remove("nav-overlay-animate-out");
 
-      overlayBg.classList.add('flex');
-      overlayBg.classList.add('nav-overlay-animate-in');
+      overlayBg.classList.add("flex");
+      overlayBg.classList.add("nav-overlay-animate-in");
 
-      overlayContainer.classList.remove('hidden');
-      overlayContainer.classList.remove('nav-overlay-animate-out');
+      overlayContainer.classList.remove("hidden");
+      overlayContainer.classList.remove("nav-overlay-animate-out");
 
-      overlayContainer.classList.add('flex');
-      overlayContainer.classList.add('nav-overlay-animate-in');
+      overlayContainer.classList.add("flex");
+      overlayContainer.classList.add("nav-overlay-animate-in");
 
-      body.classList.add('noscroll');
+      body.classList.add("noscroll");
     } else {
-      body.classList.remove('noscroll');
+      body.classList.remove("noscroll");
 
-      overlayBg.classList.remove('nav-overlay-animate-in');
-      overlayBg.classList.add('nav-overlay-animate-out');
+      overlayBg.classList.remove("nav-overlay-animate-in");
+      overlayBg.classList.add("nav-overlay-animate-out");
 
-      overlayContainer.classList.remove('nav-overlay-animate-in');
-      overlayContainer.classList.add('nav-overlay-animate-out');
+      overlayContainer.classList.remove("nav-overlay-animate-in");
+      overlayContainer.classList.add("nav-overlay-animate-out");
 
       setTimeout(() => {
-        overlayBg.classList.remove('flex');
-        overlayBg.classList.add('hidden');
+        overlayBg.classList.remove("flex");
+        overlayBg.classList.add("hidden");
 
-        overlayContainer.classList.remove('flex');
-        overlayContainer.classList.add('hidden');
+        overlayContainer.classList.remove("flex");
+        overlayContainer.classList.add("hidden");
       }, 200);
     }
   }

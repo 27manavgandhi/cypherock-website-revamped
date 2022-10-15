@@ -10,6 +10,7 @@ body {
   font-family: 'DM Sans', sans-serif;
   max-width: variables.$maxWidth;
   margin: auto;
+  overflow-x: hidden;
 
   &.noscroll {
     overflow: hidden;
