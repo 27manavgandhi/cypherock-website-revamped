@@ -26,6 +26,33 @@ body {
   );
 }
 
+.text-gradient-silver {
+  background: linear-gradient(
+    90deg,
+    #a2adb3 1.67%,
+    #f3f1f2 35.99%,
+    #bcc3c9 66.2%,
+    #dcdfe4 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(
+    90deg,
+    #e9b873 0.19%,
+    #fedd8f 37.17%,
+    #b78d51 100.19%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
 @layer components {
   .flex-center {
     @apply flex justify-center items-center;
