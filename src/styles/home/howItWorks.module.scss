@@ -80,3 +80,87 @@
     @apply flex-center;
   }
 }
+
+@layer components {
+  .hero-how-it-works-keyframes__container {
+    @apply bg-cyBackground-dark text-cyTextLight;
+    @apply px-8 py-[104px];
+    @apply sm:px-10;
+    @apply md:px-[156px];
+
+    .hero-how-it-works-keyframes-first-item__container {
+      @apply flex-center flex-col mb-[104px];
+      @apply sm:mb-[160px];
+
+      .hero-how-it-works-keyframes-first-item__img {
+        @apply mb-8 w-full h-auto;
+        @apply sm:mb-20;
+        @apply lg:w-[272px] lg:h-[272px];
+      }
+
+      .hero-how-it-works-keyframes-first-item__title {
+        @apply text-gradient-silver text-[40px] text-center;
+        @apply sm:text-6xl sm:pb-4;
+      }
+    }
+
+    .hero-how-it-works-keyframes-item__container {
+      @apply flex-center flex-col mb-[104px];
+      @apply sm:mb-[160px];
+      @apply lg:flex-row;
+
+      .hero-how-it-works-keyframes-item__img {
+        @apply mb-8 w-full h-auto;
+        @apply sm:mb-20;
+        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-[272px];
+      }
+
+      .hero-how-it-works-keyframes-item__content {
+        @apply lg:flex lg:flex-col lg:w-[595px];
+
+        .hero-how-it-works-keyframes-item__title {
+          @apply text-gradient-silver text-[40px] text-center;
+          @apply sm:text-6xl sm:pb-4;
+          @apply lg:text-left;
+        }
+
+        .hero-how-it-works-keyframes-item__description {
+          @apply text-[#EEE8DB] text-xl text-center;
+          @apply sm:text-[28px];
+          @apply lg:text-left;
+        }
+
+        .hero-how-it-works-keyframes-item__list {
+          @apply text-gradient-silver text-xl;
+          @apply sm:text-4xl;
+          @apply lg:text-left;
+
+          list-style: none;
+
+          li {
+            @apply flex items-center;
+            @apply mb-[25px];
+
+            &:before {
+              display: block;
+              flex-shrink: 0;
+              margin-right: 10px;
+              vertical-align: middle;
+              background: url("/assets/icons/check-list.png") no-repeat left
+                center;
+              background-size: contain;
+              content: "";
+
+              @apply w-[24px] h-[24px];
+              @apply sm:w-[32px] sm:h-[32px];
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .hero-how-it-works-keyframes__action {
+    @apply flex-center w-full;
+  }
+}
