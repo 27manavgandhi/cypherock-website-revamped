@@ -5,8 +5,7 @@
   */
 @layer components {
   .hero-how-it-works-heading__wrapper {
-    background: #000;
-    @apply p-8;
+    @apply p-8 bg-cyBackground-dark2;
     @apply md:py-[64px] md:px-[40px];
     @apply lg:py-[104px] lg:px-[156px];
   }
@@ -83,7 +82,7 @@
 
 @layer components {
   .hero-how-it-works-keyframes__container {
-    @apply bg-cyBackground-dark text-cyTextLight;
+    @apply bg-cyBackground-dark2 text-cyTextLight;
     @apply px-8 py-[104px];
     @apply sm:px-10;
     @apply md:px-[156px];
