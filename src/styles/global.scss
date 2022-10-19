@@ -26,6 +26,14 @@ body {
   );
 }
 
+.bg-gradient-green {
+  background: linear-gradient(180deg, #1d4a2c 0%, #2c1636 100%);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(146.81deg, #162439 0%, #5b2039 100%);
+}
+
 .text-gradient-silver {
   background: linear-gradient(
     90deg,
