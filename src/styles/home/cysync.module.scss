@@ -1,0 +1,61 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/CySync/index.astro component.
+  */
+@layer components {
+  .hero-cysync__wrapper {
+    background: radial-gradient(
+      86.51% 322.58% at 88.03% 81.61%,
+      #373327 0%,
+      #000000 63.54%,
+      #27241c 100%
+    );
+
+    @apply px-8 py-[104px] relative overflow-hidden;
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:py-[232px];
+
+    .hero-cysync__mobile-image {
+      @apply max-w-[550px] w-full h-auto m-auto mb-20;
+      @apply lg:hidden;
+    }
+
+    .hero-cysync__desktop-image {
+      @apply hidden;
+      @apply lg:block lg:absolute lg:top-0 lg:right-0 lg:translate-y-[25%] lg:translate-x-[20%] lg:mb-0 lg:z-0;
+      @apply xl:translate-x-[10%];
+      @apply 2xl:translate-x-[0%];
+    }
+
+    .hero-cysync__container {
+      @apply relative z-10;
+      @apply sm:text-center;
+      @apply lg:text-left lg:max-w-[50%];
+
+      .hero-cysync__title {
+        @apply text-gradient-gold;
+        @apply text-4xl mb-10;
+      }
+
+      .hero-cysync__description {
+        @apply text-cyTextLight;
+        @apply text-xl mb-10;
+
+        a {
+          @apply text-gradient-gold underline decoration-[#F4D286];
+        }
+      }
+      .hero-cysync__action-container {
+        @apply w-full m-auto;
+        @apply lg:m-0;
+
+        a,
+        btn {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
+      }
+    }
+  }
+}
