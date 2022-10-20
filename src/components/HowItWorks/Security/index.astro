@@ -1,0 +1,55 @@
+---
+import Card from "./Card.astro";
+---
+
+<div class="hiw-security__container">
+  <h2 class="hiw-security__title">
+    Be it Software or Hardware Wallets, most aren't secure enough for your
+    Crypto.
+  </h2>
+
+  <div class="hiw-security__cards-container">
+    <Card
+      icon="/assets/images/how-it-works/software-wallets.png"
+      title="Software Wallets"
+      description="Your keys are stored on an internet-connected device that are open to remote attacks."
+      link={{
+        icon: "/assets/icons/logos/nbc.svg",
+        alt: "NBC News",
+        title:
+          "Hackers stole <strong>$200 Millions</strong> from <strong>Bitmart</strong>",
+        link: "#",
+      }}
+    />
+
+    <Card
+      icon="/assets/images/how-it-works/hardware-wallets.png"
+      title="Hardware Wallets"
+      description="Your keys are stored on an offline device but are still open to physical attacks"
+      link={{
+        icon: "/assets/icons/logos/tech-crunch.svg",
+        alt: "NBC News",
+        title:
+          "A <strong>15 years old</strong> hacked secured <strong>Ledger</strong> wallet",
+        link: "#",
+      }}
+    />
+  </div>
+
+  <div class="hiw-security__more-container">
+    <div class="hiw-security__more-title-container">
+      <img
+        class="hiw-security__more-title-icon"
+        src="/assets/icons/eye.svg"
+        alt="Eye"
+      />
+      <h5 class="hiw-security__more-title">
+        And all of them, expose your Crypto on a piece of paper!
+      </h5>
+    </div>
+    <p class="hiw-security__more-description">
+      Through seed phrases or wallet backups, your keys are exposed to loss or
+      theft even if your wallet is secure.
+    </p>
+  </div>
+</div>

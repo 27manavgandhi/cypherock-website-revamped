@@ -1,27 +1,27 @@
 @use "../global.scss";
 
 /**
-  * For use in HowItWorks/hero.astro component.
+  * For use in HowItWorks/Subtext.astro component.
   */
 @layer components {
   .hiw-subtext__container {
     @apply flex-center flex-col bg-cyBackground-dark relative overflow-hidden;
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
 
     .hiw-subtext__text-container {
-      @apply text-center z-10 relative ;
+      @apply text-center z-10 relative;
       @apply mb-[200px];
       @apply lg:mb-0;
 
       .hiw-subtext__title {
         @apply text-gradient-silver font-bold;
-        @apply text-[36px] mb-6;
+        @apply text-h2 mb-6;
       }
 
       .hiw-subtext__subtitle {
-        @apply text-[#d3d1db];
-        @apply text-[20px];
+        @apply text-h3 text-[#d3d1db];
       }
     }
 

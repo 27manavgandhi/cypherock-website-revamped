@@ -147,4 +147,14 @@ body {
       }
     }
   }
+
+  .text-h2 {
+    @apply text-[36px];
+    @apply sm:text-[48px];
+  }
+
+  .text-h3 {
+    @apply text-[20px];
+    @apply sm:text-[28px];
+  }
 }
