@@ -1,4 +1,4 @@
-@use '../global.scss';
+@use "../global.scss";
 
 /**
   * For use in Home/hero.astro component.
@@ -67,6 +67,10 @@
 }
 
 @layer components {
+  .home-hero-banner__wrapper {
+    @apply bg-cyBackground-light;
+  }
+
   .home-hero-banner__container {
     @apply bg-cyBackground-dark text-cyTextLight flex-between z-[1] relative m-auto;
 

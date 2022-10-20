@@ -1,4 +1,4 @@
-@use '../global.scss';
+@use "../global.scss";
 
 /**
   * For use in Home/banner.astro component.
@@ -13,6 +13,10 @@
 }
 
 @layer components {
+  .hero-banner__wrapper {
+    @apply bg-cyBackground-light;
+  }
+
   .hero-banner__container {
     @apply py-16;
     @apply sm:py-12;
@@ -39,7 +43,7 @@
     }
 
     &:after {
-      content: '';
+      content: "";
       position: absolute;
       width: 100%;
       height: 100%;

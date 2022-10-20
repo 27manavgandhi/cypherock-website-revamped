@@ -20,20 +20,22 @@ const images = [
 ];
 ---
 
-<div class="hero-banner__container">
-  <div class="hero-banner__title">
-    <strong>Cypherock</strong> in the news
-  </div>
+<div class="hero-banner__wrapper">
+  <div class="hero-banner__container">
+    <div class="hero-banner__title">
+      <strong>Cypherock</strong> in the news
+    </div>
 
-  <div class="hero-banner__scroll-container">
-    {
-      new Array(bannerDivs).fill(0).map((i) => (
-        <div class="hero-banner__content">
-          {images.map((elem) => (
-            <img src={elem.image} class="hero-banner__img" />
-          ))}
-        </div>
-      ))
-    }
+    <div class="hero-banner__scroll-container">
+      {
+        new Array(bannerDivs).fill(0).map((i) => (
+          <div class="hero-banner__content">
+            {images.map((elem) => (
+              <img src={elem.image} class="hero-banner__img" />
+            ))}
+          </div>
+        ))
+      }
+    </div>
   </div>
 </div>
