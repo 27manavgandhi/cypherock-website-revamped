@@ -60,36 +60,53 @@ const testimonials = [
 ];
 ---
 
-<div class="carousel__wrapper">
-  <div class="carousel__container">
-    <ul class="carousel" id={id}>
-      {
-        testimonials.map((elem, index) => {
-          const len = testimonials.length;
-          let className = "carousel__item ";
+<section id={id}>
+  <div class="carousel__wrapper">
+    <div class="carousel__container">
+      <ul class="carousel">
+        {
+          testimonials.map((elem, index) => {
+            const len = testimonials.length;
+            let className = "carousel__item ";
 
-          if (index === 0) {
-            className += "carousel__item--center";
-          } else if (index === 1) {
-            className += "carousel__item--right";
-          } else if (index === len - 1) {
-            className += "carousel__item--left";
-          } else {
-            className += "carousel__item--out";
-          }
+            if (index === 0) {
+              className += "carousel__item--center";
+            } else if (index === 1) {
+              className += "carousel__item--right";
+            } else if (index === len - 1) {
+              className += "carousel__item--left";
+            } else {
+              className += "carousel__item--out";
+            }
 
-          return (
-            <TestimonialItem
-              item={elem}
-              dataIndex={index}
-              className={className}
-            />
-          );
-        })
-      }
-    </ul>
+            return (
+              <TestimonialItem
+                item={elem}
+                dataIndex={index}
+                className={className}
+              />
+            );
+          })
+        }
+      </ul>
+    </div>
   </div>
-</div>
+
+  <div class="carousel__bubble-container">
+    {
+      testimonials.map((elem, index) => {
+        const len = testimonials.length;
+        let className = "carousel__bubble ";
+
+        if (index === 0) {
+          className += "carousel__bubble-active";
+        }
+
+        return <div data-index={index} class={className} />;
+      })
+    }
+  </div>
+</section>
 
 <script>
   import Carousel from "@scripts/carousel.js";
