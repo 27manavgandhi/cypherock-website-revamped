@@ -1,0 +1,33 @@
+@use "../global.scss";
+
+/**
+  * For use in HowItWorks/hero.astro component.
+  */
+@layer components {
+  .hiw-hero__container {
+    @extend .hero-gradient;
+
+    @apply flex-center flex-col h-screen relative overflow-hidden;
+
+    @apply px-8;
+    @apply sm:px-10;
+    @apply lg:px-[156px];
+
+    .hiw-hero__title {
+      @apply text-gradient-gold text-center;
+      @apply text-[36px] mb-[86px] font-bold pt-10;
+      @apply sm:text-[56px];
+      @apply lg:text-6xl lg:pt-20;
+    }
+
+    .hiw-hero__btn-container {
+      @apply w-full flex-center;
+
+      a,
+      btn {
+        @apply w-full;
+        @apply sm:w-fit;
+      }
+    }
+  }
+}
