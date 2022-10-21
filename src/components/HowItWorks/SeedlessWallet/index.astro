@@ -1,0 +1,67 @@
+---
+import Card from "./Card.astro";
+---
+
+<div class="hiw-seedless__container">
+  <div class="hiw-seedless__heading-container">
+    <h2 class="hiw-seedless__heading-title">
+      Cypherock X1 is the World's first seedless hardware wallet.
+    </h2>
+    <h3 class="hiw-seedless__heading-subtitle">
+      It's a simple, secure way to hold your own keys with peace of mind that
+      your Crypto is safe. Without the need for insecure wallet backups.
+    </h3>
+  </div>
+
+  <div class="hiw-seedless__cards-container">
+    <Card
+      index={1}
+      image="/assets/images/how-it-works/single-point-of-failure.png"
+      title="Most wallets are a single point of failure."
+      alt="Single point of failure"
+      description="Most wallets store your private keys in a single place which doesn't adequately protect your Crypto from loss or theft. If you lose access to that, your Crypto is gone forever."
+    />
+    <Card
+      index={2}
+      image="/assets/images/how-it-works/resilient.png"
+      title="Cypherock makes your Crypto resilient."
+      alt="Crypto resilient"
+      description="Cypherock X1 protects your Crypto by decentralizing your keys into five shards, each stored on a separate tamper-proof hardware for 10x protection."
+    />
+    <Card
+      index={3}
+      image="/assets/images/how-it-works/shard.png"
+      alt="Shard"
+      title="Lose a shard? Not a problem."
+      description="Five shards protect your Crypto, but you only need two to spend it. A lost shard doesn't mean lost Crypto, since you still have 4 shards left."
+    />
+    <Card
+      index={4}
+      image="/assets/images/how-it-works/durable.png"
+      alt="Durable"
+      title="Designed to be durable."
+      description="If you do lose a shard or have one stolen, you can replace it easily. Just buy a replacement for the lost X1 wallet or the X1 cards and follow the step-by-step guide here."
+      actionText="Guide"
+      actionLink="#"
+    />
+    <Card
+      index={5}
+      image="/assets/images/how-it-works/thats-not-all.png"
+      alt="That's not all"
+      title="But that's not all."
+      description="Cypherock gives you trustless recovery, stress-free wallet updates and more!"
+      actionText="Learn More"
+      actionLink="#"
+    />
+  </div>
+
+  <div class="hiw-seedless__action-container">
+    <a
+      class="btn btn-secondary hiw-seedless__action-btn"
+      href="https://shop.cypherock.com/"
+      target="_blank"
+    >
+      <span>Watch Demo</span>
+    </a>
+  </div>
+</div>
