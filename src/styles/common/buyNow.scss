@@ -1,34 +1,34 @@
 @use "../global.scss";
 
 /**
-  * For use in Home/BuyNow/index.astro component.
+  * For use in Common/BuyNow/index.astro component.
   */
 @layer components {
-  .hero-buy-now__wrapper {
+  .buy-now__wrapper {
     @apply bg-cyBackground-light flex-center text-cyTextLight;
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px];
 
-    .hero-buy-now__container {
+    .buy-now__container {
       @apply hero-gradient py-[60px] px-6 rounded-lg w-full relative overflow-hidden;
       @apply sm:text-center sm:py-[106px] sm:px-8;
       @apply lg:text-left lg:px-[72px];
 
-      .hero-buy-now__text-container {
+      .buy-now__text-container {
         @apply mb-[30px] relative z-10;
 
-        .hero-buy-now__text-title {
+        .buy-now__text-title {
           @apply text-[33px] font-medium mb-[11px];
           @apply sm:text-5xl;
         }
-        .hero-buy-now__text-subtitle {
+        .buy-now__text-subtitle {
           @apply text-xl;
           @apply sm:text-[28px];
         }
       }
 
-      .hero-buy-now__action-container {
+      .buy-now__action-container {
         @apply flex-center relative z-10;
         @apply flex-col;
         @apply sm:flex-row;
@@ -45,7 +45,7 @@
         }
       }
 
-      .hero-buy-now__desktop-image {
+      .buy-now__desktop-image {
         background-image: url("/assets/images/home/wallet-cards.png");
         background-position: center;
         background-size: cover;

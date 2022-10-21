@@ -1,27 +1,27 @@
 @use "../global.scss";
 
 /**
-  * For use in Home/BackedBy/index.astro component.
+  * For use in Common/BackedBy/index.astro component.
   */
 @layer components {
-  .hero-backed-by__container {
+  .backed-by__container {
     background: #141414;
     @apply text-cyTextLight;
     @apply py-[104px] px-[32px];
     @apply sm:py-[66px] sm:px-[40px];
     @apply lg:py-[66px] lg:px-[156px];
 
-    .hero-backed-by__title {
+    .backed-by__title {
       @apply text-gradient-gold text-4xl text-center mb-20;
     }
 
-    .hero-backed-by__icons-container {
+    .backed-by__icons-container {
       @apply flex-between;
       @apply mb-10 flex-col;
       @apply md:mb-20;
       @apply lg:mb-[104px] lg:flex-row;
 
-      .hero-backed-by__icons-item {
+      .backed-by__icons-item {
         @apply mr-0 mb-10 h-[42px] w-auto;
         @apply lg:mr-4 lg:mb-0;
 
@@ -31,19 +31,19 @@
       }
     }
 
-    .hero-backed-by__divider {
+    .backed-by__divider {
       @apply h-[3px] bg-[#383329] m-auto;
       @apply mb-[40px] w-full;
       @apply sm:mb-[80px] sm:w-[298px] ;
       @apply lg:mb-[104px];
     }
 
-    .hero-backed-by__images-container {
+    .backed-by__images-container {
       @apply flex items-center flex-wrap;
       @apply mb-10 justify-around;
       @apply md:mb-20;
 
-      .hero-backed-by__image-item {
+      .backed-by__image-item {
         @apply flex flex-col justify-center items-center;
         @apply mb-10 mr-4;
         @apply md:mb-0;
@@ -52,14 +52,14 @@
           @apply mr-0;
         }
 
-        .hero-backed-by__image-item-img {
+        .backed-by__image-item-img {
           @apply w-[100px] h-[100px] mb-2;
         }
       }
     }
   }
 
-  .hero-backed-by__many-text {
+  .backed-by__many-text {
     @apply text-center;
   }
 }

@@ -1,4 +1,6 @@
 ---
+import "@styles/common/backedBy.scss";
+
 const icons = [
   {
     image: "/assets/icons/logos/consensys.svg",
@@ -42,35 +44,31 @@ const backedBy = [
 ];
 ---
 
-<div class="hero-backed-by__container">
-  <h3 class="hero-backed-by__title">Backed by the best</h3>
-  <div class="hero-backed-by__icons-container">
+<div class="backed-by__container">
+  <h3 class="backed-by__title">Backed by the best</h3>
+  <div class="backed-by__icons-container">
     {
       icons.map((elem) => (
-        <img
-          src={elem.image}
-          alt={elem.name}
-          class="hero-backed-by__icons-item"
-        />
+        <img src={elem.image} alt={elem.name} class="backed-by__icons-item" />
       ))
     }
   </div>
-  <div class="hero-backed-by__divider"></div>
+  <div class="backed-by__divider"></div>
 
-  <div class="hero-backed-by__images-container">
+  <div class="backed-by__images-container">
     {
       backedBy.map((elem) => (
-        <div class="hero-backed-by__image-item">
+        <div class="backed-by__image-item">
           <img
-            class="hero-backed-by__image-item-img"
+            class="backed-by__image-item-img"
             src={elem.image}
             alt={elem.name}
           />
-          <div class="hero-backed-by__image-item-text">{elem.name}</div>
+          <div class="backed-by__image-item-text">{elem.name}</div>
         </div>
       ))
     }
   </div>
 
-  <div class="hero-backed-by__many-text">And many more</div>
+  <div class="backed-by__many-text">And many more</div>
 </div>
