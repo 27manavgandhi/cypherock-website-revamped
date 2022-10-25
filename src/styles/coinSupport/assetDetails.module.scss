@@ -1,0 +1,48 @@
+@layer components {
+  .asset-details_container {
+    background-color: #fff;
+    padding: 104px 156px;
+    .asset-details_body {
+      .assets {
+        color: #000;
+        border-bottom: 1px solid #dadada;
+        @apply flex flex-row items-center;
+        @apply font-bold px-6 py-6;
+
+        .assets-coin_Icon-conatiner {
+          width: 20%;
+          gap: 16px;
+          @apply flex flex-row items-center;
+        }
+
+        .coin-details {
+          width: 80%;
+          @apply flex flex-row items-center justify-between;
+          .assets-coin_name {
+            width: 33.3%;
+            @apply font-medium;
+          }
+          .assets-coin_btn {
+            width: 33.3%;
+            color: #575757;
+            @apply font-medium underline  underline-offset-2;
+            cursor: pointer;
+            @apply text-center;
+          }
+          .more-details-btn {
+            @apply text-end;
+          }
+        }
+      }
+      .asset-details_load-more-btn-container {
+        @apply pt-40 text-center;
+        .asset-details_load-more-btn {
+          color: #696464;
+          border: 1px solid #696464;
+          border-radius: 60px;
+          @apply text-2xl px-4 py-4;
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,78 @@
 ---
+const coinDetail = [
+  {
+    coinIcon: "/assets/images/support-coin/asset-bnt.png",
+    coinName: "BNT",
+    coinFullName: "Bencor",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-bat.png",
+    coinName: "BAT",
+    coinFullName: "Basic Attention Token",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-omg.png",
+    coinName: "OMG",
+    coinFullName: "OmiseGo",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-tenx.png",
+    coinName: "TenX",
+    coinFullName: "TenX",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-bnt.png",
+    coinName: "BNT",
+    coinFullName: "Bencor",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-bat.png",
+    coinName: "BAT",
+    coinFullName: "Basic Attention Token",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-omg.png",
+    coinName: "OMG",
+    coinFullName: "OmiseGo",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+  {
+    coinIcon: "/assets/images/support-coin/asset-tenx.png",
+    coinName: "TenX",
+    coinFullName: "TenX",
+    CoinChain: "Ethereum Chain",
+    CoinChainLink: "Ethereum Chain",
+    CoinMoreDetailsLink: "Ethereum Chain",
+  },
+];
+import AssetCard from "./AssetCard.astro";
 ---
 
-<section class="Asset-details_container">
-  <div class="Asset-details_body"></div>
+<section class="asset-details_container">
+  <div class="asset-details_body">
+    {coinDetail.map((coinDetail) => <AssetCard coinDetail={coinDetail} />)}
+    <div class="asset-details_load-more-btn-container">
+      <button class="asset-details_load-more-btn">Load More</button>
+    </div>
+  </div>
 </section>
