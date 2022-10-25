@@ -1,0 +1,33 @@
+@layer components {
+  .request-token_container {
+    @apply bg-[#39352f] py-12 px-56;
+
+    .request-token_body {
+      @apply text-center;
+
+      .request-token_heading {
+        @apply text-gradient-silver text-5xl font-bold;
+      }
+      .request-token_input-container {
+        @apply flex w-full mb-[33px] my-16 items-center;
+        gap: 10px;
+        .request-token_input {
+          width: 20%;
+          @apply bg-[#fff];
+          @apply px-[14px] py-4 text-[14px] rounded-lg flex-1;
+        }
+        .request-token_plus-btn {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+
+          @apply flex items-center justify-center;
+          span {
+            @apply text-gradient-gold;
+            font-size: 28px;
+          }
+        }
+      }
+    }
+  }
+}
