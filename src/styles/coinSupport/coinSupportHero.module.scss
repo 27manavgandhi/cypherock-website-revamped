@@ -1,0 +1,39 @@
+@use "../global.scss";
+/**
+  * For use in coinSupport/coinSupportHero component.
+  */
+@layer components {
+  .coin-support-hero_container {
+    width: 100vw;
+    height: 80vh;
+    @apply hero-gradient;
+    @apply flex items-center justify-center;
+
+    .coin-support-hero_body {
+      gap: 132px;
+      @apply flex items-center justify-between;
+      @apply pt-44 text-6xl;
+
+      .coin-support-hero_typography {
+        .coin-support-hero_heading {
+          color: #fff;
+        }
+        .coin-support-hero_sub-heading {
+          @apply text-gradient-gold font-bold;
+        }
+        .coin-support-hero-input_container {
+          @apply flex w-full mb-[33px] my-16;
+          .coin-support-hero-input_box {
+            @apply bg-[#443F36];
+            @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
+          }
+          .coin-support-hero-input_btn {
+            @apply bg-cyBackground-light rounded-r-lg min-w-[45px] flex-center;
+          }
+        }
+      }
+    }
+    .coin-support-hero_icon {
+    }
+  }
+}
