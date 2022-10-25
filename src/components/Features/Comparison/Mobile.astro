@@ -1,0 +1,56 @@
+---
+export interface Props {
+  comparison: {
+    parameter: string;
+    cypherock: boolean;
+    ledger: boolean;
+    trezor: boolean;
+  };
+}
+
+const { comparison } = Astro.props;
+---
+
+<div class="features-comparison__mobile-wrapper">
+  {
+    comparison.map((elem, index) => {
+      return (
+        <div class="features-comparison__mobile-card">
+          <div class="features-comparison__mobile-card-title">
+            <strong>{index + 1}.</strong>
+            {elem.parameter}
+          </div>
+          <div
+            class:list={[
+              "features-comparison__mobile-card-row",
+              "features-comparison__mobile-card-row-1",
+              { "features-comparison__mobile-card-row-active": elem.cypherock },
+            ]}
+          >
+            Cypherock X1
+          </div>
+
+          <div
+            class:list={[
+              "features-comparison__mobile-card-row",
+              "features-comparison__mobile-card-row-2",
+              { "features-comparison__mobile-card-row-active": elem.ledger },
+            ]}
+          >
+            Ledger
+          </div>
+
+          <div
+            class:list={[
+              "features-comparison__mobile-card-row",
+              "features-comparison__mobile-card-row-3",
+              { "features-comparison__mobile-card-row-active": elem.trezor },
+            ]}
+          >
+            Trezor
+          </div>
+        </div>
+      );
+    })
+  }
+</div>
