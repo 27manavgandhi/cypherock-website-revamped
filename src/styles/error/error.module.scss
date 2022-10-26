@@ -17,39 +17,39 @@
         @apply text-5xl font-bold;
         @apply sm:text-7xl;
       }
-      .not-found__heading-span {
+      .not-found__heading__span {
         @apply text-gradient-gold;
         @apply text-5xl font-bold;
         @apply sm:text-7xl;
       }
-      .not-found__sub-heading {
+      .not-found__sub__heading {
         line-height: 1;
         @apply text-3xl;
       }
-      .not-found__muted-text {
+      .not-found__muted__text {
         @apply my-5 text-base text-muted;
         @apply sm:text-2xl;
       }
     }
 
-    .not-found__img-container {
+    .not-found__img__container {
       @apply w-full absolute bottom-0;
       @apply lg:w-auto;
 
-      .not-found__img-mobile {
+      .not-found__img__mobile {
         width: 100%;
         height: 100%;
         @apply sm:hidden;
         @apply lg:hidden;
       }
-      .not-found__img-tab {
+      .not-found__img__tab {
         width: 75%;
         height: 75%;
         @apply hidden;
         @apply sm:block lg:hidden;
       }
 
-      .not-found__img-desktop {
+      .not-found__img__desktop {
         @apply hidden sm:hidden;
         @apply lg:block;
       }
