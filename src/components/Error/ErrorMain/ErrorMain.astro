@@ -1,14 +1,13 @@
 ---
-import "@styles/error/index.scss";
 ---
 
-<section class="not-found_container">
-  <div class="not-found_Typography">
-    <div class="not-found_heading">
-      404 <span class="not-found_heading-span">ERROR</span>
+<section class="not-found__container">
+  <div class="not-found__typography">
+    <div class="not-found__heading">
+      404 <span class="not-found__heading-span">ERROR</span>
     </div>
-    <div class="not-found_sub-heading">Oops we couldn't find this page.</div>
-    <div class="not-found_muted-text">
+    <div class="not-found__sub-heading">Oops we couldn't find this page.</div>
+    <div class="not-found__muted-text">
       The page may have been removed or is out of date.
     </div>
     <button class="btn btn-secondary"
@@ -16,7 +15,16 @@ import "@styles/error/index.scss";
     </button>
   </div>
 
-  <div class="not-found_img-container">
-    <img src="/assets/images/error/product-exp-phone-veiw.png" alt="" />
+  <div class="not-found__img-container">
+    <img
+      class="not-found__img-mobile"
+      src="/assets/images/error/product-exp-phone-veiw.png"
+      alt=""
+    />
+    <img
+      class="not-found__img-tab"
+      src="/assets/images/error/product-exp-tab-veiw.png"
+      alt=""
+    />
   </div>
 </section>
