@@ -1,7 +1,69 @@
 ---
 import Title from "./Title.astro";
+import Card from "./Card.astro";
+
+const cardContents = [
+  {
+    title: "Remote Attack",
+    titleIcon: "/assets/images/security/remote-attack-silver.svg",
+    titleIconAlt: "Remote Attack",
+    icon: "/assets/images/security/remote-attack-img.png",
+    alt: "Remote Attack",
+    mainDescription:
+      "The term remote means attacks where the attacker doesn't have physical possession of the device. A remote attacker can manipulate data sent to the hardware wallet or control a device that the wallet communicates with. This creates limits on what the attacker can do. If the wallet connects to a computer over USB, the attacker needs to find and exploit a bug in the device’s USB software stack or application layer usage.",
+    subDescription1:
+      "The term remote means attacks where the attacker doesn't have physical possession of the device. A remote attacker can manipulate data sent to the hardware wallet or control a device that the wallet communicates with. This creates limits on what the attacker can do. If the wallet connects to a computer over USB, the attacker needs to find and exploit a bug in the device’s USB software stack or application layer usage.",
+    subDescription2:
+      "Remote attackers are limited in what software/hardware they can look for vulnerabilities in because they can only see exposed external interfaces. With great sophistication, the attackers are still limited and hence it is much easier to protect code execution and use of internal device secrets because there is less software and hardware exposed to attacks.",
+  },
+  {
+    title: "Physical Attack",
+    titleIcon: "/assets/images/security/physical-attack-silver.svg",
+    titleIconAlt: "Physical Attack",
+    icon: "/assets/images/security/physical-attack-img.png",
+    alt: "Physical Attack",
+    alternate: true,
+    mainDescriptionList: [
+      {
+        title: "Supply chain attack",
+        icon: "/assets/icons/supply-chain.svg",
+        alt: "Supply Chain",
+      },
+      {
+        title: "Side channel Analysis",
+        icon: "/assets/icons/side-channel.svg",
+        alt: "Side channel Analysis",
+      },
+      {
+        title: "Flashing malicious firmware",
+        icon: "/assets/icons/flashing.svg",
+        alt: "Flashing malicious firmware",
+      },
+      {
+        title: "Evil maid attack",
+        icon: "/assets/icons/evil.svg",
+        alt: "Evil maid attack",
+      },
+      {
+        title: "PIN bruteforce attack",
+        icon: "/assets/icons/bruteforce.svg",
+        alt: "PIN bruteforce attack",
+      },
+      {
+        title: "$5 wrench attack",
+        icon: "/assets/icons/dollar.svg",
+        alt: "$5 wrench attack",
+      },
+    ],
+    subDescription1:
+      "The hardest challenge for wallets is protecting secrets from an attacker that has physical access to the device. This type of attacker can steal your device from you on the street or from your house when you are gone. They can modify your device hardware or firmware without your knowledge. Physical attackers have unlimited attack vectors.",
+    subDescription2:
+      "Every kind of security can be defeated by a physical attacker if the attacker has enough time and money. As an example, hardware security labs have the ability to completely reverse engineer the silicon chip or a Government in power can force the manufacturer to turn over the design files. After a chip's internal design has been fully recovered, a lab can very effectively target specific areas on the chip using a laser to induce changes in memory or logic. The memory state change can cause the chip to not check critical security parameters before running some operation.",
+  },
+];
 ---
 
 <section class="security-threat__container">
   <Title />
+  {cardContents.map((elem) => <Card {...elem} />)}
 </section>
