@@ -3,6 +3,7 @@
     height: 100vh;
     @apply pt-20 flex items-center flex-col hero-gradient;
     @apply lg:pt-0;
+    @apply lg:items-start lg:justify-center lg:pl-[156px];
 
     .not-found__typography {
       color: #fff;
@@ -22,6 +23,7 @@
         @apply sm:text-7xl;
       }
       .not-found__sub-heading {
+        line-height: 1;
         @apply text-3xl;
       }
       .not-found__muted-text {
@@ -32,17 +34,24 @@
 
     .not-found__img-container {
       @apply w-full absolute bottom-0;
+      @apply lg:w-auto;
 
       .not-found__img-mobile {
         width: 100%;
         height: 100%;
         @apply sm:hidden;
+        @apply lg:hidden;
       }
       .not-found__img-tab {
-        width: 100%;
-        height: 100%;
+        width: 75%;
+        height: 75%;
         @apply hidden;
-        @apply sm:visible;
+        @apply sm:block lg:hidden;
+      }
+
+      .not-found__img-desktop {
+        @apply hidden sm:hidden;
+        @apply lg:block;
       }
     }
   }
