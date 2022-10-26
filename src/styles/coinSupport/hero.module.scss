@@ -4,35 +4,47 @@
   */
 @layer components {
   .coin-support-hero_container {
-    height: 80vh;
+    height: 100vh;
     @apply hero-gradient;
-    @apply flex items-center justify-center;
+    @apply flex items-center flex-col justify-center px-[32px];
+    @apply sm:flex-row sm:flex-wrap;
 
     .coin-support-hero_body {
-      gap: 132px;
-      @apply flex items-center justify-between;
-      @apply pt-44 text-6xl;
+      @apply flex items-center flex-col justify-between;
+      @apply sm:justify-center sm:flex-row sm:flex-wrap;
+      @apply lg:justify-start;
 
       .coin-support-hero_typography {
-        .coin-support-hero_heading {
-          color: #fff;
-        }
+        color: #fff;
+        width: 100%;
+        @apply text-3xl  font-medium text-center;
+        @apply sm:font-thin sm:pl-[20px] sm:text-left sm:basis-3/5 sm:text-5xl;
+        @apply lg:basis-3/5;
+
         .coin-support-hero_sub-heading {
-          @apply text-gradient-gold font-bold;
-        }
-        .coin-support-hero-input_container {
-          @apply flex w-full mb-[33px] my-16;
-          .coin-support-hero-input_box {
-            @apply bg-[#443F36];
-            @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
-          }
-          .coin-support-hero-input_btn {
-            @apply bg-cyBackground-light rounded-r-lg min-w-[45px] flex-center;
-          }
+          @apply text-4xl sm:text-5xl text-gradient-gold font-bold;
         }
       }
-    }
-    .coin-support-hero_icon {
+
+      .coin-support-hero_icon {
+        @apply p-[20px];
+        @apply sm:basis-2/5 sm:grow;
+        @apply lg:basis-2/5 lg:p-[0px];
+      }
+
+      .coin-support-hero-input_container {
+        @apply flex w-full;
+        @apply sm:mt-[64px] sm:basis-11/12;
+        @apply lg:basis-3/5 lg:mt-[0px];
+
+        .coin-support-hero-input_box {
+          @apply bg-[#443F36];
+          @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
+        }
+        .coin-support-hero-input_btn {
+          @apply bg-cyBackground-light rounded-r-lg min-w-[45px] flex-center;
+        }
+      }
     }
   }
 }
