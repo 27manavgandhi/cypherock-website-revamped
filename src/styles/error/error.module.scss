@@ -1,11 +1,12 @@
 @layer components {
   .not-found__container {
-    height: 100vh;
-    @apply pt-20 flex items-center flex-col hero-gradient;
+    width: 100%;
+    @apply pt-[140px] flex items-center flex-col hero-gradient;
     @apply lg:pt-0;
-    @apply lg:items-start lg:justify-center lg:pl-[156px];
+    @apply lg:flex-row lg:justify-center  lg:pl-[156px] lg:h-screen;
 
     .not-found__typography {
+      z-index: 1;
       color: #fff;
       width: 70%;
       line-height: 1;
@@ -33,8 +34,9 @@
     }
 
     .not-found__img__container {
-      @apply w-full absolute bottom-0;
-      @apply lg:w-auto;
+      width: 100vh;
+      @apply w-full lg:w-auto;
+      @apply lg:self-end;
 
       .not-found__img__mobile {
         width: 100%;
@@ -43,9 +45,8 @@
         @apply lg:hidden;
       }
       .not-found__img__tab {
-        width: 75%;
-        height: 75%;
-        @apply hidden;
+        width: 100%;
+        @apply hidden  hero-gradient;
         @apply sm:block lg:hidden;
       }
 
