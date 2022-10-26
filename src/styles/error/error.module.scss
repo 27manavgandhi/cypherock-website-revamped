@@ -1,46 +1,49 @@
 @layer components {
   .not-found_container {
     height: 100vh;
-    @apply flex;
-    @apply items-center;
-    @apply justify-between;
-    @apply hero-gradient;
+    @apply pt-36 flex items-center flex-col hero-gradient justify-between;
+    // @apply flex items-center hero-gradient justify-between;
 
     .not-found_Typography {
       color: #fff;
       width: 70%;
-      @apply pl-28;
+      line-height: 1;
+      @apply pl-0.5 text-center;
+      // @apply sm:pl-28;
+
       .not-found_heading {
         line-height: 1;
-        @apply text-6xl; //60px
-        @apply font-bold;
+        @apply text-5xl font-bold;
+        @apply sm:text-6xl;
       }
       .not-found_heading-span {
         @apply text-gradient-gold;
+        @apply text-5xl font-bold;
       }
       .not-found_sub-heading {
-        @apply text-5xl; //48px
+        @apply text-3xl;
       }
       .not-found_muted-text {
-        @apply my-5; //20px
-        @apply text-2xl; //24px
-        @apply text-muted;
+        @apply my-5 text-base text-muted;
+        // @apply my-5 text-2xl text-muted;
       }
     }
 
     .not-found_img-container {
-      max-width: 700px;
-      max-height: 700px;
-      background-size: contain;
+      // border: 2px solid red;
+      // max-width: 250px;
+      // max-height: 250px;
+      background-size: cover;
       position: absolute;
-      top: 10%;
+      bottom: 0;
       right: 0;
       overflow: hidden;
+      @apply w-screen;
+      // height: 100vh;
 
       img {
         width: 100%;
-        height: 100%;
-        transform: rotate(-90deg) scale(2);
+        // transform: rotate(-90deg) scale(2);
       }
     }
   }
