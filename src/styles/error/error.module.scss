@@ -9,23 +9,26 @@
       width: 70%;
       line-height: 1;
       @apply pl-0.5 text-center;
+      // text-7xl
       // @apply sm:pl-28;
 
       .not-found_heading {
         line-height: 1;
         @apply text-5xl font-bold;
-        @apply sm:text-6xl;
+        @apply sm:text-7xl;
+        // @apply sm:text-6xl;
       }
       .not-found_heading-span {
         @apply text-gradient-gold;
         @apply text-5xl font-bold;
+        @apply sm:text-7xl;
       }
       .not-found_sub-heading {
         @apply text-3xl;
       }
       .not-found_muted-text {
         @apply my-5 text-base text-muted;
-        // @apply my-5 text-2xl text-muted;
+        @apply sm:text-2xl;
       }
     }
 
