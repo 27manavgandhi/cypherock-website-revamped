@@ -1,0 +1,11 @@
+---
+// Old Design, need to be replaced
+import "@styles/oldDesign/app.css";
+import Layout from "@layouts/DefaultLayout.astro";
+
+import GetStarted from "@components/GetStarted";
+---
+
+<Layout title="Cypherock" oldSupport={true}>
+  <GetStarted client:load />
+</Layout>

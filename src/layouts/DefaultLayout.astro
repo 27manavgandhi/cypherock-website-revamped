@@ -5,13 +5,16 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 
 export interface Props {
   title: string;
+  oldSupport: boolean;
 }
 
-const { title } = Astro.props;
+const props = Astro.props;
 ---
 
-<BaseLayout title={title}>
+<BaseLayout {...props}>
   <Navbar />
-  <slot />
+  <main class:list={[{ "md:pt-40 pt-24": props.oldSupport }]}>
+    <slot />
+  </main>
   <Footer />
 </BaseLayout>
