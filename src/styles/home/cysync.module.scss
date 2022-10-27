@@ -42,8 +42,8 @@
         @apply text-cyTextLight;
         @apply text-xl mb-10;
 
-        a {
-          @apply text-gradient-gold underline decoration-[#F4D286];
+        .hero-cysync__description-highlight {
+          @apply text-gradient-gold decoration-[#F4D286];
         }
       }
       .hero-cysync__action-container {
