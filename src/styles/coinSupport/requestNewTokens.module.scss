@@ -1,6 +1,7 @@
 @layer components {
   .request-token_container {
-    @apply bg-[#39352f] py-12 px-56;
+    @apply bg-[#39352f] py-[48px] px-[32px];
+    @aaply lg:py-12 lg:px-56;
 
     .request-token_body {
       @apply text-center;
@@ -9,25 +10,56 @@
         @apply text-gradient-silver text-5xl font-bold;
       }
       .request-token_input-container {
-        @apply flex w-full mb-[33px] my-16 items-center;
-        gap: 10px;
+        @apply flex  flex-col w-full  items-end my-[46px];
+        @apply sm:flex-row sm:items-center sm:w-full sm:gap-x-2.5;
+        @apply lg:mb-[33px] lg:my-16 lg:items-center;
+        // gap: 10px;
+        input {
+          @apply sm:mt-[12px];
+        }
         .request-token_input {
           width: 20%;
-          @apply bg-[#fff];
+          @apply bg-[#fff] w-full;
           @apply px-[14px] py-4 text-[14px] rounded-lg flex-1;
+        }
+        .request-token__item {
+          @apply sm:basis-1/5;
         }
         .request-token_plus-btn {
           width: 40px;
           height: 40px;
           border-radius: 50%;
-
           @apply flex items-center justify-center;
+
           span {
             @apply text-gradient-gold;
             font-size: 28px;
           }
         }
       }
+      button {
+        @apply w-full;
+        @apply sm:w-auto;
+      }
+    }
+
+    .request-token__input__sectionone {
+      @apply lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
+      input {
+        @apply my-[4px];
+        @apply sm:my-[0px];
+      }
+    }
+    .request-token__input__sectiontwo {
+      @apply lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
+      input {
+        @apply my-[4px];
+        @apply sm:my-[0px];
+      }
+    }
+    .request-token__input__sectionthree {
+      @apply my-[4px];
+      @apply sm:mt-[8px];
     }
   }
 }
