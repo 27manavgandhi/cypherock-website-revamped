@@ -5,7 +5,7 @@ const coinDetail = [
     coinName: "BNT",
     coinFullName: "Bencor",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -13,7 +13,7 @@ const coinDetail = [
     coinName: "BAT",
     coinFullName: "Basic Attention Token",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -21,7 +21,7 @@ const coinDetail = [
     coinName: "OMG",
     coinFullName: "OmiseGo",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -29,7 +29,7 @@ const coinDetail = [
     coinName: "TenX",
     coinFullName: "TenX",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -37,7 +37,7 @@ const coinDetail = [
     coinName: "BNT",
     coinFullName: "Bencor",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -45,7 +45,7 @@ const coinDetail = [
     coinName: "BAT",
     coinFullName: "Basic Attention Token",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -53,7 +53,7 @@ const coinDetail = [
     coinName: "OMG",
     coinFullName: "OmiseGo",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
   {
@@ -61,7 +61,7 @@ const coinDetail = [
     coinName: "TenX",
     coinFullName: "TenX",
     CoinChain: "Ethereum",
-    CoinChainLink: "Ethereum Chain",
+    CoinChainDesktop: "Ethereum Chain",
     CoinMoreDetailsLink: "Ethereum Chain",
   },
 ];
@@ -72,7 +72,12 @@ import AssetCard from "./AssetCard.astro";
   <div class="asset-details_body">
     {coinDetail.map((coinDetail) => <AssetCard coinDetail={coinDetail} />)}
     <div class="asset-details_load-more-btn-container">
-      <button class="asset-details_load-more-btn">Load More</button>
+      <button class="asset-details_load-more-btn"
+        ><span class="asset-details__loadmore__btn"
+          ><img src="/assets/images/support-coin/load-more-vector.png" alt="" />
+        </span>
+        <span class="asset-details__loadmore__desktop__btn">Load More</span>
+      </button>
     </div>
   </div>
 </section>

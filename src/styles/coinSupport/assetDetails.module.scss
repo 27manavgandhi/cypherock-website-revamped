@@ -2,46 +2,72 @@
   .asset-details_container {
     background-color: #fff;
     @apply p-[32px];
-    // padding: 104px 156px;
+    @apply py-[64px] px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
     .asset-details_body {
       .assets {
         color: #000;
         border-bottom: 1px solid #dadada;
-        @apply flex flex-row items-center;
-        @apply font-bold py-[24px] py-6;
+        @apply flex flex-row items-center justify-between;
+        @apply font-bold text-[20px] py-[24px] py-6;
+        @apply lg:px-[24px];
 
         .assets-coin_Icon-conatiner {
-          width: 20%;
           gap: 16px;
-          @apply flex flex-row items-center;
+          @apply flex flex-row items-center basis-1/2;
+          @apply sm:basis-2/12;
+          @apply lg:basis-1/5;
         }
 
         .coin-details {
-          width: 80%;
-          @apply flex flex-row items-center justify-end;
+          @apply flex flex-row justify-end  basis-1/2;
+          @apply sm:basis-4/5;
+          @apply lg:justify-start lg:basis-4/5;
+
           .assets-coin_name {
-            width: 33.3%;
-            @apply font-medium;
+            @apply hidden;
+            @apply sm:block sm:font-medium sm:basis-6/12;
+            @apply lg:basis-2/5;
           }
           .assets-coin_btn {
-            width: 33.3%;
             color: #575757;
-            @apply font-medium underline  underline-offset-2;
             cursor: pointer;
-            // @apply text-center;
+            @apply font-medium underline  underline-offset-2 mr-[16px];
+            @apply sm:basis-4/12 sm:text-right;
+            @apply lg:hidden;
+          }
+          .assets-coin__chain__desktop__btn {
+            color: #575757;
+            cursor: pointer;
+            @apply font-medium underline  underline-offset-2 mr-[16px];
+            @apply hidden;
+            @apply lg:block lg:basis-2/4 lg:text-right lg:pr-[0];
+          }
+          .assets-coin__more__btn {
+            color: #575757;
+            @apply lg:hidden;
           }
           .more-details-btn {
-            @apply text-end;
+            @apply lg:basis-2/4;
           }
         }
       }
       .asset-details_load-more-btn-container {
-        @apply pt-40 text-center;
-        .asset-details_load-more-btn {
-          color: #696464;
-          border: 1px solid #696464;
-          border-radius: 60px;
-          @apply text-2xl px-4 py-4;
+        @apply pt-[32px] text-center;
+        @apply sm:pt-[56px] lg:pt-[156px];
+
+        .asset-details__loadmore__btn {
+          @apply lg:hidden;
+        }
+        .asset-details__loadmore__desktop__btn {
+          @apply hidden;
+          @apply lg:block;
+          color: #575757;
+          border: 1px solid #575757;
+          border-radius: 59px;
+          font-size: 28px;
+          @apply py-[16px] px-[24px];
         }
       }
     }
