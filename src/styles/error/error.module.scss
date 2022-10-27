@@ -1,7 +1,7 @@
 @layer components {
   .not-found__container {
     width: 100%;
-    @apply pt-[140px] flex items-center flex-col hero-gradient;
+    @apply h-screen pt-[140px] flex items-center flex-col hero-gradient;
     @apply lg:pt-0;
     @apply lg:flex-row lg:justify-center  lg:pl-[156px] lg:h-screen;
 
@@ -33,11 +33,12 @@
     }
 
     .not-found__img__container {
-      width: 100vh;
-      @apply w-full lg:w-auto;
-      @apply lg:self-end;
+      @apply w-full lg:w-auto lg:self-end lg:h-[68%];
+      overflow: hidden;
+      // @apply lg:absolute lg:top-1/2 lg:right-0 lg:translate-y-[-30%];
 
       .not-found__img__mobile {
+        // overflow: hidden;
         width: 100%;
         height: 100%;
         @apply sm:hidden;
@@ -50,6 +51,7 @@
       }
 
       .not-found__img__desktop {
+        // overflow: hidden;
         @apply hidden sm:hidden;
         @apply lg:block;
       }
