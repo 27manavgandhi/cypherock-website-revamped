@@ -16,6 +16,7 @@
 @import "./middleinfo.css";
 @import "./quiz.css";
 @import "./orderCyCards.css";
+@import "./coin.css";
 
 body {
   margin: 0px !important;
