@@ -1,0 +1,67 @@
+@use "../global.scss";
+
+/**
+  * For use in HowItWorks/3WayProtection/index.astro component.
+  */
+@layer components {
+  .quiz-newsletter-popup__container {
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.23);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    @apply p-[10px] flex  justify-center;
+
+    .quiz-newsletter-popup__body {
+      min-width: 360px;
+      max-height: 600px;
+      color: #fff;
+      border-radius: 4px;
+      @apply hero-gradient;
+      @apply py-[16px] px-[24px] mt-[20px];
+      @apply flex flex-col justify-center;
+
+      .quiz-newsletter-popup__header__vector-conatiner {
+        @apply relative;
+        @apply flex flex-col items-center justify-center;
+        @apply sm:flex-row sm:gap-x-[20px];
+        .quiz-newsletter-popup__header__vector {
+          width: 64px;
+          height: 64px;
+        }
+        .quiz-newsletter-popup__cross-icon {
+          @apply absolute top-[0px] right-[0px];
+        }
+      }
+      .quiz-newsletter-popup__heading {
+        @apply font-normal text-center mt-[18px];
+        font-size: 25px;
+        color: #fff;
+      }
+      .quiz-newsletter-popup__subheading {
+        @apply text-gradient-gold font-bold text-center pb-[32px];
+        font-size: 40px;
+      }
+      .quiz-newsletter-popup__list {
+        .quiz-newsletter-popup__list__item {
+          list-style: none;
+          @apply flex  text-[16px] font-normal pb-[11px];
+          span {
+            img {
+              @apply mr-[16px];
+            }
+          }
+        }
+        .quiz-newsletter-popup__list__graditext {
+          @apply text-gradient-gold;
+        }
+      }
+      .quiz-newsletter-popup__input {
+        @apply px-[32px] py-[16px] w-full mb-[4px];
+        border-radius: 4px;
+      }
+      .quiz-newsletter-popup__text {
+        @apply text-muted text-center text-[16px] mt-[10px];
+      }
+    }
+  }
+}
