@@ -23,7 +23,7 @@
         .coin-details {
           @apply flex flex-row justify-end  basis-1/2;
           @apply sm:basis-4/5;
-          @apply lg:justify-start lg:basis-4/5;
+          @apply lg:basis-4/5;
 
           .assets-coin_name {
             @apply hidden;
@@ -33,23 +33,15 @@
           .assets-coin_btn {
             color: #575757;
             cursor: pointer;
-            @apply font-medium underline  underline-offset-2 mr-[16px];
+            @apply font-medium  mr-[16px];
             @apply sm:basis-4/12 sm:text-right;
             @apply lg:hidden;
           }
           .assets-coin__chain__desktop__btn {
             color: #575757;
-            cursor: pointer;
-            @apply font-medium underline  underline-offset-2 mr-[16px];
+            @apply font-medium  mr-[16px];
             @apply hidden;
             @apply lg:block lg:basis-2/4 lg:text-right lg:pr-[0];
-          }
-          .assets-coin__more__btn {
-            color: #575757;
-            @apply lg:hidden;
-          }
-          .more-details-btn {
-            @apply lg:basis-2/4;
           }
         }
       }
