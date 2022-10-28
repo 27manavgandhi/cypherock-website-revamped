@@ -14,7 +14,7 @@
     .quiz-newsletter-popup__body {
       overflow: hidden;
       min-width: 360px;
-      max-height: 700px;
+      max-height: 900px;
       color: #fff;
       border-radius: 4px;
       @apply hero-gradient;
@@ -34,7 +34,7 @@
           }
         }
         .quiz-newsletter-popup__cross-icon {
-          @apply absolute top-[0px] right-[0px];
+          @apply absolute top-[0px] right-[10px] lg:right-[30px] lg:top-[10px];
         }
       }
       .quiz-newsletter-popup__heading {
@@ -86,7 +86,7 @@
     }
 
     .quix-newsletter-popup__content {
-      @apply sm:flex sm:justify-end;
+      @apply sm:flex sm:justify-end sm:pt-[16px];
     }
     .quiz-newsletter-popup__image {
       @apply hidden;
