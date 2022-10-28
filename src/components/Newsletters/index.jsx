@@ -11,7 +11,6 @@ export default function Newsletters({ posts }) {
 
   React.useEffect(() => {
     let dates = [];
-    console.log(posts);
     posts.map((post, index) => {
       const { frontmatter } = post;
       dates.push([index, new Date(frontmatter.date)]);

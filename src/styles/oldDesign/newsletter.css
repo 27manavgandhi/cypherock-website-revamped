@@ -9,6 +9,17 @@
   padding-left: 0.7rem;
 }
 
+.md-blog a {
+  color: #007bff;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+.md-blog a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
 .md-blog p,
 .md-blog div {
   color: #364454;

@@ -70,7 +70,6 @@ const NewsletterSubscriptionBox = ({ variant, size }) => {
 
     axios(config)
       .then(function (response) {
-        console.info(JSON.stringify(response.data));
         if (response?.data?.status !== 1) {
           throw new Error("Status 0 from server");
         }
