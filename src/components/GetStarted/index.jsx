@@ -1,9 +1,9 @@
 import React from "react";
 
-import Pointer from "./icons/pointer";
-import Sheild from "./icons/shield";
-import Network from "./icons/network";
-import Cancel from "./icons/cancel";
+import Pointer from "@assets/icons/pointer";
+import Sheild from "@assets/icons/shield";
+import Network from "@assets/icons/network";
+import Cancel from "@assets/icons/cancel";
 import Grid from "@mui/material/Grid";
 
 const releaseUrl =

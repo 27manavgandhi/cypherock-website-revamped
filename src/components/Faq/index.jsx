@@ -1,7 +1,7 @@
 import React from "react";
 
-import DarkExpand from "./icons/darkexpand";
-import DarkCollapse from "./icons/darkcollapse";
+import DarkExpand from "@assets/icons/darkexpand";
+import DarkCollapse from "@assets/icons/darkcollapse";
 
 // Material UI Imports
 import { withStyles } from "@mui/styles";

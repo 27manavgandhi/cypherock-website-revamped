@@ -1,4 +1,4 @@
-import Planner from "./icons/planner";
+import Planner from "@assets/icons/planner";
 
 export default function AffiliateTerms() {
   return (
