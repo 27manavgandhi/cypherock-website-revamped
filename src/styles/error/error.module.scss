@@ -1,30 +1,31 @@
 @layer components {
   .not-found__container {
     width: 100%;
-    @apply h-screen pt-[140px] flex items-center flex-col hero-gradient;
+    @apply h-screen pt-[140px] flex items-center flex-col hero-gradient justify-between;
     @apply lg:pt-0;
-    @apply lg:flex-row lg:justify-center  lg:pl-[156px] lg:h-screen;
-
+    @apply lg:flex-row   lg:h-screen lg:relative;
+    overflow: hidden;
+    // lg:pl-[156px]
     .not-found__typography {
       color: #fff;
       width: 70%;
       line-height: 1;
       @apply text-center;
-      @apply lg:text-start;
+      @apply lg:text-start lg:relative lg:z-10 lg:pl-[80px];
 
       .not-found__heading {
         line-height: 1;
         @apply text-5xl font-bold;
-        @apply sm:text-7xl;
+        @apply sm:text-7xl lg:text-[80px];
       }
       .not-found__heading__span {
         @apply text-gradient-gold;
         @apply text-5xl font-bold;
-        @apply sm:text-7xl;
+        @apply sm:text-7xl lg:text-[80px];
       }
       .not-found__sub__heading {
         line-height: 1;
-        @apply text-3xl;
+        @apply text-3xl lg:text-[48px];
       }
       .not-found__muted__text {
         @apply my-5 text-base text-muted;
@@ -33,8 +34,9 @@
     }
 
     .not-found__img__container {
-      @apply w-full lg:w-auto lg:self-end lg:h-[68%];
       overflow: hidden;
+      @apply w-full lg:absolute  lg:top-[-6%]  lg:right-[-64%]  lg:translate-y-[30%] lg:z-0;
+      // @apply  lg:w-auto  lg:h-[78%];
 
       .not-found__img__mobile {
         width: 100%;
