@@ -7,6 +7,7 @@ export interface Props {
   title: string;
   oldSupport: boolean;
   withPaddings: boolean;
+  withMargins: boolean;
 }
 
 const props = Astro.props;
@@ -15,7 +16,15 @@ const props = Astro.props;
 <BaseLayout {...props}>
   <Navbar />
   <main
-    class:list={[{ "md:pt-40 pt-20": props.oldSupport || props.withPaddings }]}
+    class:list={[
+      {
+        "md:pt-40 pt-20":
+          (props.oldSupport || props.withPaddings) &&
+          props.withPaddings !== false &&
+          props.withMargins !== true,
+        "lg:mt-32 md:mt-[7rem] mt-[6.5rem]": props.withMargins,
+      },
+    ]}
   >
     <slot />
   </main>
