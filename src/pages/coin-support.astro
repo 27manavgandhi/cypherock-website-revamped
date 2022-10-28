@@ -3,7 +3,7 @@ import Layout from "@layouts/DefaultLayout.astro";
 import "@styles/coinSupport/index.scss";
 import CoinSupportHero from "@components/CoinSupport/Hero/CoinSupportHero.astro";
 import AssetDetails from "@components/CoinSupport/AssetDetails/AssetDetails.astro";
-import RequestNewTokens from "@components/CoinSupport/RequestNewTokens/RequestNewTokens.astro";
+import { CoinSupport } from "../components/CoinSupport/RequestNewTokens/RequestNewTokens";
 import BuyNow from "@components/Common/BuyNow/index.astro";
 ---
 
@@ -11,7 +11,7 @@ import BuyNow from "@components/Common/BuyNow/index.astro";
   <main>
     <CoinSupportHero />
     <AssetDetails />
-    <RequestNewTokens />
+    <CoinSupport client:visible />
     <BuyNow />
   </main>
 </Layout>
