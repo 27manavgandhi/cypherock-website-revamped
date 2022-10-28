@@ -5,7 +5,6 @@
     @apply lg:pt-0;
     @apply lg:flex-row   lg:h-screen lg:relative;
     overflow: hidden;
-    // lg:pl-[156px]
     .not-found__typography {
       color: #fff;
       width: 70%;
@@ -35,8 +34,8 @@
 
     .not-found__img__container {
       overflow: hidden;
-      @apply w-full lg:absolute  lg:top-[-6%]  lg:right-[-64%]  lg:translate-y-[30%] lg:z-0;
-      // @apply  lg:w-auto  lg:h-[78%];
+      @apply w-full;
+      @apply lg:w-auto lg:absolute  lg:top-[0%]  lg:right-[0%]  lg:translate-y-[30%] lg:z-0;
 
       .not-found__img__mobile {
         width: 100%;
