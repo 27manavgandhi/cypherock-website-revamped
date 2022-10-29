@@ -5,7 +5,12 @@
   */
 @layer components {
   .quiz-newsletter-popup__container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
     height: 100vh;
+    width: 100vw;
     background: rgba(255, 255, 255, 0.23);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
@@ -27,6 +32,7 @@
         @apply relative;
         @apply flex flex-col items-center justify-center;
         @apply sm:flex-row sm:gap-x-[20px] sm:justify-start;
+
         .quiz-newsletter-popup__header__vector {
           img {
             @apply w-[64px] h-[64px];
@@ -35,6 +41,9 @@
         }
         .quiz-newsletter-popup__cross-icon {
           @apply absolute top-[0px] right-[10px] lg:right-[30px] lg:top-[10px];
+          .quiz-newsletter-popup__header_cross_button {
+            cursor: pointer;
+          }
         }
       }
       .quiz-newsletter-popup__heading {
@@ -47,6 +56,7 @@
         @apply text-gradient-gold font-bold text-center pb-[32px];
         font-size: 40px;
         @apply sm:pb-[0] sm:text-[56px] sm:text-left;
+        @apply lg:leading-none;
       }
       .quiz-newsletter-popup__list {
         @apply sm:mt-[32px] lg:mt-[0px];
