@@ -4,7 +4,22 @@ import Footer from "@components/Common/Footer/index.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
 
 export interface Props {
-  title: string;
+  seo: {
+    title: string;
+    description: string;
+    openGraph?: {
+      type?: string;
+      url?: string;
+      image?: string;
+    };
+    twitter?: {
+      handle?: string;
+      site?: string;
+      cardType?: string;
+    };
+    noIndex?: boolean;
+    noFollow?: boolean;
+  };
   bg: string;
   oldSupport: boolean;
   withPaddings: boolean;

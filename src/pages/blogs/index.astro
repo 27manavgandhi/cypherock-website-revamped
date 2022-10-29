@@ -1,6 +1,7 @@
 ---
 // Old Design, need to be replaced
 import "@styles/oldDesign/app.css";
+import allSeo from "@utils/seo";
 import Layout from "@layouts/DefaultLayout.astro";
 
 import Blogs from "@components/Blogs";
@@ -13,6 +14,6 @@ const posts = (await Astro.glob("./*.mdx")).map((elem) => {
 });
 ---
 
-<Layout title="Cypherock" oldSupport={true} withMargins={true}>
+<Layout seo={allSeo.blogHome} oldSupport={true} withMargins={true}>
   <Blogs client:load posts={posts} />
 </Layout>

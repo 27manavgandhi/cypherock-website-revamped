@@ -1,10 +1,10 @@
 ---
 import "@styles/oldDesign/app.css";
+import allSeo from "@utils/seo";
 import DefaultLayout from "@layouts/DefaultLayout.astro";
 import NewsletterSubscriptionBox from "@components/Common/NewsletterSubscriptionBox";
 
 export interface Props {
-  title: string;
   meta: {
     date: string;
     title: string;
@@ -14,10 +14,14 @@ export interface Props {
   };
 }
 
-const { frontmatter: meta } = Astro.props;
+const { frontmatter: meta, url } = Astro.props;
 ---
 
-<DefaultLayout title="Cypherock" oldSupport={true} withMargins={true}>
+<DefaultLayout
+  seo={allSeo.blog(meta, url)}
+  oldSupport={true}
+  withMargins={true}
+>
   <div class="blog-main">
     <div class={"blog-heading-root"}></div>
     <div class="container-fluid blog__container-div">
