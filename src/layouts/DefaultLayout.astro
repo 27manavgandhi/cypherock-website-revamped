@@ -5,14 +5,31 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 
 export interface Props {
   title: string;
+  bg: string;
+  oldSupport: boolean;
+  withPaddings: boolean;
+  withMargins: boolean;
   showFooter?: boolean;
 }
 
-const { title, showFooter = true } = Astro.props;
+const { showFooter = true, ...props } = Astro.props;
 ---
 
-<BaseLayout title={title}>
+<BaseLayout {...props}>
   <Navbar />
-  <slot />
+  <main
+    class:list={[
+      {
+        "md:pt-40 pt-20":
+          (props.oldSupport || props.withPaddings) &&
+          props.withPaddings !== false &&
+          props.withMargins !== true,
+        "lg:mt-32 md:mt-[7rem] mt-[6.5rem]": props.withMargins,
+      },
+    ]}
+    style={props.bg ? `background-color: ${props.bg}` : undefined}
+  >
+    <slot />
+  </main>
   {showFooter && <Footer />}
 </BaseLayout>

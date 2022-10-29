@@ -1,0 +1,72 @@
+---
+import "@styles/oldDesign/app.css";
+import DefaultLayout from "@layouts/DefaultLayout.astro";
+import NewsletterSubscriptionBox from "@components/Common/NewsletterSubscriptionBox";
+
+export interface Props {
+  title: string;
+  meta: {
+    date: string;
+    title: string;
+    heroImage: string;
+    creatorImg: string;
+    creator: string;
+  };
+}
+
+const { frontmatter: meta } = Astro.props;
+---
+
+<DefaultLayout title="Cypherock" oldSupport={true} withMargins={true}>
+  <div class="blog-main">
+    <div class={"blog-heading-root"}></div>
+    <div class="container-fluid blog__container-div">
+      <div class="blog--created__at">{meta.date}</div>
+      <h1 class="blog-heading" style={{ marginTop: "17px" }}>
+        <div class="blog-heading__text">{meta.title}</div>
+      </h1>
+      <div class="container-fluid"></div>
+      <div class="blog-image__div">
+        <img src={meta.heroImage} style={{ maxHeight: 680 }} />
+      </div>
+      <div class={"blog-content"}>
+        <div class="user_profile-div">
+          {
+            meta.creatorImg && (
+              <img
+                src={meta.creatorImg}
+                variant="avatar"
+                class="avatar_image"
+              />
+            )
+          }
+          <div class="blog-profile__label">
+            {meta.creator ? `${meta.creator} on ${meta.date}` : meta.date}
+          </div>
+        </div>
+        <div class="row blog__frame" style={{ overflowX: "hidden" }}>
+          <div class="blog__container">
+            <div class="md-blog"><slot /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="newsletter-subscribe-section__wrapper">
+      <div class="newsletter-subscribe-section__container">
+        <div class="newsletter-subscribe-section__text-container">
+          <h2 class="newsletter-subscribe-section__text-header">
+            Subscribe to Cypherock's Weekly Crypto Round-Up
+          </h2>
+          <div class="newsletter-subscribe-section__text-caption">
+            Current events in Crypto Security, DApps, and what caught our eye in
+            the world of web3 brought to you by team Cypherock
+          </div>
+        </div>
+        <div class="newsletter-subscribe-section__button-container">
+          <NewsletterSubscriptionBox size="sm" />
+        </div>
+      </div>
+    </div>
+  </div>
+</DefaultLayout>

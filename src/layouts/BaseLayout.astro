@@ -3,9 +3,10 @@ import "@styles/global.scss";
 
 export interface Props {
   title: string;
+  oldSupport: boolean;
 }
 
-const { title } = Astro.props;
+const { title, oldSupport } = Astro.props;
 ---
 
 <!DOCTYPE html>
@@ -27,10 +28,24 @@ const { title } = Astro.props;
       rel="stylesheet"
     />
     <script src="https://hammerjs.github.io/dist/hammer.js"></script>
+  </head>{
+    oldSupport && (
+      <>
+        <link
+          rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+          integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+          rel="stylesheet"
+        />
+      </>
+    )
+  }
 
-    <title>{title}</title>
-  </head>
-  <body>
-    <slot />
-  </body>
+  <title>{title}</title>
+
+  <slot />
 </html>

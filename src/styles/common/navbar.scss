@@ -1,5 +1,5 @@
-@use '../variables.scss';
-@use '../global.scss';
+@use "../variables.scss";
+@use "../global.scss";
 
 @layer components {
   .nav-wrapper {
@@ -16,10 +16,16 @@
 
   .nav-item {
     @apply mr-8;
+    a {
+      @apply text-cyTextLight no-underline;
+    }
   }
 
   .nav-item-last {
     @apply mr-0;
+    a {
+      @apply text-cyTextLight no-underline;
+    }
   }
 
   .nav-overlay-bg {

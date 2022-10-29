@@ -1,0 +1,18 @@
+---
+// Old Design, need to be replaced
+import "@styles/oldDesign/app.css";
+import Layout from "@layouts/DefaultLayout.astro";
+
+import Newsletters from "@components/Newsletters";
+
+const posts = (await Astro.glob("./*.md")).map((elem) => {
+  return {
+    frontmatter: elem.frontmatter,
+    url: elem.url,
+  };
+});
+---
+
+<Layout title="Cypherock" oldSupport={true} withMargins={true}>
+  <Newsletters client:load posts={posts} />
+</Layout>
