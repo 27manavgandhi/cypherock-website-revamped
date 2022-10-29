@@ -1,0 +1,60 @@
+@use "../global.scss";
+
+/**
+  * For use in Common/BuyNow/index.astro component.
+  */
+@layer components {
+  .buy-now__wrapper {
+    @apply bg-cyBackground-light flex-center text-cyTextLight;
+    @apply px-8 py-16;
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px];
+
+    .buy-now__container {
+      @apply hero-gradient py-[60px] px-6 rounded-lg w-full relative overflow-hidden;
+      @apply sm:text-center sm:py-[106px] sm:px-8;
+      @apply lg:text-left lg:px-[72px];
+
+      .buy-now__text-container {
+        @apply mb-[30px] relative z-10;
+
+        .buy-now__text-title {
+          @apply text-[33px] font-medium mb-[11px];
+          @apply sm:text-5xl;
+        }
+        .buy-now__text-subtitle {
+          @apply text-xl;
+          @apply sm:text-[28px];
+        }
+      }
+
+      .buy-now__action-container {
+        @apply flex-center relative z-10;
+        @apply flex-col;
+        @apply sm:flex-row;
+        @apply lg:justify-start;
+
+        a,
+        btn {
+          @apply w-full mb-6;
+          @apply sm:w-[inherit] sm:mb-0 sm:mr-6;
+
+          &:last-child {
+            @apply mb-0 sm:mr-0;
+          }
+        }
+      }
+
+      .buy-now__desktop-image {
+        background-image: url("/assets/images/home/wallet-cards.png");
+        background-position: center;
+        background-size: cover;
+
+        @apply absolute top-0 left-0 translate-x-[20%] z-0;
+        @apply lg:w-[600px] lg:h-[600px] lg:translate-x-[93%];
+        @apply xl:left-[inherit] xl:right-0 xl:translate-x-[20%];
+        @apply 2xl:left-[inherit] 2xl:right-0 2xl:translate-x-[20%];
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+---
+import "@styles/howItWorks/index.scss";
+
+import Layout from "@layouts/DefaultLayout.astro";
+import Hero from "@components/HowItWorks/Hero.astro";
+import Subtext from "@components/HowItWorks/Subtext.astro";
+import Security from "@components/HowItWorks/Security/index.astro";
+import Seedless from "@components/HowItWorks/SeedlessWallet/index.astro";
+import ThreeWayProtection from "@components/HowItWorks/3WayProtection/index.astro";
+import BuyNow from "@components/Common/BuyNow/index.astro";
+---
+
+<Layout title="Cypherock">
+  <Hero />
+  <Subtext />
+  <Security />
+  <Seedless />
+  <ThreeWayProtection />
+  <BuyNow />
+</Layout>

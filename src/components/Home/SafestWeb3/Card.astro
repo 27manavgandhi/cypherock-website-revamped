@@ -1,0 +1,35 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+  alt: string;
+  description: string;
+  link: string;
+  color: "green" | "purple";
+}
+
+const { title, image, description, link, color, alt } = Astro.props;
+---
+
+<div
+  class:list={[
+    "hero-safest-web3-card__container",
+    { "hero-safest-web3-card__green": color === "green" },
+    { "hero-safest-web3-card__purple": color === "purple" },
+  ]}
+>
+  <div class="hero-safest-web3-card__text-container">
+    <div class="hero-safest-web3-card__title-container">
+      <h3 class="hero-safest-web3-card__title-heading">{title}</h3>
+      <div class="hero-safest-web3-card__title-undeline"></div>
+    </div>
+
+    <div class="hero-safest-web3-card__description">{description}</div>
+  </div>
+
+  <img class="hero-safest-web3-card__image" alt={alt} src={image} />
+
+  <a href={link} class="hero-safest-web3-card__next">
+    <img alt="Next" src="/assets/icons/next.svg" />
+  </a>
+</div>

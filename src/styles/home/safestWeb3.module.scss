@@ -1,0 +1,123 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/SafestWeb3/index.astro component.
+  */
+@layer components {
+  .hero-safest-web3__container {
+    @apply bg-cyBackground-light;
+    @apply px-8 py-16;
+    @apply sm:px-20 sm:py-[104px];
+    @apply xl:px-[156px] xl:py-[104px];
+
+    .hero-safest-web3__title-container {
+      @apply mb-12;
+      @apply xl:mb-[104px];
+
+      .hero-safest-web3__title-subheading {
+        @apply text-[32px];
+        @apply sm:text-[45px];
+      }
+
+      .hero-safest-web3__title-heading {
+        @apply text-[40px] font-medium;
+        @apply sm:text-6xl;
+      }
+    }
+  }
+
+  .hero-safest-web3__cards-container {
+    @apply xl:flex xl:items-stretch justify-between;
+  }
+
+  .hero-safest-web3-card__container {
+    @apply rounded-lg text-cyTextLight overflow-hidden relative;
+    @apply px-8 py-14 mb-4;
+    @apply sm:px-12 sm:py-20 sm:mb-4;
+
+    &.hero-safest-web3-card__green {
+      @apply bg-gradient-green;
+      @apply xl:basis-1/3 xl:mr-4 xl:mb-0;
+
+      .hero-safest-web3-card__title-undeline {
+        background: linear-gradient(
+          90deg,
+          rgba(255, 230, 0, 0.729167) 0%,
+          #3dea78 24.66%,
+          rgba(61, 234, 120, 0) 96.64%
+        );
+      }
+
+      .hero-safest-web3-card__description {
+        @apply text-[#92B199];
+      }
+    }
+
+    &.hero-safest-web3-card__purple {
+      @apply bg-gradient-purple;
+      @apply sm:flex-between sm:min-h-[600px];
+      @apply xl:basis-2/3;
+
+      .hero-safest-web3-card__title-container {
+      }
+
+      .hero-safest-web3-card__title-undeline {
+        background: linear-gradient(
+          90deg,
+          #e63dea 0%,
+          rgba(61, 120, 234, 0.729167) 26.17%,
+          rgba(61, 120, 234, 0) 96.64%
+        );
+      }
+
+      .hero-safest-web3-card__description {
+        @apply text-[#AB92B1];
+      }
+
+      .hero-safest-web3-card__text-container {
+        @apply mb-[220px];
+        @apply sm:w-[50%] sm:mb-0;
+      }
+
+      .hero-safest-web3-card__image {
+        @apply scale-[3];
+        @apply sm:absolute sm:w-[600px] sm:m-auto sm:right-0 sm:top-[50%];
+        @apply sm:scale-[1.5] sm:translate-y-[-50%] sm:translate-x-[30%];
+        @apply md:scale-[1.75] md:translate-x-[20%] md:translate-y-[-40%];
+      }
+    }
+
+    &:last-child {
+      @apply mb-0;
+    }
+
+    .hero-safest-web3-card__title-container {
+      @apply mb-12;
+
+      .hero-safest-web3-card__title-heading {
+        @apply text-[40px] mb-2 font-bold;
+        @apply sm:text-5xl;
+      }
+
+      .hero-safest-web3-card__title-undeline {
+        @apply w-[150px] h-[5px] rounded-lg;
+      }
+    }
+
+    .hero-safest-web3-card__description {
+      @apply text-xl mb-4 font-normal;
+      @apply sm:text-[28px];
+    }
+
+    .hero-safest-web3-card__image {
+      @apply w-full m-auto mb-[-60%] ml-[-5%];
+      @apply sm:w-[60%] sm:m-auto sm:mb-[-40%];
+      @apply xl:w-full xl:mb-[-60%];
+    }
+
+    .hero-safest-web3-card__next {
+      @apply absolute bottom-[30px] right-[20px];
+      @apply sm:bottom-[50px] sm:right-[50px];
+    }
+  }
+}

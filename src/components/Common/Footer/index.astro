@@ -1,0 +1,50 @@
+---
+import "@styles/common/footer.scss";
+import Card from "./Card.astro";
+import SocialIcons from "./SocialIcons.astro";
+import Links from "./Links.astro";
+
+const endLinks = [
+  {
+    link: "/terms",
+    name: "Terms",
+  },
+  {
+    link: "/privacy",
+    name: "Privacy",
+  },
+  {
+    link: "/cookies",
+    name: "Cookies",
+  },
+];
+---
+
+<footer class="footer__container">
+  <div class="footer__first-mobile-wrapper">
+    <Card />
+    <SocialIcons />
+    <div class="footer-links__container">
+      <Links />
+    </div>
+  </div>
+
+  <div class="footer__divider"></div>
+
+  <div class="footer-end__container">
+    <div class="footer-end-links__container">
+      {endLinks.map((e) => <a href={e.link}>{e.name}</a>)}
+    </div>
+
+    <div class="footer-end-credits__container">
+      <img
+        class="footer-end-credits__icon"
+        src="/assets/icons/logo-white.svg"
+      />
+      <div class="footer-end-credits__divider"></div>
+      <div class="footer-end-credits__rights">All rights reserved.</div>
+    </div>
+
+    <SocialIcons />
+  </div>
+</footer>

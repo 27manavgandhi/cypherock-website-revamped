@@ -1,21 +1,21 @@
-@use './node_modules/animate.css/source/fading_entrances/fadeInRight.css';
-@use './node_modules/animate.css/source/fading_exits/fadeOutRight.css';
+@use "./node_modules/animate.css/source/fading_entrances/fadeInDown.css";
+@use "./node_modules/animate.css/source/fading_exits/fadeOutUp.css";
+@use "./variables";
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
-  font-family: 'DM Sans', sans-serif;
-  background: linear-gradient(
-    102.78deg,
-    #211c18 0%,
-    #211a16 59.38%,
-    #252219 100%
-  );
-  max-width: 1351px;
+  font-family: "DM Sans", sans-serif;
+  // max-width: variables.$maxWidth;
   margin: auto;
-  overlay: hidden;
+  overflow-x: hidden;
+  background-color: #000 !important;
+
+  &.noscroll {
+    overflow: hidden;
+  }
 }
 
 .hero-gradient {
@@ -27,6 +27,41 @@ body {
   );
 }
 
+.bg-gradient-green {
+  background: linear-gradient(180deg, #1d4a2c 0%, #2c1636 100%);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(146.81deg, #162439 0%, #5b2039 100%);
+}
+
+.text-gradient-silver {
+  background: linear-gradient(
+    90deg,
+    #a2adb3 1.67%,
+    #f3f1f2 35.99%,
+    #bcc3c9 66.2%,
+    #dcdfe4 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(
+    90deg,
+    #e9b873 0.19%,
+    #fedd8f 37.17%,
+    #b78d51 100.19%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
 @layer components {
   .flex-center {
     @apply flex justify-center items-center;
@@ -36,15 +71,27 @@ body {
     @apply flex justify-between items-center;
   }
 
-  .btn-primary {
+  .text-muted {
+    @apply text-cyNeutral;
+  }
+
+  .cy-btn {
+    display: inline-block;
+    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3 text-center;
+
+    &.cy-btn-small {
+      @apply px-4 text-sm;
+    }
+  }
+
+  .cy-btn-primary {
+    @apply text-cyText;
     background: linear-gradient(
       90deg,
       #e9b873 0.19%,
       #fedd8f 37.17%,
       #b78d51 100.19%
     );
-    color: #000000;
-    @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3;
 
     &:hover {
       background: linear-gradient(
@@ -65,9 +112,49 @@ body {
       box-shadow: 0px 0px 4px 4px #ba965c inset;
       outline: 2px solid #d8b566;
     }
+  }
 
-    &.btn-small {
-      @apply px-4 text-sm;
+  .cy-btn-secondary {
+    @apply text-cyTextLight;
+
+    background: transparent;
+
+    border: 1px solid #d8b871;
+
+    span {
+      background: linear-gradient(
+        90deg,
+        #e9b873 0.19%,
+        #fedd8f 37.17%,
+        #b78d51 100.19%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
     }
+
+    &:hover {
+      border: 1px solid #f3f1f2;
+
+      span {
+        color: #fff;
+        background: inherit;
+        -webkit-background-clip: inherit;
+        -webkit-text-fill-color: inherit;
+        background-clip: inherit;
+        text-fill-color: inherit;
+      }
+    }
+  }
+
+  .text-h2 {
+    @apply text-[36px];
+    @apply sm:text-[48px];
+  }
+
+  .text-h3 {
+    @apply text-[20px];
+    @apply sm:text-[28px];
   }
 }

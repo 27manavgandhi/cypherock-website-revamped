@@ -1,0 +1,150 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/Testimonial.astro component.
+  */
+@layer components {
+  .carousel__wrapper {
+    display: table;
+    width: 100%;
+    height: 100%;
+    background: #000;
+  }
+
+  .carousel__container {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+  }
+
+  .carousel {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    @apply h-[500px];
+    @apply sm:h-[400px];
+    @apply lg:h-[350px];
+  }
+
+  .carousel__item {
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    margin-left: -40%;
+    width: 80%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s, opacity 0.5s;
+    @apply flex-center;
+  }
+
+  .carousel__item.static {
+    transition: none;
+  }
+
+  .carousel__item--left {
+    transform: translateX(-100%);
+  }
+
+  .carousel__item--center {
+    box-shadow: 0px 0px 8px #000;
+
+    z-index: 1;
+  }
+
+  .carousel__item--right {
+    transform: translateX(100%);
+  }
+
+  .carousel__item--out {
+    transition: opacity;
+    opacity: 0;
+  }
+
+  .carousel__item--out.carousel__item--left {
+    transform: translateX(-125%);
+  }
+
+  .carousel__item--out.carousel__item--right {
+    transform: translateX(125%);
+  }
+
+  .carousel__arrow {
+    display: table-cell;
+    vertical-align: middle;
+    position: absolute;
+    top: 0;
+    width: 40px;
+    height: 100%;
+    // background-color: rgba(255, 255, 255, 0.5);
+  }
+
+  .carousel__bubble-container {
+    @apply flex-center;
+    @apply mb-16;
+
+    .carousel__bubble {
+      cursor: pointer;
+
+      @apply w-[12px] h-[12px] mr-4 rounded-[50%];
+      @apply bg-[#433E32];
+
+      &.carousel__bubble-active {
+        @apply bg-[#CBB582];
+      }
+    }
+  }
+
+  .carousel__item--left .hero-testimonial__container {
+    background: linear-gradient(
+      90deg,
+      #1d1b15 37.5%,
+      rgba(29, 27, 21, 0.45) 0%
+    );
+    cursor: pointer;
+  }
+
+  .carousel__item--right .hero-testimonial__container {
+    background: linear-gradient(
+      90deg,
+      rgba(29, 27, 21, 0.45) 0%,
+      #1d1b15 37.5%
+    );
+    cursor: pointer;
+  }
+
+  .hero-testimonial__container {
+    @apply w-full hero-gradient text-cyTextLight py-6 px-8 rounded-lg mx-2;
+  }
+
+  .hero-testimonial__title-wrapper {
+    @apply flex w-full mb-8;
+  }
+
+  .hero-testimonial__title-image {
+    @apply mr-8;
+  }
+
+  .hero-testimonial__title-text-container {
+    @apply flex flex-col items-start;
+  }
+
+  .hero-testimonial__title-heading {
+    @apply text-left text-xl;
+  }
+
+  .hero-testimonial__title-subheading {
+    @apply text-left text-[#8B8982];
+  }
+
+  .hero-testimonial__content1 {
+    @apply w-full text-left mb-2;
+  }
+
+  .hero-testimonial__content2 {
+    @apply w-full text-left;
+  }
+}

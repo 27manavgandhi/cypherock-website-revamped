@@ -1,0 +1,30 @@
+---
+export interface Props {
+  isFirst?: boolean;
+  image: string;
+}
+
+const { image, isFirst } = Astro.props;
+
+const baseClassName = `hero-how-it-works-keyframes${
+  isFirst ? "-first" : ""
+}-item`;
+---
+
+<div class={`${baseClassName}__container`}>
+  <img src={image} class={`${baseClassName}__img`} />
+
+  <div class={`${baseClassName}__content`}>
+    <h5 class={`${baseClassName}__title`}>
+      <slot name="title" />
+    </h5>
+
+    <div class={`${baseClassName}__description`}>
+      <slot name="description" />
+    </div>
+
+    <ul class={`${baseClassName}__list`}>
+      <slot name="list" />
+    </ul>
+  </div>
+</div>

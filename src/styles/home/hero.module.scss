@@ -1,0 +1,132 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/hero.astro component.
+  */
+@layer components {
+  .home-hero__container {
+    @extend .hero-gradient;
+
+    @apply flex-center flex-col h-screen relative overflow-hidden;
+
+    @apply px-8;
+    @apply md:px-0;
+  }
+
+  .home-hero__text-container {
+    @apply text-cyTextLight text-center z-[1];
+
+    @apply mb-9;
+    @apply md:mb-[72px];
+  }
+
+  .home-hero__text-1 {
+    @apply font-normal;
+
+    @apply text-5xl mb-4;
+    @apply md:text-6xl;
+  }
+
+  .home-hero__text-2 {
+    @apply font-bold;
+
+    @apply text-5xl;
+    @apply sm:text-6xl;
+    @apply md:text-7xl;
+  }
+
+  .home-hero__btn_container {
+    @apply flex-center flex-col z-[1];
+
+    @apply w-full;
+    @apply sm:flex-row sm:w-fit;
+  }
+
+  .home-hero__btn_1 {
+    @apply text-center;
+
+    @apply mb-4 w-full;
+    @apply sm:mr-6 sm:mb-0 sm:w-fit;
+  }
+
+  .home-hero__btn_2 {
+    @apply text-center;
+
+    @apply w-full;
+    @apply sm:w-fit;
+  }
+
+  .home-hero__device-image {
+    @apply absolute z-[0];
+    @apply w-[550px] h-auto;
+
+    @apply hidden;
+    @apply sm:top-[unset] sm:bottom-0 sm:block sm:translate-x-0 sm:translate-y-[40%];
+    @apply lg:top-1/2 lg:right-0 lg:translate-x-1/4 lg:translate-y-[-10%];
+  }
+}
+
+@layer components {
+  .home-hero-banner__wrapper {
+    @apply bg-cyBackground-light;
+  }
+
+  .home-hero-banner__container {
+    @apply bg-cyBackground-dark text-cyTextLight flex-between z-[1] relative m-auto;
+
+    @apply px-8 py-8 translate-y-0 rounded-none;
+
+    @apply flex-col;
+    @apply sm:flex-row;
+
+    @apply sm:py-8 sm:px-10 sm:translate-y-[-50%] sm:w-[90%] sm:rounded-md sm:mb-[-60px];
+    @apply lg:w-[80%] lg:py-10 lg:px-[80px];
+  }
+
+  .home-hero-banner__left-container {
+    @apply flex-center;
+
+    @apply flex-col;
+    @apply sm:flex-row;
+
+    .home-hero-banner__left-icon-container {
+      @apply mr-0 mb-3 flex-center;
+      @apply sm:mr-3 sm:mb-0;
+      .home-hero-banner__left-icon {
+        @apply w-[25px] h-auto;
+        @apply sm:w-[unset] sm:h-[unset];
+      }
+    }
+
+    .home-hero-banner__text-title-mobile {
+      @apply text-lg;
+
+      @apply block ml-2;
+      @apply sm:hidden sm:ml-0;
+    }
+
+    .home-hero-banner__text-container {
+      @apply mb-5;
+      @apply sm:mb-0;
+
+      .home-hero-banner__text-title {
+        @apply text-lg;
+
+        @apply hidden;
+        @apply sm:block;
+      }
+
+      .home-hero-banner__text-sub {
+        @apply text-muted;
+      }
+    }
+  }
+
+  .home-hero-banner__right-container {
+    @apply flex-center;
+
+    .home-hero-banner__action-text {
+      @apply text-muted mr-2;
+    }
+  }
+}

@@ -1,0 +1,38 @@
+---
+export interface Props {
+  className: string;
+  item: {
+    tweetLink: string;
+    tweet: string;
+    tweet2: string;
+    customer: string;
+    customerProfile: string;
+    customerImage: string;
+  };
+  dataIndex: number;
+}
+
+const { className, item, dataIndex } = Astro.props;
+---
+
+<li class={className} data-index={dataIndex}>
+  <div class="hero-testimonial__container">
+    <div class="hero-testimonial__title-wrapper">
+      <img src={item.customerImage} class="hero-testimonial__title-image" />
+      <div class="hero-testimonial__title-text-container">
+        <h3 class="hero-testimonial__title-heading">{item.customer}</h3>
+        <h4 class="hero-testimonial__title-subheading">
+          {item.customerProfile}
+        </h4>
+      </div>
+    </div>
+
+    <p class="hero-testimonial__content1">
+      {item.tweet}
+    </p>
+
+    <p class="hero-testimonial__content2">
+      {item.tweet2}
+    </p>
+  </div>
+</li>

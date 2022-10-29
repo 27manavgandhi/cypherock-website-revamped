@@ -1,0 +1,77 @@
+---
+const links = [
+  {
+    title: "Product",
+    links: [
+      {
+        link: "/security",
+        name: "Security",
+      },
+      {
+        link: "/how-it-works",
+        name: "How it works",
+      },
+      {
+        link: "/features",
+        name: "Features",
+      },
+    ],
+  },
+  {
+    title: "Information",
+    links: [
+      {
+        link: "/faq",
+        name: "FAQ",
+      },
+      {
+        link: "/blogs",
+        name: "Blog",
+      },
+      {
+        link: "/support",
+        name: "Support",
+      },
+    ],
+  },
+  {
+    title: "Company",
+    isFlat: true,
+    links: [
+      {
+        link: "/about",
+        name: "About us",
+      },
+      {
+        link: "/careers",
+        name: "Careers",
+      },
+      {
+        link: "/contact-us",
+        name: "Contact us",
+      },
+      {
+        link: "/media",
+        name: "Media",
+      },
+    ],
+  },
+];
+---
+
+{
+  links.map((elem) => (
+    <div
+      class={`footer-links__item ${
+        elem.isFlat ? "footer-links__item-flat" : ""
+      }`}
+    >
+      <div class="footer-links__item-title">{elem.title}</div>
+      <div class={`footer-links__item-content`}>
+        {elem.links.map((e) => (
+          <a href={e.link}>{e.name}</a>
+        ))}
+      </div>
+    </div>
+  ))
+}

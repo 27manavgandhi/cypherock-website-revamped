@@ -1,0 +1,51 @@
+@use "../global.scss";
+
+/**
+  * For use in About/hero.astro component.
+  */
+@layer components {
+  .about-hero__container {
+    @apply hero-gradient flex justify-end items-start flex-col text-cyTextLight;
+
+    @apply px-8 py-[94px];
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:py-[156px];
+
+    .about-hero__title {
+      @apply text-gradient-silver;
+      @apply text-[40px] mb-8 font-bold pt-12;
+      @apply sm:text-[56px];
+      @apply lg:text-6xl lg:pt-20 lg:mb-12;
+    }
+
+    .about-hero__content {
+      @apply lg:flex-between;
+
+      .about-hero__content-text-container {
+        @apply mb-12;
+        @apply lg:mb-0 lg:mr-12 lg:flex-1;
+
+        .about-hero__content-title {
+          @apply text-[28px] mb-6 font-bold;
+          @apply sm:text-[40px];
+          @apply lg:mb-8;
+        }
+        .about-hero__content-description {
+          @apply text-[#B9B2B0];
+          @apply text-[20px];
+          @apply sm:text-[28px];
+        }
+      }
+
+      .about-hero__content-img-mobile {
+        @apply w-full h-auto m-auto max-w-[300px];
+        @apply lg:hidden;
+      }
+
+      .about-hero__content-img-desktop {
+        @apply hidden;
+        @apply lg:block lg:w-[273px] lg:h-[auto];
+      }
+    }
+  }
+}

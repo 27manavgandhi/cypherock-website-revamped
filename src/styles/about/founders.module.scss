@@ -1,0 +1,84 @@
+@use "../global.scss";
+
+/**
+  * For use in About/Founders component.
+  */
+@layer components {
+  .about-founders__container {
+    @apply py-[104px] bg-[#2E2A26];
+    @apply sm:px-10;
+    @apply lg:px-[156px];
+
+    .about-founders__title {
+      @apply text-gradient-silver text-center;
+      @apply text-[40px] mb-[104px] font-bold px-8;
+      @apply sm:text-6xl sm:px-0;
+    }
+
+    .about-founders__cards-container {
+      @apply mb-[104px];
+      @apply xl:mb-[300px];
+      @apply 2xl:mb-[250px];
+
+      .about-founders-card__container {
+        @apply text-cyTextLight relative;
+        @apply mb-16;
+        @apply sm:mb-[120px];
+        @apply xl:mb-[300px];
+        @apply 2xl:mb-[250px];
+
+        &:last-child {
+          @apply mb-0;
+          @apply sm:mb-0;
+        }
+
+        .about-founders-card__image {
+          @apply w-full h-auto max-w-[530px] m-auto;
+          @apply xl:ml-[inherit];
+        }
+
+        .about-founders-card__content-container {
+          @apply hero-gradient;
+          @apply p-8;
+          @apply xl:absolute xl:bottom-0 xl:right-0 xl:w-[60%] xl:translate-y-[25%];
+          @apply 2xl:w-[70%];
+
+          .about-founders-card__name {
+            @apply text-gradient-gold font-bold;
+            @apply text-[42px];
+          }
+          .about-founders-card__designation {
+            @apply text-[28px] mb-6;
+          }
+          .about-founders-card__description {
+            @apply text-[#D6D2CF];
+            @apply text-[20px] mb-6;
+          }
+          .about-founders-card__social-container {
+            @apply flex items-center justify-end;
+            .about-founders-card__social-link {
+              @apply mr-6 w-[32px] h-[32px];
+
+              &:last-child {
+                @apply mr-0;
+              }
+
+              img {
+                @apply w-full h-full;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .about-founders__action-container {
+      @apply flex-center flex-col px-8;
+
+      .about-founders__action-btn {
+        @apply w-full;
+        @apply sm:w-[inherit];
+      }
+    }
+  }
+}

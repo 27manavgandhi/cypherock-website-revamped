@@ -1,0 +1,19 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+}
+
+const { title, image } = Astro.props;
+---
+
+<section
+  style={`background-image: url("${image}")`}
+  class="hero-features-core-card__container"
+>
+  <div class="hero-features-core-card__text-container">
+    <h4 class="hero-features-core-card__title">
+      {title}
+    </h4>
+  </div>
+</section>

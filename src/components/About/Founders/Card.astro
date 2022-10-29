@@ -1,0 +1,46 @@
+---
+export interface Props {
+  name: string;
+  designation: string;
+  image: string;
+  alt: string;
+  linkedin: string;
+  twitter: string;
+}
+
+const { name, designation, image, description, alt, linkedin, twitter } =
+  Astro.props;
+---
+
+<div class="about-founders-card__container">
+  <img class="about-founders-card__image" src={image} alt={alt} />
+  <div class="about-founders-card__content-container">
+    <h3 class="about-founders-card__name">{name}</h3>
+    <h4 class="about-founders-card__designation">{designation}</h4>
+    <p class="about-founders-card__description">{description}</p>
+    <div class="about-founders-card__social-container">
+      {
+        linkedin && (
+          <a
+            class="about-founders-card__social-link"
+            href={linkedin}
+            target="_blank"
+          >
+            <img src="/assets/icons/logos/linkedin.svg" />
+          </a>
+        )
+      }
+      {
+        twitter && (
+          <a
+            class="about-founders-card__social-link"
+            href={twitter}
+            target="_blank"
+          >
+            <img src="/assets/icons/logos/twitter.svg" />
+          </a>
+        )
+      }
+    </div>
+  </div>
+</div>

@@ -1,0 +1,38 @@
+---
+const socialLinks = [
+  {
+    link: "#",
+    image: "/assets/icons/logos/telegram.svg",
+  },
+  {
+    link: "#",
+    image: "/assets/icons/logos/github.svg",
+  },
+  {
+    link: "#",
+    image: "/assets/icons/logos/angelist.svg",
+  },
+  {
+    link: "#",
+    image: "/assets/icons/logos/linkedin.svg",
+  },
+  {
+    link: "#",
+    image: "/assets/icons/logos/facebook.svg",
+  },
+  {
+    link: "#",
+    image: "/assets/icons/logos/twitter.svg",
+  },
+];
+---
+
+<div class="footer-icon__container">
+  {
+    socialLinks.map((elem) => (
+      <a class="footer-icon__btn" target="_blank" href="elem.link">
+        <img src={elem.image} />
+      </a>
+    ))
+  }
+</div>

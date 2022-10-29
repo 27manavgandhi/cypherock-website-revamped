@@ -1,0 +1,34 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/AUM/index.astro component.
+  */
+@layer components {
+  .hero-aum__container {
+    background: linear-gradient(
+      102.78deg,
+      #211c18 0%,
+      #211a16 59.38%,
+      #252219 100%
+    );
+    @apply flex-center flex-col;
+    @apply px-8 py-16 text-center;
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:flex-row lg:px-[156px] lg:text-left;
+
+    .hero-aum__icon {
+      @apply h-[104px] w-auto mb-8;
+      @apply sm:h-[125px] sm:mb-[88px];
+      @apply lg:mb-0 lg:mr-[88px];
+    }
+    .hero-aum__title {
+      @apply text-gradient-gold text-[40px];
+      @apply sm:text-[54px];
+    }
+
+    .hero-aum__subtitle {
+      @apply text-[32px] text-cyTextLight;
+      @apply sm:text-[54px];
+    }
+  }
+}

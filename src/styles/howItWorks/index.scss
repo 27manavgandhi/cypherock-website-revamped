@@ -1,0 +1,9 @@
+/**
+  * For use in how-it-works.astro page.
+  */
+@use '../global.scss';
+@use './hero.module.scss';
+@use './subtext.module.scss';
+@use './security.module.scss';
+@use './seedless.module.scss';
+@use './threeWayProtection.module.scss';

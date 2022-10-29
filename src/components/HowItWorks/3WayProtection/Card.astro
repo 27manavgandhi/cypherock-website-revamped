@@ -1,0 +1,25 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+  alt: string;
+  description: string;
+}
+
+const { title, image, description, link, alt } = Astro.props;
+---
+
+<div class="hiw-three-wp-card__container">
+  <div class="hiw-three-wp-card__image-container">
+    <img class="hiw-three-wp-card__image" src={image} alt={alt} />
+  </div>
+
+  <div class="hiw-three-wp-card__content">
+    <h4 class="hiw-three-wp-card__title">
+      {title}
+    </h4>
+    <p class="hiw-three-wp-card__description">
+      {description}
+    </p>
+  </div>
+</div>
