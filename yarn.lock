@@ -105,10 +105,10 @@
     uvu "^0.5.0"
     vfile-message "^3.0.0"
 
-"@astrojs/node@^2.0.1":
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/@astrojs/node/-/node-2.0.1.tgz#fc078a9a53ffda3ea951c22a24882acc142ab3bf"
-  integrity sha512-OJD4edLr7l10TjJ8bsx9VCCMkvFPFSYyLCI0HpD651iJZZWSn1zlp5ik0J5kArWgwFDEdSxtL7Dt8kM3/naN6A==
+"@astrojs/node@^2.0.2":
+  version "2.0.2"
+  resolved "https://registry.yarnpkg.com/@astrojs/node/-/node-2.0.2.tgz#e6c7b9135dfad521c9f3d87c504906d50f3fa67d"
+  integrity sha512-po6YZ+jecEXg2bo27hvi9hWppSCtR7zWJl/AwR4bcFWeUOcZKJcfv6LT4BQzzIsOjMbS3lIxZ4mgT2seYNLU9Q==
   dependencies:
     "@astrojs/webapi" "^1.1.0"
     send "^0.18.0"
