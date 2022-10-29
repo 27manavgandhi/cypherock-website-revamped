@@ -11,7 +11,7 @@ body {
   // max-width: variables.$maxWidth;
   margin: auto;
   overflow-x: hidden;
-  background: #000;
+  background-color: #000 !important;
 
   &.noscroll {
     overflow: hidden;
