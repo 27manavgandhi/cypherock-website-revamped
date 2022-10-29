@@ -4,14 +4,12 @@ import DarkExpand from "@assets/icons/darkexpand";
 import DarkCollapse from "@assets/icons/darkcollapse";
 
 // Material UI Imports
-import { withStyles } from "@mui/styles";
 import MuiAccordion from "@mui/material/Accordion";
 import MuiAccordionSummary from "@mui/material/AccordionSummary";
 import MuiAccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
 import { Grid, styled } from "@mui/material";
 import TextField from "@mui/material/TextField";
-import SearchIcon from "@mui/icons-material/Search";
 
 const Accordion = styled(MuiAccordion)({
   margin: "1.5rem 0rem",
@@ -48,38 +46,37 @@ const AccordionSummary = styled(MuiAccordionSummary)({
   },
 });
 
-const AccordionDetails = withStyles(() => ({
-  root: {
-    padding: "16px",
-    borderBottom: "0.5px solid rgba(255,255,255,0.4)",
+const AccordionDetails = styled(MuiAccordionDetails)(() => ({
+  padding: "16px",
+  borderBottom: "0.5px solid rgba(255,255,255,0.4)",
+  "& p": {
+    marginBottom: "1rem",
   },
-}))(MuiAccordionDetails);
+}));
 
-const CssTextField = withStyles({
-  root: {
-    "& label.Mui-focused": {
-      color: "rgba(255,255,255,0.5)",
+const CssTextField = styled(TextField)({
+  "& label.Mui-focused": {
+    color: "rgba(255,255,255,0.5)",
+  },
+  "& .MuiInput-underline:after": {
+    borderBottomColor: "rgba(255,255,255,0.5)",
+  },
+  "& .MuiOutlinedInput-root": {
+    "& fieldset": {
+      borderColor: "#1A1919",
     },
-    "& .MuiInput-underline:after": {
-      borderBottomColor: "rgba(255,255,255,0.5)",
+    "&:hover fieldset": {
+      borderColor: "rgba(255,255,255,0.4)",
     },
-    "& .MuiOutlinedInput-root": {
-      "& fieldset": {
-        borderColor: "#1A1919",
-      },
-      "&:hover fieldset": {
-        borderColor: "rgba(255,255,255,0.4)",
-      },
-      "&.Mui-focused fieldset": {
-        borderColor: "rgba(255,255,255,0.5)",
-      },
-      color: "#FFFFFF",
+    "&.Mui-focused fieldset": {
+      borderColor: "rgba(255,255,255,0.5)",
     },
+    color: "#FFFFFF",
   },
   input: {
     color: "#FFFFFF",
   },
-})(TextField);
+});
 
 const originalFaqs = [
   {
@@ -256,7 +253,11 @@ const originalFaqs = [
 const NoResultComponent = ({ search }) => {
   return (
     <div className="faq-no-result__container">
-      <Typography variant={"h5"} className="faq-no-result__text">
+      <Typography
+        variant={"h5"}
+        className="faq-no-result__text"
+        component={"div"}
+      >
         Have a question that has not been answered? Write to us at{" "}
         <a
           href={`mailto:support@cypherock.com?subject=${encodeURIComponent(
@@ -337,12 +338,18 @@ export default function Faq() {
                     }}
                     InputProps={{
                       startAdornment: (
-                        <SearchIcon
+                        <svg
+                          className="MuiSvgIcon-root"
+                          focusable="false"
+                          viewBox="0 0 24 24"
+                          ariaHidden="true"
                           style={{
                             color: "rgba(255,255,255,0.4)",
                             marginRight: "1rem",
                           }}
-                        />
+                        >
+                          <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                        </svg>
                       ),
                     }}
                     id="faq_input"
@@ -368,6 +375,7 @@ export default function Faq() {
                               <Typography
                                 variant={"h5"}
                                 className={"question-text content"}
+                                component={"div"}
                               >
                                 {faq.question}
                               </Typography>
@@ -382,7 +390,9 @@ export default function Faq() {
                               )}
                             </AccordionSummary>
                             <AccordionDetails>
-                              <Typography>{faq.answer}</Typography>
+                              <Typography component={"div"}>
+                                {faq.answer}
+                              </Typography>
                             </AccordionDetails>
                           </Accordion>
                         )
