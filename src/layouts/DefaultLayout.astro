@@ -9,9 +9,10 @@ export interface Props {
   oldSupport: boolean;
   withPaddings: boolean;
   withMargins: boolean;
+  showFooter?: boolean;
 }
 
-const props = Astro.props;
+const { showFooter = true, ...props } = Astro.props;
 ---
 
 <BaseLayout {...props}>
@@ -30,5 +31,5 @@ const props = Astro.props;
   >
     <slot />
   </main>
-  <Footer />
+  {showFooter && <Footer />}
 </BaseLayout>
