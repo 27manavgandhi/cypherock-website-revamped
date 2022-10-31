@@ -83,25 +83,25 @@ export const CoinSupportHero = () => {
   };
   return (
     <>
-      <section class="coin-support-hero_container">
-        <div class="coin-support-hero_body">
-          <div class="coin-support-hero_typography">
-            <div class="coin-support-hero_heading">What tokens does</div>
-            <div class="coin-support-hero_sub-heading">
+      <section class="coin-support-hero__container">
+        <div class="coin-support-hero__body">
+          <div class="coin-support-hero__typography">
+            <div class="coin-support-hero__heading">What tokens does</div>
+            <div class="coin-support-hero__sub_heading">
               Cypherock X1 support?
             </div>
           </div>
-          <div class="coin-support-hero_icon">
+          <div class="coin-support-hero__icon">
             <img src="/assets/images/support-coin/hero-icon.png" alt="" />
           </div>
-          <div class="coin-support-hero-input_container">
+          <div class="coin-support-hero__input_container">
             <input
-              class="coin-support-hero-input_box"
+              class="coin-support-hero__input_box"
               placeholder="Search your favourite tokens"
               //@ts-ignore
               onChange={(e) => searchCoin(e.target.value)}
             />
-            <button class="coin-support-hero-input_btn">
+            <button class="coin-support-hero__input_btn">
               <img src="/assets/icons/arrow-right-2.svg" />
             </button>
           </div>
