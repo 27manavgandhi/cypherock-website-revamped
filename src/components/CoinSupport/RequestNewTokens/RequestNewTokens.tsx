@@ -44,52 +44,54 @@ export const CoinSupport = () => {
 
   return (
     <>
-      <section class="request-token_container">
-        <div class="request-token_body">
-          <div class="request-token_heading">Request new tokens</div>
+      <section class="request-token__container">
+        <div class="request-token__body">
+          <div class="request-token__heading">Request new tokens</div>
 
-          {coins.map((c, i) => {
-            return (
-              <div class="request-token_input-container">
-                <div class="request-token__input__sectionone">
-                  <input
-                    class="request-token_input"
-                    placeholder="Full Name"
-                    value={fullName}
-                    onInput={(e) => setFullName(e.target.value)}
-                  />
-                  <input
-                    class="request-token_input"
-                    placeholder="Email"
-                    value={email}
-                    onInput={(e) => setEmail(e.target.value)}
-                  />
-                </div>
-                <div class="request-token__input__sectiontwo">
-                  <input
-                    class="request-token_input"
-                    placeholder="Coin Name"
-                    value={coins[i].coinName}
-                    onInput={(e) => setCoinName(e.target.value, i)}
-                  />
-                  <input
-                    class="request-token_input"
-                    placeholder="Coinmarketcap link"
-                    value={coins[i].coinLink}
-                    onInput={(e) => setCoinLink(e.target.value, i)}
-                  />
-                </div>
-                <div class="request-token__input__sectionthree">
-                  <button
-                    class="request-token_plus-btn btn-secondary"
-                    onClick={() => modifyCoins(i)}
-                  >
-                    {i === 0 ? <span>+</span> : <span>-</span>}
-                  </button>
-                </div>
-              </div>
-            );
-          })}
+          <div class="request-token__input-container">
+            <div class="request-token__input_section-one">
+              <input
+                class="request-token__input"
+                placeholder="Full Name"
+                value={fullName}
+                onInput={(e) => setFullName(e.target.value)}
+              />
+              <input
+                class="request-token__input"
+                placeholder="Email"
+                value={email}
+                onInput={(e) => setEmail(e.target.value)}
+              />
+            </div>
+            {coins.map((c, i) => {
+              return (
+                <>
+                  <div class="request-token__input_section-two">
+                    <input
+                      class="request-token__input"
+                      placeholder="Coin Name"
+                      value={coins[i].coinName}
+                      onInput={(e) => setCoinName(e.target.value, i)}
+                    />
+                    <input
+                      class="request-token__input"
+                      placeholder="Coinmarketcap link"
+                      value={coins[i].coinLink}
+                      onInput={(e) => setCoinLink(e.target.value, i)}
+                    />
+                  </div>
+                  <div class="request-token__input_section-three">
+                    <button
+                      class="request-token_plus-btn btn-secondary"
+                      onClick={() => modifyCoins(i)}
+                    >
+                      {i === 0 ? <span>+</span> : <span>-</span>}
+                    </button>
+                  </div>
+                </>
+              );
+            })}
+          </div>
 
           <button class="btn btn-secondary">
             <span>Submit Request</span>

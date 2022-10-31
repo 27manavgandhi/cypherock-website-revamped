@@ -13,7 +13,7 @@
         @apply font-bold text-[20px] py-[24px] py-6;
         @apply lg:px-[24px];
 
-        .assets-coin__Icon_conatiner {
+        .assets-coin__Icon-conatiner {
           gap: 16px;
           @apply flex flex-row items-center basis-1/2;
           @apply sm:basis-2/12;
@@ -37,7 +37,7 @@
             @apply sm:basis-4/12 sm:text-right;
             @apply lg:hidden;
           }
-          .assets-coin__chain__desktop__btn {
+          .assets-coin__desktop-btn {
             color: #575757;
             @apply font-medium  mr-[16px];
             @apply hidden;
@@ -45,21 +45,27 @@
           }
         }
       }
-      .asset-details__loadmore_btn_container {
+      .asset-details__loadmore-btn-container {
+        @apply flex justify-center;
         @apply pt-[32px] text-center;
         @apply sm:pt-[56px] lg:pt-[156px];
 
-        .asset-details__loadmore_btn {
+        .asset-details__loadmore-btn {
+          @apply block;
           @apply lg:hidden;
         }
-        .asset-details__loadmore_desktop_btn {
+        
+        .asset-details__loadmore-desktop-btn {
           @apply hidden;
-          @apply lg:block;
+          @apply sm:hidden lg:block;
           color: #575757;
           border: 1px solid #575757;
           border-radius: 59px;
           font-size: 28px;
           @apply py-[16px] px-[24px];
+          .asset-details__loadmore_desktop-span{
+            @apply hidden lg:block;
+          }
         }
       }
     }

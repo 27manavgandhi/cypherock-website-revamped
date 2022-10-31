@@ -11,15 +11,19 @@ export const AssetDetails = ({ searchToken }) => {
               <AssetCard coinDetail={coinDetail} />
             ))
           }
-          <div class="asset-details__loadmore_btn_container">
-            <button class="asset-details__loadmore_btn">
-              <span class="asset-details__loadmore_btn">
+          <div class="asset-details__loadmore-btn-container">
+            <button class="asset-details__loadmore-btn">
+              <span class="asset-details__loadmore-btn">
                 <img
                   src="/assets/images/support-coin/load-more-vector.png"
                   alt=""
                 />
               </span>
-              <span class="asset-details__loadmore_desktop_btn">Load More</span>
+            </button>
+            <button className="asset-details__loadmore-desktop-btn">
+              <span class="asset-details__loadmore_desktop-span">
+                Load More
+              </span>
             </button>
           </div>
         </div>

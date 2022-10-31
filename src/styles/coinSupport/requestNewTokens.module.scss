@@ -1,23 +1,24 @@
 @layer components {
-  .request-token_container {
+  .request-token__container {
     @apply bg-[#39352f] py-[48px] px-[32px];
     @aaply lg:py-12 lg:px-56;
 
-    .request-token_body {
+    .request-token__body {
       @apply text-center;
 
-      .request-token_heading {
+      .request-token__heading {
         @apply text-gradient-silver text-5xl font-bold;
       }
-      .request-token_input-container {
-        @apply flex  flex-col w-full  items-end my-[46px];
+      .request-token__input-container {
+        @apply flex  flex-col w-full  my-[46px];
+        flex-wrap: wrap;
         @apply sm:flex-row sm:items-center sm:w-full sm:gap-x-2.5;
         @apply lg:mb-[33px] lg:my-16 lg:items-center;
-        // gap: 10px;
+
         input {
           @apply sm:mt-[12px];
         }
-        .request-token_input {
+        .request-token__input {
           width: 20%;
           @apply bg-[#fff] w-full;
           @apply px-[14px] py-4 text-[14px] rounded-lg flex-1;
@@ -43,23 +44,28 @@
       }
     }
 
-    .request-token__input__sectionone {
-      @apply lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
+    .request-token__input_section-one {
+      @apply w-full lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
       input {
         @apply my-[4px];
         @apply sm:my-[0px];
       }
     }
-    .request-token__input__sectiontwo {
-      @apply lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
+    .request-token__input_section-two {
+      @apply w-full lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
       input {
         @apply my-[4px];
         @apply sm:my-[0px];
       }
     }
-    .request-token__input__sectionthree {
-      @apply my-[4px];
+    .request-token__input_section-three {
+      @apply flex justify-end;
+      @apply m-[4px];
       @apply sm:mt-[8px];
     }
   }
+  // .test {
+  //   width: 100%;
+  //   display: flex;
+  // }
 }
