@@ -6,7 +6,6 @@
 @layer components {
   .about-hero__container {
     @apply hero-gradient flex justify-end items-start flex-col text-cyTextLight;
-
     @apply px-8 py-[94px];
     @apply sm:px-10;
     @apply lg:px-[156px] lg:py-[156px];
