@@ -1,0 +1,42 @@
+import express from "express";
+import { handler as ssrHandler } from "./dist/server/entry.mjs";
+import redirects from "./redirects.js";
+
+const app = express();
+
+app.use(express.static("dist/client/"));
+
+app.get("*", (req, res, next) => {
+  const fullUrl = req.protocol + "://" + req.hostname + req.originalUrl;
+
+  let url = new URL(fullUrl);
+  if (url.pathname === "") {
+    url.pathname = "/";
+  }
+
+  if (redirects) {
+    const redirect = redirects[url.pathname];
+    if (redirect && redirect.destination) {
+      if (redirect.permanent) {
+        return res.redirect(301, redirect.destination);
+      } else {
+        return res.redirect(302, redirect.destination);
+      }
+    }
+  }
+
+  if (url.pathname.endsWith("/") && url.pathname !== "/") {
+    const newUrl = url.pathname.slice(0, url.pathname.length - 1) + url.search;
+    return res.redirect(301, newUrl);
+  }
+
+  next();
+});
+
+app.use(ssrHandler);
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, (err) => {
+  if (err) throw err;
+  console.log(`> Read on http://localhost:${PORT}`);
+});

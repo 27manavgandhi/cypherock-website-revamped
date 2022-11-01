@@ -6,13 +6,27 @@ export interface Props {
   alt: string;
   linkedin: string;
   twitter: string;
+  alternate?: boolean;
 }
 
-const { name, designation, image, description, alt, linkedin, twitter } =
-  Astro.props;
+const {
+  name,
+  designation,
+  image,
+  description,
+  alt,
+  linkedin,
+  twitter,
+  alternate,
+} = Astro.props;
 ---
 
-<div class="about-founders-card__container">
+<div
+  class:list={[
+    "about-founders-card__container",
+    { "about-founders-card__container-alternate": alternate },
+  ]}
+>
   <img class="about-founders-card__image" src={image} alt={alt} />
   <div class="about-founders-card__content-container">
     <h3 class="about-founders-card__name">{name}</h3>

@@ -32,6 +32,16 @@
           @apply sm:mb-0;
         }
 
+        &.about-founders-card__container-alternate {
+          .about-founders-card__image {
+            @apply xl:ml-auto xl:mr-0;
+          }
+
+          .about-founders-card__content-container {
+            @apply xl:left-0 xl:right-[inherit];
+          }
+        }
+
         .about-founders-card__image {
           @apply w-full h-auto max-w-[530px] m-auto;
           @apply xl:ml-[inherit];
