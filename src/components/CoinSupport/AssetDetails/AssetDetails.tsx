@@ -3,17 +3,17 @@ import { AssetCard } from "./AssetCard";
 export const AssetDetails = ({ searchToken }) => {
   return (
     <>
-      <section class="asset-details__container">
-        <div class="asset-details__body">
+      <section className="asset-details__container">
+        <div className="asset-details__body">
           {
             //@ts-ignore
             searchToken.map((coinDetail) => (
               <AssetCard coinDetail={coinDetail} />
             ))
           }
-          <div class="asset-details__loadmore-btn-container">
-            <button class="asset-details__loadmore-btn">
-              <span class="asset-details__loadmore-btn">
+          <div className="asset-details__loadmore-btn-container">
+            <button className="asset-details__loadmore-btn">
+              <span className="asset-details__loadmore-btn">
                 <img
                   src="/assets/images/support-coin/load-more-vector.png"
                   alt=""
@@ -21,7 +21,7 @@ export const AssetDetails = ({ searchToken }) => {
               </span>
             </button>
             <button className="asset-details__loadmore-desktop-btn">
-              <span class="asset-details__loadmore_desktop-span">
+              <span className="asset-details__loadmore_desktop-span">
                 Load More
               </span>
             </button>

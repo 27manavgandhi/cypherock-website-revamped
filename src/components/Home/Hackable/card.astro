@@ -12,7 +12,9 @@ const { title, image, description, link, actionText } = Astro.props;
 
 <div class="hero-hackable-card__container">
   <div class="hero-hackable-card__heading-wrapper">
-    <img class="hero-hackable-card__heading-image" src={image} />
+    <div class="hero-hackable-card__heading-image-wrapper">
+      <img class="hero-hackable-card__heading-image" src={image} />
+    </div>
     <div class="hero-hackable-card__heading-text-container">
       <h2 class="hero-hackable-card__heading-text" set:html={title}></h2>
       <div class="hero-hackable-card__heading-underline"></div>
@@ -22,7 +24,7 @@ const { title, image, description, link, actionText } = Astro.props;
   <div class="hero-hackable-card__description">{description}</div>
 
   <div class="hero-hackable-card__action-container">
-    <a class="hero-hackable-card__action-btn" href={link}>
+    <a class="hero-hackable-card__action-btn" href={link} target="_blank">
       {actionText}
     </a>
   </div>

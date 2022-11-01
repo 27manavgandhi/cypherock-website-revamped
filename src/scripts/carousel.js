@@ -36,6 +36,8 @@ class Carousel {
           ? 0
           : activeIndex + 1;
 
+      console.log({ activeIndex, leftIndex, rightIndex });
+
       this.elements.items.left = this.elements.items.all[leftIndex];
       this.elements.items.center = this.elements.items.all[activeIndex];
       this.elements.items.right = this.elements.items.all[rightIndex];
@@ -68,13 +70,13 @@ class Carousel {
         this.elements.items.out.classList.remove("static");
 
         await sleep(delay);
-        this.elements.items.left.classList.add("carousel__item--out");
+        this.elements.items.left?.classList.add("carousel__item--out");
 
         this.elements.items.center.classList.remove("carousel__item--center");
         this.elements.items.center.classList.add("carousel__item--left");
 
-        this.elements.items.right.classList.remove("carousel__item--right");
-        this.elements.items.right.classList.add("carousel__item--center");
+        this.elements.items.right?.classList.remove("carousel__item--right");
+        this.elements.items.right?.classList.add("carousel__item--center");
 
         this.elements.items.out.classList.remove("carousel__item--out");
 
@@ -96,13 +98,13 @@ class Carousel {
         this.elements.items.out.classList.remove("static");
 
         await sleep(delay);
-        this.elements.items.right.classList.add("carousel__item--out");
+        this.elements.items.right?.classList.add("carousel__item--out");
 
         this.elements.items.center.classList.remove("carousel__item--center");
         this.elements.items.center.classList.add("carousel__item--right");
 
-        this.elements.items.left.classList.remove("carousel__item--left");
-        this.elements.items.left.classList.add("carousel__item--center");
+        this.elements.items.left?.classList.remove("carousel__item--left");
+        this.elements.items.left?.classList.add("carousel__item--center");
 
         this.elements.items.out.classList.remove("carousel__item--out");
         this.elements.bubbles.all.forEach((elem) =>
@@ -244,8 +246,8 @@ class Carousel {
     this.hammerTime.on("swipeleft", this.bindedMoveRight);
     this.hammerTime.on("swiperight", this.bindedMoveLeft);
 
-    this.elements.items.left.addEventListener("click", this.bindedMoveLeft);
-    this.elements.items.right.addEventListener("click", this.bindedMoveRight);
+    this.elements.items.left?.addEventListener("click", this.bindedMoveLeft);
+    this.elements.items.right?.addEventListener("click", this.bindedMoveRight);
   }
 
   removeEventListeners() {
@@ -253,8 +255,8 @@ class Carousel {
       this.hammerTime.destroy();
     }
 
-    this.elements.items.left.removeEventListener("click", this.bindedMoveLeft);
-    this.elements.items.right.removeEventListener(
+    this.elements.items.left?.removeEventListener("click", this.bindedMoveLeft);
+    this.elements.items.right?.removeEventListener(
       "click",
       this.bindedMoveRight
     );

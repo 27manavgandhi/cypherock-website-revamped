@@ -18,13 +18,24 @@ const { className, item, dataIndex } = Astro.props;
 <li class={className} data-index={dataIndex}>
   <div class="hero-testimonial__container">
     <div class="hero-testimonial__title-wrapper">
-      <img src={item.customerImage} class="hero-testimonial__title-image" />
+      <img
+        src={item.customerImage}
+        class="hero-testimonial__title-image"
+        alt={item.customer}
+      />
       <div class="hero-testimonial__title-text-container">
         <h3 class="hero-testimonial__title-heading">{item.customer}</h3>
         <h4 class="hero-testimonial__title-subheading">
           {item.customerProfile}
         </h4>
       </div>
+
+      <a
+        href={item.tweetLink}
+        target="_blank"
+        class="hero-testimonial__title-twitter-icon"
+        ><img src="/assets/icons/logos/twitter-blue.svg" alt="Twitter" />
+      </a>
     </div>
 
     <p class="hero-testimonial__content1">

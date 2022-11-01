@@ -70,9 +70,14 @@
     @apply md:flex-row;
   }
 
-  .hero-hackable-card__heading-image {
-    @apply mr-0 w-[72px] h-auto mb-6;
-    @apply md:w-[inherit] md:mb-0 md:mr-8;
+  .hero-hackable-card__heading-image-wrapper {
+    @apply mr-0 w-[72px] h-auto mb-6 flex-center;
+    @apply md:mb-0 md:mr-8;
+    @apply md:w-[180px];
+
+    .hero-hackable-card__heading-image {
+      @apply w-full h-auto;
+    }
   }
 
   .hero-hackable-card__heading-text {

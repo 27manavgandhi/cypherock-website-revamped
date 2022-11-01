@@ -1,5 +1,37 @@
 ---
-import Card from "./card.astro";
+import Card from "./Card.astro";
+
+const wallets = [
+  {
+    title:
+      "<strong>Trezor</strong> Wallets Can Be <strong>Hacked</strong>, Kraken Reveals",
+    description:
+      "Kraken’s security division revealed that the entire family of Trezor wallets can be hacked to steal private keys, though the method requires specialized hardware",
+    image: "/assets/icons/logos/coin-telegraph.jpg",
+    actionText: "Learn More",
+    link: "https://cointelegraph.com/news/trezor-wallets-can-be-hacked-kraken-reveals",
+  },
+  {
+    title:
+      "A 15 years <strong>old hacked</strong> secure <strong>Ledger</strong> Crypto Wallet",
+    image: "/assets/icons/logos/tech-crunch.svg",
+    description: `A 15-year-old programmer named Saleem Rashid discovered a flaw in the popular Ledger hardware wallet that allowed hackers to grab secret PINs before or after the device was shipped.  The holes, allowed for both a "supply chain attack" and another attack that could allow a hacker to steal private keys after the device was initialized.`,
+    actionText: "Learn More",
+    link: "https://techcrunch.com/2018/03/21/a-15-year-old-hacked-the-secure-ledger-crypto-wallet/",
+  },
+];
+
+const exchanges = [
+  {
+    title:
+      "Hackers stole <strong>$200 Millions</strong> from <strong>Bitmart</strong>",
+    image: "/assets/icons/logos/coindesk.svg",
+    description:
+      "One of the biggest heists happened in early December, when the crypto trading platform Bitmart announced that hackers broke into a company account and stole almost $200 million. The company froze all customer transactions for three days before it allowed them to trade their money again.",
+    actionText: "Learn More",
+    link: "https://www.coindesk.com/business/2021/12/05/crypto-exchange-bitmart-hacked-with-losses-estimated-at-196-million/",
+  },
+];
 ---
 
 <div class="hero-hackable__wrapper">
@@ -21,25 +53,12 @@ import Card from "./card.astro";
   </div>
 
   <div class="hero-hackable__cards-wrapper">
-    <Card
-      title="Hackers stole <strong>$200 Millions</strong> from <strong>Bitmart</strong>"
-      image="/assets/icons/logos/nbc.svg"
-      description="One of the biggest heists happened in early December, when the crypto trading platform Bitmart announced that hackers broke into a company account and stole almost $200 million. The company froze all customer transactions for three days before it allowed them to trade their money again."
-      actionText="Learn More"
-      link="#"
-    />
-    <Card
-      title="A 15 years <strong>old hacked</strong> secure <strong>Ledger</strong> Crypto Wallet"
-      image="/assets/icons/logos/tech-crunch.svg"
-      description={`A 15-year-old programmer named Saleem Rashid discovered a flaw in the popular Ledger hardware wallet that allowed hackers to grab secret PINs before or after the device was shipped.  The holes, allowed for both a "supply chain attack" and another attack that could allow a hacker to steal private keys after the device was initialized.`}
-      actionText="Learn More"
-      link="#"
-    />
+    {wallets.map((elem) => <Card {...elem} />)}
   </div>
 
-  <div class="hero-hackable__action">
+  <!-- <div class="hero-hackable__action">
     <a class="cy-btn cy-btn-secondary" href="#">
       <span>Learn about the other hacks</span>
     </a>
-  </div>
+    </div> -->
 </div>

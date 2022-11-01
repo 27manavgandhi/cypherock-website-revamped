@@ -1,5 +1,4 @@
-import { h, Fragment } from "preact";
-import { useState } from "preact/hooks";
+import { useState } from "react";
 
 export const CoinSupport = () => {
   const [fullName, setFullName] = useState("");
@@ -44,46 +43,46 @@ export const CoinSupport = () => {
 
   return (
     <>
-      <section class="request-token__container text-center">
-        <div class="request-token__body">
-          <div class="request-token__heading">Request new tokens</div>
+      <section className="request-token__container text-center">
+        <div className="request-token__body">
+          <div className="request-token__heading">Request new tokens</div>
 
           {coins.map((c, i) => {
             if (i == 0) {
               return (
                 <>
-                  <div class="request-token__input-container">
-                    <div class="request-token__input_section-one">
+                  <div className="request-token__input-container">
+                    <div className="request-token__input_section-one">
                       <input
-                        class="request-token__input"
+                        className="request-token__input"
                         placeholder="Full Name"
                         value={fullName}
                         onInput={(e) => setFullName(e.target.value)}
                       />
                       <input
-                        class="request-token__input"
+                        className="request-token__input"
                         placeholder="Email"
                         value={email}
                         onInput={(e) => setEmail(e.target.value)}
                       />
                     </div>
-                    <div class="request-token__input_section-two">
+                    <div className="request-token__input_section-two">
                       <input
-                        class="request-token__input"
+                        className="request-token__input"
                         placeholder="Coin Name"
                         value={coins[i].coinName}
                         onInput={(e) => setCoinName(e.target.value, i)}
                       />
                       <input
-                        class="request-token__input"
+                        className="request-token__input"
                         placeholder="Coinmarketcap link"
                         value={coins[i].coinLink}
                         onInput={(e) => setCoinLink(e.target.value, i)}
                       />
                     </div>
-                    <div class="request-token__input_section-three">
+                    <div className="request-token__input_section-three">
                       <button
-                        class="request-token_plus-btn btn-secondary"
+                        className="request-token_plus-btn cy-btn-secondary"
                         onClick={() => modifyCoins(i)}
                       >
                         {i === 0 ? <span>+</span> : <span>-</span>}
@@ -95,24 +94,24 @@ export const CoinSupport = () => {
             } else {
               return (
                 <>
-                  <div class="request-token__input-container">
-                    <div class="request-token__input_section-two">
+                  <div className="request-token__input-container">
+                    <div className="request-token__input_section-two">
                       <input
-                        class="request-token__input"
+                        className="request-token__input"
                         placeholder="Coin Name"
                         value={coins[i].coinName}
                         onInput={(e) => setCoinName(e.target.value, i)}
                       />
                       <input
-                        class="request-token__input"
+                        className="request-token__input"
                         placeholder="Coinmarketcap link"
                         value={coins[i].coinLink}
                         onInput={(e) => setCoinLink(e.target.value, i)}
                       />
                     </div>
-                    <div class="request-token__input_section-three">
+                    <div className="request-token__input_section-three">
                       <button
-                        class="request-token_plus-btn btn-secondary"
+                        className="request-token_plus-btn cy-btn-secondary"
                         onClick={() => modifyCoins(i)}
                       >
                         {i === 0 ? <span>+</span> : <span>-</span>}
@@ -125,7 +124,7 @@ export const CoinSupport = () => {
           })}
         </div>
 
-        <button class="btn btn-secondary ">
+        <button className="cy-btn cy-btn-secondary ">
           <span>Submit Request</span>
         </button>
       </section>

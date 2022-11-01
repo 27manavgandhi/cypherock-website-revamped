@@ -1,4 +1,4 @@
-import { useState } from "preact/hooks";
+import { useState } from "react";
 import { AssetDetails } from "../AssetDetails/AssetDetails";
 
 export const CoinSupportHero = () => {
@@ -83,25 +83,25 @@ export const CoinSupportHero = () => {
   };
   return (
     <>
-      <section class="coin-support-hero__container">
-        <div class="coin-support-hero__body">
-          <div class="coin-support-hero__typography">
-            <div class="coin-support-hero__heading">What tokens does</div>
-            <div class="coin-support-hero__sub_heading">
+      <section className="coin-support-hero__container">
+        <div className="coin-support-hero__body">
+          <div className="coin-support-hero__typography">
+            <div className="coin-support-hero__heading">What tokens does</div>
+            <div className="coin-support-hero__sub_heading">
               Cypherock X1 support?
             </div>
           </div>
-          <div class="coin-support-hero__icon">
+          <div className="coin-support-hero__icon">
             <img src="/assets/images/support-coin/hero-icon.png" alt="" />
           </div>
-          <div class="coin-support-hero__input_container">
+          <div className="coin-support-hero__input_container">
             <input
-              class="coin-support-hero__input_box"
+              className="coin-support-hero__input_box"
               placeholder="Search your favourite tokens"
               //@ts-ignore
               onChange={(e) => searchCoin(e.target.value)}
             />
-            <button class="coin-support-hero__input_btn">
+            <button className="coin-support-hero__input_btn">
               <img src="/assets/icons/arrow-right-2.svg" />
             </button>
           </div>
