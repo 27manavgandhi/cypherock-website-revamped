@@ -27,18 +27,39 @@ export const CoinSupport = () => {
   const modifyCoins = (i) => {
     if (i === 0) {
       setCoins((c) => [
+        ...c,
         {
           coinName: "",
           coinLink: "",
           uid: coins[coins.length - 1] + 1,
         },
-        ...c,
       ]);
     } else {
       const tempCoins = [...coins];
       tempCoins.splice(i, 1);
       setCoins(tempCoins);
     }
+  };
+
+  const onSubmit = () => {
+    const subject = "Request for new Tokens";
+    let body = `Hi,\n\nI'm ${fullName} and I'd like to submit a request for new coin support on Cypherock X1 Wallet.\n`;
+
+    for (const coin of coins) {
+      if (coin.coinName) {
+        body += `\nName: ${coin.coinName}`;
+        if (coin.coinLink) {
+          body += ` (${coin.coinLink})`;
+        }
+        body += "\n";
+      }
+    }
+
+    window.open(
+      `mailto:support@cypherock.com?subject=${encodeURIComponent(
+        subject
+      )}&body=${encodeURIComponent(body)}`
+    );
   };
 
   return (
@@ -50,7 +71,7 @@ export const CoinSupport = () => {
           {coins.map((c, i) => {
             if (i == 0) {
               return (
-                <>
+                <div key={c.uid}>
                   <div className="request-token__input-container">
                     <div className="request-token__input_section-one">
                       <input
@@ -89,11 +110,11 @@ export const CoinSupport = () => {
                       </button>
                     </div>
                   </div>
-                </>
+                </div>
               );
             } else {
               return (
-                <>
+                <div key={c.uid}>
                   <div className="request-token__input-container">
                     <div className="request-token__input_section-two">
                       <input
@@ -118,13 +139,21 @@ export const CoinSupport = () => {
                       </button>
                     </div>
                   </div>
-                </>
+                </div>
               );
             }
           })}
         </div>
 
-        <button className="cy-btn cy-btn-secondary ">
+        <button
+          className="cy-btn cy-btn-secondary"
+          onClick={onSubmit}
+          disabled={
+            !fullName ||
+            coins.length === 0 ||
+            coins.every((elem) => !elem.coinName)
+          }
+        >
           <span>Submit Request</span>
         </button>
       </section>

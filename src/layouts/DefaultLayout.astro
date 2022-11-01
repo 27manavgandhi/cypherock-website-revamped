@@ -2,7 +2,8 @@
 import Navbar from "@components/Common/Navbar/index.astro";
 import Footer from "@components/Common/Footer/index.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
-import { QuizAndNewsLetterPopup } from "@components/popups/QuizAndNewsLetterPopup/QuizAndNewsLetterPopup";
+import QuizAndNewsLetterPopup from "@components/popups/QuizAndNewsLetterPopup/index.astro";
+import VideoPopup from "@components/popups/Video/index.astro";
 
 export interface Props {
   seo: {
@@ -32,7 +33,7 @@ const { showFooter = true, ...props } = Astro.props;
 ---
 
 <BaseLayout {...props}>
-  <QuizAndNewsLetterPopup client:idle />
+  <QuizAndNewsLetterPopup />
   <Navbar />
   <main
     class:list={[
@@ -49,4 +50,5 @@ const { showFooter = true, ...props } = Astro.props;
     <slot />
   </main>
   {showFooter && <Footer />}
+  <VideoPopup />
 </BaseLayout>
