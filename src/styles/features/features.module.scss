@@ -1,0 +1,59 @@
+@use "../global.scss";
+
+/**
+  * For use in Features/Features component.
+  */
+@layer components {
+  .features-card__container {
+    @apply bg-[#000000];
+
+    @apply px-10 py-20;
+    @apply sm:py-[104px];
+    @apply xl:py-[208px] xl:px-[156px] xl:flex-between;
+
+    &.features-card__alternate {
+      @apply bg-[#181817];
+
+      .features-card__image {
+        @apply lg:order-2 xl:mr-0 xl:ml-10;
+      }
+
+      .features-card__text-container {
+        @apply lg:order-1;
+        .features-card__title {
+          @apply text-gradient-gold;
+        }
+      }
+    }
+
+    .features-card__image {
+      @apply w-full h-auto mb-20 max-w-[320px] mx-auto;
+      @apply sm:mb-[104px];
+      @apply xl:mb-0 xl:mr-10 xl:ml-0;
+    }
+
+    .features-card__text-container {
+      @apply xl:w-[60%];
+      .features-card__title {
+        @apply text-gradient-silver font-bold;
+        @apply text-[36px] mb-6;
+        @apply sm:text-[48px];
+      }
+
+      .features-card__description {
+        @apply text-[#D3D1DB];
+        @apply text-[20px] mb-6;
+        @apply sm:text-[28px];
+      }
+
+      .features-card__action-container {
+        @apply flex justify-end text-cyTextLight;
+
+        a {
+          @apply underline text-[20px];
+          @apply sm:text-[28px];
+        }
+      }
+    }
+  }
+}

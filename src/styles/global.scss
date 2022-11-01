@@ -11,7 +11,7 @@ body {
   // max-width: variables.$maxWidth;
   margin: auto;
   overflow-x: hidden;
-  background: #000;
+  background-color: #000 !important;
 
   &.noscroll {
     overflow: hidden;
@@ -75,16 +75,16 @@ body {
     @apply text-cyNeutral;
   }
 
-  .btn {
+  .cy-btn {
     display: inline-block;
     @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3 text-center;
 
-    &.btn-small {
+    &.cy-btn-small {
       @apply px-4 text-sm;
     }
   }
 
-  .btn-primary {
+  .cy-btn-primary {
     @apply text-cyText;
     background: linear-gradient(
       90deg,
@@ -114,7 +114,7 @@ body {
     }
   }
 
-  .btn-secondary {
+  .cy-btn-secondary {
     @apply text-cyTextLight;
 
     background: transparent;
