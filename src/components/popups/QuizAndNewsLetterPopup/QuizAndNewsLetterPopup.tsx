@@ -8,6 +8,19 @@ export const QuizAndNewsLetterPopup = () => {
       setTimePopup(true);
     }, 3000);
   }, []);
+  useEffect(() => {
+    //@ts-ignore
+    const handleEsc = (event) => {
+      if (event.keyCode === 27) {
+        setTimePopup(false);
+      }
+    };
+    window.addEventListener("keydown", handleEsc);
+
+    return () => {
+      window.removeEventListener("keydown", handleEsc);
+    };
+  }, []);
   return (
     <>
       {timePopup ? (
