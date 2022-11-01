@@ -7,7 +7,7 @@
   .hiw-hero__container {
     @extend .hero-gradient;
 
-    @apply flex-center flex-col h-screen relative overflow-hidden;
+    @apply flex-center flex-col h-[70vh] relative overflow-hidden;
 
     @apply px-8;
     @apply sm:px-10;

@@ -1,0 +1,21 @@
+<svg width="1366" height="829" viewBox="0 0 1366 829" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="608.109" y1="1.9641" x2="608.109" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="532.223" y1="1.9641" x2="532.223" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="456.332" y1="1.9641" x2="456.332" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="380.445" y1="1.9641" x2="380.445" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="304.555" y1="1.9641" x2="304.555" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="228.668" y1="1.9641" x2="228.668" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="152.777" y1="1.9641" x2="152.777" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line y1="765" x2="1366" y2="765" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<line x1="76.8906" y1="1.9641" x2="76.8906" y2="766" stroke="#616161" stroke-opacity="0.08" stroke-width="2"/>
+<g filter="url(#filter0_f)">
+<ellipse cx="361.5" cy="396" rx="242.5" ry="183" fill="#A6A099" fill-opacity="0.1"/>
+</g>
+<defs>
+<filter id="filter0_f" x="-131" y="-37" width="985" height="866" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="125" result="effect1_foregroundBlur"/>
+</filter>
+</defs>
+</svg>

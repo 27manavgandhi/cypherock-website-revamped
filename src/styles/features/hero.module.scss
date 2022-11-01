@@ -1,0 +1,27 @@
+@use "../global.scss";
+
+/**
+  * For use in Features/Hero.astro component.
+  */
+@layer components {
+  .features-hero__container {
+    @extend .hero-gradient;
+
+    @apply flex-center flex-col relative overflow-hidden;
+
+    @apply px-8 py-[94px];
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:py-[156px];
+
+    .features-hero__title {
+      @apply text-gradient-gold text-center font-bold;
+      @apply text-[48px] mb-7 font-bold pt-12;
+      @apply sm:text-[56px] sm:mb-[104px];
+      @apply lg:text-6xl lg:pt-20;
+    }
+
+    .features-hero__image {
+      @apply w-full flex-center max-w-[881px] m-auto;
+    }
+  }
+}

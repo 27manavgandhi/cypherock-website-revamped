@@ -1,0 +1,96 @@
+---
+export interface Props {
+  comparison: {
+    parameter: string;
+    cypherock: boolean;
+    ledger: boolean;
+    trezor: boolean;
+  };
+}
+
+const { comparison } = Astro.props;
+---
+
+<div class="features-comparison__desktop-wrapper">
+  <table class="features-comparison__desktop-table">
+    <tr class="features-comparison__desktop-table-heading-row">
+      <th
+        class:list={[
+          "features-comparison__desktop-table-heading-row-item",
+          "features-comparison__desktop-table-row-item-1",
+        ]}
+      >
+        <p class="features-comparison__desktop-table-row-item-content"></p>
+      </th>
+      <th
+        class:list={[
+          "features-comparison__desktop-table-heading-row-item",
+          "features-comparison__desktop-table-row-item-2",
+        ]}
+      >
+        <p class="features-comparison__desktop-table-row-item-content">
+          <span
+            class="features-comparison__desktop-table-heading-row-item-active"
+            >Cypherock X1</span
+          >
+        </p>
+      </th>
+      <th
+        class:list={[
+          "features-comparison__desktop-table-heading-row-item",
+          "features-comparison__desktop-table-row-item-3",
+        ]}
+      >
+        <p class="features-comparison__desktop-table-row-item-content">
+          Ledger
+        </p>
+      </th>
+      <th
+        class:list={[
+          "features-comparison__desktop-table-heading-row-item",
+          "features-comparison__desktop-table-row-item-4",
+        ]}
+      >
+        <p class="features-comparison__desktop-table-row-item-content">
+          Trezor
+        </p>
+      </th>
+    </tr>
+    {
+      comparison.map((elem, index) => {
+        return (
+          <tr class="features-comparison__desktop-table-row">
+            <td class="features-comparison__desktop-table-row-item features-comparison__desktop-table-row-item-1">
+              <strong>{index + 1}.</strong>
+              {elem.parameter}
+            </td>
+
+            {["cypherock", "ledger", "trezor"].map((key, index) => {
+              return (
+                <td
+                  class:list={[
+                    "features-comparison__desktop-table-row-item",
+                    `features-comparison__desktop-table-row-item-${index + 2}`,
+                  ]}
+                >
+                  <p class="features-comparison__desktop-table-row-item-content">
+                    <img
+                      src={
+                        elem[key]
+                          ? "/assets/icons/check.svg"
+                          : "/assets/icons/cross.svg"
+                      }
+                      alt={elem[key] ? "Checkmark" : "Cross"}
+                    />
+                  </p>
+                </td>
+              );
+            })}
+          </tr>
+        );
+      })
+    }
+
+
+  </table>
+</div>
