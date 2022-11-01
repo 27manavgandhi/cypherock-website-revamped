@@ -11,7 +11,7 @@
       }
       .request-token__input-container {
         @apply flex  flex-col w-full  my-[46px];
-        flex-wrap: wrap;
+        // flex-wrap: wrap;
         @apply sm:flex-row sm:items-center sm:w-full sm:gap-x-2.5;
         @apply lg:mb-[33px] lg:my-16 lg:items-center;
 
@@ -46,6 +46,8 @@
 
     .request-token__input_section-one {
       @apply w-full lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
+      // @apply lg:basis-2/5;
+
       input {
         @apply my-[4px];
         @apply sm:my-[0px];
@@ -53,6 +55,8 @@
     }
     .request-token__input_section-two {
       @apply w-full lg:flex lg:flex-row lg:w-full lg:gap-x-2.5;
+      // @apply lg:basis-2/5;
+
       input {
         @apply my-[4px];
         @apply sm:my-[0px];
@@ -62,10 +66,7 @@
       @apply flex justify-end;
       @apply m-[4px];
       @apply sm:mt-[8px];
+      @apply lg:w-auto;
     }
   }
-  // .test {
-  //   width: 100%;
-  //   display: flex;
-  // }
 }
