@@ -53,6 +53,11 @@
           @apply underline text-[20px];
           @apply sm:text-[28px];
         }
+
+        span {
+          @apply text-[20px];
+          @apply sm:text-[28px];
+        }
       }
     }
   }

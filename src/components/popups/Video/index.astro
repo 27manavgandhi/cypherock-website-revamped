@@ -29,11 +29,17 @@ import "@styles/videoPopup.scss";
 
   const timePopup = false;
 
+  function handleKeyDown(e) {
+    if (e.code === "Escape") {
+      closePopup();
+    }
+  }
+
   function closePopup() {
     const body = document.getElementsByTagName("body")[0];
     const element = document.getElementById("video-popup");
     element.innerHTML = "";
-    window.removeEventListener("keydown", closePopup);
+    window.removeEventListener("keydown", handleKeyDown);
     body.style["overflow-y"] = "scroll";
   }
 
@@ -44,7 +50,7 @@ import "@styles/videoPopup.scss";
 
     const closeIcon = document.getElementById("video-popup-close");
     closeIcon.onclick = closePopup;
-    window.addEventListener("keydown", closePopup);
+    window.addEventListener("keydown", handleKeyDown);
     body.style["overflow-y"] = "hidden";
   }
 

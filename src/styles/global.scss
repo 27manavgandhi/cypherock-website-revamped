@@ -62,6 +62,16 @@ body {
   text-fill-color: transparent;
 }
 
+.text-gradient-highlight {
+  background: url("/assets/images/home/highlight.png");
+  background-position: center;
+  background-size: cover;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
 @layer components {
   .flex-center {
     @apply flex justify-center items-center;
