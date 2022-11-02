@@ -98,7 +98,7 @@
 
   .footer-links__container {
     @apply flex flex-wrap items-start justify-between order-2;
-    @apply lg:order-1 lg:flex-1 lg:mr-24 lg:max-w-[600px];
+    @apply lg:order-1 lg:flex-grow lg:mr-24 lg:max-w-[600px];
 
     .footer-links__item {
       @apply basis-[inherit] mb-8;
