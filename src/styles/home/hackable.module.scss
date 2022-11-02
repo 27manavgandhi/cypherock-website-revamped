@@ -37,39 +37,57 @@
   }
 
   .hero-hackable__subheading {
-    @apply text-gradient-silver text-[40px] mr-0 text-center flex items-center;
+    @apply text-gradient-silver text-[40px] mr-0 text-center flex items-center flex-col;
     @apply md:text-[56px];
     @apply lg:mr-[-15%] lg:text-6xl;
+    @apply lg:flex-row;
 
     .hero-hackable__subheading-highlight {
       display: inline-block;
-      @apply relative w-[300px] h-[60px] ml-4 overflow-hidden;
+      @apply relative w-[300px] ml-4 overflow-hidden;
+      @apply h-[60px];
+      @apply sm:h-[84px];
+      @apply lg:h-[60px];
 
       .hero-hackable__subheading-highlight-item-container {
         transition: top 0.5s;
         @apply absolute top-0 left-0 w-full h-full flex flex-col;
 
         .hero-hackable__subheading-highlight-item {
-          @apply text-gradient-highlight w-[300px] h-[60px] text-left;
+          @apply text-gradient-highlight text-center;
+          @apply h-[60px];
+          @apply sm:h-[84px] sm:w-[280px];
+          @apply lg:h-[60px] lg:w-[300px] lg:text-left;
         }
       }
     }
   }
 
   .hero-hackable__cards-scroll-wrapper {
-    @apply w-full h-[1000px] flex-center relative overflow-hidden;
-    @apply lg:h-[650px];
-    @apply xl:h-[600px];
+    @apply w-full flex-center relative overflow-hidden;
+    @apply h-[1500px];
+    @apply xs:h-[1300px];
+    @apply sm:h-[1000px];
+    @apply lg:h-[580px];
+    @apply 2xl:h-[460px];
 
     .hero-hackable__cards-scroll-container {
       @apply absolute w-full h-full top-0 left-0 flex;
-      transition: top 0.5s;
 
       .hero-hackable__cards-wrapper {
         @apply h-full w-full;
         .hero-hackable__cards-container {
-          @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] h-full;
+          @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] h-full absolute top-0 left-0 w-full translate-x-[0];
           @apply lg:flex-row;
+          transition: transform 0.5s, opacity 0.5s;
+
+          &.hero-hackable__cards-container-next {
+            @apply translate-x-[100%] opacity-0;
+          }
+
+          &.hero-hackable__cards-container-out {
+            @apply translate-x-[-100%] opacity-0;
+          }
         }
       }
     }
