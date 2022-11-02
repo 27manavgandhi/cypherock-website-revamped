@@ -77,7 +77,7 @@
         }
       }
       .quiz-newsletter-popup__input_container {
-        @apply flex flex-col;
+        @apply flex flex-col text-cyText;
         @apply sm:flex-row sm:gap-x-[10px] sm:mt-[32px];
         @apply lg:sm:mt-[80px];
 

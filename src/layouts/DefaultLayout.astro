@@ -4,6 +4,7 @@ import Footer from "@components/Common/Footer/index.astro";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import QuizAndNewsLetterPopup from "@components/popups/QuizAndNewsLetterPopup/index.astro";
 import VideoPopup from "@components/popups/Video/index.astro";
+import Snackbar from "@components/popups/Snackbar/index.astro";
 
 export interface Props {
   seo: {
@@ -51,4 +52,5 @@ const { showFooter = true, ...props } = Astro.props;
   </main>
   {showFooter && <Footer />}
   <VideoPopup />
+  <Snackbar />
 </BaseLayout>
