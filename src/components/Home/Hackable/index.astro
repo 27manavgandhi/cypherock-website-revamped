@@ -125,6 +125,16 @@ const backups = [
     </div>
   </div>
 
+  <div class="hero-hackable__bubble-container">
+    <div
+      data-index="0"
+      class="hero-hackable__bubble hero-hackable__bubble-active"
+    >
+    </div>
+    <div data-index="1" class="hero-hackable__bubble"></div>
+    <div data-index="2" class="hero-hackable__bubble"></div>
+  </div>
+
   <!-- <div class="hero-hackable__action">
     <a class="cy-btn cy-btn-secondary" href="#">
       <span>Learn about the other hacks</span>
@@ -133,13 +143,22 @@ const backups = [
 </div>
 
 <script>
+  async function sleep(time) {
+    return new Promise((resolve, reject) => {
+      setTimeout(() => resolve(), time);
+    });
+  }
+
   const wordList = document.getElementById("hackable-word-list");
   const container = document.querySelector(".hero-hackable__cards-wrapper");
+  const bubbles = document.querySelectorAll(".hero-hackable__bubble");
 
   const totalItems = 3;
   let index = 0;
+  let isAnimating = false;
 
   function animateNext() {
+    isAnimating = true;
     index++;
     if (index >= 3) index = 0;
     const newWordTop = `-${(wordList.scrollHeight / 3) * index}px`;
@@ -163,7 +182,54 @@ const backups = [
 
     out[0].classList.remove("hero-hackable__cards-container-out");
     out[0].classList.add("hero-hackable__cards-container-next");
+
+    bubbles.forEach((elem) =>
+      elem.classList.remove("hero-hackable__bubble-active")
+    );
+    bubbles[index].classList.add("hero-hackable__bubble-active");
+    isAnimating = false;
   }
 
-  setInterval(animateNext, 6000);
+  let interval = setInterval(animateNext, 6000);
+
+  async function onBubbleClick(e) {
+    if (isAnimating) {
+      return;
+    }
+    isAnimating = true;
+
+    if (!event?.target?.getAttribute) {
+      return;
+    }
+
+    const indexStr = event.target.getAttribute("data-index");
+    if (indexStr === undefined || indexStr === null) {
+      return;
+    }
+
+    const newIndex = parseInt(indexStr);
+    if (Number.isNaN(newIndex)) {
+      return;
+    }
+
+    if (newIndex === index) {
+      return;
+    }
+
+    clearInterval(interval);
+
+    const currentActive = index;
+    const moveForward = newIndex > currentActive;
+    const totalAnimations = moveForward
+      ? newIndex - currentActive
+      : totalItems - currentActive + newIndex;
+    for (let i = 0; i < totalAnimations; i++) {
+      animateNext();
+      await sleep(500);
+    }
+    isAnimating = false;
+    interval = setInterval(animateNext, 6000);
+  }
+
+  bubbles.forEach((bubble) => bubble.addEventListener("click", onBubbleClick));
 </script>

@@ -25,13 +25,13 @@
   }
 
   .hero-hackable__heading-title {
-    @apply text-gradient-gold text-[40px] mr-0 order-2 text-center;
+    @apply text-gradient-gold text-[40px] mr-0 order-2 text-center py-2;
     @apply md:text-[56px];
     @apply lg:order-1 lg:text-6xl lg:mr-4;
   }
 
   .hero-hackable__heading-title-image {
-    @apply h-[33px] w-auto order-1;
+    @apply h-[33px] w-auto order-1 my-2;
     @apply lg:order-2;
     @apply md:h-[69px];
   }
@@ -44,27 +44,27 @@
 
     .hero-hackable__subheading-highlight {
       display: inline-block;
-      @apply relative w-[300px] ml-4 overflow-hidden;
-      @apply h-[60px];
-      @apply sm:h-[84px];
-      @apply lg:h-[60px];
+      @apply relative w-[300px] ml-4 overflow-hidden py-2;
+      @apply h-[76px];
+      @apply sm:h-[100px];
+      @apply lg:h-[76px];
 
       .hero-hackable__subheading-highlight-item-container {
         transition: top 0.5s;
         @apply absolute top-0 left-0 w-full h-full flex flex-col;
 
         .hero-hackable__subheading-highlight-item {
-          @apply text-gradient-highlight text-center;
-          @apply h-[60px];
-          @apply sm:h-[84px] sm:w-[280px];
-          @apply lg:h-[60px] lg:w-[300px] lg:text-left;
+          @apply text-gradient-highlight text-center py-2;
+          @apply h-[76px];
+          @apply sm:h-[100px] sm:w-[280px];
+          @apply lg:h-[76px] lg:w-[300px] lg:text-left;
         }
       }
     }
   }
 
   .hero-hackable__cards-scroll-wrapper {
-    @apply w-full flex-center relative overflow-hidden;
+    @apply w-full flex-center relative overflow-hidden mb-[72px];
     @apply h-[1500px];
     @apply xs:h-[1300px];
     @apply sm:h-[1000px];
@@ -77,7 +77,7 @@
       .hero-hackable__cards-wrapper {
         @apply h-full w-full;
         .hero-hackable__cards-container {
-          @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] h-full absolute top-0 left-0 w-full translate-x-[0];
+          @apply flex flex-col justify-between items-stretch text-cyTextLight h-full absolute top-0 left-0 w-full translate-x-[0];
           @apply lg:flex-row;
           transition: transform 0.5s, opacity 0.5s;
 
@@ -157,48 +157,19 @@
     @apply flex-center;
   }
 
-  .slottt-machine-recipe {
-    margin: 0px auto;
-    width: 700px;
-    margin-top: 50px;
-  }
+  .hero-hackable__bubble-container {
+    @apply flex-center;
+    @apply mb-16;
 
-  .slottt-machine-recipe__mask {
-    overflow: hidden;
-    position: relative;
-    display: inline-block;
-    height: 150px;
-    width: 150px;
-  }
+    .hero-hackable__bubble {
+      cursor: pointer;
 
-  .slottt-machine-recipe__items_container {
-    position: absolute;
-  }
+      @apply w-[12px] h-[12px] mr-4 rounded-[50%];
+      @apply bg-[#433E32];
 
-  .slottt-machine-recipe__item {
-    min-height: 150px;
-    max-height: 150px;
-    margin: 0px;
-    padding: 0px;
-    background-size: contain;
-    font-size: 20px;
-    @apply text-cyTextLight z-10;
-  }
-
-  .recipe_if,
-  .recipe_then {
-    font-weight: bold;
-    font-size: 120px;
-  }
-
-  .tagline {
-    font-weight: normal;
-    font-size: 24px;
-  }
-
-  a {
-    font-weight: bold;
-    text-decoration: none;
-    color: #33ccff;
+      &.hero-hackable__bubble-active {
+        @apply bg-[#CBB582];
+      }
+    }
   }
 }
