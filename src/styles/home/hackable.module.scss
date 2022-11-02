@@ -8,7 +8,7 @@
     background: #000;
     @apply p-8;
     @apply md:py-[64px] md:px-[40px];
-    @apply lg:py-[104px] lg:px-[156px];
+    @apply xl:py-[104px] xl:px-[156px];
   }
 
   .hero-hackable__container {
@@ -37,14 +37,42 @@
   }
 
   .hero-hackable__subheading {
-    @apply text-gradient-silver text-[40px] mr-0 text-center;
+    @apply text-gradient-silver text-[40px] mr-0 text-center flex items-center;
     @apply md:text-[56px];
     @apply lg:mr-[-15%] lg:text-6xl;
+
+    .hero-hackable__subheading-highlight {
+      display: inline-block;
+      @apply relative w-[300px] h-[60px] ml-4 overflow-hidden;
+
+      .hero-hackable__subheading-highlight-item-container {
+        transition: top 0.5s;
+        @apply absolute top-0 left-0 w-full h-full flex flex-col;
+
+        .hero-hackable__subheading-highlight-item {
+          @apply text-gradient-highlight w-[300px] h-[60px] text-left;
+        }
+      }
+    }
   }
 
-  .hero-hackable__cards-wrapper {
-    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px];
-    @apply lg:flex-row;
+  .hero-hackable__cards-scroll-wrapper {
+    @apply w-full h-[1000px] flex-center relative overflow-hidden;
+    @apply lg:h-[650px];
+    @apply xl:h-[600px];
+
+    .hero-hackable__cards-scroll-container {
+      @apply absolute w-full h-full top-0 left-0 flex;
+      transition: top 0.5s;
+
+      .hero-hackable__cards-wrapper {
+        @apply h-full w-full;
+        .hero-hackable__cards-container {
+          @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] h-full;
+          @apply lg:flex-row;
+        }
+      }
+    }
   }
 
   .hero-hackable-card__container {
@@ -109,5 +137,50 @@
 
   .hero-hackable__action {
     @apply flex-center;
+  }
+
+  .slottt-machine-recipe {
+    margin: 0px auto;
+    width: 700px;
+    margin-top: 50px;
+  }
+
+  .slottt-machine-recipe__mask {
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+    height: 150px;
+    width: 150px;
+  }
+
+  .slottt-machine-recipe__items_container {
+    position: absolute;
+  }
+
+  .slottt-machine-recipe__item {
+    min-height: 150px;
+    max-height: 150px;
+    margin: 0px;
+    padding: 0px;
+    background-size: contain;
+    font-size: 20px;
+    @apply text-cyTextLight z-10;
+  }
+
+  .recipe_if,
+  .recipe_then {
+    font-weight: bold;
+    font-size: 120px;
+  }
+
+  .tagline {
+    font-weight: normal;
+    font-size: 24px;
+  }
+
+  a {
+    font-weight: bold;
+    text-decoration: none;
+    color: #33ccff;
   }
 }
