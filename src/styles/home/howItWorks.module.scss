@@ -94,7 +94,7 @@
       .hero-how-it-works-keyframes-first-item__img {
         @apply mb-8 w-full h-auto;
         @apply sm:mb-20;
-        @apply lg:w-[272px] lg:h-[272px];
+        @apply lg:w-[272px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-first-item__title {
@@ -111,7 +111,7 @@
       .hero-how-it-works-keyframes-item__img {
         @apply mb-8 w-full h-auto;
         @apply sm:mb-20;
-        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-[272px];
+        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-item__content {

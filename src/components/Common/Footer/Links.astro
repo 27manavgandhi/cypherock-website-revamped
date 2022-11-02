@@ -54,6 +54,11 @@ const links = [
         link: "/about",
         name: "About us",
       },
+      {
+        link: "https://angel.co/company/cypherock-wallet",
+        external: true,
+        name: "Careers",
+      },
     ],
   },
 ];
@@ -68,9 +73,17 @@ const links = [
     >
       <div class="footer-links__item-title">{elem.title}</div>
       <div class={`footer-links__item-content`}>
-        {elem.links.map((e) => (
-          <a href={e.link}>{e.name}</a>
-        ))}
+        {elem.links.map((e) => {
+          if (e.external) {
+            return (
+              <a href={e.link} target="_blank">
+                {e.name}
+              </a>
+            );
+          }
+
+          return <a href={e.link}>{e.name}</a>;
+        })}
       </div>
     </div>
   ))
