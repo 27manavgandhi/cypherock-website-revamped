@@ -1,71 +1,70 @@
-import { useState } from "preact/hooks";
+import { useState } from "react";
 import { AssetDetails } from "../AssetDetails/AssetDetails";
 
 export const CoinSupportHero = () => {
   const coinDetail = [
     {
-      coinIcon: "/assets/images/support-coin/asset-bnt.png",
-      coinName: "BNT",
-      coinFullName: "Bencor",
-      CoinChain: "Ethereum",
-      CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
+      coinIcon: "/assets/icons/bitcoin.png",
+      coinName: "BTC",
+      coinFullName: "Bitcoin",
+      CoinChain: "Bitcoin",
+      CoinChainDesktop: "Bitcoin",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-bat.png",
-      coinName: "BAT",
-      coinFullName: "Basic Attention Token",
+      coinIcon: "/assets/icons/eth.png",
+      coinName: "ETH",
+      coinFullName: "Ethereum",
       CoinChain: "Ethereum",
       CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-omg.png",
-      coinName: "OMG",
-      coinFullName: "OmiseGo",
-      CoinChain: "Ethereum",
-      CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
+      coinIcon: "/assets/icons/dashcoin.png",
+      coinName: "DASH",
+      coinFullName: "Dash",
+      CoinChain: "Dash",
+      CoinChainDesktop: "Dash",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-tenx.png",
-      coinName: "TenX",
-      coinFullName: "TenX",
-      CoinChain: "Ethereum",
-      CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
+      coinIcon: "/assets/icons/litecoin.png",
+      coinName: "LTC",
+      coinFullName: "Litecoin",
+      CoinChain: "Litecoin",
+      CoinChainDesktop: "Litecoin",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-bnt.png",
-      coinName: "BNT",
-      coinFullName: "Bencor",
-      CoinChain: "Ethereum",
-      CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
+      coinIcon: "/assets/icons/dogecoin.png",
+      coinName: "DOGE",
+      coinFullName: "Dogecoin",
+      CoinChain: "Doge",
+      CoinChainDesktop: "Doge",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-bat.png",
-      coinName: "BAT",
-      coinFullName: "Basic Attention Token",
+      coinIcon: "/assets/icons/usdt-coin.png",
+      coinName: "USDT",
+      coinFullName: "Tether Coin",
       CoinChain: "Ethereum",
       CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-omg.png",
-      coinName: "OMG",
-      coinFullName: "OmiseGo",
+      coinIcon: "/assets/icons/usdc-coin.png",
+      coinName: "USDC",
+      coinFullName: "USDC Coin",
       CoinChain: "Ethereum",
       CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
     },
     {
-      coinIcon: "/assets/images/support-coin/asset-tenx.png",
-      coinName: "TenX",
-      coinFullName: "TenX",
+      coinIcon: "/assets/icons/near.png",
+      coinName: "Near",
+      coinFullName: "Near",
+      CoinChain: "Near",
+      CoinChainDesktop: "Near",
+    },
+    {
+      coinIcon: "/assets/icons/erc.svg",
+      coinName: "ERC20 Tokens",
+      coinFullName: "300+ ERC20 Tokens",
       CoinChain: "Ethereum",
       CoinChainDesktop: "Ethereum Chain",
-      CoinMoreDetailsLink: "Ethereum Chain",
     },
   ];
   //@ts-ignore
@@ -79,29 +78,28 @@ export const CoinSupportHero = () => {
         coin.coinName.toLowerCase().includes(value.toLowerCase())
     );
     setSearchToken(data);
-    console.log(data);
   };
   return (
     <>
-      <section class="coin-support-hero__container">
-        <div class="coin-support-hero__body">
-          <div class="coin-support-hero__typography">
-            <div class="coin-support-hero__heading">What tokens does</div>
-            <div class="coin-support-hero__sub_heading">
+      <section className="coin-support-hero__container">
+        <div className="coin-support-hero__body">
+          <div className="coin-support-hero__typography">
+            <div className="coin-support-hero__heading">What tokens does</div>
+            <div className="coin-support-hero__sub_heading">
               Cypherock X1 support?
             </div>
           </div>
-          <div class="coin-support-hero__icon">
+          <div className="coin-support-hero__icon">
             <img src="/assets/images/support-coin/hero-icon.png" alt="" />
           </div>
-          <div class="coin-support-hero__input_container">
+          <div className="coin-support-hero__input_container">
             <input
-              class="coin-support-hero__input_box"
+              className="coin-support-hero__input_box"
               placeholder="Search your favourite tokens"
               //@ts-ignore
               onChange={(e) => searchCoin(e.target.value)}
             />
-            <button class="coin-support-hero__input_btn">
+            <button className="coin-support-hero__input_btn">
               <img src="/assets/icons/arrow-right-2.svg" />
             </button>
           </div>

@@ -18,6 +18,10 @@
           @apply flex flex-row items-center basis-1/2;
           @apply sm:basis-2/12;
           @apply lg:basis-1/5;
+
+          img {
+            @apply w-[40px] h-[40px];
+          }
         }
 
         .coin-details {

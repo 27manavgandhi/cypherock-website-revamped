@@ -38,11 +38,13 @@
     background-position: center;
     background-size: cover;
     transition: transform 0.5s, opacity 0.5s;
+    z-index: 1;
     @apply flex-center;
   }
 
   .carousel__item.static {
     transition: none;
+    opacity: 0;
   }
 
   .carousel__item--left {
@@ -52,7 +54,7 @@
   .carousel__item--center {
     box-shadow: 0px 0px 8px #000;
 
-    z-index: 1;
+    z-index: 10;
   }
 
   .carousel__item--right {
@@ -60,7 +62,7 @@
   }
 
   .carousel__item--out {
-    transition: opacity;
+    transition: opacity 1s;
     opacity: 0;
   }
 
@@ -121,11 +123,15 @@
   }
 
   .hero-testimonial__title-wrapper {
-    @apply flex w-full mb-8;
+    @apply flex w-full mb-8 items-center;
   }
 
   .hero-testimonial__title-image {
-    @apply mr-8;
+    @apply mr-8 w-[60px] h-[60px] rounded-[50%];
+  }
+
+  .hero-testimonial__title-twitter-icon {
+    @apply ml-auto;
   }
 
   .hero-testimonial__title-text-container {

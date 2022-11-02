@@ -47,10 +47,12 @@
 
         .features-comparison__mobile-card-row {
           border-bottom: 0.5px solid #aaaaaa;
-          @apply p-2 text-[#AAAAAA] text-[14px];
+          @apply p-2 text-[#AAAAAA] text-[14px] flex-between;
 
           &.features-comparison__mobile-card-row-active {
-            @apply text-gradient-gold;
+            .features-comparison__mobile-card-row-text {
+              @apply text-gradient-gold;
+            }
           }
 
           &.features-comparison__mobile-card-row-1 {
@@ -63,6 +65,10 @@
 
           &.features-comparison__mobile-card-row-3 {
             @apply bg-[#000000];
+          }
+
+          .features-comparison__mobile-card-row-icon {
+            @apply w-[18px] h-[18px];
           }
         }
       }

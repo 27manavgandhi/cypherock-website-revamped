@@ -2,17 +2,17 @@
 export const AssetCard = ({ coinDetail }) => {
   return (
     <>
-      <div class="assets">
-        <div class="assets-coin__Icon-conatiner">
+      <div className="assets">
+        <div className="assets-coin__Icon-conatiner">
           <img src={coinDetail.coinIcon} alt="" />
           <div>{coinDetail.coinName}</div>
         </div>
-        <div class="coin-details">
-          <div class="assets-coin__name">{coinDetail.coinFullName}</div>
-          <div class="assets-coin__desktop-btn">
+        <div className="coin-details">
+          <div className="assets-coin__name">{coinDetail.coinFullName}</div>
+          <div className="assets-coin__desktop-btn">
             {coinDetail.CoinChainDesktop}
           </div>
-          <div class="assets-coin__btn">{coinDetail.CoinChain}</div>
+          <div className="assets-coin__btn">{coinDetail.CoinChain}</div>
         </div>
       </div>
     </>
