@@ -90,16 +90,18 @@ import "@styles/quizAndNewsletterPopup/index.scss";
                 off on Cypherock X1
               </li>
             </div>
-            <div class="quiz-newsletter-popup__input_container">
+            <form class="quiz-newsletter-popup__input_container" id="quiz-and-newsletter-form">
               <input
-                type="text"
+                type="email"
                 class="quiz-newsletter-popup__input"
                 placeholder="Your Email"
+                id="quiz-and-newsletter-email"
               />
-              <button class="cy-btn cy-btn-primary quiz-newsletter-popup__input_btn">
-                <span>JOIN NOW</span>
+              <button class="cy-btn cy-btn-primary quiz-newsletter-popup__input_btn" id="quiz-and-newsletter-submit" type="submit">
+                <div class="spin hidden" id="quiz-and-newsletter-submit-loader"></div>
+                <span id="quiz-and-newsletter-submit-text">JOIN NOW</span>
               </button>
-            </div>
+            </form>
             <p class="quiz-newsletter-popup__text">
               By completing this form you agree to receive mails from Cypherock
             </p>
@@ -115,11 +117,17 @@ import "@styles/quizAndNewsletterPopup/index.scss";
 
   const timePopup = false;
 
+  function handleKeyDown(e) {
+    if (e.code === "Escape") {
+      closePopup();
+    }
+  }
+
   function closePopup() {
     const body = document.getElementsByTagName("body")[0];
     const element = document.getElementById("quiz-newsletter-popup");
     element.innerHTML = "";
-    window.removeEventListener("keydown", closePopup);
+    window.removeEventListener("keydown", handleKeyDown);
     body.style["overflow-y"] = "scroll";
   }
 
@@ -131,8 +139,76 @@ import "@styles/quizAndNewsletterPopup/index.scss";
 
     const closeIcon = document.getElementById("quiz-newsletter-popup-close");
     closeIcon.onclick = closePopup;
-    window.addEventListener("keydown", closePopup);
+    window.addEventListener("keydown", handleKeyDown);
     body.style["overflow-y"] = "hidden";
+    afterPopupOpen();
+  }
+
+  function afterPopupOpen() {
+    const form = document.getElementById("quiz-and-newsletter-form");
+    const btn = document.getElementById("quiz-and-newsletter-submit");
+    const input = document.getElementById("quiz-and-newsletter-email");
+    const loader = document.getElementById("quiz-and-newsletter-submit-loader");
+    const text = document.getElementById("quiz-and-newsletter-submit-text");
+
+    let isLoading = false;
+
+    function showLoading() {
+      if (isLoading) {
+        text.className = text.className + " hidden";
+        loader.className = loader.className.replace("hidden", "");
+        btn.disabled = true;
+      } else {
+        loader.className = loader.className + " hidden";
+        text.className = text.className.replace("hidden", "");
+        btn.disabled = false;
+      }
+    }
+
+    async function onSubmit(e) {
+      e.preventDefault();
+
+      if (isLoading) return;
+      isLoading = true;
+      showLoading();
+
+      try {
+        const email = input.value;
+        const data = { email: email };
+
+        let response = await fetch("https://quiz.cypherock.com/contact-list", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json;charset=utf-8",
+          },
+          body: JSON.stringify(data),
+        });
+
+        if (response.ok) {
+          input.value = "";
+          window.showSnackbar(
+            "Successfully Subscribed. Thanks for Subscribing :)",
+            "success"
+          );
+        } else {
+          window.showSnackbar(
+            "Some Error Occured. Please Try Again Later :(",
+            "error"
+          );
+        }
+      } catch (error) {
+        console.error(error);
+        window.showSnackbar(
+          "Some Error Occured. Please Try Again Later :(",
+          "error"
+        );
+      } finally {
+        isLoading = false;
+        showLoading();
+      }
+    }
+
+    form.addEventListener("submit", onSubmit);
   }
 
   setTimeout(() => {
