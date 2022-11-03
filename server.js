@@ -35,6 +35,11 @@ app.get("*", (req, res, next) => {
 
 app.use(ssrHandler);
 
+app.use((req, res, next) => {
+  req.url = "/404";
+  return ssrHandler(req, res, next);
+});
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, (err) => {
   if (err) throw err;

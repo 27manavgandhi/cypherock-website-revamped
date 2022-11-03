@@ -46,7 +46,7 @@
       display: inline-block;
       @apply relative w-[300px] ml-4 overflow-hidden py-2;
       @apply h-[76px];
-      @apply sm:h-[100px];
+      @apply sm:h-[85px];
       @apply lg:h-[76px];
 
       .hero-hackable__subheading-highlight-item-container {
@@ -56,7 +56,7 @@
         .hero-hackable__subheading-highlight-item {
           @apply text-gradient-highlight text-center py-2;
           @apply h-[76px];
-          @apply sm:h-[100px] sm:w-[280px];
+          @apply sm:h-[85px] sm:w-[280px];
           @apply lg:h-[76px] lg:w-[300px] lg:text-left;
         }
       }
