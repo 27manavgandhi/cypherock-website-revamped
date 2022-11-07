@@ -15,22 +15,24 @@ const { image, alt, title, description, link, alternate, actionText } =
 
 <div
   class:list={[
-    "features-card__container",
+    "features-card__wrapper",
     { "features-card__alternate": alternate },
   ]}
 >
-  <img class="features-card__image" src={image} alt={alt} />
-  <div class="features-card__text-container">
-    <h2 class="features-card__title">{title}</h2>
-    <div class="features-card__description" set:html={description}></div>
-    <div class="features-card__action-container">
-      {
-        link ? (
-          <a href={link}>{actionText || "Learn More..."}</a>
-        ) : actionText ? (
-          <span>{actionText}</span>
-        ) : undefined
-      }
+  <div class="features-card__container">
+    <img class="features-card__image" src={image} alt={alt} />
+    <div class="features-card__text-container">
+      <h2 class="features-card__title">{title}</h2>
+      <div class="features-card__description" set:html={description}></div>
+      <div class="features-card__action-container">
+        {
+          link ? (
+            <a href={link}>{actionText || "Learn More..."}</a>
+          ) : actionText ? (
+            <span>{actionText}</span>
+          ) : undefined
+        }
+      </div>
     </div>
   </div>
 </div>

@@ -32,13 +32,14 @@
     position: absolute;
     top: 0;
     left: 50%;
-    margin-left: -40%;
     width: 80%;
     height: 100%;
+    max-width: 960px;
     background-position: center;
     background-size: cover;
     transition: transform 0.5s, opacity 0.5s;
     z-index: 1;
+    transform: translateX(-50%);
     @apply flex-center;
   }
 
@@ -47,8 +48,13 @@
     opacity: 0;
   }
 
+  .carousel__item--left,
+  .carousel__item--right {
+    opacity: 0.7;
+  }
+
   .carousel__item--left {
-    transform: translateX(-100%);
+    transform: translateX(-160%);
   }
 
   .carousel__item--center {
@@ -58,7 +64,7 @@
   }
 
   .carousel__item--right {
-    transform: translateX(100%);
+    transform: translateX(60%);
   }
 
   .carousel__item--out {
@@ -67,11 +73,11 @@
   }
 
   .carousel__item--out.carousel__item--left {
-    transform: translateX(-125%);
+    transform: translateX(-160%);
   }
 
   .carousel__item--out.carousel__item--right {
-    transform: translateX(125%);
+    transform: translateX(60%);
   }
 
   .carousel__arrow {

@@ -1,40 +1,43 @@
 @use "../global.scss";
 
 @layer components {
-  .footer__container {
-    @apply hero-gradient text-cyTextLight flex flex-col;
+  .footer__wrapper {
+    @apply hero-gradient text-cyTextLight;
     @apply px-8 py-12;
     @apply sm:px-10 sm:pt-[104px] sm:pb-12;
     @apply lg:px-[156px] lg:py-[104px];
+    .footer__container {
+      @apply cy-section-container flex flex-col;
 
-    a {
-      @apply text-cyTextLight no-underline;
-    }
-
-    .spin {
-      border: 4px solid #cdcccc;
-      border-radius: 50%;
-      border-top: 4px solid #2f2a22;
-      width: 25px;
-      height: 25px;
-      animation: spin 1.5s linear infinite;
-    }
-
-    @-webkit-keyframes spin {
-      0% {
-        -webkit-transform: rotate(0deg);
+      a {
+        @apply text-cyTextLight no-underline;
       }
-      100% {
-        -webkit-transform: rotate(360deg);
-      }
-    }
 
-    @keyframes spin {
-      0% {
-        transform: rotate(0deg);
+      .spin {
+        border: 4px solid #cdcccc;
+        border-radius: 50%;
+        border-top: 4px solid #2f2a22;
+        width: 25px;
+        height: 25px;
+        animation: spin 1.5s linear infinite;
       }
-      100% {
-        transform: rotate(360deg);
+
+      @-webkit-keyframes spin {
+        0% {
+          -webkit-transform: rotate(0deg);
+        }
+        100% {
+          -webkit-transform: rotate(360deg);
+        }
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
       }
     }
   }

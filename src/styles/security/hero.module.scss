@@ -4,7 +4,7 @@
   * For use in Security/Hero component.
   */
 @layer components {
-  .security-hero__container {
+  .security-hero__wrapper {
     background: linear-gradient(
         210.5deg,
         #464139 3.62%,
@@ -20,70 +20,71 @@
       );
     background-blend-mode: overlay, normal;
 
-    @apply flex-center flex-col relative overflow-hidden min-h-screen;
-
     @apply px-8 py-[94px] pb-[60px];
     @apply sm:px-10;
     @apply lg:px-[156px] lg:py-[156px] lg:pb-[100px];
+    .security-hero__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden min-h-screen;
 
-    .security-hero__title-container {
-      @apply text-gradient-silver text-center flex items-start;
-      @apply text-[20px] mb-10 pt-12;
-      @apply sm:text-[30px] sm:mb-[60px] sm:pt-20;
-      // @apply lg:text-6xl lg:pt-20;
+      .security-hero__title-container {
+        @apply text-gradient-silver text-center flex items-start;
+        @apply text-[20px] mb-10 pt-12;
+        @apply sm:text-[30px] sm:mb-[60px] sm:pt-20;
+        // @apply lg:text-6xl lg:pt-20;
 
-      .security-hero__title-quote-start,
-      .security-hero__title-quote-end {
-        @apply w-auto h-[16px];
-        @apply sm:h-[32px];
+        .security-hero__title-quote-start,
+        .security-hero__title-quote-end {
+          @apply w-auto h-[16px];
+          @apply sm:h-[32px];
+        }
+
+        .security-hero__title-quote-start {
+          @apply mr-[10px];
+        }
+
+        .security-hero__title {
+          @apply flex-grow;
+        }
+
+        .security-hero__title-quote-end {
+          @apply ml-[10px] self-end;
+        }
       }
 
-      .security-hero__title-quote-start {
-        @apply mr-[10px];
+      .security-hero__subtitle-container {
+        @apply text-gradient-gold text-center font-bold underline decoration-[#FCDA8D] flex-center;
+        @apply text-[28px] mb-8;
+        @apply sm:text-[36px] sm:mb-[104px];
+        @apply lg:text-[28px];
+
+        .security-hero__subtitle-icon {
+          @apply hidden;
+          @apply lg:block lg:mr-6;
+        }
       }
 
-      .security-hero__title {
-        @apply flex-grow;
+      .security-hero__image {
+        @apply w-full h-auto max-w-[822px] m-auto;
       }
 
-      .security-hero__title-quote-end {
-        @apply ml-[10px] self-end;
-      }
-    }
+      .security-hero__action-container {
+        @apply flex-center w-full mb-8;
+        @apply sm:mb-[104px];
 
-    .security-hero__subtitle-container {
-      @apply text-gradient-gold text-center font-bold underline decoration-[#FCDA8D] flex-center;
-      @apply text-[28px] mb-8;
-      @apply sm:text-[36px] sm:mb-[104px];
-      @apply lg:text-[28px];
+        .security-hero__action-btn,
+        .security-hero__action-btn-mobile {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
 
-      .security-hero__subtitle-icon {
-        @apply hidden;
-        @apply lg:block lg:mr-6;
-      }
-    }
+        .security-hero__action-btn-mobile {
+          @apply sm:hidden;
+        }
 
-    .security-hero__image {
-      @apply w-full h-auto max-w-[822px] m-auto;
-    }
-
-    .security-hero__action-container {
-      @apply flex-center w-full mb-8;
-      @apply sm:mb-[104px];
-
-      .security-hero__action-btn,
-      .security-hero__action-btn-mobile {
-        @apply w-full;
-        @apply sm:w-fit;
-      }
-
-      .security-hero__action-btn-mobile {
-        @apply sm:hidden;
-      }
-
-      .security-hero__action-btn {
-        @apply hidden;
-        @apply sm:block;
+        .security-hero__action-btn {
+          @apply hidden;
+          @apply sm:block;
+        }
       }
     }
   }

@@ -18,6 +18,21 @@ body {
   }
 }
 
+h2,
+h3 {
+  font-size: 1.75rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+.cy-section-container {
+  max-width: variables.$maxWidth;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .hero-gradient {
   background: linear-gradient(
     102.78deg,
@@ -62,10 +77,26 @@ body {
   text-fill-color: transparent;
 }
 
-.text-gradient-highlight {
+.text-gradient-highlight-1 {
   background: url("/assets/images/home/highlight.png");
   background-position: center;
   background-size: cover;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-highlight-2 {
+  background: linear-gradient(180deg, #00ffe0 0%, #0038ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-highlight-3 {
+  background: linear-gradient(180deg, #14ff00 0%, #11a405 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -123,41 +154,67 @@ body {
   }
 
   .cy-btn-primary {
-    @apply text-cyText;
+    @apply text-cyText relative overflow-hidden;
     background: linear-gradient(
-      90deg,
-      #e9b873 0.19%,
-      #fedd8f 37.17%,
-      #b78d51 100.19%
+      var(--d, 90deg),
+      var(--c1, #e9b873) var(--o1, 0.19%),
+      var(--c1, #fedd8f) var(--o2, 37.17%),
+      var(--c1, #b78d51) var(--o3, 100.19%)
     );
 
-    &:hover {
+    transition: 0.3s;
+
+    &:after {
+      content: "";
+      opacity: 0;
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      border-radius: inherit;
+      transition: opacity 0.3s ease-out, transform 0.3s ease-out;
       background: linear-gradient(
         180deg,
         #d8b871 0%,
         #f6e195 52.08%,
         #d8b871 100%
       );
+      transform: rotate(-90deg) scale(8);
     }
 
-    &:active {
+    &:hover:after {
+      opacity: 1;
+      transform: rotate(0) scale(1);
+    }
+
+    &:active:after {
       background: linear-gradient(
         90deg,
         #e9b873 0.19%,
         #fedd8f 37.17%,
         #b78d51 100.19%
       );
+      opacity: 1;
+      transform: rotate(0) scale(1);
       box-shadow: 0px 0px 4px 4px #ba965c inset;
       outline: 2px solid #d8b566;
+    }
+
+    span {
+      @apply relative z-10 text-cyText;
     }
   }
 
   .cy-btn-secondary {
-    @apply text-cyTextLight;
+    @apply text-cyTextLight relative;
 
     background: transparent;
 
     border: 1px solid #d8b871;
+
+    transition: 0.3s ease-out;
 
     span {
       background: linear-gradient(
