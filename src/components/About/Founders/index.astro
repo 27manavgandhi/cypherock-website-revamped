@@ -2,37 +2,39 @@
 import Card from "./Card.astro";
 ---
 
-<div class="about-founders__container">
-  <h2 class="about-founders__title">Our Founders</h2>
-  <div class="about-founders__cards-container">
-    <Card
-      name="Rohan Agarwal"
-      designation="Founder & CEO"
-      image="/assets/images/personalities/rohan.png"
-      alt="Rohan Agarwal"
-      description="Rohan has been developing software since 2014 and has been in the Crypto space since 2017. He has worked with organizations such as Blockgeeks, Fossasia (Google Summer of Code), Apollo Munich, Siftr Labs (acq.), and Samsung amongst others.  He is a generalist by nature having worked across both technical and non-technical roles in the past."
-      linkedin="https://www.linkedin.com/in/rohanagarwal94/"
-      twitter="https://twitter.com/rohanagarwal94"
-    />
-    <Card
-      name="Vipul Saini"
-      designation="Founder & CTO"
-      image="/assets/images/personalities/vipul.png"
-      alt="Vipul Saini"
-      description="Vipul has been in the Crypto space since 2017 and specialises in Hardware Security & Embedded engineering since 2012. He has worked in partnership with Lockheed Martin on an Autonomous drone project and was the 1st employee in Nymble Labs, a VC-backed food robotics startup based out of SF, USA. He likes to dabble in frontier technologies and prefers spending time solving deep technical problems that have the most impact."
-      linkedin="https://www.linkedin.com/in/vipul-saini-59a24156/"
-      twitter="https://twitter.com/vipulsaini594"
-      alternate={true}
-    />
-  </div>
+<section class="about-founders__wrapper">
+  <div class="about-founders__container">
+    <h2 class="about-founders__title">Our Founders</h2>
+    <div class="about-founders__cards-container">
+      <Card
+        name="Rohan Agarwal"
+        designation="Founder & CEO"
+        image="/assets/images/personalities/rohan.png"
+        alt="Rohan Agarwal"
+        description="Rohan has been developing software since 2014 and has been in the Crypto space since 2017. He has worked with organizations such as Blockgeeks, Fossasia (Google Summer of Code), Apollo Munich, Siftr Labs (acq.), and Samsung amongst others.  He is a generalist by nature having worked across both technical and non-technical roles in the past."
+        linkedin="https://www.linkedin.com/in/rohanagarwal94/"
+        twitter="https://twitter.com/rohanagarwal94"
+      />
+      <Card
+        name="Vipul Saini"
+        designation="Founder & CTO"
+        image="/assets/images/personalities/vipul.png"
+        alt="Vipul Saini"
+        description="Vipul has been in the Crypto space since 2017 and specialises in Hardware Security & Embedded engineering since 2012. He has worked in partnership with Lockheed Martin on an Autonomous drone project and was the 1st employee in Nymble Labs, a VC-backed food robotics startup based out of SF, USA. He likes to dabble in frontier technologies and prefers spending time solving deep technical problems that have the most impact."
+        linkedin="https://www.linkedin.com/in/vipul-saini-59a24156/"
+        twitter="https://twitter.com/vipulsaini594"
+        alternate={true}
+      />
+    </div>
 
-  <div class="about-founders__action-container">
-    <a
-      class="cy-btn cy-btn-secondary about-founders__action-btn"
-      href="https://angel.co/company/cypherock-wallet"
-      target="_blank"
-    >
-      <span>Join us at Cypherock Today!</span>
-    </a>
+    <div class="about-founders__action-container">
+      <a
+        class="cy-btn cy-btn-secondary about-founders__action-btn"
+        href="https://angel.co/company/cypherock-wallet"
+        target="_blank"
+      >
+        <span>Join us at Cypherock Today!</span>
+      </a>
+    </div>
   </div>
-</div>
+</section>

@@ -81,27 +81,29 @@ export const CoinSupportHero = () => {
   };
   return (
     <>
-      <section className="coin-support-hero__container">
-        <div className="coin-support-hero__body">
-          <div className="coin-support-hero__typography">
-            <div className="coin-support-hero__heading">What tokens does</div>
-            <div className="coin-support-hero__sub_heading">
-              Cypherock X1 support?
+      <section className="coin-support-hero__wrapper">
+        <div className="coin-support-hero__container">
+          <div className="coin-support-hero__body">
+            <div className="coin-support-hero__typography">
+              <div className="coin-support-hero__heading">What tokens does</div>
+              <div className="coin-support-hero__sub_heading">
+                Cypherock X1 support?
+              </div>
             </div>
-          </div>
-          <div className="coin-support-hero__icon">
-            <img src="/assets/images/support-coin/hero-icon.png" alt="" />
-          </div>
-          <div className="coin-support-hero__input_container">
-            <input
-              className="coin-support-hero__input_box"
-              placeholder="Search your favourite tokens"
-              //@ts-ignore
-              onChange={(e) => searchCoin(e.target.value)}
-            />
-            <button className="coin-support-hero__input_btn">
-              <img src="/assets/icons/arrow-right-2.svg" />
-            </button>
+            <div className="coin-support-hero__icon">
+              <img src="/assets/images/support-coin/hero-icon.png" alt="" />
+            </div>
+            <div className="coin-support-hero__input_container">
+              <input
+                className="coin-support-hero__input_box"
+                placeholder="Search your favourite tokens"
+                //@ts-ignore
+                onChange={(e) => searchCoin(e.target.value)}
+              />
+              <button className="coin-support-hero__input_btn">
+                <img src="/assets/icons/arrow-right-2.svg" />
+              </button>
+            </div>
           </div>
         </div>
       </section>

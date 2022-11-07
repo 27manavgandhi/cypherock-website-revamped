@@ -4,10 +4,16 @@
   * For use in Home/hero.astro component.
   */
 @layer components {
-  .home-hero__container {
-    @extend .hero-gradient;
+  .home-hero__section-wrapper {
+    @apply h-screen flex flex-col;
+  }
 
-    @apply flex-center flex-col h-screen relative overflow-hidden;
+  .home-hero__wrapper {
+    @apply hero-gradient relative overflow-hidden flex-grow flex-center;
+  }
+
+  .home-hero__container {
+    @apply flex-center flex-col cy-section-container;
 
     @apply px-8;
     @apply md:px-0;
@@ -72,7 +78,7 @@
   }
 
   .home-hero-banner__container {
-    @apply bg-cyBackground-dark text-cyTextLight flex-between z-[1] relative m-auto;
+    @apply bg-cyBackground-dark text-cyTextLight flex-between z-[1] relative m-auto cy-section-container;
 
     @apply px-8 py-8 translate-y-0 rounded-none;
 

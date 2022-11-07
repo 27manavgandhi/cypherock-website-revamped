@@ -4,17 +4,23 @@
   * For use in Home/AUM/index.astro component.
   */
 @layer components {
-  .hero-aum__container {
+  .hero-aum__wrapper {
     background: linear-gradient(
       102.78deg,
       #211c18 0%,
       #211a16 59.38%,
       #252219 100%
     );
-    @apply flex-center flex-col;
-    @apply px-8 py-16 text-center;
+    @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
-    @apply lg:flex-row lg:px-[156px] lg:text-left;
+    @apply lg:px-[156px];
+  }
+
+  .hero-aum__container {
+    @apply cy-section-container;
+    @apply flex-center flex-col;
+    @apply text-center;
+    @apply lg:flex-row lg:text-left;
 
     .hero-aum__icon {
       @apply h-[104px] w-auto mb-8;

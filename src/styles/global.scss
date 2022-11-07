@@ -18,6 +18,12 @@ body {
   }
 }
 
+.cy-section-container {
+  max-width: variables.$maxWidth;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .hero-gradient {
   background: linear-gradient(
     102.78deg,
@@ -62,10 +68,26 @@ body {
   text-fill-color: transparent;
 }
 
-.text-gradient-highlight {
+.text-gradient-highlight-1 {
   background: url("/assets/images/home/highlight.png");
   background-position: center;
   background-size: cover;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-highlight-2 {
+  background: linear-gradient(180deg, #00ffe0 0%, #0038ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-highlight-3 {
+  background: linear-gradient(180deg, #14ff00 0%, #11a405 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
