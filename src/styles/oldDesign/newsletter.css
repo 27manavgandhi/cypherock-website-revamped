@@ -1,3 +1,12 @@
+.md-blog h2,
+h3 {
+  font-size: 1.75rem;
+}
+
+.md-blog h4 {
+  font-size: 1.5rem;
+}
+
 .md-blog ol {
   display: block;
   list-style-type: decimal;
