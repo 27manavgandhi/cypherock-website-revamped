@@ -12,11 +12,11 @@
       @apply text-center grow-[0.3];
       .new-token__heading {
         @apply text-gradient-silver;
-        @apply font-bold text-[48px];
+        @apply text-[32px] font-bold sm:text-[48px];
       }
 
       .new-token__input-conatiner {
-        @apply mt-[64px];
+        @apply mt-[32px] sm:mt-[64px];
 
         .new-token__input-section {
           @apply text-left;
@@ -25,7 +25,7 @@
           }
 
           .input-body {
-            @apply flex flex-row gap-x-[10px] mt-[16px];
+            @apply flex flex-col gap-y-[10px] sm:flex-row sm:gap-x-[10px] mt-[16px];
             .new-token-input {
               @apply bg-[#38342D] text-[#8F877F];
               @apply px-[32px] py-[12px] rounded;
@@ -48,12 +48,12 @@
         }
 
         .sectionSecond {
-          @apply mt-[64px];
+          @apply mt-[32px] sm:mt-[64px];
         }
       }
 
       .new-token__submit-btn_container {
-        @apply text-center mt-[60px];
+        @apply text-center mt-[32px] sm:mt-[60px];
       }
     }
 

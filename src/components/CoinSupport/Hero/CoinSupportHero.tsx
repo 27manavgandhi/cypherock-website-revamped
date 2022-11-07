@@ -86,10 +86,8 @@ export const CoinSupportHero = () => {
       <section class="coin-support-hero__container">
         <div class="coin-support-hero__body">
           <div class="coin-support-hero__typography">
-            <div class="coin-support-hero__heading">What tokens does</div>
-            <div class="coin-support-hero__sub_heading">
-              Cypherock X1 support?
-            </div>
+            {/* <div class="coin-support-hero__heading">What tokens does</div> */}
+            <div class="coin-support-hero__sub_heading">Coin Supported</div>
           </div>
           <div class="coin-support-hero__icon">
             <img src="/assets/images/support-coin/hero-icon.png" alt="" />

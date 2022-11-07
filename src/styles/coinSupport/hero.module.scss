@@ -19,7 +19,7 @@
         width: 100%;
         @apply text-3xl  font-medium text-center;
         @apply sm:font-thin sm:pl-[20px] sm:text-left sm:basis-3/5 sm:text-5xl;
-        @apply lg:basis-3/5;
+        @apply lg:basis-3/5 lg:pl-[0px];
 
         .coin-support-hero__sub_heading {
           @apply text-4xl sm:text-5xl text-gradient-gold font-bold;
@@ -38,7 +38,7 @@
         @apply lg:basis-3/5 lg:mt-[0px];
 
         .coin-support-hero__input_box {
-          color:#fff;
+          color: #fff;
           @apply bg-[#443F36];
           @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
         }
