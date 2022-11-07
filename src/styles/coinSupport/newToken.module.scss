@@ -1,0 +1,64 @@
+@use "../global.scss";
+/**
+  * For use in coinSupport/coinSupportHero component.
+  */
+@layer components {
+  .new-token__container {
+    @apply flex justify-center;
+    @apply py-[48px];
+    @apply hero-gradient;
+
+    .new-token__body {
+      @apply text-center grow-[0.3];
+      .new-token__heading {
+        @apply text-gradient-silver;
+        @apply font-bold text-[48px];
+      }
+
+      .new-token__input-conatiner {
+        @apply mt-[64px];
+
+        .new-token__input-section {
+          @apply text-left;
+          .new-token__input-section-heading {
+            @apply text-[24px] text-[#8B8682];
+          }
+
+          .input-body {
+            @apply flex flex-row gap-x-[10px] mt-[16px];
+            .new-token-input {
+              @apply bg-[#38342D] text-[#8F877F];
+              @apply px-[32px] py-[12px] rounded;
+            }
+          }
+
+          .add-token-btn__container {
+            @apply flex items-center gap-x-[10px] mt-[16px];
+
+            .add-token-btn {
+              width: 30px;
+              height: 30px;
+              @apply text-[24px] font-bold border-[3px] rounded-[50%];
+              @apply leading-none;
+            }
+            .add-another-token__span {
+              @apply text-[#fff] text-[16px];
+            }
+          }
+        }
+
+        .sectionSecond {
+          @apply mt-[64px];
+        }
+      }
+
+      .new-token__submit-btn_container {
+        @apply text-center mt-[60px];
+      }
+    }
+
+    ::placeholder {
+      @apply text-[#8B8682];
+    }
+  }
+}
