@@ -162,8 +162,6 @@ h4 {
       var(--c1, #b78d51) var(--o3, 100.19%)
     );
 
-    transition: 0.3s;
-
     &:after {
       content: "";
       opacity: 0;
@@ -214,7 +212,7 @@ h4 {
 
     border: 1px solid #d8b871;
 
-    transition: 0.3s ease-out;
+    transition: border 0.3s ease-out;
 
     span {
       background: linear-gradient(

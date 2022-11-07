@@ -27,11 +27,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/features
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/get-started
         </loc>
     </url>
@@ -43,6 +38,11 @@
     <url>
         <loc>
             https://www.cypherock.com
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/keylabs
         </loc>
     </url>
     <url>
@@ -108,6 +108,26 @@
     <url>
         <loc>
             https://www.cypherock.com/blogs/post_seedless_wallets
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/no-backup
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/open-source
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/vault
         </loc>
     </url>
     <url>
