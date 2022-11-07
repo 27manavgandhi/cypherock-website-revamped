@@ -131,6 +131,16 @@
   .home-hero-banner__right-container {
     @apply flex-center;
 
+    &:hover {
+      .home-hero-banner__action-text {
+        @apply text-gradient-gold;
+      }
+
+      svg path {
+        fill: #e9b873;
+      }
+    }
+
     .home-hero-banner__action-text {
       @apply text-muted mr-2;
     }

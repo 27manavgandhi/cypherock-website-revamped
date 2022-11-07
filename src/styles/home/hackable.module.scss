@@ -136,7 +136,11 @@
   }
 
   .hero-hackable-card__heading-text {
-    @apply text-[32px] mb-2;
+    @apply text-[28px] mb-2;
+
+    strong {
+      @apply text-[32px];
+    }
   }
 
   .hero-hackable-card__heading-underline {

@@ -14,7 +14,7 @@
     background: rgba(255, 255, 255, 0.23);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    @apply p-[10px] flex  justify-center;
+    @apply p-[10px] flex justify-center items-center;
 
     .quiz-newsletter-popup__body {
       @apply relative;
@@ -25,7 +25,7 @@
       color: #fff;
       border-radius: 4px;
       @apply hero-gradient;
-      @apply py-[16px] px-[24px] mt-[20px];
+      @apply py-[16px] px-[24px];
       @apply flex flex-col justify-center;
       @apply sm:rounded-[8px];
       @apply lg:pr-[0] lg:py-[156px] lg:pl-[56px];
