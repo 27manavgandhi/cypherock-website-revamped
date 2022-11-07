@@ -216,9 +216,9 @@ import "@styles/quizAndNewsletterPopup/index.scss";
   setTimeout(() => {
     const lastOpenTime = localStorage.getItem("quiz-newsletter-open-at");
 
-    /* if (lastOpenTime && new Date().getTime() - lastOpenTime < 1000 * 60 * 30) { */
-    /*   return; */
-    /* } */
+    if (lastOpenTime && new Date().getTime() - lastOpenTime < 1000 * 60 * 30) {
+      return;
+    }
 
     openPopup();
   }, 6000);

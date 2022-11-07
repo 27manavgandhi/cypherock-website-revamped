@@ -5,12 +5,12 @@
   */
 @layer components {
   .home-video__container {
-    @apply w-full py-8 px-4 h-[256px];
-    @apply sm:py-[20px] sm:h-[450px];
-    @apply lg:h-[820px] lg:px-[20px];
+    @apply w-full py-8 px-4;
+    @apply sm:py-[20px];
+    @apply lg:px-[20px];
 
-    iframe {
-      @apply w-full h-full;
+    video {
+      @apply w-full;
     }
   }
 }
