@@ -99,11 +99,10 @@
       }
     }
     .pagination__wrapper {
-      @apply lg:pt-[80px] lg:px-[156px];
+      @apply pt-[80px] lg:px-[156px];
       .pagination__body {
         @apply flex flex-row justify-center gap-x-[20px];
-        .pagination-icon {
-        }
+
         .pagination-number {
           @apply text-[16px];
         }

@@ -6,7 +6,11 @@ export const AssetCard = ({ coinDetail, index }) => {
         <div className="assets">
           <div className="assets-coin__icon-conatiner">
             <img
-              src={`https://static.cypherock.com/images/erc20/${coinDetail.symbol}.png`}
+              src={
+                coinDetail.coinIcon === undefined
+                  ? `https://static.cypherock.com/images/erc20/${coinDetail.symbol}.png`
+                  : coinDetail.coinIcon
+              }
               alt=""
             />
             <div>{coinDetail.symbol}</div>

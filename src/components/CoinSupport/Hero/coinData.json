@@ -1,46 +1,56 @@
 [
   {
     "id": "0chdyvkcain",
-    "symbol": "btn",
+    "symbol": "btc",
+    "coinIcon": "/assets/icons/bitcoin.png",
+
     "name": "Bitcoin"
   },
   {
     "id": "jdbewkdd",
+    "coinIcon": "/assets/icons/eth.png",
     "symbol": "eth",
     "name": "Ethereum"
   },
   {
     "id": "skdcds",
+    "coinIcon": "/assets/icons/dashcoin.png",
     "symbol": "dash",
     "name": "Dash"
   },
   {
     "id": "466ckgs",
+    "coinIcon": "/assets/icons/litecoin.png",
     "symbol": "ltc",
     "name": "Litecoin"
   },
   {
     "id": "kjddsdf",
+    "coinIcon": "/assets/icons/dogecoin.png",
     "symbol": "doge",
     "name": "Dogecoin"
   },
   {
     "id": "kjfdidla",
+    "coinIcon": "/assets/icons/usdt-coin.png",
     "symbol": "usdt",
     "name": "Tether Coin"
   },
   {
     "id": "lkmxhcd",
+    "coinIcon": "/assets/icons/usdc-coin.png",
     "symbol": "usdc",
     "name": "USDC Coin"
   },
   {
     "id": "jdfwjf",
+    "coinIcon": "/assets/icons/near.png",
     "symbol": "Near",
     "name": "Near"
   },
   {
     "id": "kdfgdfv",
+    "coinIcon": "/assets/icons/erc.svg",
     "symbol": "ERC20 Tokens",
     "name": "300+ ERC20 Tokens"
   },

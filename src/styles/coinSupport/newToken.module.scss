@@ -39,7 +39,7 @@
               width: 30px;
               height: 30px;
               @apply text-[24px] font-bold border-[3px] rounded-[50%];
-              @apply leading-none;
+              @apply leading-none text-gradient-gold  cy-btn-secondary;
             }
             .add-another-token__span {
               @apply text-[#fff] text-[16px];
@@ -53,6 +53,9 @@
 
         .new-token__submit-btn_container {
           @apply text-center mt-[32px] sm:mt-[60px];
+          button {
+            @apply rounded px-[32px] py-[16px];
+          }
         }
       }
     }

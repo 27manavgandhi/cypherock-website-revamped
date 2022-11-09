@@ -95,7 +95,7 @@ export const NewToken = () => {
                     </div>
                     <div className="add-token-btn__container">
                       <button
-                        className="add-token-btn btn-secondary"
+                        className="add-token-btn"
                         onClick={() => modifyCoins(i)}
                       >
                         {i === 0 ? <span>+</span> : <span>-</span>}
@@ -110,7 +110,7 @@ export const NewToken = () => {
             </div>
 
             <div className="new-token__submit-btn_container">
-              <button className="btn btn-secondary">
+              <button className="cy-btn cy-btn-secondary">
                 <span>Submit Request</span>
               </button>
             </div>
