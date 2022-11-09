@@ -101,10 +101,19 @@
     .pagination__wrapper {
       @apply pt-[80px] lg:px-[156px];
       .pagination__body {
-        @apply flex flex-row justify-center gap-x-[20px];
-
+        @apply flex flex-row justify-center;
+        @apply items-center gap-x-[20px];
+        .pagination-icon {
+          button {
+            @apply flex;
+          }
+        }
         .pagination-number {
           @apply text-[16px];
+        }
+        .pagination-number-active {
+          @apply text-[16px] bg-[#000] text-[#fff];
+          @apply rounded py-[5px] px-[10px];
         }
       }
     }

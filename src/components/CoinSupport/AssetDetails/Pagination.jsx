@@ -14,6 +14,24 @@ export const Pagination = ({
     pageNumbers.push(i);
   }
 
+  let pageIncrementBtn = null;
+  if (pageNumbers.length > maxPageNumberLimit) {
+    pageIncrementBtn = (
+      <li style={{ listStyleType: "none" }} onClick={handleNextbtn}>
+        <span>...</span>
+      </li>
+    );
+  }
+
+  let pageDecrementBtn = null;
+  if (minPageNumberLimit >= 1) {
+    pageDecrementBtn = (
+      <li style={{ listStyleType: "none" }} onClick={handlePrevbtn}>
+        <span>...</span>
+      </li>
+    );
+  }
+
   return (
     <>
       <div className="pagination__wrapper">
@@ -26,14 +44,20 @@ export const Pagination = ({
               <img src="/assets/images/support-coin/leftarrow.png" />
             </button>
           </div>
-
+          {pageDecrementBtn}
           {pageNumbers.map((pageNumber) => {
             if (
               pageNumber < maxPageNumberLimit + 1 &&
               pageNumber > minPageNumberLimit
             ) {
               return (
-                <div className="pagination-number">
+                <div
+                  className={
+                    currentPage === pageNumber
+                      ? "pagination-number-active"
+                      : "pagination-number"
+                  }
+                >
                   <button onClick={() => paginate(pageNumber)}>
                     <span>{pageNumber}</span>
                   </button>
@@ -43,7 +67,7 @@ export const Pagination = ({
               return null;
             }
           })}
-
+          {pageIncrementBtn}
           <div className="pagination-icon">
             <button
               onClick={handleNextbtn}

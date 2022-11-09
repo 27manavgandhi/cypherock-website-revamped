@@ -13,7 +13,10 @@ export const AssetCard = ({ coinDetail, index }) => {
               }
               alt=""
             />
-            <div>{coinDetail.symbol}</div>
+            <div>
+              {coinDetail.symbol.charAt(0).toUpperCase() +
+                coinDetail.symbol.slice(1)}
+            </div>
           </div>
           <div className="coin-details">
             <div className="assets-coin__name">{coinDetail.name}</div>

@@ -41,8 +41,8 @@ export const AssetDetails = ({ searchToken }) => {
                 <div>Symbol</div>
               </div>
               <div className="assets-nav__coin-details">
-                <div className="assets-nav__name">TokenName</div>
-                <div className="assets-nav__desktop-btn">chain</div>
+                <div className="assets-nav__name">Token Name</div>
+                <div className="assets-nav__desktop-btn">Chain</div>
                 <div className="assets-nav__btn">Chain</div>
               </div>
             </div>

@@ -27,7 +27,7 @@
           .input-body {
             @apply flex flex-col gap-y-[10px] sm:flex-row sm:gap-x-[10px] mt-[16px];
             .new-token-input {
-              @apply bg-[#38342D] text-[#8F877F];
+              @apply bg-[#38342D] text-[#fff];
               @apply px-[32px] py-[12px] rounded;
             }
           }
