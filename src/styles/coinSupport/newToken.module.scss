@@ -1,6 +1,6 @@
 @use "../global.scss";
 /**
-  * For use in coinSupport/coinSupportHero component.
+  * For use in coinSupport/newToken component.
   */
 @layer components {
   .new-token__container {
@@ -50,10 +50,10 @@
         .sectionSecond {
           @apply mt-[32px] sm:mt-[64px];
         }
-      }
 
-      .new-token__submit-btn_container {
-        @apply text-center mt-[32px] sm:mt-[60px];
+        .new-token__submit-btn_container {
+          @apply text-center mt-[32px] sm:mt-[60px];
+        }
       }
     }
 

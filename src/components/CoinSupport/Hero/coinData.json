@@ -1,5 +1,50 @@
 [
   {
+    "id": "0chdyvkcain",
+    "symbol": "BTC",
+    "name": "Bitcoin"
+  },
+  {
+    "id": "jdbewkdd",
+    "symbol": "eth",
+    "name": "Ethereum"
+  },
+  {
+    "id": "skdcds",
+    "symbol": "dash",
+    "name": "Dash"
+  },
+  {
+    "id": "466ckgs",
+    "symbol": "ltc",
+    "name": "Litecoin"
+  },
+  {
+    "id": "kjddsdf",
+    "symbol": "doge",
+    "name": "Dogecoin"
+  },
+  {
+    "id": "kjfdidla",
+    "symbol": "usdt",
+    "name": "Tether Coin"
+  },
+  {
+    "id": "lkmxhcd",
+    "symbol": "usdc",
+    "name": "USDC Coin"
+  },
+  {
+    "id": "jdfwjf",
+    "symbol": "Near",
+    "name": "Near"
+  },
+  {
+    "id": "kdfgdfv",
+    "coinName": "ERC20 Tokens",
+    "name": "300+ ERC20 Tokens"
+  },
+  {
     "id": "0chain",
     "symbol": "zcn",
     "name": "0chain",

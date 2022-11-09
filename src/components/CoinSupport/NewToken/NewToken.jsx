@@ -1,4 +1,4 @@
-import { useState } from "preact/hooks";
+import { useState } from "react";
 
 export const NewToken = () => {
   const [fullName, setFullName] = useState("");

@@ -1,32 +1,67 @@
+import { useState } from "react";
 import { AssetCard } from "./AssetCard";
-//@ts-ignore
+import { Pagination } from "./pagination";
 export const AssetDetails = ({ searchToken }) => {
+  const [card, setCard] = useState([]);
+  const [currentPage, setCurrentPage] = useState(1);
+  const [cardsPerPage, setCardsPerPage] = useState(12);
+
+  const [pageNumberLimit, setpageNumberLimit] = useState(5);
+  const [maxPageNumberLimit, setmaxPageNumberLimit] = useState(5);
+  const [minPageNumberLimit, setminPageNumberLimit] = useState(0);
+
+  const indexOfLastCard = currentPage * cardsPerPage;
+  const indexOfFirstCard = indexOfLastCard - cardsPerPage;
+  const currentCard = searchToken.slice(indexOfFirstCard, indexOfLastCard);
+
+  const paginate = (pageNumber) => setCurrentPage(pageNumber);
+  const handlePrevbtn = () => {
+    setCurrentPage(currentPage - 1);
+
+    if ((currentPage - 1) % pageNumberLimit == 0) {
+      setmaxPageNumberLimit(maxPageNumberLimit - pageNumberLimit);
+      setminPageNumberLimit(minPageNumberLimit - pageNumberLimit);
+    }
+  };
+  const handleNextbtn = () => {
+    setCurrentPage(currentPage + 1);
+
+    if (currentPage + 1 > maxPageNumberLimit) {
+      setmaxPageNumberLimit(maxPageNumberLimit + pageNumberLimit);
+      setminPageNumberLimit(minPageNumberLimit + pageNumberLimit);
+    }
+  };
   return (
     <>
-      <section className="asset-details__container">
-        <div className="asset-details__body">
-          {
-            //@ts-ignore
-            searchToken.map((coinDetail) => (
-              <AssetCard coinDetail={coinDetail} />
-            ))
-          }
-          <div className="asset-details__loadmore-btn-container">
-            <button className="asset-details__loadmore-btn">
-              <span className="asset-details__loadmore-btn">
-                <img
-                  src="/assets/images/support-coin/load-more-vector.png"
-                  alt=""
-                />
-              </span>
-            </button>
-            <button className="asset-details__loadmore-desktop-btn">
-              <span className="asset-details__loadmore_desktop-span">
-                Load More
-              </span>
-            </button>
+      <section className="asset-details__wrapper">
+        <div className="asset-details__container">
+          <div className="asset-details__body">
+            <div className="assets-nav">
+              <div className="assets-nav-coin__icon-conatiner">
+                <div>Symbol</div>
+              </div>
+              <div className="assets-nav__coin-details">
+                <div className="assets-nav__name">TokenName</div>
+                <div className="assets-nav__desktop-btn">chain</div>
+                <div className="assets-nav__btn">Chain</div>
+              </div>
+            </div>
+
+            {currentCard.map((coinDetail, index) => (
+              <AssetCard coinDetail={coinDetail} index={index} />
+            ))}
           </div>
         </div>
+        <Pagination
+          currentPage={currentPage}
+          cardsPerPage={cardsPerPage}
+          totalCards={searchToken.length}
+          paginate={paginate}
+          handlePrevbtn={handlePrevbtn}
+          handleNextbtn={handleNextbtn}
+          maxPageNumberLimit={maxPageNumberLimit}
+          minPageNumberLimit={minPageNumberLimit}
+        />
       </section>
     </>
   );
