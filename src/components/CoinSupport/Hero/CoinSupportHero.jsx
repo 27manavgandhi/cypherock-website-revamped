@@ -70,6 +70,7 @@ export const CoinSupportHero = () => {
   // ];
   const [searchToken, setSearchToken] = useState(coinDetail);
   const searchCoin = (value) => {
+    console.log(value);
     const data = coinDetail.filter(
       (coin) =>
         coin.symbol.toLowerCase().includes(value.toLowerCase()) ||

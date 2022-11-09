@@ -1,6 +1,5 @@
 //@ts-ignore
 export const AssetCard = ({ coinDetail, index }) => {
-  console.log(index);
   return (
     <>
       <div style={{ backgroundColor: index % 2 == 0 ? `#FAFAFA` : `#fff` }}>
