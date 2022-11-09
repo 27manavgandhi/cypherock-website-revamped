@@ -14,7 +14,7 @@ The web3 ecosystem is constantly expanding. With the rise of the Dapp ecosystem 
 
 Cypherock has the capability of securing 4 wallets - each with a separate seed phrase with one physical device. Consider this example, a user has two wallets: a software wallet and a hardware wallet. This user has two seed phrases, that are required to be backed up. The individual can import the seed phrase of their existing wallets into Cypherock, and use Cypherock as a seed phrase backup.
 
-# Using Cypherock as a vault: step-by-step guide
+## Using Cypherock as a vault: step-by-step guide
 
 You will now be guided through the user flows of how to secure seedphrases of other wallets with Cypherock. You may also choose to watch the user flow video.
 
