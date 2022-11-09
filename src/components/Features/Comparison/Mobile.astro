@@ -1,0 +1,86 @@
+---
+export interface Props {
+  comparison: {
+    parameter: string;
+    cypherock: boolean;
+    ledger: boolean;
+    trezor: boolean;
+  };
+}
+
+const { comparison } = Astro.props;
+---
+
+<div class="features-comparison__mobile-wrapper">
+  {
+    comparison.map((elem, index) => {
+      return (
+        <div class="features-comparison__mobile-card">
+          <div class="features-comparison__mobile-card-title">
+            <strong>{index + 1}.</strong>
+            {elem.parameter}
+          </div>
+          <div
+            class:list={[
+              "features-comparison__mobile-card-row",
+              "features-comparison__mobile-card-row-1",
+              "features-comparison__mobile-card-row-active",
+            ]}
+          >
+            <p class="features-comparison__mobile-card-row-text">
+              Cypherock X1
+            </p>
+            <p class="features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.cypherock
+                    ? "/assets/icons/check.svg"
+                    : "/assets/icons/cross.svg"
+                }
+                alt={elem.cypherock ? "Checkmark" : "Cross"}
+              />
+            </p>
+          </div>
+
+          <div
+            class:list={[
+              "features-comparison__mobile-card-row",
+              "features-comparison__mobile-card-row-2",
+            ]}
+          >
+            <p class="features-comparison__mobile-card-row-text">Ledger</p>
+            <p class="features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.ledger
+                    ? "/assets/icons/check.svg"
+                    : "/assets/icons/cross.svg"
+                }
+                alt={elem.ledger ? "Checkmark" : "Cross"}
+              />
+            </p>
+          </div>
+
+          <div
+            class:list={[
+              "features-comparison__mobile-card-row",
+              "features-comparison__mobile-card-row-3",
+            ]}
+          >
+            <p class="features-comparison__mobile-card-row-text">Trezor</p>
+            <p class="features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.trezor
+                    ? "/assets/icons/check.svg"
+                    : "/assets/icons/cross.svg"
+                }
+                alt={elem.trezor ? "Checkmark" : "Cross"}
+              />
+            </p>
+          </div>
+        </div>
+      );
+    })
+  }
+</div>

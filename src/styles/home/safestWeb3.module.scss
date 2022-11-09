@@ -4,11 +4,15 @@
   * For use in Home/SafestWeb3/index.astro component.
   */
 @layer components {
-  .hero-safest-web3__container {
+  .hero-safest-web3__wrapper {
     @apply bg-cyBackground-light;
     @apply px-8 py-16;
     @apply sm:px-20 sm:py-[104px];
     @apply xl:px-[156px] xl:py-[104px];
+  }
+
+  .hero-safest-web3__container {
+    @apply cy-section-container;
 
     .hero-safest-web3__title-container {
       @apply mb-12;

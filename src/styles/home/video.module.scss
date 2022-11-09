@@ -1,0 +1,16 @@
+@use "../global.scss";
+
+/**
+  * For use in Home/Video.astro component.
+  */
+@layer components {
+  .home-video__container {
+    @apply w-full py-8 px-4;
+    @apply sm:py-[20px];
+    @apply lg:px-[20px];
+
+    video {
+      @apply w-full;
+    }
+  }
+}

@@ -4,31 +4,35 @@
   * For use in HowItWorks/Subtext.astro component.
   */
 @layer components {
-  .hiw-subtext__container {
-    @apply flex-center flex-col bg-cyBackground-dark relative overflow-hidden;
+  .hiw-subtext__wrapper {
+    @apply bg-cyBackground-dark;
+
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px] lg:py-[104px];
+    .hiw-subtext__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
 
-    .hiw-subtext__text-container {
-      @apply text-center z-10 relative;
-      @apply mb-[200px];
-      @apply lg:mb-0;
+      .hiw-subtext__text-container {
+        @apply text-center z-10 relative;
+        @apply mb-[200px];
+        @apply lg:mb-0;
 
-      .hiw-subtext__title {
-        @apply text-gradient-silver font-bold;
-        @apply text-h2 mb-6;
+        .hiw-subtext__title {
+          @apply text-gradient-silver font-bold;
+          @apply text-h2 mb-6;
+        }
+
+        .hiw-subtext__subtitle {
+          @apply text-h3 text-[#d3d1db];
+        }
       }
 
-      .hiw-subtext__subtitle {
-        @apply text-h3 text-[#d3d1db];
+      .hiw-subtext__image {
+        @apply absolute w-full max-w-[450px] h-auto z-0 bottom-0 left-[50%] translate-x-[-50%] m-auto mb-[-300px];
+        @apply sm:mb-[-400px];
+        @apply lg:hidden;
       }
-    }
-
-    .hiw-subtext__image {
-      @apply absolute w-full max-w-[450px] h-auto z-0 bottom-0 left-[50%] translate-x-[-50%] m-auto mb-[-300px];
-      @apply sm:mb-[-400px];
-      @apply lg:hidden;
     }
   }
 }

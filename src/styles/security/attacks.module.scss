@@ -1,0 +1,61 @@
+@use "../global.scss";
+
+/**
+  * For use in Security/Attacks component.
+  */
+@layer components {
+  .security-attack-card__wrapper {
+    @apply hero-gradient;
+    @apply px-8 py-16;
+    @apply sm:px-10 sm:py-20;
+    @apply lg:px-[156px] lg:py-[208px];
+
+    &.security-attack-card__wrapper-alternate {
+      background: none;
+      @apply bg-[#150F0D];
+      .security-attack-card__container {
+        .security-attack-card__image {
+          @apply lg:order-2;
+          @apply lg:ml-10 lg:mr-0;
+        }
+        .security-attack-card__text-container {
+          @apply lg:order-1;
+        }
+      }
+    }
+
+    .security-attack-card__container {
+      @apply cy-section-container lg:flex-between;
+
+      .security-attack-card__image {
+        @apply w-full h-auto mx-auto mb-16 max-w-[320px];
+        @apply sm:mb-20;
+        @apply lg:mb-0 lg:mx-0 lg:mr-10;
+      }
+
+      .security-attack-card__text-container {
+        @apply lg:w-[60%];
+        .security-attack-card__title {
+          @apply text-gradient-silver font-bold;
+          @apply text-[40px] mb-6;
+          @apply sm:text-[48px];
+        }
+        .security-attack-card__description {
+          @apply text-[#D3D1DB];
+          @apply text-[20px];
+          @apply sm:text-[28px];
+        }
+
+        .security-attack-card__action-container {
+          @apply flex justify-end text-cyTextLight;
+          @apply text-[20px] mt-6;
+          @apply sm:text-[28px];
+
+          a {
+            @apply underline;
+          }
+        }
+      }
+    }
+  }
+}

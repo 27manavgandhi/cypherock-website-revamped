@@ -1,0 +1,20 @@
+@use "../global.scss";
+
+/**
+  * For use in Security/Suppliment component.
+  */
+@layer components {
+  .security-suppliment__wrapper {
+    @apply bg-cyBackground-light;
+    @apply p-8;
+    @apply sm:px-10 sm:py-20;
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .security-suppliment__container {
+      @apply cy-section-container text-cyTextLight bg-[#181715] rounded-lg w-full;
+      @apply py-8 px-6 text-[20px];
+      @apply sm:p-10 sm:text-[28px];
+      @apply lg:p-16;
+    }
+  }
+}

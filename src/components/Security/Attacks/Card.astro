@@ -1,0 +1,38 @@
+---
+export interface Props {
+  title: string;
+  alt: string;
+  image: string;
+  description: string;
+  alternate: boolean;
+  link?: string;
+}
+
+const { title, alt, image, description, alternate, link } = Astro.props;
+---
+
+<section
+  class:list={[
+    "security-attack-card__wrapper",
+    { "security-attack-card__wrapper-alternate": alternate },
+  ]}
+>
+  <div class="security-attack-card__container">
+    <img class="security-attack-card__image" src={image} alt={alt} />
+
+    <div class="security-attack-card__text-container">
+      <h2 class="security-attack-card__title">{title}</h2>
+      <p class="security-attack-card__description" set:html={description}></p>
+
+      {
+        link && (
+          <div class="security-attack-card__action-container">
+            <a href={link} target="_blank">
+              Learn More...
+            </a>
+          </div>
+        )
+      }
+    </div>
+  </div>
+</section>

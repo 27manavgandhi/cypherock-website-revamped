@@ -2,41 +2,42 @@
 import Card from "./Card.astro";
 ---
 
-<div class="hiw-three-wp__container">
-  <h2 class="hiw-three-wp__title">Cypherock X1 protects you in 3 ways</h2>
+<section class="hiw-three-wp__wrapper">
+  <div class="hiw-three-wp__container">
+    <h2 class="hiw-three-wp__title">Cypherock X1 protects you in 3 ways</h2>
 
-  <div class="hiw-three-wp__cards-container">
-    <Card
-      image="/assets/images/how-it-works/decentralized.png"
-      title="Decentralized keys"
-      alt="Decentralized"
-      description="Cypherock X1 splits your keys into 5 shards, such that you need any 2 but at least 2 shards to make a transaction."
-    />
-    <Card
-      image="/assets/images/how-it-works/multi-hardware.png"
-      title="Multi hardware"
-      alt="Multi hardware"
-      description="The 5 shards are stored on 5 tamper-proof hardware. Hardware that is used in the banking industry for making your credit cards."
-    />
-    <Card
-      image="/assets/images/how-it-works/distributed.png"
-      title="Distributed locations"
-      alt="Distributed"
-      description="Each of the 5 hardware is stored in a different location. That makes it nearly impossible for a thief or natural disaster to cause you to lose more than one shard at a time."
-    />
-  </div>
+    <div class="hiw-three-wp__cards-container">
+      <Card
+        image="/assets/images/how-it-works/decentralized.png"
+        title="Decentralized keys"
+        alt="Decentralized"
+        description="Cypherock X1 splits your keys into 5 shards, such that you need any 2 but at least 2 shards to make a transaction."
+      />
+      <Card
+        image="/assets/images/how-it-works/multi-hardware.png"
+        title="Multi hardware"
+        alt="Multi hardware"
+        description="The 5 shards are stored on 5 tamper-proof hardware. Hardware that is used in the banking industry for making your credit cards."
+      />
+      <Card
+        image="/assets/images/how-it-works/distributed.png"
+        title="Distributed locations"
+        alt="Distributed"
+        description="Each of the 5 hardware is stored in a different location. That makes it nearly impossible for a thief or natural disaster to cause you to lose more than one shard at a time."
+      />
+    </div>
 
-  <div class="hiw-three-wp__action-container">
-    <p class="hiw-three-wp__action-text">
-      Check out our Security page for an in-depth explanation of our security
-      model.
-    </p>
-    <a
-      class="btn btn-secondary hiw-three-wp__action-btn"
-      href="https://shop.cypherock.com/"
-      target="_blank"
-    >
-      <span>Review our Security</span>
-    </a>
+    <div class="hiw-three-wp__action-container">
+      <p class="hiw-three-wp__action-text">
+        Check out our Security page for an in-depth explanation of our security
+        model.
+      </p>
+      <a
+        class="cy-btn cy-btn-secondary hiw-three-wp__action-btn"
+        href="/security"
+      >
+        <span>Review our Security</span>
+      </a>
+    </div>
   </div>
-</div>
+</section>

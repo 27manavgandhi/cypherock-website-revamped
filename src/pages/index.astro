@@ -1,10 +1,16 @@
 ---
 import "@styles/home/index.scss";
+import {
+  testimonials1,
+  testimonials2,
+  testimonials3,
+} from "@content/testimonials";
 
 import Layout from "@layouts/DefaultLayout.astro";
 import Hero from "@components/Home/Hero.astro";
 import Banner from "@components/Home/Banner.astro";
 import Testimonial from "@components/Home/Testimonial/index.astro";
+import Video from "@components/Home/Video.astro";
 import Hackable from "@components/Home/Hackable/index.astro";
 import HowItWorks from "@components/Home/HowItWorks/index.astro";
 import Features from "@components/Home/Features/index.astro";
@@ -16,21 +22,20 @@ import BackedBy from "@components/Common/BackedBy/index.astro";
 import BuyNow from "@components/Common/BuyNow/index.astro";
 ---
 
-<Layout title="Cypherock">
-  <main>
-    <Hero />
-    <Banner />
-    <Testimonial id="first-carousel" />
-    <Hackable />
-    <HowItWorks />
-    <Testimonial id="second-carousel" />
-    <Features />
-    <AUM />
-    <SafestWeb3 />
-    <CySync />
-    <Testimonial id="third-carousel" />
-    <Coins />
-    <BackedBy />
-    <BuyNow />
-  </main>
+<Layout>
+  <Hero />
+  <Banner />
+  <Testimonial id="first-carousel" testimonials={testimonials1} />
+  <Video />
+  <Hackable />
+  <HowItWorks />
+  <Testimonial id="second-carousel" testimonials={testimonials2} />
+  <Features />
+  <AUM />
+  <SafestWeb3 />
+  <CySync />
+  <Testimonial id="third-carousel" testimonials={testimonials3} />
+  <Coins />
+  <BackedBy />
+  <BuyNow />
 </Layout>

@@ -1,71 +1,111 @@
 @layer components {
-  .asset-details__container {
+  .asset-details__wrapper {
     background-color: #fff;
     @apply p-[32px];
     @apply py-[64px] px-[40px];
     @apply lg:py-[104px] lg:px-[156px];
+    .asset-details__container {
+      @apply cy-section-container;
 
-    .asset-details__body {
-      .assets {
-        color: #000;
-        border-bottom: 1px solid #dadada;
-        @apply flex flex-row items-center justify-between;
-        @apply font-bold text-[20px] py-[24px] py-6;
-        @apply lg:px-[24px];
+      .asset-details__body {
+        border: 1px solid #cfcfcf;
+        .assets-nav {
+          @apply hero-gradient;
+          border-bottom: 1px solid #dadada;
+          @apply flex flex-row items-center justify-between;
+          @apply font-bold text-[20px] py-[24px] py-6;
+          @apply lg:px-[24px];
 
-        .assets-coin__Icon-conatiner {
-          gap: 16px;
-          @apply flex flex-row items-center basis-1/2;
-          @apply sm:basis-2/12;
-          @apply lg:basis-1/5;
+          .assets-nav-coin__icon-conatiner {
+            gap: 16px;
+            @apply flex flex-row items-center basis-1/2;
+            @apply sm:basis-2/12;
+            @apply lg:basis-4/12 ml-[16px];
+            div {
+              @apply text-gradient-gold;
+            }
+          }
+
+          .assets-nav__coin-details {
+            @apply flex flex-row justify-end  basis-1/2;
+            @apply sm:basis-4/5;
+            @apply lg:basis-8/12;
+
+            .assets-nav__name {
+              @apply text-gradient-gold;
+              @apply hidden;
+              @apply sm:block sm:font-medium sm:basis-6/12;
+              @apply lg:basis-9/12;
+            }
+            .assets-nav__btn {
+              @apply text-gradient-gold;
+              cursor: pointer;
+              @apply font-medium  mr-[16px];
+              @apply sm:basis-4/12 sm:text-right;
+              @apply lg:hidden;
+            }
+            .assets-nav__desktop-btn {
+              @apply text-gradient-gold;
+              @apply font-medium;
+              @apply hidden;
+              @apply lg:block lg:basis-3/12  lg:pr-[0];
+            }
+          }
         }
 
-        .coin-details {
-          @apply flex flex-row justify-end  basis-1/2;
-          @apply sm:basis-4/5;
-          @apply lg:basis-4/5;
+        .assets {
+          color: #000;
+          border-bottom: 1px solid #dadada;
+          @apply flex flex-row items-center justify-between;
+          @apply font-bold text-[20px] py-[24px] py-6;
+          @apply lg:px-[24px];
 
-          .assets-coin__name {
-            @apply hidden;
-            @apply sm:block sm:font-medium sm:basis-6/12;
-            @apply lg:basis-2/5;
+          .assets-coin__icon-conatiner {
+            gap: 16px;
+            @apply flex flex-row items-center basis-1/2;
+            @apply sm:basis-2/12;
+            @apply lg:basis-4/12 ml-[16px];
+
+            img {
+              @apply w-[40px] h-[40px];
+            }
           }
-          .assets-coin__btn {
-            color: #575757;
-            cursor: pointer;
-            @apply font-medium  mr-[16px];
-            @apply sm:basis-4/12 sm:text-right;
-            @apply lg:hidden;
-          }
-          .assets-coin__desktop-btn {
-            color: #575757;
-            @apply font-medium  mr-[16px];
-            @apply hidden;
-            @apply lg:block lg:basis-2/4 lg:text-right lg:pr-[0];
+
+          .coin-details {
+            @apply flex flex-row justify-end  basis-1/2;
+            @apply sm:basis-4/5;
+            @apply lg:basis-8/12;
+
+            .assets-coin__name {
+              @apply hidden;
+              @apply sm:block sm:font-medium sm:basis-6/12;
+              @apply lg:basis-9/12;
+            }
+            .assets-coin__btn {
+              color: #575757;
+              cursor: pointer;
+              @apply font-medium  mr-[16px];
+              @apply sm:basis-4/12 sm:text-right;
+              @apply lg:hidden;
+            }
+            .assets-coin__desktop-btn {
+              color: #575757;
+              @apply font-medium;
+              @apply hidden;
+              @apply lg:block lg:basis-3/12  lg:pr-[0] underline decoration-[1.5px];
+            }
           }
         }
       }
-      .asset-details__loadmore-btn-container {
-        @apply flex justify-center;
-        @apply pt-[32px] text-center;
-        @apply sm:pt-[56px] lg:pt-[156px];
-
-        .asset-details__loadmore-btn {
-          @apply block;
-          @apply lg:hidden;
+    }
+    .pagination__wrapper {
+      @apply lg:pt-[80px] lg:px-[156px];
+      .pagination__body {
+        @apply flex flex-row justify-center gap-x-[20px];
+        .pagination-icon {
         }
-        
-        .asset-details__loadmore-desktop-btn {
-          @apply hidden;
-          @apply sm:hidden lg:block;
-          color: #575757;
-          border: 1px solid #575757;
-          border-radius: 59px;
-          font-size: 28px;
-          @apply py-[16px] px-[24px];
-          .asset-details__loadmore_desktop-span{
-            @apply hidden lg:block;
-          }
+        .pagination-number {
+          @apply text-[16px];
         }
       }
     }

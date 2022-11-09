@@ -1,0 +1,58 @@
+---
+import Mobile from "./Mobile.astro";
+import Desktop from "./Desktop.astro";
+
+const comparison = [
+  {
+    parameter: "More than 1000+ Assets supported",
+    cypherock: true,
+    ledger: true,
+    trezor: true,
+  },
+  {
+    parameter: "No seed phrase backup required",
+    cypherock: true,
+    ledger: false,
+    trezor: false,
+  },
+  {
+    parameter: "Inheritance of your Crypto assets",
+    cypherock: true,
+    ledger: false,
+    trezor: false,
+  },
+  {
+    parameter: "Storage of Multiple Wallet Accounts",
+    cypherock: true,
+    ledger: false,
+    trezor: false,
+  },
+  {
+    parameter: "Open Source",
+    cypherock: true,
+    ledger: false,
+    trezor: true,
+  },
+  {
+    parameter: "EAL5+ secure element",
+    cypherock: true,
+    ledger: true,
+    trezor: false,
+  },
+  {
+    parameter: "Decentralized Private key storage",
+    cypherock: true,
+    ledger: false,
+    trezor: false,
+  },
+];
+---
+
+<section class="features-comparison__wrapper">
+  <div class="features-comparison__container">
+    <h2 class="features-comparison__title">How do we compare?</h2>
+
+    <Mobile comparison={comparison} />
+    <Desktop comparison={comparison} />
+  </div>
+</section>

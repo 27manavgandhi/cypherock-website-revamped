@@ -1,8 +1,76 @@
 ---
-import Card from "./Card.astro";
+import Card from "./card.astro";
+
+const wallets = [
+  {
+    title:
+      "<strong>Trezor</strong> Wallets Can Be <strong>Hacked</strong>, Kraken Reveals",
+    description:
+      "Kraken’s security division revealed that the entire family of Trezor wallets can be hacked to steal private keys, though the method requires specialized hardware",
+    image: "/assets/icons/logos/coin-telegraph.jpg",
+    alt: "Coin Telegraph",
+    actionText: "Learn More",
+    link: "https://cointelegraph.com/news/trezor-wallets-can-be-hacked-kraken-reveals",
+  },
+  {
+    title:
+      "A 15 years <strong>old hacked</strong> secure <strong>Ledger</strong> Crypto Wallet",
+    image: "/assets/icons/logos/tech-crunch.svg",
+    alt: "Tech Crunch",
+    description: `A 15-year-old programmer named Saleem Rashid discovered a flaw in the popular Ledger hardware wallet that allowed hackers to grab secret PINs before or after the device was shipped.  The holes, allowed for both a "supply chain attack" and another attack that could allow a hacker to steal private keys after the device was initialized.`,
+    actionText: "Learn More",
+    link: "https://techcrunch.com/2018/03/21/a-15-year-old-hacked-the-secure-ledger-crypto-wallet/",
+  },
+];
+
+const exchanges = [
+  {
+    title:
+      "Hackers stole <strong>$200 Millions</strong> from <strong>Bitmart</strong>",
+    image: "/assets/icons/logos/coindesk.svg",
+    alt: "Coindesk",
+    description:
+      "One of the biggest heists happened in early December, when the crypto trading platform Bitmart announced that hackers broke into a company account and stole almost $200 million. The company froze all customer transactions for three days before it allowed them to trade their money again.",
+    actionText: "Learn More",
+    link: "https://www.coindesk.com/business/2021/12/05/crypto-exchange-bitmart-hacked-with-losses-estimated-at-196-million/",
+  },
+  {
+    title:
+      "Hackers Stole <strong>$40 Million</strong> from <strong>Binance</strong> Cryptocurrency Exchange",
+    image: "/assets/icons/logos/wired.svg",
+    alt: "Wired",
+    description:
+      "One of the biggest cryptocurrency exchanges got hit, as thieves nabbed $40 million of bitcoin'along with two-factor user codes and API tokens.",
+    actionText: "Learn More",
+    link: "https://www.wired.com/story/hack-binance-cryptocurrency-exchange/",
+  },
+];
+
+const backups = [
+  {
+    title:
+      "<strong>Seed-phrase</strong> leak from crypto wallet <strong>Slope</strong> prompts Solana hack",
+    image: "/assets/icons/logos/yahoo-finance.svg",
+    alt: "Yahoo Finance",
+    description:
+      "The massive Solana wallet hack had occurred after centralized servers stored unencrypted seed phrases sent by Slope Wallet's mobile app, making them visible to anyone with access to the server, showed a preliminary finding from blockchain audit firm OtterSec. See related article: Solana blames Slope for exploit Fast facts About 15% of all the affected.",
+    actionText: "Learn More",
+    link: "https://finance.yahoo.com/news/seed-phrase-leak-crypto-wallet-100229033.html",
+  },
+  {
+    title:
+      "Adelaide family loses <strong>$93,000</strong> after bitcoin hackers empty secure offline wallet",
+    image: "/assets/icons/logos/news.com.svg",
+    alt: "News.com.au",
+    description:
+      "An Adelaide family has been left devastated after they lost $93,000 they were planning to put towards their children's education and their mortgage in a shocking scam.",
+    actionText: "Learn More",
+    link: "https://www.news.com.au/finance/money/costs/adelaide-family-loses-93000-after-bitcoin-hackers-empty-secure-offline-wallet/news-story/4382a1bac6cf10e7c5db5daac4e1104d",
+  },
+];
 ---
 
-<div class="hero-hackable__wrapper">
+<section class="hero-hackable__wrapper">
   <div class="hero-hackable__container">
     <div class="hero-hackable__heading-wrapper">
       <div class="hero-hackable__heading-container">
@@ -13,33 +81,160 @@ import Card from "./Card.astro";
         />
       </div>
       <h2 class="hero-hackable__subheading">
-        Even your favorite <span class="hero-hackable__subheading-highlight"
-          >wallets</span
-        >
+        <span>Even your favorite</span>
+        <span class="hero-hackable__subheading-highlight">
+          <span
+            class="hero-hackable__subheading-highlight-item-container"
+            id="hackable-word-list"
+          >
+            <span
+              class="hero-hackable__subheading-highlight-item hero-hackable__subheading-highlight-item-1"
+              >wallets</span
+            >
+            <span
+              class="hero-hackable__subheading-highlight-item hero-hackable__subheading-highlight-item-2"
+              >exchanges</span
+            >
+            <span
+              class="hero-hackable__subheading-highlight-item hero-hackable__subheading-highlight-item-3"
+              >backups</span
+            >
+          </span>
+        </span>
       </h2>
     </div>
   </div>
 
-  <div class="hero-hackable__cards-wrapper">
-    <Card
-      title="Hackers stole <strong>$200 Millions</strong> from <strong>Bitmart</strong>"
-      image="/assets/icons/logos/nbc.svg"
-      description="One of the biggest heists happened in early December, when the crypto trading platform Bitmart announced that hackers broke into a company account and stole almost $200 million. The company froze all customer transactions for three days before it allowed them to trade their money again."
-      actionText="Learn More"
-      link="#"
-    />
-    <Card
-      title="A 15 years <strong>old hacked</strong> secure <strong>Ledger</strong> Crypto Wallet"
-      image="/assets/icons/logos/tech-crunch.svg"
-      description={`A 15-year-old programmer named Saleem Rashid discovered a flaw in the popular Ledger hardware wallet that allowed hackers to grab secret PINs before or after the device was shipped.  The holes, allowed for both a "supply chain attack" and another attack that could allow a hacker to steal private keys after the device was initialized.`}
-      actionText="Learn More"
-      link="#"
-    />
+  <div class="hero-hackable__cards-scroll-wrapper">
+    <div
+      class="hero-hackable__cards-scroll-container"
+      id="hackable-cards-container"
+    >
+      <div class="hero-hackable__cards-wrapper">
+        <div
+          class="hero-hackable__cards-container hero-hackable__cards-container-active"
+        >
+          {wallets.map((elem) => <Card {...elem} />)}
+        </div>
+        <div
+          class="hero-hackable__cards-container hero-hackable__cards-container-next"
+        >
+          {exchanges.map((elem) => <Card {...elem} />)}
+        </div>
+        <div
+          class="hero-hackable__cards-container hero-hackable__cards-container-out"
+        >
+          {backups.map((elem) => <Card {...elem} />)}
+        </div>
+      </div>
+    </div>
   </div>
 
-  <div class="hero-hackable__action">
-    <a class="btn btn-secondary" href="#">
+  <div class="hero-hackable__bubble-container">
+    <div
+      data-index="0"
+      class="hero-hackable__bubble hero-hackable__bubble-active"
+    >
+    </div>
+    <div data-index="1" class="hero-hackable__bubble"></div>
+    <div data-index="2" class="hero-hackable__bubble"></div>
+  </div>
+
+  <!-- <div class="hero-hackable__action">
+    <a class="cy-btn cy-btn-secondary" href="#">
       <span>Learn about the other hacks</span>
     </a>
-  </div>
-</div>
+    </div> -->
+</section>
+
+<script>
+  async function sleep(time) {
+    return new Promise((resolve, reject) => {
+      setTimeout(() => resolve(), time);
+    });
+  }
+
+  const wordList = document.getElementById("hackable-word-list");
+  const container = document.querySelector(".hero-hackable__cards-wrapper");
+  const bubbles = document.querySelectorAll(".hero-hackable__bubble");
+
+  const totalItems = 3;
+  let index = 0;
+  let isAnimating = false;
+
+  function animateNext() {
+    isAnimating = true;
+    index++;
+    if (index >= 3) index = 0;
+    const newWordTop = `-${(wordList.scrollHeight / 3) * index}px`;
+    wordList.style["top"] = newWordTop;
+
+    const active = container.querySelector(
+      ".hero-hackable__cards-container-active"
+    );
+    const next = container.querySelector(
+      ".hero-hackable__cards-container-next"
+    );
+    const out = container.querySelectorAll(
+      ".hero-hackable__cards-container-out"
+    );
+
+    active.classList.remove("hero-hackable__cards-container-active");
+    active.classList.add("hero-hackable__cards-container-out");
+
+    next.classList.remove("hero-hackable__cards-container-next");
+    next.classList.add("hero-hackable__cards-container-active");
+
+    out[0].classList.remove("hero-hackable__cards-container-out");
+    out[0].classList.add("hero-hackable__cards-container-next");
+
+    bubbles.forEach((elem) =>
+      elem.classList.remove("hero-hackable__bubble-active")
+    );
+    bubbles[index].classList.add("hero-hackable__bubble-active");
+    isAnimating = false;
+  }
+
+  let interval = setInterval(animateNext, 6000);
+
+  async function onBubbleClick(e) {
+    if (isAnimating) {
+      return;
+    }
+    isAnimating = true;
+
+    if (!event?.target?.getAttribute) {
+      return;
+    }
+
+    const indexStr = event.target.getAttribute("data-index");
+    if (indexStr === undefined || indexStr === null) {
+      return;
+    }
+
+    const newIndex = parseInt(indexStr);
+    if (Number.isNaN(newIndex)) {
+      return;
+    }
+
+    if (newIndex === index) {
+      return;
+    }
+
+    clearInterval(interval);
+
+    const currentActive = index;
+    const moveForward = newIndex > currentActive;
+    const totalAnimations = moveForward
+      ? newIndex - currentActive
+      : totalItems - currentActive + newIndex;
+    for (let i = 0; i < totalAnimations; i++) {
+      animateNext();
+      await sleep(500);
+    }
+    isAnimating = false;
+    interval = setInterval(animateNext, 6000);
+  }
+
+  bubbles.forEach((bubble) => bubble.addEventListener("click", onBubbleClick));
+</script>

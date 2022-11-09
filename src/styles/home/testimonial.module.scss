@@ -32,44 +32,52 @@
     position: absolute;
     top: 0;
     left: 50%;
-    margin-left: -40%;
     width: 80%;
     height: 100%;
+    max-width: 960px;
     background-position: center;
     background-size: cover;
     transition: transform 0.5s, opacity 0.5s;
+    z-index: 1;
+    transform: translateX(-50%);
     @apply flex-center;
   }
 
   .carousel__item.static {
     transition: none;
+    opacity: 0;
+  }
+
+  .carousel__item--left,
+  .carousel__item--right {
+    opacity: 0.7;
   }
 
   .carousel__item--left {
-    transform: translateX(-100%);
+    transform: translateX(-160%);
   }
 
   .carousel__item--center {
     box-shadow: 0px 0px 8px #000;
 
-    z-index: 1;
+    z-index: 10;
   }
 
   .carousel__item--right {
-    transform: translateX(100%);
+    transform: translateX(60%);
   }
 
   .carousel__item--out {
-    transition: opacity;
+    transition: opacity 1s;
     opacity: 0;
   }
 
   .carousel__item--out.carousel__item--left {
-    transform: translateX(-125%);
+    transform: translateX(-160%);
   }
 
   .carousel__item--out.carousel__item--right {
-    transform: translateX(125%);
+    transform: translateX(60%);
   }
 
   .carousel__arrow {
@@ -79,7 +87,6 @@
     top: 0;
     width: 40px;
     height: 100%;
-    // background-color: rgba(255, 255, 255, 0.5);
   }
 
   .carousel__bubble-container {
@@ -121,11 +128,15 @@
   }
 
   .hero-testimonial__title-wrapper {
-    @apply flex w-full mb-8;
+    @apply flex w-full mb-8 items-center;
   }
 
   .hero-testimonial__title-image {
-    @apply mr-8;
+    @apply mr-8 w-[60px] h-[60px] rounded-[50%];
+  }
+
+  .hero-testimonial__title-twitter-icon {
+    @apply ml-auto;
   }
 
   .hero-testimonial__title-text-container {

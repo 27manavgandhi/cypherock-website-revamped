@@ -15,22 +15,34 @@ const links = [
         link: "/features",
         name: "Features",
       },
+      {
+        link: "/get-started",
+        name: "CySync",
+      },
+      {
+        link: "/coin-support",
+        name: "Coin Support",
+      },
     ],
   },
   {
     title: "Information",
     links: [
       {
+        link: "/get-started",
+        name: "Get Started",
+      },
+      {
         link: "/faq",
-        name: "FAQ",
+        name: "FAQs",
       },
       {
-        link: "/blog",
-        name: "Blog",
+        link: "/blogs",
+        name: "Blogs",
       },
       {
-        link: "/support",
-        name: "Support",
+        link: "/newsletters",
+        name: "Newsletters",
       },
     ],
   },
@@ -39,20 +51,13 @@ const links = [
     isFlat: true,
     links: [
       {
-        link: "/about-us",
+        link: "/about",
         name: "About us",
       },
       {
-        link: "/careers",
+        link: "https://angel.co/company/cypherock-wallet",
+        external: true,
         name: "Careers",
-      },
-      {
-        link: "/contact-us",
-        name: "Contact us",
-      },
-      {
-        link: "/media",
-        name: "Media",
       },
     ],
   },
@@ -68,9 +73,17 @@ const links = [
     >
       <div class="footer-links__item-title">{elem.title}</div>
       <div class={`footer-links__item-content`}>
-        {elem.links.map((e) => (
-          <a href={e.link}>{e.name}</a>
-        ))}
+        {elem.links.map((e) => {
+          if (e.external) {
+            return (
+              <a href={e.link} target="_blank">
+                {e.name}
+              </a>
+            );
+          }
+
+          return <a href={e.link}>{e.name}</a>;
+        })}
       </div>
     </div>
   ))

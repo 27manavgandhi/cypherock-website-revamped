@@ -8,11 +8,11 @@
     background: #000;
     @apply p-8;
     @apply md:py-[64px] md:px-[40px];
-    @apply lg:py-[104px] lg:px-[156px];
+    @apply xl:py-[104px] xl:px-[156px];
   }
 
   .hero-hackable__container {
-    @apply mb-20;
+    @apply cy-section-container mb-20;
   }
 
   .hero-hackable__heading-wrapper {
@@ -25,26 +25,81 @@
   }
 
   .hero-hackable__heading-title {
-    @apply text-gradient-gold text-[40px] mr-0 order-2 text-center;
+    @apply text-gradient-gold text-[40px] mr-0 order-2 text-center py-2 font-[500];
     @apply md:text-[56px];
     @apply lg:order-1 lg:text-6xl lg:mr-4;
   }
 
   .hero-hackable__heading-title-image {
-    @apply h-[33px] w-auto order-1;
+    @apply h-[33px] w-auto order-1 my-2;
     @apply lg:order-2;
     @apply md:h-[69px];
   }
 
   .hero-hackable__subheading {
-    @apply text-gradient-silver text-[40px] mr-0 text-center;
+    @apply text-gradient-silver text-[40px] mr-0 text-center flex items-center flex-col font-bold;
     @apply md:text-[56px];
     @apply lg:mr-[-15%] lg:text-6xl;
+    @apply lg:flex-row;
+
+    .hero-hackable__subheading-highlight {
+      display: inline-block;
+      @apply relative w-[320px] ml-4 overflow-hidden py-2;
+      @apply h-[76px];
+      @apply sm:h-[85px];
+      @apply lg:h-[76px];
+
+      .hero-hackable__subheading-highlight-item-container {
+        transition: top 0.5s;
+        @apply absolute top-0 left-0 w-full h-full flex flex-col;
+
+        .hero-hackable__subheading-highlight-item {
+          @apply text-gradient-highlight-1 text-center py-2;
+          @apply h-[76px];
+          @apply sm:h-[85px] sm:w-[300px];
+          @apply lg:h-[76px] lg:w-[320px] lg:text-left;
+          &.hero-hackable__subheading-highlight-item-1 {
+            @apply text-gradient-highlight-1;
+          }
+          &.hero-hackable__subheading-highlight-item-2 {
+            @apply text-gradient-highlight-2;
+          }
+          &.hero-hackable__subheading-highlight-item-3 {
+            @apply text-gradient-highlight-3;
+          }
+        }
+      }
+    }
   }
 
-  .hero-hackable__cards-wrapper {
-    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px];
-    @apply lg:flex-row;
+  .hero-hackable__cards-scroll-wrapper {
+    @apply cy-section-container flex-center relative overflow-hidden mb-[72px];
+    @apply h-[1500px];
+    @apply xs:h-[1300px];
+    @apply sm:h-[1000px];
+    @apply lg:h-[580px];
+    @apply 2xl:h-[460px];
+
+    .hero-hackable__cards-scroll-container {
+      @apply absolute w-full h-full top-0 left-0 flex;
+
+      .hero-hackable__cards-wrapper {
+        @apply h-full w-full;
+        .hero-hackable__cards-container {
+          @apply flex flex-col justify-between items-stretch text-cyTextLight h-full absolute top-0 left-0 w-full translate-x-[0];
+          @apply lg:flex-row;
+          transition: transform 0.5s, opacity 0.5s;
+
+          &.hero-hackable__cards-container-next {
+            @apply translate-x-[100%] opacity-0;
+          }
+
+          &.hero-hackable__cards-container-out {
+            @apply translate-x-[-100%] opacity-0;
+          }
+        }
+      }
+    }
   }
 
   .hero-hackable-card__container {
@@ -56,7 +111,7 @@
         rgba(167, 154, 120, 0) 99.08%
       );
 
-    @apply flex-1 px-6 py-8 rounded-sm mb-2;
+    @apply flex-1 px-6 py-8 rounded-sm mb-2 flex justify-center flex-col;
     @apply md:px-8 md:py-16;
     @apply lg:mr-2;
 
@@ -70,13 +125,22 @@
     @apply md:flex-row;
   }
 
-  .hero-hackable-card__heading-image {
-    @apply mr-0 w-[72px] h-auto mb-6;
-    @apply md:w-[inherit] md:mb-0 md:mr-8;
+  .hero-hackable-card__heading-image-wrapper {
+    @apply mr-0 w-[72px] h-auto mb-6 flex-center;
+    @apply md:mb-0 md:mr-8;
+    @apply md:w-[180px];
+
+    .hero-hackable-card__heading-image {
+      @apply w-full h-auto;
+    }
   }
 
   .hero-hackable-card__heading-text {
-    @apply text-[32px] mb-2;
+    @apply text-[28px] mb-2;
+
+    strong {
+      @apply text-[32px];
+    }
   }
 
   .hero-hackable-card__heading-underline {
@@ -95,7 +159,7 @@
   }
 
   .hero-hackable-card__action-container {
-    @apply flex justify-end;
+    @apply flex justify-end mt-auto;
   }
 
   .hero-hackable-card__action-btn {
@@ -104,5 +168,21 @@
 
   .hero-hackable__action {
     @apply flex-center;
+  }
+
+  .hero-hackable__bubble-container {
+    @apply flex-center;
+    @apply mb-16;
+
+    .hero-hackable__bubble {
+      cursor: pointer;
+
+      @apply w-[12px] h-[12px] mr-4 rounded-[50%];
+      @apply bg-[#433E32];
+
+      &.hero-hackable__bubble-active {
+        @apply bg-[#CBB582];
+      }
+    }
   }
 }

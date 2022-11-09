@@ -11,11 +11,17 @@ body {
   // max-width: variables.$maxWidth;
   margin: auto;
   overflow-x: hidden;
-  background: #000;
+  background-color: #000 !important;
 
   &.noscroll {
     overflow: hidden;
   }
+}
+
+.cy-section-container {
+  max-width: variables.$maxWidth;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .hero-gradient {
@@ -62,6 +68,32 @@ body {
   text-fill-color: transparent;
 }
 
+.text-gradient-highlight-1 {
+  background: url("/assets/images/home/highlight.png");
+  background-position: center;
+  background-size: cover;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-highlight-2 {
+  background: linear-gradient(180deg, #00ffe0 0%, #0038ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.text-gradient-highlight-3 {
+  background: linear-gradient(180deg, #14ff00 0%, #11a405 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
 @layer components {
   .flex-center {
     @apply flex justify-center items-center;
@@ -75,51 +107,103 @@ body {
     @apply text-cyNeutral;
   }
 
-  .btn {
+  .cy-btn {
     display: inline-block;
     @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-3 text-center;
 
-    &.btn-small {
+    .spin {
+      border: 4px solid #fedd8f;
+      border-radius: 50%;
+      border-top: 4px solid #b78d51;
+      width: 25px;
+      height: 25px;
+      animation: spin 1.5s linear infinite;
+      margin: auto;
+    }
+
+    @-webkit-keyframes spin {
+      0% {
+        -webkit-transform: rotate(0deg);
+      }
+      100% {
+        -webkit-transform: rotate(360deg);
+      }
+    }
+
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    &.cy-btn-small {
       @apply px-4 text-sm;
     }
   }
 
-  .btn-primary {
-    @apply text-cyText;
+  .cy-btn-primary {
+    @apply text-cyText relative overflow-hidden;
     background: linear-gradient(
-      90deg,
-      #e9b873 0.19%,
-      #fedd8f 37.17%,
-      #b78d51 100.19%
+      var(--d, 90deg),
+      var(--c1, #e9b873) var(--o1, 0.19%),
+      var(--c1, #fedd8f) var(--o2, 37.17%),
+      var(--c1, #b78d51) var(--o3, 100.19%)
     );
 
-    &:hover {
+    &:after {
+      content: "";
+      opacity: 0;
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      border-radius: inherit;
+      transition: opacity 0.3s ease-out, transform 0.3s ease-out;
       background: linear-gradient(
         180deg,
         #d8b871 0%,
         #f6e195 52.08%,
         #d8b871 100%
       );
+      transform: rotate(-90deg) scale(8);
     }
 
-    &:active {
+    &:hover:after {
+      opacity: 1;
+      transform: rotate(0) scale(1);
+    }
+
+    &:active:after {
       background: linear-gradient(
         90deg,
         #e9b873 0.19%,
         #fedd8f 37.17%,
         #b78d51 100.19%
       );
+      opacity: 1;
+      transform: rotate(0) scale(1);
       box-shadow: 0px 0px 4px 4px #ba965c inset;
       outline: 2px solid #d8b566;
     }
+
+    span {
+      @apply relative z-10 text-cyText;
+    }
   }
 
-  .btn-secondary {
-    @apply text-cyTextLight;
+  .cy-btn-secondary {
+    @apply text-cyTextLight relative;
 
     background: transparent;
 
     border: 1px solid #d8b871;
+
+    transition: border 0.3s ease-out;
 
     span {
       background: linear-gradient(
