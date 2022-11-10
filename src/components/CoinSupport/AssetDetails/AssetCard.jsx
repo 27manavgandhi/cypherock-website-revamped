@@ -1,5 +1,7 @@
+import { useState } from "react";
+
 //@ts-ignore
-export const AssetCard = ({ coinDetail, index }) => {
+export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
   return (
     <>
       <div style={{ backgroundColor: index % 2 == 0 ? `#FAFAFA` : `#fff` }}>
@@ -20,7 +22,16 @@ export const AssetCard = ({ coinDetail, index }) => {
           </div>
           <div className="coin-details">
             <div className="assets-coin__name">{coinDetail.name}</div>
-            <div className="assets-coin__desktop-btn">Ethereum</div>
+            <button
+              className="assets-coin__desktop-btn"
+              value="Ethereum"
+              onClick={(e) => {
+                e.preventDefault();
+                chainBtnHandler(e.target.value);
+              }}
+            >
+              Ethereum
+            </button>
             <div className="assets-coin__btn">Ethereum</div>
           </div>
         </div>

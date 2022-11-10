@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { AssetCard } from "./AssetCard";
 import { Pagination } from "./pagination";
-export const AssetDetails = ({ searchToken }) => {
-  const [card, setCard] = useState([]);
+export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
   const [currentPage, setCurrentPage] = useState(1);
   const [cardsPerPage, setCardsPerPage] = useState(12);
 
@@ -48,7 +47,11 @@ export const AssetDetails = ({ searchToken }) => {
             </div>
 
             {currentCard.map((coinDetail, index) => (
-              <AssetCard coinDetail={coinDetail} index={index} />
+              <AssetCard
+                coinDetail={coinDetail}
+                index={index}
+                chainBtnHandler={chainBtnHandler}
+              />
             ))}
           </div>
         </div>
