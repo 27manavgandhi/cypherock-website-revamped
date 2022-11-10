@@ -41,6 +41,27 @@ export const NewToken = () => {
     }
   };
 
+  const onSubmit = () => {
+    const subject = "Request for new Tokens";
+    let body = `Hi,\n\nI'm ${fullName} and I'd like to submit a request for new coin support on Cypherock X1 Wallet.\n`;
+
+    for (const coin of coins) {
+      if (coin.coinName) {
+        body += `\nName: ${coin.coinName}`;
+        if (coin.coinLink) {
+          body += ` (${coin.coinLink})`;
+        }
+        body += "\n";
+      }
+    }
+
+    window.open(
+      `mailto:support@cypherock.com?subject=${encodeURIComponent(
+        subject
+      )}&body=${encodeURIComponent(body)}`
+    );
+  };
+
   return (
     <>
       <div className="new-token__container">
@@ -76,7 +97,7 @@ export const NewToken = () => {
 
               {coins.map((c, i) => {
                 return (
-                  <>
+                  <div key={c.uid}>
                     <div className="input-body">
                       <input
                         type="text"
@@ -104,13 +125,21 @@ export const NewToken = () => {
                         Add another token
                       </span>
                     </div>
-                  </>
+                  </div>
                 );
               })}
             </div>
 
             <div className="new-token__submit-btn_container">
-              <button className="cy-btn cy-btn-secondary">
+              <button
+                className="cy-btn cy-btn-secondary"
+                onClick={onSubmit}
+                disabled={
+                  !fullName ||
+                  coins.length === 0 ||
+                  coins.every((elem) => !elem.coinName)
+                }
+              >
                 <span>Submit Request</span>
               </button>
             </div>

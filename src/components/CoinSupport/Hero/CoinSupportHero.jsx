@@ -17,7 +17,8 @@ export const CoinSupportHero = () => {
     const data = coinDetail.filter(
       (coin) =>
         coin.symbol.toLowerCase().includes(inputFeild.toLowerCase()) ||
-        coin.name.toLowerCase().includes(inputFeild.toLowerCase())
+        coin.name.toLowerCase().includes(inputFeild.toLowerCase()) ||
+        coin.chain.toLocaleLowerCase().includes(inputFeild.toLowerCase())
     );
     setSearchToken(data);
   }, [inputFeild]);
