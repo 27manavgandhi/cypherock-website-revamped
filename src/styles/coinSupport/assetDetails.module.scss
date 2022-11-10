@@ -40,8 +40,9 @@
             .assets-nav__btn {
               @apply text-gradient-gold;
               cursor: pointer;
+              @apply text-right;
               @apply font-medium  mr-[16px];
-              @apply sm:basis-4/12 sm:text-right;
+              @apply sm:basis-4/12 sm:text-left;
               @apply lg:hidden;
             }
             .assets-nav__desktop-btn {
@@ -86,13 +87,12 @@
               cursor: pointer;
               @apply font-medium  mr-[16px];
               @apply sm:basis-4/12 sm:text-right;
-              @apply lg:hidden;
+              @apply lg:hidden text-left;
             }
             .assets-coin__desktop-btn {
               color: #575757;
-              @apply font-medium;
-              @apply hidden;
-              @apply lg:block lg:basis-3/12  lg:pr-[0] underline decoration-[1.5px];
+              @apply text-left hidden font-medium underline;
+              @apply lg:block lg:basis-3/12  lg:pr-[0] decoration-[1.5px];
             }
           }
         }
