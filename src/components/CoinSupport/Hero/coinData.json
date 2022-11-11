@@ -4,7 +4,7 @@
     "coinIcon": "/assets/icons/bitcoin.png",
     "symbol": "Btc",
     "name": "Bitcoin",
-    "chain": "Ethereum",
+    "chain": "Bitcoin",
     "chainDesktop": "Bitcoin"
   },
   {
@@ -20,7 +20,7 @@
     "coinIcon": "/assets/icons/dashcoin.png",
     "symbol": "Dash",
     "name": "Dash",
-    "chain": "Ethereum",
+    "chain": "Dash",
     "chainDesktop": "Dash"
   },
   {
@@ -28,7 +28,7 @@
     "coinIcon": "/assets/icons/litecoin.png",
     "symbol": "Ltc",
     "name": "Litecoin",
-    "chain": "Ethereum",
+    "chain": "Lite",
     "chainDesktop": "Litecoin"
   },
   {
@@ -36,7 +36,7 @@
     "coinIcon": "/assets/icons/dogecoin.png",
     "symbol": "Doge",
     "name": "Dogecoin",
-    "chain": "Ethereum",
+    "chain": "Doge",
     "chainDesktop": "Doge"
   },
   {
@@ -60,7 +60,7 @@
     "coinIcon": "/assets/icons/near.png",
     "symbol": "Near",
     "name": "Near",
-    "chain": "Ethereum",
+    "chain": "Near",
     "chainDesktop": "Near"
   },
   {
