@@ -3,55 +3,55 @@
   * For use in coinSupport/newToken component.
   */
 @layer components {
-  .new-token__container {
+  .coin-support-new-token__container {
     @apply flex justify-center;
     @apply py-[48px];
     @apply hero-gradient;
 
-    .new-token__body {
+    .coin-support-new-token__body {
       @apply text-center grow-[0.3];
-      .new-token__heading {
+      .coin-support-new-token__heading {
         @apply text-gradient-silver;
         @apply text-[32px] font-bold sm:text-[48px];
       }
 
-      .new-token__input-conatiner {
+      .coin-support-new-token__input-container {
         @apply mt-[32px] sm:mt-[64px];
 
-        .new-token__input-section {
+        .coin-support-new-token__input {
           @apply text-left;
-          .new-token__input-section-heading {
+          .coin-support-new-token__input-heading {
             @apply text-[24px] text-[#8B8682];
           }
 
-          .input-body {
+          .coin-support-new-token__input-body {
             @apply flex flex-col gap-y-[10px] sm:flex-row sm:gap-x-[10px] mt-[16px];
-            .new-token-input {
+            .coin-support-new-token__input {
               @apply bg-[#38342D] text-[#fff];
               @apply px-[32px] py-[12px] rounded;
             }
           }
 
-          .add-token-btn__container {
+          .coin-support-add-token__btn-container {
             @apply flex items-center gap-x-[10px] mt-[16px];
 
-            .add-token-btn {
+            .coin-support-add-token__btn {
               width: 30px;
               height: 30px;
               @apply text-[24px] font-bold border-[3px] rounded-[50%];
               @apply leading-none text-gradient-gold  cy-btn-secondary;
             }
-            .add-another-token__span {
+            .coin-support-new-token__span {
               @apply text-[#fff] text-[16px];
             }
           }
         }
 
-        .sectionSecond {
+        .coin-support-new-token__section-two {
           @apply mt-[32px] sm:mt-[64px];
         }
 
-        .new-token__submit-btn_container {
+        .coin-support-new-token__submit-container {
           @apply text-center mt-[32px] sm:mt-[60px];
           button {
             @apply rounded px-[32px] py-[16px];

@@ -29,7 +29,7 @@ export const CoinSupportHero = () => {
         <div className="coin-support-hero__container">
           <div className="coin-support-hero__body">
             <div className="coin-support-hero__typography">
-              <div className="coin-support-hero__sub_heading">
+              <div className="coin-support-hero__subheading">
                 Coin Supported
               </div>
             </div>

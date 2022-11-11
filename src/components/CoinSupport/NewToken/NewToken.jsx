@@ -64,64 +64,66 @@ export const NewToken = () => {
 
   return (
     <>
-      <div className="new-token__container">
-        <div className="new-token__body">
-          <div className="new-token__heading">Request new tokens</div>
+      <div className="coin-support-new-token__container">
+        <div className="coin-support-new-token__body">
+          <div className="coin-support-new-token__heading">
+            Request coin-support-new tokens
+          </div>
 
-          <div className="new-token__input-conatiner">
-            <div className="new-token__input-section">
-              <div className="new-token__input-section-heading">
+          <div className="coin-support-new-token__input-container">
+            <div className="coin-support-new-token__input">
+              <div className="coin-support-new-token__input-heading">
                 Personal Information
               </div>
-              <div className="input-body">
+              <div className="coin-support-new-token__input-body">
                 <input
                   type="text"
-                  className="new-token-input basis-1/2"
+                  className="coin-support-new-token__input basis-1/2"
                   placeholder="Full Name"
                   value={fullName}
                   onInput={(e) => setFullName(e.target.value)}
                 />
                 <input
                   type="text"
-                  className="new-token-input basis-1/2"
+                  className="coin-support-new-token__input basis-1/2"
                   placeholder="Email"
                   value={email}
                   onInput={(e) => setEmail(e.target.value)}
                 />
               </div>
             </div>
-            <div className="new-token__input-section sectionSecond">
-              <div className="new-token__input-section-heading">
+            <div className="coin-support-new-token__input coin-support-new-token__section-two">
+              <div className="coin-support-new-token__input-heading">
                 Coin/Token Information
               </div>
 
               {coins.map((c, i) => {
                 return (
                   <div key={c.uid}>
-                    <div className="input-body">
+                    <div className="coin-support-new-token__input-body">
                       <input
                         type="text"
-                        className="new-token-input basis-1/2"
+                        className="coin-support-new-token__input basis-1/2"
                         placeholder="Coin Name"
                         value={coins[i].coinName}
                         onInput={(e) => setCoinName(e.target.value, i)}
                       />
                       <input
                         type="text"
-                        className="new-token-input basis-1/2"
+                        className="coin-support-new-token__input basis-1/2"
                         placeholder="Coinmarketcap link"
                         value={coins[i].coinLink}
                         onInput={(e) => setCoinLink(e.target.value, i)}
                       />
                     </div>
-                    <div className="add-token-btn__container">
+                    <div className="coin-support-add-token__btn-container">
                       <button
-                        className="add-token-btn"
+                        className="coin-support-add-token__btn"
                         onClick={() => modifyCoins(i)}
                       >
                         {i === 0 ? <span>+</span> : <span>-</span>}
                       </button>
-                      <span className="add-another-token__span">
+                      <span className="coin-support-new-token__span">
                         Add another token
                       </span>
                     </div>
@@ -130,7 +132,7 @@ export const NewToken = () => {
               })}
             </div>
 
-            <div className="new-token__submit-btn_container">
+            <div className="coin-support-new-token__submit-container">
               <button
                 className="cy-btn cy-btn-secondary"
                 onClick={onSubmit}
