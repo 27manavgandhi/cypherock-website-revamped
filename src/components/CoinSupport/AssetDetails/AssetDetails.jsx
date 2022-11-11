@@ -32,17 +32,19 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
   };
   return (
     <>
-      <section className="asset-details__wrapper">
-        <div className="asset-details__container">
-          <div className="asset-details__body">
-            <div className="assets-nav">
-              <div className="assets-nav-coin__icon-conatiner">
+      <section className="coin-support-asset-details__wrapper">
+        <div className="coin-support-asset-details__container">
+          <div className="coin-support-asset-details__body">
+            <div className="coin-support-assets__nav">
+              <div className="coin-support-assets__nav-coin-icon-conatiner">
                 <div>Symbol</div>
               </div>
-              <div className="assets-nav__coin-details">
-                <div className="assets-nav__name">Token Name</div>
-                <div className="assets-nav__desktop-btn">Chain</div>
-                <div className="assets-nav__btn">Chain</div>
+              <div className="coin-support-assets-nav__coin-details">
+                <div className="coin-support-assets__nav-name">Token Name</div>
+                <div className="coin-support-assets__nav-desktop-btn">
+                  Chain
+                </div>
+                <div className="coin-support-assets__nav-btn">Chain</div>
               </div>
             </div>
 

@@ -1,5 +1,4 @@
-import { useEffect } from "react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AssetDetails } from "../AssetDetails/AssetDetails";
 import coinDetail from "./coinData.json";
 
@@ -36,14 +35,14 @@ export const CoinSupportHero = () => {
             <div className="coin-support-hero__icon">
               <img src="/assets/images/support-coin/hero-icon.png" alt="" />
             </div>
-            <div className="coin-support-hero__input_container">
+            <div className="coin-support-hero__input-container">
               <input
-                className="coin-support-hero__input_box"
+                className="coin-support-hero__input-box"
                 placeholder="Search your favourite tokens"
                 value={inputFeild}
                 onChange={(e) => inputHandler(e.target.value)}
               />
-              <button className="coin-support-hero__input_btn">
+              <button className="coin-support-hero__input-btn">
                 <img src="/assets/icons/arrow-right-2.svg" />
               </button>
             </div>

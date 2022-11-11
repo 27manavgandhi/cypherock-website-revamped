@@ -5,8 +5,8 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
   return (
     <div key={coinDetail.id}>
       <div style={{ backgroundColor: index % 2 == 0 ? `#FAFAFA` : `#fff` }}>
-        <div className="assets">
-          <div className="assets-coin__icon-conatiner">
+        <div className="coin-support__assets">
+          <div className="coin-support__assets-icon-conatiner">
             <img
               src={
                 coinDetail.coinIcon === undefined
@@ -20,10 +20,12 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
                 coinDetail.symbol.slice(1)}
             </div>
           </div>
-          <div className="coin-details">
-            <div className="assets-coin__name">{coinDetail.name}</div>
+          <div className="coin-support__coin-details">
+            <div className="coin-support__assets-coin-name">
+              {coinDetail.name}
+            </div>
             <button
-              className="assets-coin__desktop-btn"
+              className="coin-support__assets-coin-desktop-btn"
               value={coinDetail.chain}
               onClick={(e) => {
                 e.preventDefault();
@@ -32,7 +34,9 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
             >
               {coinDetail.chain}
             </button>
-            <div className="assets-coin__btn">{coinDetail.chain}</div>
+            <div className="coin-support__assets-coin-btn">
+              {coinDetail.chain}
+            </div>
           </div>
         </div>
       </div>
