@@ -16,6 +16,13 @@ const testimonials = [
     customerImage: "/assets/images/personalities/tonycrusoe.jpg",
   },
   {
+    tweetLink: "https://twitter.com/0xBarboza/status/1587035249221177344",
+    tweet: `Be Your Own Bank @CypherockWallet`,
+    customer: "Aaron Barboza",
+    customerProfile: "Crypto Trader",
+    customerImage: "/assets/images/personalities/aaron.jpg",
+  },
+  {
     tweet: `The fact that one is not required to store his seed in the open is game changing. You guys have created an amazing product.`,
     tweet2: "I am quite impressed. Kudos!",
     customer: "Sathvik",
@@ -32,6 +39,15 @@ const testimonials = [
     customerImage: "/assets/images/personalities/krishna_yogi.jpeg",
   },
   {
+    tweetLink: "https://twitter.com/Arnav_ct/status/1570383337797324807",
+    tweet: `Thanks a ton to the team @CypherockWallet for sending this across`,
+    tweet2:
+      "Love supporting innovation whenever I can Hell of a day to get your first hardware wallet",
+    customer: "Arnav Bhardwaj",
+    customerProfile: "Senior Growth Marketing Manager @cointelegraph",
+    customerImage: "/assets/images/personalities/arnav.jpg",
+  },
+  {
     tweetLink: "https://twitter.com/MalviyaOp/status/1569990337845919745",
     tweet: `Just recieved my @CypherockWallet wallet. Now I have a multi-sig hardware wallet where I don't need to store any seed-phrase.`,
     tweet2: `Can't wait to put this to work.`,
@@ -46,8 +62,16 @@ const testimonials = [
     customerProfile: "Crypto Trader",
     customerImage: "/assets/images/personalities/smartytrader.crypto.jpg",
   },
+  {
+    tweetLink: "https://twitter.com/Cryptoking/status/1420841219379273728",
+    tweet: `New hardware wallet. I met the team in India at a conference 1 year ago and they brought their product to market!!`,
+    tweet2: `Congrats guys. @CypherockWallet love the sleek design!`,
+    customer: "Crypto King",
+    customerProfile: "Social Media Influencer",
+    customerImage: "/assets/images/personalities/crypto-king.jpg",
+  },
 ];
 
 export const testimonials1 = testimonials.slice(0, 3);
-export const testimonials2 = testimonials.slice(2, 5);
-export const testimonials3 = [...testimonials.slice(4), testimonials[0]];
+export const testimonials2 = testimonials.slice(3, 6);
+export const testimonials3 = testimonials.slice(6);

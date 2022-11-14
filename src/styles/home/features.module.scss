@@ -105,6 +105,10 @@
           @apply pr-4 pb-4 basis-1/2;
           @apply xl:basis-1/4;
 
+          &:last-child {
+            @apply pr-0;
+          }
+
           .hero-features-subsidiary-card__container {
             @apply flex-between flex-col rounded-lg w-full h-full;
             @apply p-8;

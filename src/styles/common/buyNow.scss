@@ -11,7 +11,10 @@
     @apply lg:px-[156px];
 
     .buy-now__container {
-      @apply cy-section-container hero-gradient py-[60px] px-6 rounded-lg w-full relative overflow-hidden;
+      background: url("/assets/images/home/buy-now-bg.png");
+      background-size: cover;
+      background-position: center;
+      @apply cy-section-container py-[60px] px-6 rounded-lg w-full relative overflow-hidden;
       @apply sm:text-center sm:py-[106px] sm:px-8;
       @apply lg:text-left lg:px-[72px];
 
@@ -45,15 +48,23 @@
         }
       }
 
-      .buy-now__desktop-image {
-        background-image: url("/assets/images/home/wallet-cards.png");
-        background-position: center;
-        background-size: cover;
+      // .buy-now__desktop-image {
+      //   background-image: url("/assets/images/home/wallet-cards.png");
+      //   background-position: center;
+      //   background-size: cover;
 
-        @apply absolute top-0 left-0 translate-x-[20%] z-0;
-        @apply lg:w-[600px] lg:h-[600px] lg:translate-x-[93%];
-        @apply xl:left-[inherit] xl:right-0 xl:translate-x-[20%];
-        @apply 2xl:left-[inherit] 2xl:right-0 2xl:translate-x-[20%];
+      //   @apply absolute top-0 left-0 translate-x-[20%] z-0;
+      //   @apply lg:w-[600px] lg:h-[600px] lg:translate-x-[93%];
+      //   @apply xl:left-[inherit] xl:right-0 xl:translate-x-[20%];
+      //   @apply 2xl:left-[inherit] 2xl:right-0 2xl:translate-x-[20%];
+      // }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .buy-now__wrapper {
+      .buy-now__container {
+        @apply hero-gradient;
       }
     }
   }

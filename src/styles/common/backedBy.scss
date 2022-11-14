@@ -56,6 +56,10 @@
           .backed-by__image-item-img {
             @apply w-[100px] h-[100px] mb-2;
           }
+
+          .backed-by__image-item-subtext {
+            @apply text-[#B0AEA7] mt-2 text-[12px];
+          }
         }
       }
     }

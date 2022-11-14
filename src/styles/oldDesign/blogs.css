@@ -38,15 +38,26 @@
 }
 .blog-heading {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
   font-style: normal;
-  font-weight: bold;
-  font-size: 45px;
   line-height: 50px;
   /* identical to box height, or 111% */
   text-align: center;
   font-family: "Lato", sans-serif;
   color: #1e3147;
+  margin-bottom: 90px;
+}
+
+.blog-heading__text {
+  font-weight: bold;
+  font-size: 45px;
+}
+
+.blog-heading__subtext {
+  font-size: 30px;
+  font-weight: normal;
 }
 
 .blog-content {
@@ -63,7 +74,8 @@
 
 .blog-heading__text {
   width: 45%;
-  margin-bottom: 90px;
+  margin-bottom: 10px;
+  font-weight: bold;
 }
 
 .blog-container {
@@ -415,10 +427,18 @@ p.post-text {
   }
 
   .blog-heading {
-    font-size: 24px;
     margin-top: 50px;
     padding-top: 20px;
   }
+
+  .blog-heading__text {
+    font-size: 24px;
+  }
+
+  .blog-heading__subtext {
+    font-size: 20px;
+  }
+
   .blog-container {
     padding: 50px 0px 0px;
     height: fit-content;
@@ -465,10 +485,10 @@ p.post-text {
   .blog-heading {
     margin-top: 0px;
     padding-top: 0px;
+    margin-bottom: 80px;
   }
   .blog-heading__text {
     width: 90%;
-    margin-bottom: 80px;
   }
   .blog-image__div {
     height: auto;
