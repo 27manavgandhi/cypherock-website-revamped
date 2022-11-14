@@ -1,8 +1,7 @@
 @layer components {
   .not-found__wrapper {
-    width: 100%;
     @apply pt-[140px] hero-gradient;
-    @apply lg:pt-0;
+    @apply lg:pt-0 w-full;
     .not-found__container {
       width: 100%;
       @apply h-screen flex items-center flex-col justify-between;
@@ -10,15 +9,11 @@
       overflow: hidden;
 
       .not-found__typography {
-        color: #fff;
-        width: 70%;
-        line-height: 1;
-        @apply text-center;
+        @apply text-center text-[#fff] w-[70%] leading-none;
         @apply lg:text-start lg:relative lg:z-10 lg:pl-[80px];
 
         .not-found__heading {
-          line-height: 1;
-          @apply text-5xl font-bold;
+          @apply text-5xl font-bold leading-none;
           @apply sm:text-7xl lg:text-[80px];
         }
         .not-found__heading-span {
@@ -39,7 +34,7 @@
       .not-found__img-container {
         overflow: hidden;
         @apply w-full;
-        @apply lg:w-auto lg:absolute  lg:top-[0%]  lg:right-[0%]  lg:translate-y-[30%] lg:z-0;
+        @apply lg:w-auto lg:absolute  lg:top-[0%]  lg:right-[0%]  lg:translate-y-[15%] lg:z-0;
 
         .not-found__img-mobile {
           width: 100%;
