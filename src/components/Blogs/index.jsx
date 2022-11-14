@@ -52,7 +52,6 @@ export default function Blogs({ posts }) {
                             src={meta.creatorImg}
                             variant="avatar"
                             className="avatar_image"
-                            style={{ objectFit: "none" }}
                           />
                           <div className="blog-preview__profile-label">
                             {meta.creator} on {meta.date}
