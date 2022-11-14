@@ -4,94 +4,98 @@
   * For use in HowItWorks/SeedlessWallet/index.astro component.
   */
 @layer components {
-  .hiw-seedless__container {
-    @apply flex-center flex-col bg-cyBackground-dark relative overflow-hidden bg-[#1E1E1E];
+  .hiw-seedless__wrapper {
+    @apply bg-[#1E1E1E];
     @apply px-8 py-[104px];
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px] lg:py-[104px];
 
-    .hiw-seedless__heading-container {
-      @apply mb-[104px];
+    .hiw-seedless__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
 
-      .hiw-seedless__heading-title {
-        @apply text-gradient-silver font-bold text-center;
-        @apply text-[48px] mb-6;
-        @apply sm:text-6xl;
-      }
+      .hiw-seedless__heading-container {
+        @apply mb-[104px];
 
-      .hiw-seedless__heading-subtitle {
-        @apply text-[#B7B0AB] text-[28px] text-center;
-      }
-    }
-
-    .hiw-seedless__cards-container {
-      @apply w-full;
-      @apply mb-[104px];
-
-      .hiw-seedless-card__container {
-        @apply flex flex-col max-w-[500px] mr-auto;
-        @apply mb-[90px];
-        @apply lg:w-full lg:flex-row lg:justify-between lg:items-center lg:max-w-[inherit] lg:mr-0;
-
-        &:last-child {
-          @apply mb-0;
+        .hiw-seedless__heading-title {
+          @apply text-gradient-silver font-bold text-center;
+          @apply text-[48px] mb-6;
+          @apply sm:text-6xl;
         }
 
-        .hiw-seedless-card__index {
-          @apply block text-gradient-gold font-bold;
-          @apply text-[48px] mb-10;
-          @apply sm:mb-16;
-          @apply lg:hidden lg:mb-8;
+        .hiw-seedless__heading-subtitle {
+          @apply text-[#B7B0AB] text-[28px] text-center;
         }
+      }
 
-        .hiw-seedless-card__content {
-          @apply flex flex-col order-2;
-          @apply lg:order-1 lg:w-[50%] lg:mr-4;
+      .hiw-seedless__cards-container {
+        @apply w-full;
+        @apply mb-[104px];
+
+        .hiw-seedless-card__container {
+          @apply flex flex-col max-w-[500px] mr-auto;
+          @apply mb-[90px];
+          @apply lg:w-full lg:flex-row lg:justify-between lg:items-center lg:max-w-[inherit] lg:mr-0;
+
+          &:last-child {
+            @apply mb-0;
+          }
 
           .hiw-seedless-card__index {
-            @apply hidden;
-            @apply lg:block;
+            @apply block text-gradient-gold font-bold;
+            @apply text-[48px] mb-10;
+            @apply sm:mb-16;
+            @apply lg:hidden lg:mb-8;
           }
 
-          .hiw-seedless-card__title {
-            @apply text-gradient-silver;
-            @apply text-[36px] mb-6;
-            @apply sm:text-[48px];
+          .hiw-seedless-card__content {
+            @apply flex flex-col order-2;
+            @apply lg:order-1 lg:w-[50%] lg:mr-4;
+
+            .hiw-seedless-card__index {
+              @apply hidden;
+              @apply lg:block;
+            }
+
+            .hiw-seedless-card__title {
+              @apply text-gradient-silver;
+              @apply text-[36px] mb-6;
+              @apply sm:text-[48px];
+            }
+
+            .hiw-seedless-card__description {
+              @apply text-[#EEE8DB] text-[20px];
+              @apply sm:text-[28px];
+            }
+
+            .hiw-seedless-card__action-link {
+              @apply text-cyTextLight text-[20px] font-bold underline underline;
+              @apply sm:text-[28px];
+            }
           }
 
-          .hiw-seedless-card__description {
-            @apply text-[#EEE8DB] text-[20px];
-            @apply sm:text-[28px];
-          }
+          .hiw-seedless-card__image-container {
+            @apply order-1 w-full h-auto mb-10;
+            @apply sm:mb-16;
+            @apply lg:order-2 lg:w-[40%] lg:mb-0 lg:max-w-[500px];
 
-          .hiw-seedless-card__action-link {
-            @apply text-cyTextLight text-[20px] font-bold underline underline;
-            @apply sm:text-[28px];
-          }
-        }
-
-        .hiw-seedless-card__image-container {
-          @apply order-1 w-full h-auto mb-10;
-          @apply sm:mb-16;
-          @apply lg:order-2 lg:w-[40%] lg:mb-0 lg:max-w-[500px];
-
-          .hiw-seedless-card__image {
-            @apply w-full h-auto;
+            .hiw-seedless-card__image {
+              @apply w-full h-auto;
+            }
           }
         }
       }
-    }
 
-    .hiw-seedless__action-container {
-      @apply flex-center flex-col;
+      .hiw-seedless__action-container {
+        @apply flex-center flex-col;
 
-      .hiw-seedless__action-text {
-        @apply text-[#D3D1DB] text-[20px] mb-10 text-center;
-      }
+        .hiw-seedless__action-text {
+          @apply text-[#D3D1DB] text-[20px] mb-10 text-center;
+        }
 
-      .hiw-seedless__action-btn {
-        @apply w-full;
-        @apply sm:w-[inherit];
+        .hiw-seedless__action-btn {
+          @apply w-full;
+          @apply sm:w-[inherit];
+        }
       }
     }
   }

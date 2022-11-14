@@ -5,13 +5,16 @@
   */
 @layer components {
   .hero-how-it-works-heading__wrapper {
-    @apply p-8 bg-cyBackground-dark2;
-    @apply md:py-[64px] md:px-[40px];
-    @apply lg:py-[104px] lg:px-[156px];
+    @apply bg-cyBackground-dark2;
+    .hero-how-it-works-heading__container {
+      @apply cy-section-container p-8 flex-center flex-col;
+      @apply md:py-[64px];
+      @apply lg:py-[104px];
+    }
   }
 
   .hero-how-it-works-heading__title {
-    @apply text-gradient-silver text-[40px] mr-0 text-center mb-20;
+    @apply text-gradient-silver text-[40px] mr-0 text-center mb-20 font-bold;
     @apply md:text-[56px] md:mb-16;
     @apply lg:text-6xl;
   }
@@ -22,7 +25,7 @@
   }
 
   .hero-how-it-works-heading__end-heading {
-    @apply text-cyTextLight text-[33px] text-center pt-4;
+    @apply text-cyTextLight text-[33px] text-center pt-4 font-bold;
     @apply md:text-6xl md:pt-28;
   }
 }
@@ -32,7 +35,6 @@
     @apply bg-[#21201C] hero-gradient flex-1 px-6 py-8 rounded-sm mb-2;
     @apply md:px-8 md:py-8;
     @apply lg:mr-2;
-
     &:last-child {
       @apply mr-0;
     }
@@ -81,11 +83,15 @@
 }
 
 @layer components {
-  .hero-how-it-works-keyframes__container {
+  .hero-how-it-works-keyframes__wrapper {
     @apply bg-cyBackground-dark2 text-cyTextLight;
     @apply px-8 py-[104px];
     @apply sm:px-10;
     @apply md:px-[156px];
+  }
+
+  .hero-how-it-works-keyframes__container {
+    @apply cy-section-container bg-cyBackground-dark2 text-cyTextLight;
 
     .hero-how-it-works-keyframes-first-item__container {
       @apply flex-center flex-col mb-[104px];
@@ -94,11 +100,11 @@
       .hero-how-it-works-keyframes-first-item__img {
         @apply mb-8 w-full h-auto;
         @apply sm:mb-20;
-        @apply lg:w-[272px] lg:h-[272px];
+        @apply lg:w-[272px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-first-item__title {
-        @apply text-gradient-silver text-[40px] text-center;
+        @apply text-gradient-silver text-[40px] text-center font-bold;
         @apply sm:text-6xl sm:pb-4;
       }
     }
@@ -111,14 +117,14 @@
       .hero-how-it-works-keyframes-item__img {
         @apply mb-8 w-full h-auto;
         @apply sm:mb-20;
-        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-[272px];
+        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-item__content {
         @apply lg:flex lg:flex-col lg:w-[595px];
 
         .hero-how-it-works-keyframes-item__title {
-          @apply text-gradient-silver text-[40px] text-center;
+          @apply text-gradient-silver text-[40px] text-center font-bold;
           @apply sm:text-6xl sm:pb-4;
           @apply lg:text-left;
         }

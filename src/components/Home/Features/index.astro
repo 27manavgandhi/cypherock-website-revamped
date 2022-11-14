@@ -3,58 +3,65 @@ import CoreCard from "./CoreCard.astro";
 import SubsidiaryCard from "./SubsidiaryCard.astro";
 ---
 
-<section class="hero-features__container">
-  <div class="hero-features__text-container">
-    <h2 class="hero-features__title">And that's not all</h2>
-    <h3 class="hero-features__subtitle">
-      Cypherock gives you features that others thought was not possible. Without
-      compromising Security.
-    </h3>
-  </div>
+<section class="hero-features__wrapper">
+  <div class="hero-features__container">
+    <div class="hero-features__text-container">
+      <h2 class="hero-features__title">And that's not all</h2>
+      <h3 class="hero-features__subtitle">
+        Cypherock gives you features that others thought was not possible.
+        Without compromising security.
+      </h3>
+    </div>
 
-  <div class="hero-features__core-cards-container">
-    <div class="hero-features__core-cards-left-container">
-      <CoreCard
-        image="/assets/images/home/4-wallets-in-1.png"
-        title="4 hardware wallets in one wallet"
+    <div class="hero-features__core-cards-container">
+      <div class="hero-features__core-cards-left-container">
+        <CoreCard
+          image="/assets/images/home/4-wallets-in-1.png"
+          title="4 hardware wallets in one wallet"
+        />
+      </div>
+
+      <div class="hero-features__core-cards-right-container">
+        <CoreCard
+          link="/features/no-backup"
+          image="/assets/images/home/seedless.png"
+          title="Seedless"
+        />
+        <CoreCard
+          image="/assets/images/home/inheritance.png"
+          title="Inheritance Solution"
+        />
+      </div>
+    </div>
+
+    <div class="hero-features__subsidiary-cards-container">
+      <SubsidiaryCard
+        image="/assets/icons/vault.svg"
+        title="Use It as Vault to Secure Other Seed Phrases."
+        color="green1"
+        link="/features/vault"
+      />
+      <SubsidiaryCard
+        image="/assets/icons/stress-free.svg"
+        title="Stress-Free Wallet Updates/ Other Wallets can steal your funds. We can't."
+        color="green2"
+      />
+      <SubsidiaryCard
+        image="/assets/icons/multisig.svg"
+        title="Similar security to Multi-sig wallets without the complexity"
+        color="purple1"
+      />
+      <SubsidiaryCard
+        image="/assets/icons/environment.svg"
+        title="New Standard of Environment Damage Proof"
+        color="purple2"
       />
     </div>
 
-    <div class="hero-features__core-cards-right-container">
-      <CoreCard image="/assets/images/home/seedless.png" title="Seedless" />
-      <CoreCard
-        image="/assets/images/home/inheritance.png"
-        title="Inheritance Solution"
-      />
+    <div class="hero-features__action">
+      <a class="cy-btn cy-btn-secondary" href="/features">
+        <span>See full list of features</span>
+      </a>
     </div>
-  </div>
-
-  <div class="hero-features__subsidiary-cards-container">
-    <SubsidiaryCard
-      image="/assets/icons/vault.svg"
-      title="Use It as Vault to Secure Other Seed Phrases."
-      color="green1"
-    />
-    <SubsidiaryCard
-      image="/assets/icons/stress-free.svg"
-      title="Stress-Free Wallet Updates/ Other Wallets can steal your funds. We can't."
-      color="green2"
-    />
-    <SubsidiaryCard
-      image="/assets/icons/multisig.svg"
-      title="Similar security to Multi-sig wallets without the complexity"
-      color="purple1"
-    />
-    <SubsidiaryCard
-      image="/assets/icons/environment.svg"
-      title="New Standard of Environment Damage Proof"
-      color="purple2"
-    />
-  </div>
-
-  <div class="hero-features__action">
-    <a class="btn btn-secondary" href="#">
-      <span>See full list of features</span>
-    </a>
   </div>
 </section>

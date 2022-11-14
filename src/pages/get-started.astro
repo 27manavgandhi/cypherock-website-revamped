@@ -1,11 +1,12 @@
 ---
 // Old Design, need to be replaced
 import "@styles/oldDesign/app.css";
+import allSeo from "@utils/seo";
 import Layout from "@layouts/DefaultLayout.astro";
 
 import GetStarted from "@components/GetStarted";
 ---
 
-<Layout title="Cypherock" oldSupport={true}>
+<Layout seo={allSeo.getStarted} oldSupport={true}>
   <GetStarted client:load />
 </Layout>

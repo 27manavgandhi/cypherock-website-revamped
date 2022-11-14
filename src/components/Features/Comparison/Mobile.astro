@@ -24,30 +24,60 @@ const { comparison } = Astro.props;
             class:list={[
               "features-comparison__mobile-card-row",
               "features-comparison__mobile-card-row-1",
-              { "features-comparison__mobile-card-row-active": elem.cypherock },
+              "features-comparison__mobile-card-row-active",
             ]}
           >
-            Cypherock X1
+            <p class="features-comparison__mobile-card-row-text">
+              Cypherock X1
+            </p>
+            <p class="features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.cypherock
+                    ? "/assets/icons/check.svg"
+                    : "/assets/icons/cross.svg"
+                }
+                alt={elem.cypherock ? "Checkmark" : "Cross"}
+              />
+            </p>
           </div>
 
           <div
             class:list={[
               "features-comparison__mobile-card-row",
               "features-comparison__mobile-card-row-2",
-              { "features-comparison__mobile-card-row-active": elem.ledger },
             ]}
           >
-            Ledger
+            <p class="features-comparison__mobile-card-row-text">Ledger</p>
+            <p class="features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.ledger
+                    ? "/assets/icons/check.svg"
+                    : "/assets/icons/cross.svg"
+                }
+                alt={elem.ledger ? "Checkmark" : "Cross"}
+              />
+            </p>
           </div>
 
           <div
             class:list={[
               "features-comparison__mobile-card-row",
               "features-comparison__mobile-card-row-3",
-              { "features-comparison__mobile-card-row-active": elem.trezor },
             ]}
           >
-            Trezor
+            <p class="features-comparison__mobile-card-row-text">Trezor</p>
+            <p class="features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.trezor
+                    ? "/assets/icons/check.svg"
+                    : "/assets/icons/cross.svg"
+                }
+                alt={elem.trezor ? "Checkmark" : "Cross"}
+              />
+            </p>
           </div>
         </div>
       );

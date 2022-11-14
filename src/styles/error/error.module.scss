@@ -1,57 +1,62 @@
 @layer components {
-  .not-found__container {
+  .not-found__wrapper {
     width: 100%;
-    @apply h-screen pt-[140px] flex items-center flex-col hero-gradient justify-between;
+    @apply pt-[140px] hero-gradient;
     @apply lg:pt-0;
-    @apply lg:flex-row   lg:h-screen lg:relative;
-    overflow: hidden;
-    .not-found__typography {
-      color: #fff;
-      width: 70%;
-      line-height: 1;
-      @apply text-center;
-      @apply lg:text-start lg:relative lg:z-10 lg:pl-[80px];
-
-      .not-found__heading {
-        line-height: 1;
-        @apply text-5xl font-bold;
-        @apply sm:text-7xl lg:text-[80px];
-      }
-      .not-found__heading-span {
-        @apply text-gradient-gold;
-        @apply text-5xl font-bold;
-        @apply sm:text-7xl lg:text-[80px];
-      }
-      .not-found__sub-heading {
-        line-height: 1;
-        @apply text-3xl lg:text-[48px];
-      }
-      .not-found__muted-text {
-        @apply my-5 text-base text-muted;
-        @apply sm:text-2xl;
-      }
-    }
-
-    .not-found__img-container {
+    .not-found__container {
+      width: 100%;
+      @apply h-screen flex items-center flex-col justify-between;
+      @apply lg:flex-row lg:h-screen lg:relative;
       overflow: hidden;
-      @apply w-full;
-      @apply lg:w-auto lg:absolute  lg:top-[0%]  lg:right-[0%]  lg:translate-y-[30%] lg:z-0;
 
-      .not-found__img-mobile {
-        width: 100%;
-        height: 100%;
-        @apply sm:hidden;
-        @apply lg:hidden;
-      }
-      .not-found__img-tab {
-        width: 100%;
-        @apply hidden  hero-gradient;
-        @apply sm:block lg:hidden;
+      .not-found__typography {
+        color: #fff;
+        width: 70%;
+        line-height: 1;
+        @apply text-center;
+        @apply lg:text-start lg:relative lg:z-10 lg:pl-[80px];
+
+        .not-found__heading {
+          line-height: 1;
+          @apply text-5xl font-bold;
+          @apply sm:text-7xl lg:text-[80px];
+        }
+        .not-found__heading-span {
+          @apply text-gradient-gold;
+          @apply text-5xl font-bold;
+          @apply sm:text-7xl lg:text-[80px];
+        }
+        .not-found__sub-heading {
+          line-height: 1;
+          @apply text-3xl lg:text-[48px];
+        }
+        .not-found__muted-text {
+          @apply my-5 text-base text-muted;
+          @apply sm:text-2xl;
+        }
       }
 
-      .not-found__img-desktop {
-        @apply hidden sm:hidden;
-        @apply lg:block;
+      .not-found__img-container {
+        overflow: hidden;
+        @apply w-full;
+        @apply lg:w-auto lg:absolute  lg:top-[0%]  lg:right-[0%]  lg:translate-y-[30%] lg:z-0;
+
+        .not-found__img-mobile {
+          width: 100%;
+          height: 100%;
+          @apply sm:hidden;
+          @apply lg:hidden;
+        }
+        .not-found__img-tab {
+          width: 100%;
+          @apply hidden  hero-gradient;
+          @apply sm:block lg:hidden;
+        }
+
+        .not-found__img-desktop {
+          @apply hidden sm:hidden;
+          @apply lg:block;
+        }
       }
     }
   }

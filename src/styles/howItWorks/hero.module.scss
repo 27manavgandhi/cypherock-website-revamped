@@ -4,29 +4,31 @@
   * For use in HowItWorks/hero.astro component.
   */
 @layer components {
-  .hiw-hero__container {
+  .hiw-hero__wrapper {
     @extend .hero-gradient;
-
-    @apply flex-center flex-col h-[70vh] relative overflow-hidden;
 
     @apply px-8;
     @apply sm:px-10;
     @apply lg:px-[156px];
 
-    .hiw-hero__title {
-      @apply text-gradient-gold text-center;
-      @apply text-[36px] mb-[86px] font-bold pt-10;
-      @apply sm:text-[56px];
-      @apply lg:text-6xl lg:pt-20;
-    }
+    .hiw-hero__container {
+      @apply cy-section-container flex-center flex-col h-[70vh] relative overflow-hidden;
 
-    .hiw-hero__btn-container {
-      @apply w-full flex-center;
+      .hiw-hero__title {
+        @apply text-gradient-gold text-center pb-4;
+        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply sm:text-[56px];
+        @apply lg:text-6xl lg:pt-20;
+      }
 
-      a,
-      btn {
-        @apply w-full;
-        @apply sm:w-fit;
+      .hiw-hero__btn-container {
+        @apply w-full flex-center;
+
+        a,
+        btn {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
       }
     }
   }

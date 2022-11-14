@@ -30,21 +30,16 @@
           @apply sm:text-[40px];
           @apply lg:mb-8;
         }
-        .about-hero__content-description {
-          @apply text-[#B9B2B0];
-          @apply text-[20px];
-          @apply sm:text-[28px];
+
+        .about-hero__content-img-mobile {
+          @apply w-full h-auto m-auto max-w-[300px];
+          @apply lg:hidden;
         }
-      }
 
-      .about-hero__content-img-mobile {
-        @apply w-full h-auto m-auto max-w-[300px];
-        @apply lg:hidden;
-      }
-
-      .about-hero__content-img-desktop {
-        @apply hidden;
-        @apply lg:block lg:w-[400px] lg:h-[auto];
+        .about-hero__content-img-desktop {
+          @apply hidden;
+          @apply lg:block lg:w-[400px] lg:h-[auto];
+        }
       }
     }
   }

@@ -341,8 +341,8 @@ export default function Faq() {
                         <svg
                           className="MuiSvgIcon-root"
                           focusable="false"
-                          viewBox="0 0 24 24"
-                          ariaHidden="true"
+                          view-box="0 0 24 24"
+                          aria-hidden="true"
                           style={{
                             color: "rgba(255,255,255,0.4)",
                             marginRight: "1rem",

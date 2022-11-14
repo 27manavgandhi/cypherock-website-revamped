@@ -6,11 +6,11 @@ const comparison = [
   {
     parameter: "More than 1000+ Assets supported",
     cypherock: true,
-    ledger: false,
-    trezor: false,
+    ledger: true,
+    trezor: true,
   },
   {
-    parameter: "No insecure seed phrase",
+    parameter: "No seed phrase backup required",
     cypherock: true,
     ledger: false,
     trezor: false,
@@ -31,12 +31,12 @@ const comparison = [
     parameter: "Open Source",
     cypherock: true,
     ledger: false,
-    trezor: false,
+    trezor: true,
   },
   {
-    parameter: "Eal 5+ secure element",
+    parameter: "EAL5+ secure element",
     cypherock: true,
-    ledger: false,
+    ledger: true,
     trezor: false,
   },
   {
@@ -48,9 +48,11 @@ const comparison = [
 ];
 ---
 
-<div class="features-comparison__wrapper">
-  <h2 class="features-comparison__title">How do we compare?</h2>
+<section class="features-comparison__wrapper">
+  <div class="features-comparison__container">
+    <h2 class="features-comparison__title">How do we compare?</h2>
 
-  <Mobile comparison={comparison} />
-  <Desktop comparison={comparison} />
-</div>
+    <Mobile comparison={comparison} />
+    <Desktop comparison={comparison} />
+  </div>
+</section>
