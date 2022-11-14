@@ -1,0 +1,58 @@
+---
+import "@styles/videoPopup.scss";
+---
+
+<section id="video-popup"></section>
+
+<script>
+  function popupHtml(link) {
+    return `
+    <section class="video-popup__wrapper">
+      <div class="video-popup__container">
+      <div class="video-popup__heading-container">
+        <button class="video-popup__close-icon" id="video-popup-close">
+          <img src="/assets/icons/close.svg"/>
+        </button>
+      </div>
+
+      <div class="video-popup__video-container">
+        <iframe
+          src=\"${link}\"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+      </div>
+    </section>
+ `;
+  }
+
+  const timePopup = false;
+
+  function handleKeyDown(e) {
+    if (e.code === "Escape") {
+      closePopup();
+    }
+  }
+
+  function closePopup() {
+    const body = document.getElementsByTagName("body")[0];
+    const element = document.getElementById("video-popup");
+    element.innerHTML = "";
+    window.removeEventListener("keydown", handleKeyDown);
+    body.style["overflow-y"] = "scroll";
+  }
+
+  function openPopup(videoLink) {
+    const body = document.getElementsByTagName("body")[0];
+    const element = document.getElementById("video-popup");
+    element.innerHTML = popupHtml(videoLink);
+
+    const closeIcon = document.getElementById("video-popup-close");
+    closeIcon.onclick = closePopup;
+    window.addEventListener("keydown", handleKeyDown);
+    body.style["overflow-y"] = "hidden";
+  }
+
+  window.openVideoPopup = openPopup;
+</script>

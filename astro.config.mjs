@@ -10,6 +10,6 @@ export default defineConfig({
   integrations: [react(), tailwind(), mdx()],
   output: "server",
   adapter: node({
-    mode: "standalone",
+    mode: "middleware",
   }),
 });

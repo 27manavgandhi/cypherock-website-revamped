@@ -1,23 +1,28 @@
 ---
 import "@styles/oldDesign/app.css";
+import allSeo from "@utils/seo";
 import DefaultLayout from "@layouts/DefaultLayout.astro";
 import NewsletterSubscriptionBox from "@components/Common/NewsletterSubscriptionBox";
 
 export interface Props {
-  title: string;
   frontmatter: {
     date: string;
     title: string;
     heroImage: string;
     creatorImg: string;
     creator: string;
+    noSubscriptionBox?: boolean;
   };
 }
 
-const { frontmatter: meta } = Astro.props;
+const { frontmatter: meta, url } = Astro.props;
 ---
 
-<DefaultLayout title="Cypherock" oldSupport={true} withPaddings={false}>
+<DefaultLayout
+  seo={allSeo.newsletter(meta, url)}
+  oldSupport={true}
+  withPaddings={false}
+>
   <div class="newsletter-main">
     <div class={"blog-heading-root"}></div>
     <div class="container-fluid blog__container-div">
@@ -51,21 +56,25 @@ const { frontmatter: meta } = Astro.props;
         </div>
       </div>
     </div>
-    <div class="newsletter-subscribe-section__wrapper">
-      <div class="newsletter-subscribe-section__container">
-        <div class="newsletter-subscribe-section__text-container">
-          <h2 class="newsletter-subscribe-section__text-header">
-            Subscribe to Cypherock's Weekly Crypto Round-Up
-          </h2>
-          <div class="newsletter-subscribe-section__text-caption">
-            Current events in Crypto Security, DApps, and what caught our eye in
-            the world of web3 brought to you by team Cypherock
+    {
+      !meta.noSubscriptionBox && (
+        <div class="newsletter-subscribe-section__wrapper">
+          <div class="newsletter-subscribe-section__container">
+            <div class="newsletter-subscribe-section__text-container">
+              <h2 class="newsletter-subscribe-section__text-header">
+                Subscribe to Cypherock's Weekly Crypto Round-Up
+              </h2>
+              <div class="newsletter-subscribe-section__text-caption">
+                Current events in Crypto Security, DApps, and what caught our
+                eye in the world of web3 brought to you by team Cypherock
+              </div>
+            </div>
+            <div class="newsletter-subscribe-section__button-container">
+              <NewsletterSubscriptionBox size="sm" client:load />
+            </div>
           </div>
         </div>
-        <div class="newsletter-subscribe-section__button-container">
-          <NewsletterSubscriptionBox size="sm" client:load />
-        </div>
-      </div>
-    </div>
+      )
+    }
   </div>
 </DefaultLayout>

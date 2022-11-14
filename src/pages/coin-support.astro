@@ -1,0 +1,17 @@
+---
+import Layout from "@layouts/DefaultLayout.astro";
+import "@styles/coinSupport/index.scss";
+import { CoinSupportHero } from "../components/CoinSupport/Hero/CoinSupportHero";
+// import { AssetDetails } from "../components/CoinSupport/AssetDetails/AssetDetails";
+import { CoinSupport } from "../components/CoinSupport/RequestNewTokens/RequestNewTokens";
+import BuyNow from "@components/Common/BuyNow/index.astro";
+---
+
+<Layout title="CoinSupport">
+  <main>
+    <CoinSupportHero client:visible />
+    <!-- <AssetDetails client:visible /> -->
+    <CoinSupport client:visible />
+    <BuyNow />
+  </main>
+</Layout>

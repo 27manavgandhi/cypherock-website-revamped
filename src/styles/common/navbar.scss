@@ -1,12 +1,19 @@
-@use "../variables.scss";
 @use "../global.scss";
 
 @layer components {
   .nav-wrapper {
     // @extend .hero-gradient;
-    max-width: variables.$maxWidth;
     @apply flex justify-center items-center w-full text-cyTextLight-30;
     @apply absolute top-0 right-1/2 translate-x-1/2 z-10;
+
+    a {
+      color: inherit;
+      @apply no-underline;
+      &:hover {
+        color: inherit;
+        @apply no-underline;
+      }
+    }
   }
 
   .nav-container {
@@ -51,6 +58,7 @@
       @apply w-full hover:bg-cyNeutral-60;
 
       a {
+        color: inherit;
         @apply w-full inline-block px-10 py-4;
       }
     }

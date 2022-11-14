@@ -44,31 +44,33 @@ const backedBy = [
 ];
 ---
 
-<div class="backed-by__container">
-  <h3 class="backed-by__title">Backed by the best</h3>
-  <div class="backed-by__icons-container">
-    {
-      icons.map((elem) => (
-        <img src={elem.image} alt={elem.name} class="backed-by__icons-item" />
-      ))
-    }
-  </div>
-  <div class="backed-by__divider"></div>
+<section class="backed-by__wrapper">
+  <div class="backed-by__container">
+    <h3 class="backed-by__title">Backed by the best</h3>
+    <div class="backed-by__icons-container">
+      {
+        icons.map((elem) => (
+          <img src={elem.image} alt={elem.name} class="backed-by__icons-item" />
+        ))
+      }
+    </div>
+    <div class="backed-by__divider"></div>
 
-  <div class="backed-by__images-container">
-    {
-      backedBy.map((elem) => (
-        <div class="backed-by__image-item">
-          <img
-            class="backed-by__image-item-img"
-            src={elem.image}
-            alt={elem.name}
-          />
-          <div class="backed-by__image-item-text">{elem.name}</div>
-        </div>
-      ))
-    }
-  </div>
+    <div class="backed-by__images-container">
+      {
+        backedBy.map((elem) => (
+          <div class="backed-by__image-item">
+            <img
+              class="backed-by__image-item-img"
+              src={elem.image}
+              alt={elem.name}
+            />
+            <div class="backed-by__image-item-text">{elem.name}</div>
+          </div>
+        ))
+      }
+    </div>
 
-  <div class="backed-by__many-text">And many more</div>
-</div>
+    <div class="backed-by__many-text">And many more</div>
+  </div>
+</section>

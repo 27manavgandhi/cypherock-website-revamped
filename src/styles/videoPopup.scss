@@ -1,0 +1,45 @@
+@use "./global.scss";
+
+/**
+  * For use in Popups/Video/index.astro component.
+  */
+@layer components {
+  .video-popup__wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 900;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(255, 255, 255, 0.23);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    @apply p-[10px] flex-center;
+
+    .video-popup__heading-container{
+      @apply flex justify-end mb-8;
+    }
+
+    .video-popup__container {
+      @apply relative;
+      overflow: hidden;
+      color: #fff;
+      border-radius: 4px;
+      @apply hero-gradient;
+      @apply rounded-[8px];
+      @apply flex flex-col justify-center;
+      @apply py-4 px-4;
+      @apply sm:py-6 sm:px-6;
+
+      .video-popup__video-container {
+        @apply py-2 px-2 h-[256px] w-[320px];
+        @apply sm:h-[400px] sm:w-[640px];
+        @apply lg:py-10 lg:px-10;
+
+        iframe {
+          @apply w-full h-full;
+        }
+      }
+    }
+  }
+}
