@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AssetCard } from "./AssetCard";
-import { Pagination } from "./pagination";
+import { Pagination } from "./Pagination";
 export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
   const [currentPage, setCurrentPage] = useState(1);
   const [cardsPerPage, setCardsPerPage] = useState(12);
