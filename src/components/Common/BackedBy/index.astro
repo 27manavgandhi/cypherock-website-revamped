@@ -24,22 +24,27 @@ const backedBy = [
   {
     image: "/assets/images/personalities/stefan-george.png",
     name: "Stefan George",
+    designation: "Co-Founder & CTO Gnosis",
   },
   {
     image: "/assets/images/personalities/sandeep-nailwal.png",
     name: "Sandeep Nailwal",
+    designation: "Co-Founder & CTO Polygon",
   },
   {
     image: "/assets/images/personalities/mahin-gupta.png",
     name: "Mahin Gupta",
+    designation: "Co-Founder Liminal & Zebpay",
   },
   {
     image: "/assets/images/personalities/prasanna-sankar.png",
     name: "Prasanna Sankar",
+    designation: "Co-Founder & CTO Rippling",
   },
   {
     image: "/assets/images/personalities/furqan-rydhan.png",
     name: "Furqan Rydhan",
+    designation: "Founder thirdweb",
   },
 ];
 ---
@@ -66,6 +71,7 @@ const backedBy = [
               alt={elem.name}
             />
             <div class="backed-by__image-item-text">{elem.name}</div>
+            <div class="backed-by__image-item-subtext">{elem.designation}</div>
           </div>
         ))
       }

@@ -9,11 +9,23 @@
   }
 
   .home-hero__wrapper {
-    @apply hero-gradient relative overflow-hidden flex-grow flex-center;
+    background: url("/assets/images/home/hero-bg.png");
+    background-position: center;
+    background-size: cover;
+    @apply relative overflow-hidden flex-grow flex-center;
+    @apply px-8 py-16;
+    @apply sm:px-20 sm:py-[104px];
+    @apply xl:px-[156px] xl:py-[104px];
   }
 
   .home-hero__container {
-    @apply flex-center flex-col cy-section-container;
+    @apply flex-between cy-section-container;
+    @apply lg:w-full;
+  }
+
+  .home-hero__text-wrapper {
+    @apply flex-center flex-col;
+    @apply lg:justify-start lg:items-start;
 
     @apply px-8;
     @apply md:px-0;
@@ -21,6 +33,7 @@
 
   .home-hero__text-container {
     @apply text-cyTextLight text-center z-[1];
+    @apply lg:text-left;
 
     @apply mb-9;
     @apply md:mb-[72px];
@@ -30,7 +43,7 @@
     @apply font-normal;
 
     @apply text-5xl mb-4;
-    @apply md:text-6xl;
+    @apply md:text-[44px];
   }
 
   .home-hero__text-2 {
@@ -38,7 +51,7 @@
 
     @apply text-5xl;
     @apply sm:text-6xl;
-    @apply md:text-7xl;
+    @apply md:text-[52px];
   }
 
   .home-hero__btn_container {
@@ -63,30 +76,30 @@
   }
 
   .home-hero__device-image {
-    @apply absolute z-[0];
-    @apply w-[550px] h-auto;
+    @apply absolute z-[0] bottom-0 left-[50%] w-[70%] h-auto translate-y-[40%] translate-x-[-50%];
+    @apply lg:max-w-[595px] lg:h-auto lg:w-[45%] lg:relative lg:translate-y-0 lg:translate-x-0;
 
-    @apply hidden;
-    @apply sm:top-[unset] sm:bottom-0 sm:block sm:translate-x-0 sm:translate-y-[40%];
-    @apply lg:top-1/2 lg:right-0 lg:translate-x-1/4 lg:translate-y-[-10%];
+    // @apply hidden;
+    // @apply sm:top-[unset] sm:bottom-0 sm:block sm:translate-x-0 sm:translate-y-[40%];
+    // @apply lg:top-1/2 lg:right-0 lg:translate-x-[-10%] lg:translate-y-[-50%];
   }
 }
 
 @layer components {
   .home-hero-banner__wrapper {
-    @apply bg-cyBackground-light;
+    @apply bg-[#101010];
   }
 
   .home-hero-banner__container {
-    @apply bg-cyBackground-dark text-cyTextLight flex-between z-[1] relative m-auto cy-section-container;
+    @apply bg-[#101010] text-cyTextLight flex-between z-[1] relative m-auto cy-section-container;
 
     @apply px-8 py-8 translate-y-0 rounded-none;
 
     @apply flex-col;
     @apply sm:flex-row;
 
-    @apply sm:py-8 sm:px-10 sm:translate-y-[-50%] sm:w-[90%] sm:rounded-md sm:mb-[-60px];
-    @apply lg:w-[80%] lg:py-10 lg:px-[80px];
+    // @apply sm:py-8 sm:px-10 sm:translate-y-[-50%] sm:w-[90%] sm:rounded-md sm:mb-[-60px];
+    // @apply lg:w-[80%] lg:py-10 lg:px-[80px];
   }
 
   .home-hero-banner__left-container {
