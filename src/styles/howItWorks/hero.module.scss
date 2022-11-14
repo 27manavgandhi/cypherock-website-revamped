@@ -5,7 +5,10 @@
   */
 @layer components {
   .hiw-hero__wrapper {
-    @extend .hero-gradient;
+    background: linear-gradient(180deg, #111111 0%, #282424 100%);
+    background-image: url("/assets/images/how-it-works/bg.png");
+    background-size: cover;
+    background-position: center;
 
     @apply px-8;
     @apply sm:px-10;
@@ -13,23 +16,53 @@
 
     .hiw-hero__container {
       @apply cy-section-container flex-center flex-col h-[70vh] relative overflow-hidden;
+      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0;
 
-      .hiw-hero__title {
+      .hiw-hero__title-mobile {
         @apply text-gradient-gold text-center pb-4;
         @apply text-[36px] mb-[86px] font-bold pt-10;
-        @apply sm:text-[56px];
-        @apply lg:text-6xl lg:pt-20;
+        @apply sm:hidden;
+      }
+
+      .hiw-hero__title {
+        line-height: 73px !important;
+        @apply hidden;
+        @apply text-center pb-4;
+        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply sm:text-[56px] sm:flex sm:flex-col;
+        @apply lg:text-6xl lg:pt-20 lg:text-left;
+      }
+
+      .hiw-hero__title-highlight {
+        @apply text-gradient-gold;
+      }
+
+      .hiw-hero__title-nohighlight {
+        @apply text-cyTextLight font-normal;
       }
 
       .hiw-hero__btn-container {
         @apply w-full flex-center;
+        @apply lg:justify-start;
 
         a,
-        btn {
+        button {
           @apply w-full;
           @apply sm:w-fit;
         }
       }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .hiw-hero__wrapper {
+      background-image: url("/assets/images/how-it-works/bg-tab.png");
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hiw-hero__wrapper {
+      background-image: url("/assets/images/how-it-works/bg-mobile.png");
     }
   }
 }
