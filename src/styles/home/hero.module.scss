@@ -9,7 +9,7 @@
   }
 
   .home-hero__wrapper {
-    background: url("/assets/images/home/hero-bg.png");
+    background-image: url("/assets/images/home/hero-bg.png");
     background-position: center;
     background-size: cover;
     @apply relative overflow-hidden flex-grow flex-center;
@@ -82,6 +82,18 @@
     // @apply hidden;
     // @apply sm:top-[unset] sm:bottom-0 sm:block sm:translate-x-0 sm:translate-y-[40%];
     // @apply lg:top-1/2 lg:right-0 lg:translate-x-[-10%] lg:translate-y-[-50%];
+  }
+
+  @media (max-width: 1024px) {
+    .home-hero__wrapper {
+      background-image: url("/assets/images/home/hero-bg-tab.png");
+    }
+  }
+
+  @media (max-width: 640px) {
+    .home-hero__wrapper {
+      background-image: url("/assets/images/home/hero-bg-mobile.png");
+    }
   }
 }
 
