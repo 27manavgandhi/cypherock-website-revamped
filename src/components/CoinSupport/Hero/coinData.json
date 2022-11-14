@@ -1,6 +1,6 @@
 [
   {
-    "id": "iodlks",
+    "id": "btc",
     "coinIcon": "/assets/icons/bitcoin.png",
     "symbol": "Btc",
     "name": "Bitcoin",
@@ -8,7 +8,7 @@
     "chainDesktop": "Bitcoin"
   },
   {
-    "id": "iodsfhksdfkf",
+    "id": "eth",
     "coinIcon": "/assets/icons/eth.png",
     "symbol": "Eth",
     "name": "Ethereum",
@@ -16,7 +16,7 @@
     "chainDesktop": "Ethereum Chain"
   },
   {
-    "id": "iodsfsakdhf",
+    "id": "dash",
     "coinIcon": "/assets/icons/dashcoin.png",
     "symbol": "Dash",
     "name": "Dash",
@@ -24,7 +24,7 @@
     "chainDesktop": "Dash"
   },
   {
-    "id": "iodsfhf",
+    "id": "ltc",
     "coinIcon": "/assets/icons/litecoin.png",
     "symbol": "Ltc",
     "name": "Litecoin",
@@ -32,7 +32,7 @@
     "chainDesktop": "Litecoin"
   },
   {
-    "id": "tetfnaser",
+    "id": "doge",
     "coinIcon": "/assets/icons/dogecoin.png",
     "symbol": "Doge",
     "name": "Dogecoin",
@@ -40,36 +40,12 @@
     "chainDesktop": "Doge"
   },
   {
-    "id": "khaldfje",
-    "coinIcon": "/assets/icons/usdt-coin.png",
-    "symbol": "Usdt",
-    "name": "Tether Coin",
-    "chain": "Ethereum",
-    "chainDesktop": "Ethereum Chain"
-  },
-  {
-    "id": "teksblkdther",
-    "coinIcon": "/assets/icons/usdc-coin.png",
-    "symbol": "Usdc",
-    "name": "USDC Coin",
-    "chain": "Ethereum",
-    "chainDesktop": "Ethereum Chain"
-  },
-  {
-    "id": "tethelsdr",
+    "id": "near",
     "coinIcon": "/assets/icons/near.png",
     "symbol": "Near",
     "name": "Near",
     "chain": "Near",
     "chainDesktop": "Near"
-  },
-  {
-    "id": "dlfkn",
-    "coinIcon": "/assets/icons/erc.svg",
-    "symbol": "ERC20 Tokens",
-    "name": "300+ ERC20 Tokens",
-    "chain": "Ethereum",
-    "chainDesktop": "Ethereum Chain"
   },
   {
     "id": "tether",

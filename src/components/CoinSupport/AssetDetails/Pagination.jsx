@@ -45,16 +45,20 @@ export const Pagination = ({
             </button>
           </div>
           {pageDecrementBtn}
-          {pageNumbers.map((pageNumber) => {
-            if (
-              pageNumber < maxPageNumberLimit + 1 &&
-              pageNumber > minPageNumberLimit
-            ) {
+          {pageNumbers
+            .filter((pageNumber) => {
+              return (
+                pageNumber < maxPageNumberLimit + 1 &&
+                pageNumber > minPageNumberLimit
+              );
+            })
+            .map((pageNumber) => {
               return (
                 <div
+                  key={pageNumber}
                   className={
                     currentPage === pageNumber
-                      ? "pagination-number-active"
+                      ? `pagination-number-active`
                       : "pagination-number"
                   }
                 >
@@ -63,10 +67,7 @@ export const Pagination = ({
                   </button>
                 </div>
               );
-            } else {
-              return null;
-            }
-          })}
+            })}
           {pageIncrementBtn}
           <div className="pagination-icon">
             <button

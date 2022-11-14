@@ -27,12 +27,12 @@ export const NewToken = () => {
   const modifyCoins = (i) => {
     if (i === 0) {
       setCoins((c) => [
+        ...c,
         {
           coinName: "",
           coinLink: "",
           uid: coins[coins.length - 1] + 1,
         },
-        ...c,
       ]);
     } else {
       const tempCoins = [...coins];

@@ -50,6 +50,7 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
 
             {currentCard.map((coinDetail, index) => (
               <AssetCard
+                key={coinDetail.id}
                 coinDetail={coinDetail}
                 index={index}
                 chainBtnHandler={chainBtnHandler}
