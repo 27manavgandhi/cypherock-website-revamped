@@ -6,9 +6,9 @@
 @layer components {
   .about-hero__wrapper {
     @apply hero-gradient;
-    @apply px-8 py-[94px];
+    @apply px-8 pt-[94px];
     @apply sm:px-10;
-    @apply lg:px-[156px] lg:py-[156px];
+    @apply lg:px-[156px] lg:py-[100px];
     .about-hero__container {
       @apply cy-section-container;
       @apply flex justify-end items-start flex-col text-cyTextLight;
@@ -17,7 +17,7 @@
         @apply text-gradient-silver;
         @apply text-[40px] mb-8 font-bold pt-12;
         @apply sm:text-[56px];
-        @apply lg:text-6xl lg:pt-20 lg:mb-12;
+        @apply lg:text-[60px] lg:pt-20 lg:mb-[100px];
       }
 
       .about-hero__content {
@@ -46,7 +46,7 @@
 
         .about-hero__content-img-desktop {
           @apply hidden;
-          @apply lg:block lg:w-[273px] lg:h-[auto];
+          @apply lg:block lg:w-[400px] lg:h-[auto];
         }
       }
     }
