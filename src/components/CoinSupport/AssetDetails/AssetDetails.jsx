@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { AssetCard } from "./AssetCard";
 import { Pagination } from "./Pagination";
+
 export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
   const [currentPage, setCurrentPage] = useState(1);
   const [cardsPerPage, setCardsPerPage] = useState(12);
@@ -13,7 +14,44 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
   const indexOfFirstCard = indexOfLastCard - cardsPerPage;
   const currentCard = searchToken.slice(indexOfFirstCard, indexOfLastCard);
 
-  const paginate = (pageNumber) => setCurrentPage(pageNumber);
+  const paginationRef = useRef();
+  const tableRef = useRef();
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [searchToken]);
+
+  const onPaginateClick = () => {
+    function isInViewport(element) {
+      const rect = element.getBoundingClientRect();
+      return (
+        rect.top >= 0 &&
+        rect.left >= 0 &&
+        rect.bottom <=
+          (window.innerHeight || document.documentElement.clientHeight) &&
+        rect.right <=
+          (window.innerWidth || document.documentElement.clientWidth)
+      );
+    }
+
+    setTimeout(() => {
+      if (tableRef.current && paginationRef.current) {
+        const currentScroll = window.pageYOffset;
+        const rect = tableRef.current.getBoundingClientRect();
+        if (!isInViewport(paginationRef.current)) {
+          window.scroll({
+            top: rect.y + currentScroll,
+          });
+        }
+      }
+    }, 0);
+  };
+
+  const paginate = (pageNumber) => {
+    setCurrentPage(pageNumber);
+    onPaginateClick();
+  };
+
   const handlePrevbtn = () => {
     setCurrentPage(currentPage - 1);
 
@@ -21,6 +59,8 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
       setmaxPageNumberLimit(maxPageNumberLimit - pageNumberLimit);
       setminPageNumberLimit(minPageNumberLimit - pageNumberLimit);
     }
+
+    onPaginateClick();
   };
   const handleNextbtn = () => {
     setCurrentPage(currentPage + 1);
@@ -29,12 +69,14 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
       setmaxPageNumberLimit(maxPageNumberLimit + pageNumberLimit);
       setminPageNumberLimit(minPageNumberLimit + pageNumberLimit);
     }
+
+    onPaginateClick();
   };
   return (
     <>
       <section className="coin-support-asset-details__wrapper">
         <div className="coin-support-asset-details__container">
-          <div className="coin-support-asset-details__body">
+          <div ref={tableRef} className="coin-support-asset-details__body">
             <div className="coin-support-assets__nav">
               <div className="coin-support-assets__nav-coin-icon-conatiner">
                 <div>Symbol</div>
@@ -67,6 +109,7 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
           handleNextbtn={handleNextbtn}
           maxPageNumberLimit={maxPageNumberLimit}
           minPageNumberLimit={minPageNumberLimit}
+          ref={paginationRef}
         />
       </section>
     </>

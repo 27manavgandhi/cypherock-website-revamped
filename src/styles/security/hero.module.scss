@@ -15,7 +15,7 @@
     .security-hero__container {
       @apply pt-[94px];
       z-index: 2;
-      @apply cy-section-container flex-col relative overflow-hidden min-h-screen;
+      @apply cy-section-container flex-col relative overflow-hidden max-h-[1512px] h-screen;
 
       .security-hero__text-content-container {
         @apply lg:w-[64%] px-[18px] sm:px-[32px];
@@ -53,6 +53,10 @@
           .security-hero__subtitle-icon {
             @apply hidden;
             @apply lg:block lg:mr-6;
+          }
+
+          &:hover {
+            @apply underline;
           }
         }
       }

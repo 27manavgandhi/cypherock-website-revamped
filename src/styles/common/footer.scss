@@ -160,7 +160,7 @@
       @apply sm:order-1;
 
       .footer-end-credits__icon {
-        @apply sm:mr-4;
+        @apply sm:mr-4 h-[30px] w-auto;
       }
       .footer-end-credits__divider {
         @apply w-[1px] h-[8px] bg-cyBackground-light;

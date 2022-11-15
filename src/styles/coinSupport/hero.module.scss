@@ -4,40 +4,57 @@
   */
 @layer components {
   .coin-support-hero__wrapper {
-    height: 100vh;
     @apply hero-gradient;
+    @apply px-8 py-16 pt-[148px];
+    @apply sm:px-10 sm:py-[104px] sm:pt-[216px];
+    @apply lg:px-[156px] lg:py-[104px] lg:pt-[227px];
 
     .coin-support-hero__container {
-      height: 100vh;
-      @apply hero-gradient;
+      @apply hero-gradient h-full w-full;
       @apply cy-section-container;
-      @apply flex items-center flex-col justify-center px-[32px];
-      @apply sm:flex-row sm:flex-wrap;
+      // @apply flex items-center flex-col justify-center;
+      // @apply sm:flex-row sm:flex-wrap;
 
       .coin-support-hero__body {
-        @apply sm:flex sm:flex-wrap;
+        @apply flex-center flex-col;
+        @apply sm:flex-between sm:flex-row sm:flex-wrap;
 
         .coin-support-hero__typography {
           width: 100%;
-          @apply flex items-center;
-          @apply sm:text-left sm:basis-3/5;
-          @apply lg:basis-3/5;
+          @apply flex items-center flex-col justify-between;
+          @apply sm:text-left sm:basis-3/5 sm:items-start;
+          @apply lg:basis-3/5 lg:max-w-[665px];
 
           .coin-support-hero__subheading {
             @apply text-[48px] sm:text-[48px] text-gradient-gold font-bold text-center;
+            @apply lg:mb-[72px];
           }
         }
 
         .coin-support-hero__icon {
-          @apply p-[20px];
+          @apply p-[20px] max-w-[160px];
           @apply sm:basis-2/5 sm:grow;
-          @apply lg:basis-2/5 lg:p-[0px];
+          @apply lg:basis-2/5 lg:p-[0px] lg:max-w-[385.97px];
         }
 
-        .coin-support-hero__input-container {
+        .coin-support-hero__input-container-mobile {
           @apply flex w-full;
-          @apply sm:mt-[64px] sm:basis-[100%];
-          @apply lg:basis-3/5 lg:mt-[0px];
+          @apply sm:mt-[64px];
+          @apply lg:mt-[0px] lg:hidden;
+
+          .coin-support-hero__input-box {
+            color: #fff;
+            @apply sm:w-full bg-[#443F36];
+            @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
+          }
+          .coin-support-hero__input-btn {
+            @apply bg-cyBackground-light rounded-r-lg min-w-[45px] flex-center;
+          }
+        }
+        .coin-support-hero__input-container {
+          @apply hidden w-full;
+          @apply sm:mt-[64px];
+          @apply lg:mt-[0px] lg:flex;
 
           .coin-support-hero__input-box {
             color: #fff;

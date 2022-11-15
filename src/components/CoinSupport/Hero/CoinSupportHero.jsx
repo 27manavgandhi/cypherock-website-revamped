@@ -31,11 +31,22 @@ export const CoinSupportHero = () => {
               <div className="coin-support-hero__subheading">
                 Coin Supported
               </div>
+              <div className="coin-support-hero__input-container">
+                <input
+                  className="coin-support-hero__input-box"
+                  placeholder="Search your favourite tokens"
+                  value={inputFeild}
+                  onChange={(e) => inputHandler(e.target.value)}
+                />
+                <button className="coin-support-hero__input-btn">
+                  <img src="/assets/icons/arrow-right-2.svg" />
+                </button>
+              </div>
             </div>
             <div className="coin-support-hero__icon">
               <img src="/assets/images/support-coin/hero-icon.png" alt="" />
             </div>
-            <div className="coin-support-hero__input-container">
+            <div className="coin-support-hero__input-container-mobile">
               <input
                 className="coin-support-hero__input-box"
                 placeholder="Search your favourite tokens"

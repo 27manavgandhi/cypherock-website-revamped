@@ -16,7 +16,7 @@
 
       .features-hiw__title {
         @apply text-gradient-silver font-bold;
-        @apply text-[36px] mb-16;
+        @apply text-[36px] mb-16 pb-2;
         @apply sm:text-[56px] sm:mb-[104px];
         @apply lg:text-6xl;
       }

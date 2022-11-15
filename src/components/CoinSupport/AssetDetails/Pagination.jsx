@@ -1,40 +1,45 @@
-export const Pagination = ({
-  cardsPerPage,
-  totalCards,
-  paginate,
-  handlePrevbtn,
-  handleNextbtn,
-  maxPageNumberLimit,
-  minPageNumberLimit,
-  currentPage,
-}) => {
-  const pageNumbers = [];
+import React from "react";
 
-  for (let i = 1; i <= Math.ceil(totalCards / cardsPerPage); i++) {
-    pageNumbers.push(i);
-  }
+export const Pagination = React.forwardRef(
+  (
+    {
+      cardsPerPage,
+      totalCards,
+      paginate,
+      handlePrevbtn,
+      handleNextbtn,
+      maxPageNumberLimit,
+      minPageNumberLimit,
+      currentPage,
+    },
+    ref
+  ) => {
+    const pageNumbers = [];
 
-  let pageIncrementBtn = null;
-  if (pageNumbers.length > maxPageNumberLimit) {
-    pageIncrementBtn = (
-      <li style={{ listStyleType: "none" }} onClick={handleNextbtn}>
-        <span>...</span>
-      </li>
-    );
-  }
+    for (let i = 1; i <= Math.ceil(totalCards / cardsPerPage); i++) {
+      pageNumbers.push(i);
+    }
 
-  let pageDecrementBtn = null;
-  if (minPageNumberLimit >= 1) {
-    pageDecrementBtn = (
-      <li style={{ listStyleType: "none" }} onClick={handlePrevbtn}>
-        <span>...</span>
-      </li>
-    );
-  }
+    let pageIncrementBtn = null;
+    if (pageNumbers.length > maxPageNumberLimit) {
+      pageIncrementBtn = (
+        <li style={{ listStyleType: "none" }} onClick={handleNextbtn}>
+          <span>...</span>
+        </li>
+      );
+    }
 
-  return (
-    <>
-      <div className="pagination__wrapper">
+    let pageDecrementBtn = null;
+    if (minPageNumberLimit >= 1) {
+      pageDecrementBtn = (
+        <li style={{ listStyleType: "none" }} onClick={handlePrevbtn}>
+          <span>...</span>
+        </li>
+      );
+    }
+
+    return (
+      <div className="pagination__wrapper" ref={ref}>
         <div className="pagination__body">
           <div className="pagination-icon">
             <button
@@ -83,6 +88,6 @@ export const Pagination = ({
           </div>
         </div>
       </div>
-    </>
-  );
-};
+    );
+  }
+);

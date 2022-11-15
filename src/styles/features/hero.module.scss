@@ -9,7 +9,7 @@
 
     @apply px-8 py-[94px] relative overflow-hidden min-h-[700px];
     @apply sm:px-10;
-    @apply lg:px-[156px] lg:py-[156px];
+    @apply lg:px-[156px] lg:py-[156px] lg:pt-[192px];
 
     .features-hero__container {
       @apply cy-section-container flex-center flex-col relative z-[1];
@@ -18,7 +18,7 @@
         @apply text-gradient-gold text-center font-bold;
         @apply text-[48px] font-bold pt-12;
         @apply sm:text-[56px];
-        @apply lg:text-6xl lg:pt-20;
+        @apply lg:text-6xl lg:pt-0;
       }
 
       .features-hero__subtitle {
@@ -30,7 +30,7 @@
     }
 
     .features-hero__image {
-      @apply absolute bottom-0 left-[50%] w-full max-w-[450px];
+      @apply absolute bottom-0 left-[50%] w-full max-w-[622px];
       @apply translate-x-[-50%] translate-y-[44%] z-0;
     }
   }
