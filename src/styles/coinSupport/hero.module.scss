@@ -15,19 +15,16 @@
       @apply sm:flex-row sm:flex-wrap;
 
       .coin-support-hero__body {
-        @apply flex items-center flex-col justify-between;
-        @apply sm:justify-center sm:flex-row sm:flex-wrap;
-        @apply lg:justify-start;
+        @apply sm:flex sm:flex-wrap;
 
         .coin-support-hero__typography {
-          color: #fff;
           width: 100%;
-          @apply text-3xl  font-medium text-center;
-          @apply sm:font-thin sm:pl-[20px] sm:text-left sm:basis-3/5 sm:text-5xl;
+          @apply flex items-center;
+          @apply sm:text-left sm:basis-3/5;
           @apply lg:basis-3/5;
 
-          .coin-support-hero__sub_heading {
-            @apply text-4xl sm:text-5xl text-gradient-gold font-bold;
+          .coin-support-hero__subheading {
+            @apply text-[48px] sm:text-[48px] text-gradient-gold font-bold text-center;
           }
         }
 
@@ -37,17 +34,17 @@
           @apply lg:basis-2/5 lg:p-[0px];
         }
 
-        .coin-support-hero__input_container {
+        .coin-support-hero__input-container {
           @apply flex w-full;
-          @apply sm:mt-[64px] sm:basis-11/12;
+          @apply sm:mt-[64px] sm:basis-[100%];
           @apply lg:basis-3/5 lg:mt-[0px];
 
-          .coin-support-hero__input_box {
+          .coin-support-hero__input-box {
             color: #fff;
-            @apply bg-[#443F36];
+            @apply sm:w-full bg-[#443F36];
             @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
           }
-          .coin-support-hero__input_btn {
+          .coin-support-hero__input-btn {
             @apply bg-cyBackground-light rounded-r-lg min-w-[45px] flex-center;
           }
         }

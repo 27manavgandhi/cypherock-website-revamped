@@ -7,23 +7,31 @@
   .features-hero__wrapper {
     @extend .hero-gradient;
 
-    @apply px-8 py-[94px];
+    @apply px-8 py-[94px] relative overflow-hidden min-h-[700px];
     @apply sm:px-10;
     @apply lg:px-[156px] lg:py-[156px];
 
     .features-hero__container {
-      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+      @apply cy-section-container flex-center flex-col relative z-10;
 
       .features-hero__title {
         @apply text-gradient-gold text-center font-bold;
-        @apply text-[48px] mb-7 font-bold pt-12;
-        @apply sm:text-[56px] sm:mb-[104px];
+        @apply text-[48px] font-bold pt-12;
+        @apply sm:text-[56px];
         @apply lg:text-6xl lg:pt-20;
       }
 
-      .features-hero__image {
-        @apply w-full flex-center max-w-[881px] m-auto;
+      .features-hero__subtitle {
+        @apply text-cyTextLight text-center font-normal mb-7;
+        @apply text-[28px];
+        @apply sm:mb-[104px] sm:text-[40px];
+        @apply lg:mt-11;
       }
+    }
+
+    .features-hero__image {
+      @apply absolute bottom-0 left-[50%] w-full max-w-[450px];
+      @apply translate-x-[-50%] translate-y-[44%] z-0;
     }
   }
 }

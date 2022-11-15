@@ -27,9 +27,14 @@ const { frontmatter: meta, url } = Astro.props;
     <div class={"blog-heading-root"}></div>
     <div class="container-fluid blog__container-div">
       <div class="blog--created__at">{meta.date}</div>
-      <h1 class="blog-heading" style={{ marginTop: "17px" }}>
-        <div class="blog-heading__text">{meta.title}</div>
-      </h1>
+      <div class="blog-heading" style={{ marginTop: "17px" }}>
+        <h1 class="blog-heading__text">{meta.title}</h1>
+        {
+          meta.subTitle && (
+            <h2 class="blog-heading__subtext">{meta.subTitle}</h2>
+          )
+        }
+      </div>
       <div class="container-fluid"></div>
       <div class="blog-image__div">
         <img src={meta.heroImage} style={{ maxHeight: 680 }} />
@@ -45,9 +50,20 @@ const { frontmatter: meta, url } = Astro.props;
               />
             )
           }
-          <div class="blog-profile__label">
-            {meta.creator ? `${meta.creator} on ${meta.date}` : meta.date}
-          </div>
+          {
+            meta.creator && meta.creatorLink && (
+              <div class="blog-profile__label">
+                <a href={meta.creatorLink} target="_blank">
+                  {meta.creator}
+                </a>
+              </div>
+            )
+          }
+          {
+            meta.creator && !meta.creatorLink && (
+              <div class="blog-profile__label">{meta.creator}</div>
+            )
+          }
         </div>
         <div class="row blog__frame" style={{ overflowX: "hidden" }}>
           <div class="blog__container">

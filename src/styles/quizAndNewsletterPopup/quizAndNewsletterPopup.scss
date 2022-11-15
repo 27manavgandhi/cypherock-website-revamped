@@ -17,22 +17,28 @@
     @apply p-[10px] flex justify-center items-center;
 
     .quiz-newsletter-popup__body {
-      @apply relative;
+      @apply relative overflow-hidden;
       overflow: hidden;
       min-width: 360px;
-      max-height: 900px;
-      @apply lg:h-[900px];
       color: #fff;
       border-radius: 4px;
       @apply hero-gradient;
       @apply py-[16px] px-[24px];
       @apply flex flex-col justify-center;
-      @apply sm:rounded-[8px];
-      @apply lg:pr-[0] lg:py-[156px] lg:pl-[56px];
+      @apply sm:rounded-[8px] sm:px-8 sm:py-16;
+      @apply lg:py-[104px] lg:px-[96px] lg:pr-[350px];
+      @apply lg:max-h-[900px] lg:max-w-[1200px];
+
+      .quiz-newsletter-popup__cross-icon {
+        @apply absolute top-[10px] right-[10px] sm:right-[20px] sm:top-[20px] lg:right-[30px] lg:top-[30px] z-20;
+        .quiz-newsletter-popup__header_cross_button {
+          cursor: pointer;
+        }
+      }
 
       .quiz-newsletter-popup__header__vector-conatiner {
-        @apply flex flex-col items-center justify-center;
-        @apply sm:flex-row sm:gap-x-[20px] sm:justify-start;
+        @apply flex flex-col items-center justify-center relative z-10;
+        @apply sm:flex-row sm:gap-x-[20px] sm:justify-start sm:mb-16;
 
         .quiz-newsletter-popup__header__vector {
           img {
@@ -41,19 +47,14 @@
             @apply lg:mx-[10px];
           }
         }
-        .quiz-newsletter-popup__cross-icon {
-          @apply absolute top-[10px] right-[10px] lg:right-[30px] lg:top-[30px];
-          .quiz-newsletter-popup__header_cross_button {
-            cursor: pointer;
-          }
-        }
       }
       .quiz-newsletter-popup__heading {
         @apply font-normal text-center mt-[18px];
         font-size: 25px;
         color: #fff;
-        @apply sm:mt-[0] sm:text-[40px];
+        @apply sm:mt-[0] sm:text-[40px] sm:text-left;
       }
+
       .quiz-newsletter-popup__subheading {
         @apply text-gradient-gold font-bold text-center pb-[32px];
         font-size: 40px;
@@ -61,7 +62,7 @@
         @apply lg:leading-none;
       }
       .quiz-newsletter-popup__list {
-        @apply sm:mt-[32px] lg:mt-[0px];
+        @apply sm:mb-[64px];
         .quiz-newsletter-popup__list__item {
           list-style: none;
           @apply flex  text-[16px] font-normal pb-[11px];
@@ -77,9 +78,8 @@
         }
       }
       .quiz-newsletter-popup__input_container {
-        @apply flex flex-col text-cyText;
+        @apply flex flex-col text-cyText w-full;
         @apply sm:flex-row sm:gap-x-[10px] sm:mt-[32px];
-        @apply lg:sm:mt-[80px];
 
         .quiz-newsletter-popup__input {
           @apply w-full px-[32px] py-[12px] mb-[4px];
@@ -93,18 +93,24 @@
         }
       }
       .quiz-newsletter-popup__text {
-        @apply text-muted text-center text-[16px] mt-[10px];
-        @apply sm:text-[21px] font-normal lg:text-[18px];
+        @apply text-muted text-center text-[16px] mt-[10px] text-left;
+        @apply sm:text-left;
+        @apply font-normal lg:text-[18px];
         @apply lg:text-start;
       }
     }
 
     .quix-newsletter-popup__content {
-      @apply sm:flex sm:justify-end sm:pt-[16px];
-      @apply lg:mt-[80px] lg:justify-between lg:pt-[0px];
+      @apply relative z-10;
+      @apply sm:flex sm:w-full;
+      @apply lg:justify-between lg:pt-[0px];
+      .quix-newsletter-popup__section_one {
+        @apply w-full;
+      }
     }
     .quiz-newsletter-popup__image {
-      @apply hidden;
+      @apply hidden absolute;
+      @apply top-[50%] right-0 translate-y-[-40%] translate-x-[45%] z-0 w-[650px] h-auto;
       @apply lg:block;
     }
   }
