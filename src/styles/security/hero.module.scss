@@ -10,6 +10,8 @@
     background-image: url("/assets/images/security/hero-bg.png");
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
+
     .security-hero__container {
       @apply pt-[94px];
       z-index: 2;
@@ -58,6 +60,7 @@
         @apply w-full mb-8;
         @apply sm:mb-[104px];
         @apply sm:flex sm:flex-col sm:items-center;
+        @apply lg:items-start;
 
         .security-hero__action-btn,
         .security-hero__action-btn-mobile {
