@@ -5,16 +5,17 @@
   */
 @layer components {
   .home-hero__section-wrapper {
-    @apply h-screen flex flex-col;
+    @apply flex flex-col h-[inherit];
+    @apply sm:h-screen;
   }
 
   .home-hero__wrapper {
     background-image: url("/assets/images/home/hero-bg.png");
     background-position: center;
     background-size: cover;
-    @apply relative overflow-hidden flex-grow flex-center;
+    @apply relative overflow-hidden flex-grow flex-center h-screen;
     @apply px-8 py-16;
-    @apply sm:px-20 sm:py-[104px];
+    @apply sm:px-20 sm:py-[104px] sm:h-[inherit];
     @apply xl:px-[156px] xl:py-[104px];
   }
 
@@ -42,14 +43,14 @@
   .home-hero__text-1 {
     @apply font-normal;
 
-    @apply text-5xl mb-4;
+    @apply text-[40px] mb-4;
     @apply md:text-[44px];
   }
 
   .home-hero__text-2 {
     @apply font-bold;
 
-    @apply text-5xl;
+    @apply text-[48px];
     @apply sm:text-6xl;
     @apply md:text-[52px];
   }

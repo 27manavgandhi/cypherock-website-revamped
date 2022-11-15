@@ -67,7 +67,7 @@ export const NewToken = () => {
       <div className="coin-support-new-token__container">
         <div className="coin-support-new-token__body">
           <div className="coin-support-new-token__heading">
-            Request coin-support-new tokens
+            Request new tokens
           </div>
 
           <div className="coin-support-new-token__input-container">
