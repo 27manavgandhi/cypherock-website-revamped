@@ -191,6 +191,7 @@ import "@styles/quizAndNewsletterPopup/index.scss";
             "Successfully Subscribed. Thanks for Subscribing :)",
             "success"
           );
+          sessionStorage.setItem("subs", "true");
         } else {
           window.showSnackbar(
             "Some Error Occured. Please Try Again Later :(",
@@ -212,13 +213,43 @@ import "@styles/quizAndNewsletterPopup/index.scss";
     form.addEventListener("submit", onSubmit);
   }
 
-  setTimeout(() => {
-    const lastOpenTime = localStorage.getItem("quiz-newsletter-open-at");
+  const handleOpenPopupTrigger = () => {
+    const lastCount = sessionStorage.getItem("countPopped");
+    const isSubscribed = localStorage.getItem("subs");
+    if (lastCount === null) {
+      sessionStorage.setItem("countPopped", 1);
+      if (isSubscribed !== "true") {
+        openPopup();
+      }
+    } else {
+      const count = parseInt(sessionStorage.getItem("countPopped"));
+      sessionStorage.setItem("countPopped", count + 1);
+      if (count < 1) {
+        if (isSubscribed !== "true") {
+          openPopup();
+        }
+      }
+    }
+  };
 
-    if (lastOpenTime && new Date().getTime() - lastOpenTime < 1000 * 60 * 30) {
-      return;
+  function onInactive(cb, ms) {
+    var wait = setTimeout(cb, ms);
+
+    function onAcitivity() {
+      clearTimeout(wait);
+      wait = setTimeout(cb, ms);
     }
 
-    openPopup();
-  }, 6000);
+    document.addEventListener("scroll", onAcitivity);
+    document.addEventListener("mousemove", onAcitivity);
+    document.addEventListener("mousedown", onAcitivity);
+    document.addEventListener("mouseup", onAcitivity);
+    document.addEventListener("keydown", onAcitivity);
+    document.addEventListener("keyup", onAcitivity);
+    document.addEventListener("focus", onAcitivity);
+  }
+
+  setTimeout(() => {
+    onInactive(handleOpenPopupTrigger, 6000);
+  }, 30 * 1000);
 </script>
