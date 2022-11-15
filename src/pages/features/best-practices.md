@@ -4,7 +4,7 @@ title: "Best practices of storing your X1 Cards"
 description: "Learn how to best secure your X1 cards to avoid any form of physical attack carried out to compromise funds secured within your Cypherock X1."
 date: "November 07, 2022"
 readTime: 7
-heroImage: "/assets/images/features/blogs/stress-free.jpeg"
+heroImage: "/assets/images/features/blogs/best-practices.jpeg"
 seoTitle: "How to best secure your Cypherock X1 cards"
 seoDescription: "Learn how to best secure your X1 cards to avoid any form of physical attack carried out to compromise funds secured within your Cypherock X1."
 noSubscriptionBox: true
