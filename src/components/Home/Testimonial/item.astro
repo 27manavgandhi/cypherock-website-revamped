@@ -50,5 +50,19 @@ const { className, item, dataIndex } = Astro.props;
     <p class="hero-testimonial__content2">
       {item.tweet2}
     </p>
+
+    {
+      item.tweetLink && (
+        <div class=" hero-testimonial__title-twitter-icon-mobile-container">
+          <a
+            href={item.tweetLink}
+            target="_blank"
+            class=" hero-testimonial__title-twitter-icon"
+          >
+            <img src="/assets/icons/logos/twitter-blue.svg" alt="Twitter" />
+          </a>
+        </div>
+      )
+    }
   </div>
 </li>

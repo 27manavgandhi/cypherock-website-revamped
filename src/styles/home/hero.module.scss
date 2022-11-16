@@ -13,9 +13,9 @@
     background-image: url("/assets/images/home/hero-bg.png");
     background-position: center;
     background-size: cover;
-    @apply relative overflow-hidden flex-grow flex-center h-screen;
-    @apply px-8 py-16;
-    @apply sm:px-20 sm:py-[104px] sm:h-[inherit];
+    @apply relative overflow-hidden flex-grow flex items-start justify-center h-screen;
+    @apply px-4 py-16 pt-[123px];
+    @apply sm:px-20 sm:py-[104px] sm:h-[inherit] sm:flex-center;
     @apply xl:px-[156px] xl:py-[104px];
   }
 
@@ -28,7 +28,6 @@
     @apply flex-center flex-col;
     @apply lg:justify-start lg:items-start;
 
-    @apply px-8;
     @apply md:px-0;
   }
 

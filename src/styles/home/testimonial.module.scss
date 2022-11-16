@@ -22,7 +22,7 @@
     position: relative;
     width: 100%;
     overflow: hidden;
-    @apply h-[500px];
+    @apply h-[540px];
     @apply sm:h-[400px];
     @apply lg:h-[350px];
   }
@@ -136,7 +136,16 @@
   }
 
   .hero-testimonial__title-twitter-icon {
-    @apply ml-auto;
+    @apply ml-auto w-[42px] h-[42px] hidden;
+    @apply sm:block;
+  }
+
+  .hero-testimonial__title-twitter-icon-mobile-container {
+    @apply flex justify-end mt-[29px];
+    @apply sm:hidden;
+    .hero-testimonial__title-twitter-icon {
+      @apply block;
+    }
   }
 
   .hero-testimonial__title-text-container {
