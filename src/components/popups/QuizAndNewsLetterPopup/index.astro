@@ -215,7 +215,8 @@ import "@styles/quizAndNewsletterPopup/index.scss";
 
   const handleOpenPopupTrigger = () => {
     const lastCount = sessionStorage.getItem("countPopped");
-    const isSubscribed = localStorage.getItem("subs");
+    const isSubscribed = sessionStorage.getItem("subs");
+
     if (lastCount === null) {
       sessionStorage.setItem("countPopped", 1);
       if (isSubscribed !== "true") {
@@ -248,6 +249,35 @@ import "@styles/quizAndNewsletterPopup/index.scss";
     document.addEventListener("keyup", onAcitivity);
     document.addEventListener("focus", onAcitivity);
   }
+
+  let reachedBottom = false;
+  let prevHeight = 0;
+  let isTriggred = false;
+
+  function onScroll() {
+    const scrollHeight = window.pageYOffset;
+    const totalHeight = document.documentElement.scrollHeight;
+
+    if (!reachedBottom) {
+      reachedBottom = totalHeight <= scrollHeight * 1.05;
+    }
+
+    if (
+      reachedBottom &&
+      prevHeight > scrollHeight &&
+      scrollHeight < totalHeight * 0.9 &&
+      !isTriggred
+    ) {
+      isTriggred = true;
+      handleOpenPopupTrigger();
+    }
+
+    prevHeight = scrollHeight;
+  }
+
+  setTimeout(() => {
+    document.addEventListener("scroll", onScroll);
+  }, 2000);
 
   setTimeout(() => {
     onInactive(handleOpenPopupTrigger, 6000);

@@ -43,11 +43,11 @@ import SocialIcons from "./SocialIcons.astro";
   function showLoading() {
     if (isLoading) {
       img.className = img.className + " hidden";
-      loader.className = loader.className.replace("hidden", "");
+      loader.className = loader.className.replaceAll("hidden", "");
       btn.disabled = true;
     } else {
       loader.className = loader.className + " hidden";
-      img.className = img.className.replace("hidden", "");
+      img.className = img.className.replaceAll("hidden", "");
       btn.disabled = false;
     }
   }

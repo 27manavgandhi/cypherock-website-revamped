@@ -13,7 +13,14 @@
     .backed-by__container {
       @apply cy-section-container;
       .backed-by__title {
-        @apply text-gradient-gold text-4xl text-center mb-20;
+        @apply text-center mb-20 hidden;
+        @apply text-gradient-gold text-4xl;
+        @apply sm:block;
+      }
+
+      .backed-by__title-mobile {
+        @apply text-[20px] text-cyTextLight text-center mb-20;
+        @apply sm:hidden;
       }
 
       .backed-by__icons-container {

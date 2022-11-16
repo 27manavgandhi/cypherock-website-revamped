@@ -20,18 +20,21 @@
   }
 
   .hero-hackable__heading-container {
-    @apply flex flex-col mb-0 ml-0;
+    @apply flex mb-0 ml-0 relative;
+    @apply xs:flex-col;
     @apply lg:ml-[-15%] lg:flex-row lg:items-end lg:mb-4;
   }
 
   .hero-hackable__heading-title {
-    @apply text-gradient-gold text-[40px] mr-0 order-2 text-center py-2 font-[500];
+    @apply text-gradient-gold text-[40px] mr-2 order-1 text-center py-2 font-[500];
+    @apply xs:order-2 xs:mr-0;
     @apply md:text-[56px];
     @apply lg:order-1 lg:text-6xl lg:mr-4;
   }
 
   .hero-hackable__heading-title-image {
-    @apply h-[33px] w-auto order-1 my-2;
+    @apply h-[33px] w-auto order-2 my-2 absolute right-[9%] bottom-[18%];
+    @apply xs:order-1 xs:relative xs:right-[inherit] xs:bottom-[inherit];
     @apply lg:order-2;
     @apply md:h-[69px];
   }
@@ -177,8 +180,9 @@
     .hero-hackable__bubble {
       cursor: pointer;
 
-      @apply w-[12px] h-[12px] mr-4 rounded-[50%];
+      @apply w-[8px] h-[8px] mr-[11px] rounded-[50%];
       @apply bg-[#433E32];
+      @apply sm:w-[12px] sm:h-[12px] sm:mr-4;
 
       &.hero-hackable__bubble-active {
         @apply bg-[#CBB582];

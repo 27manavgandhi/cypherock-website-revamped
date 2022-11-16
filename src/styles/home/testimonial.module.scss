@@ -96,8 +96,9 @@
     .carousel__bubble {
       cursor: pointer;
 
-      @apply w-[12px] h-[12px] mr-4 rounded-[50%];
+      @apply w-[8px] h-[8px] mr-[11px] rounded-[50%];
       @apply bg-[#433E32];
+      @apply sm:w-[12px] sm:h-[12px] sm:mr-4;
 
       &.carousel__bubble-active {
         @apply bg-[#CBB582];
