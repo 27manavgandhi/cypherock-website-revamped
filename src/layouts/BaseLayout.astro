@@ -1,6 +1,7 @@
 ---
 import { URL } from "url";
 import allSeo from "@utils/seo";
+import Analytics from "@components/Analytics.astro";
 import "@styles/global.scss";
 
 export interface Props {
@@ -94,7 +95,8 @@ if (!seo) {
       rel="stylesheet"
     />
     <script src="https://hammerjs.github.io/dist/hammer.js"></script>
-  </head>{
+  </head>
+  {
     oldSupport && (
       <>
         <link
@@ -114,4 +116,6 @@ if (!seo) {
   <title>{seo.title}</title>
 
   <slot />
+
+  <Analytics />
 </html>
