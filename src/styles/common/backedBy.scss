@@ -61,6 +61,7 @@
           }
 
           .backed-by__image-item-img {
+            image-orientation: none;
             @apply w-[100px] h-[100px] mb-2;
           }
 
