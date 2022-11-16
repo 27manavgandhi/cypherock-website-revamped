@@ -57,7 +57,7 @@
             }
 
             .hiw-seedless-card__title {
-              @apply text-gradient-silver;
+              @apply text-gradient-silver font-bold;
               @apply text-[36px] mb-6;
               @apply sm:text-[48px];
             }
@@ -68,7 +68,7 @@
             }
 
             .hiw-seedless-card__action-link {
-              @apply text-cyTextLight text-[20px] font-bold underline underline;
+              @apply text-cyTextLight text-[20px] underline;
               @apply sm:text-[28px];
             }
           }
