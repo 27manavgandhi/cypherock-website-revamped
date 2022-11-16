@@ -10,10 +10,7 @@
   }
 
   .home-hero__wrapper {
-    background-image: url("/assets/images/home/hero-bg.png");
-    background-position: center;
-    background-size: cover;
-    @apply relative overflow-hidden flex-grow flex items-start justify-center h-screen;
+    @apply hero-gradient relative overflow-hidden flex-grow flex items-start justify-center h-screen;
     @apply px-4 py-16 pt-[123px];
     @apply sm:px-20 sm:py-[104px] sm:h-[inherit] sm:flex-center;
     @apply xl:px-[156px] xl:py-[104px];
@@ -76,24 +73,11 @@
   }
 
   .home-hero__device-image {
-    @apply absolute z-[0] bottom-0 left-[50%] w-[70%] h-auto translate-y-[40%] translate-x-[-50%];
-    @apply lg:max-w-[595px] lg:h-auto lg:w-[45%] lg:relative lg:translate-y-0 lg:translate-x-0;
-
-    // @apply hidden;
-    // @apply sm:top-[unset] sm:bottom-0 sm:block sm:translate-x-0 sm:translate-y-[40%];
-    // @apply lg:top-1/2 lg:right-0 lg:translate-x-[-10%] lg:translate-y-[-50%];
-  }
-
-  @media (max-width: 1024px) {
-    .home-hero__wrapper {
-      background-image: url("/assets/images/home/hero-bg-tab.png");
-    }
-  }
-
-  @media (max-width: 640px) {
-    .home-hero__wrapper {
-      background-image: url("/assets/images/home/hero-bg-mobile.png");
-    }
+    @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%];
+    @apply w-full scale-[2.5] max-w-[500px];
+    @apply lg:left-[inherit] lg:bottom-[inherit] lg:top-[50%] lg:right-[2%] lg:translate-y-[-50%] lg:translate-x-[0%] lg:max-w-[600px];
+    @apply xl:right-[2vw];
+    @apply 2xl:right-[10vw];
   }
 }
 
