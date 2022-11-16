@@ -32,7 +32,7 @@
 
 @layer components {
   .hero-how-it-works-heading-card__container {
-    @apply bg-[#21201C] hero-gradient flex-1 px-6 py-8 rounded-sm mb-2;
+    @apply bg-[#21201C] flex-1 px-6 py-8 rounded-sm mb-2;
     @apply md:px-8 md:py-8;
     @apply lg:mr-2;
     &:last-child {
