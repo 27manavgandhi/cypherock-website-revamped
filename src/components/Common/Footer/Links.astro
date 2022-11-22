@@ -4,6 +4,10 @@ const links = [
     title: "Product",
     links: [
       {
+        link: "https://shop.cypherock.com#wallet",
+        name: "Product",
+      },
+      {
         link: "/security",
         name: "Security",
       },
@@ -71,7 +75,6 @@ const links = [
         elem.isFlat ? "footer-links__item-flat" : ""
       }`}
     >
-      <div class="footer-links__item-title">{elem.title}</div>
       <div class={`footer-links__item-content`}>
         {elem.links.map((e) => {
           if (e.external) {
