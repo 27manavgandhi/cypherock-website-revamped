@@ -4,7 +4,7 @@
   * For use in Popups/QuizAndNewsLetterPopup/index.astro component.
   */
 @layer components {
-  .quiz-newsletter-popup__container {
+  .quiz-newsletter-popup__bg {
     position: fixed;
     top: 0;
     left: 0;
@@ -15,17 +15,22 @@
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     @apply p-[10px] flex justify-center items-center;
+  }
+
+  .quiz-newsletter-popup__container {
+    @apply fixed overflow-hidden;
+    z-index: 999;
+    @apply top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%];
 
     .quiz-newsletter-popup__body {
-      @apply relative overflow-hidden;
-      overflow: hidden;
       min-width: 360px;
       color: #fff;
       border-radius: 4px;
+      box-sizing: content-box;
       @apply hero-gradient;
       @apply py-[16px] px-[24px];
       @apply flex flex-col justify-center;
-      @apply sm:rounded-[8px] sm:px-8 sm:py-16;
+      @apply sm:rounded-[8px] sm:px-8 sm:py-16 sm:w-max;
       @apply lg:py-[104px] lg:px-[96px] lg:pr-[350px];
       @apply lg:max-h-[900px] lg:max-w-[1200px];
 

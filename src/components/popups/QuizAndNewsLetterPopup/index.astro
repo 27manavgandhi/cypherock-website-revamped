@@ -6,6 +6,7 @@ import "@styles/quizAndNewsletterPopup/index.scss";
 
 <script>
   const popupHtml = `
+    <div class="quiz-newsletter-popup__bg" id="quiz-newsletter-popup-bg"></div>
     <section class="quiz-newsletter-popup__container">
       <div class="quiz-newsletter-popup__body">
         <div class="quiz-newsletter-popup__cross-icon">
@@ -142,8 +143,10 @@ import "@styles/quizAndNewsletterPopup/index.scss";
     element.innerHTML = popupHtml;
     localStorage.setItem("quiz-newsletter-open-at", new Date().getTime());
 
+    const bg = document.getElementById("quiz-newsletter-popup-bg");
     const closeIcon = document.getElementById("quiz-newsletter-popup-close");
     closeIcon.onclick = closePopup;
+    bg.onclick = closePopup;
     window.addEventListener("keydown", handleKeyDown);
     body.style["overflow-y"] = "hidden";
     afterPopupOpen();
@@ -263,7 +266,7 @@ import "@styles/quizAndNewsletterPopup/index.scss";
     const totalHeight = document.documentElement.scrollHeight;
 
     if (!reachedBottom) {
-      reachedBottom = totalHeight <= scrollHeight * 1.05;
+      reachedBottom = totalHeight <= scrollHeight * 1.1;
     }
 
     if (
@@ -284,6 +287,6 @@ import "@styles/quizAndNewsletterPopup/index.scss";
   }, 2000);
 
   setTimeout(() => {
-    onInactive(handleOpenPopupTrigger, 6000);
+    onInactive(handleOpenPopupTrigger, 30000);
   }, 30 * 1000);
 </script>
