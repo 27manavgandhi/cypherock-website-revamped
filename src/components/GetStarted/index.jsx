@@ -7,7 +7,7 @@ import Cancel from "@assets/icons/cancel";
 import Grid from "@mui/material/Grid";
 
 const releaseUrl =
-  "https://github.com/Cypherock/cysync-desktop/releases/download/v1.0.779";
+  "https://github.com/Cypherock/cysync-desktop/releases/download/v1.0.780";
 
 export default function Tutorial() {
   /**
@@ -41,16 +41,16 @@ export default function Tutorial() {
   const getDownloadLink = (_platform) => {
     switch (_platform) {
       case "mac-m1":
-        return `${releaseUrl}/cypherock-cysync-1.0.779-arm64.dmg`;
+        return `${releaseUrl}/cypherock-cysync-1.0.780-arm64.dmg`;
       case "mac-intel":
-        return `${releaseUrl}/cypherock-cysync-1.0.779-x64.dmg`;
+        return `${releaseUrl}/cypherock-cysync-1.0.780-x64.dmg`;
       case "linux-deb":
-        return `${releaseUrl}/cypherock-cysync_1.0.779_amd64.deb`;
+        return `${releaseUrl}/cypherock-cysync_1.0.780_amd64.deb`;
       case "linux-rpm":
-        return `${releaseUrl}/cypherock-cysync-1.0.779-1.x86_64.rpm`;
+        return `${releaseUrl}/cypherock-cysync-1.0.780-1.x86_64.rpm`;
       case "win":
       default:
-        return `${releaseUrl}/Cypherock.CySync-1.0.779.Setup.exe`;
+        return `${releaseUrl}/Cypherock.CySync-1.0.780.Setup.exe`;
     }
   };
 
