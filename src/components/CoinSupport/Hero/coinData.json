@@ -54,13 +54,21 @@
     "market_cap": 11505476402
   },
   {
-    "id": "matic-network",
+    "id": "matic-network-eth",
     "symbol": "matic",
     "name": "Polygon",
     "chain": "Ethereum",
     "address": "0x7d1afa7b718fb893db30a3abc0cfc608aacfebb0",
     "decimal": 18,
     "market_cap": 7630321828
+  },
+  {
+    "id": "matic-network",
+    "symbol": "matic",
+    "name": "Polygon",
+    "chain": "Polygon",
+    "chainDesktop": "Polygon",
+    "market_cap": 7432505434
   },
   {
     "id": "staked-ether",
@@ -113,6 +121,15 @@
     "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
     "decimal": 18,
     "market_cap": 4334374915
+  },
+  {
+    "id": "solana",
+    "coinIcon": "/assets/icons/solana.png",
+    "symbol": "sol",
+    "name": "Solana",
+    "chain": "Solana",
+    "chainDesktop": "Solana",
+    "market_cap": 4065617095
   },
   {
     "id": "leo-token",
