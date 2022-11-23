@@ -115,7 +115,23 @@ if (!seo) {
 
   <title>{seo.title}</title>
 
-  <slot />
+  <body>
+    <div class="announcement-banner__container">
+      <strong>75% off</strong> on purchase of Cypherock X1, use the code <strong
+        >NOSEED75</strong
+      >
+    </div>
 
-  <Analytics />
+    <slot />
+
+    <Analytics />
+    <style>
+      .announcement-banner__container {
+        width: 100%;
+        text-align: center;
+        background-color: #ebab44;
+        padding: 2px 0;
+      }
+    </style>
+  </body>
 </html>
