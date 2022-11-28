@@ -1,11 +1,11 @@
 ---
 layout: "@layouts/NewsletterLayout.astro"
-title: "Cypherock's security audit by the firm that hacked Ledger"
+title: "Cypherock's security audit by the team that discovered vulnerabilities in Ledger & Trezor"
 description: "Cypherock was recently audited by security firm Keylabs. Find out more about what was covered in the security audit, and how Cypherock is building the world's safest wallet."
 date: "November 07, 2022"
 readTime: 7
 heroImage: "/assets/images/blogs/keylabs-cypherock.jpeg"
-seoTitle: "Cypherock's security audit by the firm that hacked Ledger"
+seoTitle: "Cypherock's security audit by the team that discovered vulnerabilities in Ledger & Trezor"
 seoDescription: "Cypherock was recently audited by security firm Keylabs. Find out more about what was covered in the security audit, and how Cypherock is building the world's safest wallet."
 noSubscriptionBox: true
 ---
@@ -19,7 +19,7 @@ Keylabs.io
 
 Keylabs is an industry leader when it comes to hardware security. Famously
 known for running <a href="https://twitter.com/walletfail" target="_blank">WALLET.FAIL</a>
-, and for their <a href="https://www.youtube.com/watch?v=Y1OBIGslgGM" target="_blank">seminar</a> on discovering vulnerabilities in popular hardware
+, and for their <a href="https://www.youtube.com/watch?v=Y1OBIGslgGM" target="_blank">course</a> on discovering vulnerabilities in popular hardware
 wallets as of today. Cypherock is proud to announce, that the X1 hardware
 wallet has successfully passed the security audit conducted by Keylabs, and
 has successfully implemented all the improvements suggested during the
