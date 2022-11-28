@@ -2,7 +2,7 @@
 layout: "@layouts/NewsletterLayout.astro"
 title: "FTX and Proof of Reserves, Turn your community into your investors through Fairmint and more!"
 date: Nov 14, 2022
-heroImage: /public/assets/images/newsletters/por.jpeg
+heroImage: /assets/images/newsletters/por.jpeg
 ---
 
 gm 👋
@@ -30,7 +30,7 @@ Team Cypherock
 <h4><a target="_blank" href="https://niccarter.info/proof-of-reserves/">Proof of Reserve - What is it, and why does it matter?  </a></h4>
 
 <div class="img-container">
-  <img src="/public/assets/images/newsletters/por.jpeg" alt="por">
+  <img src="/assets/images/newsletters/por.jpeg" alt="por">
 </div>
 
 Proof of Reserve is the idea that custodial businesses holding cryptocurrency should create public facing attestations as to their reserves, matched up with a proof of user balances as a means of proving solvency.
@@ -50,7 +50,7 @@ Overall, with any custodial service, regardless of the failsafes put in place, t
 <h4><a target="_blank" href="https://www.fairmint.com/">Fairmint: Giving your community skin in the game</a></h4>
 
 <div class="img-container">
-  <img src="/public/assets/images/newsletters/fairmint.jpeg" alt="fairmint">
+  <img src="/assets/images/newsletters/fairmint.jpeg" alt="fairmint">
   </div>
 
 Fairmint empowers founders to receive investment from their biggest fans as well as VCs and grant equity to anyone that adds value to their company, like users, gig workers, employees -- anyone really.
@@ -84,7 +84,7 @@ Stay tuned for updates.
 ### Is Your Crypto Safe? Take the Cypherock Quiz and find out!
 
 <div class="img-container">
-  <img class="img-full" src="/public/assets/images/newsletters/is_your_crypto_safe.jpg" alt="Is your crypto safe">
+  <img class="img-full" src="/assets/images/newsletters/is_your_crypto_safe.jpg" alt="Is your crypto safe">
 </div>
 
 Will your crypto get hacked? Are you going to lose your crypto? Cypherock has come up with a detailed quiz that will help you understand the pros and cons of your security model. Upon completion, you will get a detailed analysis mailed to you. [Take the quiz now](https://quiz.cypherock.com/)!
