@@ -13,5 +13,9 @@ export default {
     destination: "/blogs/post_hardware_wallet_experience_for_near",
     permanent: true,
   },
+  "/affiliate": {
+    destination: "https://cypherock.tapfiliate.com",
+    permanent: false,
+  },
   ...tempRedirects,
 };
