@@ -1,0 +1,30 @@
+@use "../global.scss";
+
+/**
+  * For use in refund-policy/refundHero.astro component.
+  */
+@layer components {
+  .refund-policy__wrapper {
+    @apply bg-[#201919];
+    @apply px-[32px] pt-[148px] pb-[48px];
+    @apply sm:px-[40px] sm:pt-[216px] sm:pb-[64px];
+
+    .refund-policy__container {
+      @apply cy-section-container;
+
+      .refund-policy__body {
+        @apply text-left;
+
+        .refund-policy__heading {
+          @apply text-[32px] font-bold text-gradient-gold;
+          @apply sm:text-[56px] lg:mt-[50px] lg:text-[60px];
+        }
+
+        .refund-policy__sub-heading {
+          @apply text-[#fff] text-[20px] font-normal;
+          @apply mt-[19px] lg:mt-[50px] sm:text-[28px];
+        }
+      }
+    }
+  }
+}

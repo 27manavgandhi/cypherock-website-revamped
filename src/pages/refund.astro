@@ -1,11 +1,11 @@
 ---
-// Old Design, need to be replaced
-import "@styles/oldDesign/app.css";
+import "@styles/refundPolicy/index.scss";
 import Layout from "@layouts/DefaultLayout.astro";
-
-import Refund from "@components/Refund";
+import RefundHero from "@components/RefundPolicy/RefundHero.astro";
+import RefundInfo from "@components/RefundPolicy/RefundInfo.astro";
 ---
 
-<Layout title="Cypherock" oldSupport={true}>
-  <Refund />
+<Layout title="Refund Policy">
+  <RefundHero />
+  <RefundInfo />
 </Layout>
