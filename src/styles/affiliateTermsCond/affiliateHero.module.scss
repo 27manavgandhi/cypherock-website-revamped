@@ -1,0 +1,34 @@
+@use "../global.scss";
+
+/**
+  * For use in affiliate-terms/PrivacyHero.astro component.
+  */
+@layer components {
+  .affiliate-terms__wrapper {
+    @apply bg-[#201919];
+    @apply px-[32px] pt-[148px] pb-[48px];
+    @apply sm:px-[40px] sm:pt-[216px] sm:pb-[64px];
+
+    .affiliate-terms__container {
+      @apply cy-section-container;
+
+      .affiliate-terms__body {
+        @apply text-left;
+
+        .affiliate-terms__heading {
+          @apply text-[32px] font-bold text-gradient-gold;
+          @apply sm:text-[56px];
+        }
+
+        .affiliate-terms__sub-heading {
+          @apply text-[#fff] text-[20px] font-normal;
+          @apply mt-[19px] sm:text-[28px];
+        }
+
+        .affiliate-terms__btn {
+          @apply mt-[80px];
+        }
+      }
+    }
+  }
+}

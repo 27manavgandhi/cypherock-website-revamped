@@ -1,11 +1,11 @@
 ---
-// Old Design, need to be replaced
-import "@styles/oldDesign/app.css";
 import Layout from "@layouts/DefaultLayout.astro";
-
-import AffiliateTerms from "@components/AffiliateTerms";
+import AffiliateHero from "@components/AffiliateTermsCond/AffiliateHero.astro";
+import "@styles/affiliateTermsCond/index.scss";
+import { AffiliateMain } from "@components/AffiliateTermsCond/AffiliateMain";
 ---
 
-<Layout title="Cypherock" oldSupport={true}>
-  <AffiliateTerms />
+<Layout title="Affiliate Terms">
+  <AffiliateHero />
+  <AffiliateMain client:load />
 </Layout>
