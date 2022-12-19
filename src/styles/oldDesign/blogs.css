@@ -523,7 +523,11 @@ p.post-text {
   }
 }
 
-table, th, td {
-  border: 1px solid black;
-  border-collapse: collapse;
+
+.table_seedPhraseBlog{
+    border: 1px solid black;
+    border-collapse: collapse;
+  
 }
+
+
