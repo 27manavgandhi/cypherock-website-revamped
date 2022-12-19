@@ -522,3 +522,12 @@ p.post-text {
     height: auto;
   }
 }
+
+
+.table_seedPhraseBlog{
+    border: 1px solid black;
+    border-collapse: collapse;
+  
+}
+
+
