@@ -117,9 +117,11 @@ if (!seo) {
 
   <body>
     <div class="announcement-banner__container">
-      Christmas sale is here! <strong>25%</strong> off with code <strong
-        >MERRYX1MAS</strong
-      >
+      <a href="https://shop.cypherock.com">
+        Christmas sale is here! <strong>25%</strong> off with code <strong
+          >MERRYX1MAS</strong
+        >
+      </a>
     </div>
 
     <slot />
@@ -131,6 +133,12 @@ if (!seo) {
         text-align: center;
         background-color: #ebab44;
         padding: 2px 0;
+        user-select: text;
+        box-sizing: border-box;
+        z-index: 15;
+        position: absolute;
+        top: 0;
+        left: 0;
       }
     </style>
   </body>
