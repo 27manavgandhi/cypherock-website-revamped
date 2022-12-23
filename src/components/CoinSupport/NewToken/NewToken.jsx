@@ -1,26 +1,28 @@
+import axios from "axios";
 import { useState } from "react";
 
 export const NewToken = () => {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
 
   const [coins, setCoins] = useState([
     {
-      coinName: "",
-      coinLink: "",
+      name: "",
+      link: "",
       uid: 1,
     },
   ]);
 
   const setCoinName = (value, i) => {
     const tempCoins = [...coins];
-    tempCoins[i].coinName = value;
+    tempCoins[i].name = value;
     setCoins(tempCoins);
   };
 
   const setCoinLink = (value, i) => {
     const tempCoins = [...coins];
-    tempCoins[i].coinLink = value;
+    tempCoins[i].link = value;
     setCoins(tempCoins);
   };
 
@@ -29,8 +31,8 @@ export const NewToken = () => {
       setCoins((c) => [
         ...c,
         {
-          coinName: "",
-          coinLink: "",
+          name: "",
+          link: "",
           uid: coins[coins.length - 1] + 1,
         },
       ]);
@@ -41,25 +43,43 @@ export const NewToken = () => {
     }
   };
 
-  const onSubmit = () => {
-    const subject = "Request for new Tokens";
-    let body = `Hi,\n\nI'm ${fullName} and I'd like to submit a request for new coin support on Cypherock X1 Wallet.\n`;
+  const onSubmit = (e) => {
+    e.preventDefault();
+    if (isLoading) return;
 
-    for (const coin of coins) {
-      if (coin.coinName) {
-        body += `\nName: ${coin.coinName}`;
-        if (coin.coinLink) {
-          body += ` (${coin.coinLink})`;
-        }
-        body += "\n";
-      }
-    }
+    setIsLoading(true);
 
-    window.open(
-      `mailto:support@cypherock.com?subject=${encodeURIComponent(
-        subject
-      )}&body=${encodeURIComponent(body)}`
-    );
+    axios
+      .post("https://api.cypherock.com/request-coins", {
+        coins: coins.map((elem) => ({ name: elem.name, link: elem.link })),
+        name: fullName,
+        email,
+      })
+      .then(() => {
+        window.showSnackbar(
+          "Successfully submitted request for new tokens",
+          "success"
+        );
+        setFullName("");
+        setEmail("");
+        setCoins([
+          {
+            name: "",
+            link: "",
+            uid: 1,
+          },
+        ]);
+      })
+      .catch((error) => {
+        console.log(error);
+        window.showSnackbar(
+          "Some Error Occured. Please Try Again Later :(",
+          "error"
+        );
+      })
+      .finally(() => {
+        setIsLoading(false);
+      });
   };
 
   return (
@@ -70,7 +90,16 @@ export const NewToken = () => {
             Request new tokens
           </div>
 
-          <div className="coin-support-new-token__input-container">
+          <form
+            className="coin-support-new-token__input-container"
+            disabled={
+              !fullName ||
+              !email ||
+              coins.length === 0 ||
+              coins.every((elem) => !elem.name)
+            }
+            onSubmit={onSubmit}
+          >
             <div className="coin-support-new-token__input">
               <div className="coin-support-new-token__input-heading">
                 Personal Information
@@ -82,13 +111,15 @@ export const NewToken = () => {
                   placeholder="Full Name"
                   value={fullName}
                   onInput={(e) => setFullName(e.target.value)}
+                  required
                 />
                 <input
-                  type="text"
+                  type="email"
                   className="coin-support-new-token__input basis-1/2"
                   placeholder="Email"
                   value={email}
                   onInput={(e) => setEmail(e.target.value)}
+                  required
                 />
               </div>
             </div>
@@ -105,14 +136,15 @@ export const NewToken = () => {
                         type="text"
                         className="coin-support-new-token__input basis-1/2"
                         placeholder="Coin Name"
-                        value={coins[i].coinName}
+                        value={coins[i].name}
                         onInput={(e) => setCoinName(e.target.value, i)}
+                        required
                       />
                       <input
                         type="text"
                         className="coin-support-new-token__input basis-1/2"
                         placeholder="Coinmarketcap link"
-                        value={coins[i].coinLink}
+                        value={coins[i].link}
                         onInput={(e) => setCoinLink(e.target.value, i)}
                       />
                     </div>
@@ -120,6 +152,7 @@ export const NewToken = () => {
                       <button
                         className="coin-support-add-token__btn"
                         onClick={() => modifyCoins(i)}
+                        type="button"
                       >
                         {i === 0 ? <span>+</span> : <span>-</span>}
                       </button>
@@ -133,19 +166,14 @@ export const NewToken = () => {
             </div>
 
             <div className="coin-support-new-token__submit-container">
-              <button
-                className="cy-btn cy-btn-secondary"
-                onClick={onSubmit}
-                disabled={
-                  !fullName ||
-                  coins.length === 0 ||
-                  coins.every((elem) => !elem.coinName)
-                }
-              >
-                <span>Submit Request</span>
+              <button className="cy-btn cy-btn-secondary" type="submit">
+                <div className={isLoading ? "spin" : "spin hidden"}></div>
+                <span className={isLoading ? "hidden" : ""}>
+                  Submit Request
+                </span>
               </button>
             </div>
-          </div>
+          </form>
         </div>
       </div>
     </>
