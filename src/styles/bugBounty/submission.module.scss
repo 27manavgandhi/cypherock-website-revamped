@@ -1,0 +1,38 @@
+@layer components {
+  .bug-bounty-submission__wrapper {
+    @apply bg-[#fff] px-[32px] py-[64px];
+    @apply sm:py-[104px] sm:px-[40px];
+
+    .bug-bounty-submission__container {
+      @apply cy-section-container;
+
+      .bug-bounty-submission__body {
+        @apply hero-gradient px-[16px] py-[32px];
+        @apply rounded-[8px] sm:p-[64px];
+
+        .bug-bounty-submission__heading {
+          @apply text-[36px] text-gradient-silver font-bold;
+          @apply sm:text-[60px];
+        }
+
+        .bug-bounty-submission__abt {
+          @apply text-[#9E9792] text-[20px] mt-[48px];
+          @apply sm:text-[28px];
+        }
+
+        .bug-bounty-submission__silver-text {
+          @apply text-[#fff] text-[20px] mt-[24px];
+          @apply sm:text-[28px];
+        }
+        .bug-bounty-submission__list {
+          @apply mt-[24px] list-disc text-[20px] text-[#9E9792];
+          @apply ml-[20px] sm:text-[28px];
+          @apply sm:ml-[40px];
+
+          .bug-bounty-submission__list-item {
+          }
+        }
+      }
+    }
+  }
+}

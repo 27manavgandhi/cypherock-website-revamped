@@ -1,0 +1,17 @@
+---
+import Layout from "@layouts/DefaultLayout.astro";
+import "@styles/bugBounty/index.scss";
+import BugBountyHero from "@components/BugBounty/bugBountyHero.astro";
+import ResponsibleDisclosurePolicy from "@components/BugBounty/ResponsibleDisclosurePolicy.astro";
+import Submission from "@components/BugBounty/Submission.astro";
+import { Articles } from "@components/BugBounty/Articles";
+---
+
+<Layout title="CoinSupport">
+  <main>
+    <BugBountyHero />
+    <ResponsibleDisclosurePolicy />
+    <Submission />
+    <Articles />
+  </main>
+</Layout>

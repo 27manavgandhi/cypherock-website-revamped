@@ -1,0 +1,42 @@
+@layer components {
+  .bug-bounty-resp-disclosure__wrapper {
+    @apply py-[64px] px-[32px];
+    @apply bg-[#100D0B] sm:px-[40px] sm:py-[104px];
+
+    .bug-bounty-resp-disclosure__container {
+      @apply cy-section-container;
+
+      .bug-bounty-resp-disclosure__body {
+        @apply text-left;
+
+        .bug-bounty-resp-disclosure__heading {
+          @apply text-gradient-silver text-[36px] mb-[36px];
+          @apply font-bold sm:text-[56px] lg:text-[60px];
+        }
+
+        .bug-bounty-resp-disclosure__abt {
+          @apply text-[#9E9792] text-[20px] font-normal;
+          @apply mb-[32px] sm:text-[28px];
+        }
+
+        .bug-bounty-resp-disclosure__silver-text {
+          @apply text-[#fff] font-normal text-[20px] mb-[32px];
+          @apply sm:text-[28px];
+        }
+
+        .bug-bounty-resp-disclosure__list {
+          @apply text-[#9E9792] text-[20px];
+          @apply ml-[30px];
+          @apply list-disc sm:text-[28px] sm:ml-[30px];
+
+          .bug-bounty-resp-disclosure__list-item {
+          }
+
+          .bug-bounty-resp-disclosure__sub-list-item {
+            @apply ml-[40px];
+          }
+        }
+      }
+    }
+  }
+}
