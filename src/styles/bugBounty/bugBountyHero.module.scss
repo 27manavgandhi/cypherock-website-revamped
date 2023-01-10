@@ -26,6 +26,10 @@
           @apply text-[#fff] text-[20px] mb-[32px];
           @apply sm:text-[36px];
 
+          a {
+            @apply underline underline-offset-4;
+          }
+
           .bug-bounty-hero__muted-text {
             @apply text-[#9E9792];
           }
