@@ -14,6 +14,12 @@
         .bug-bounty-hero__heading {
           @apply text-gradient-gold text-[48px] font-bold;
           @apply mb-[32px] sm:text-[56px] sm:mb-[80px];
+          @apply flex flex-col sm:gap-x-[24px] flex-center;
+          @apply lg:gap-x-[32px] sm:flex-row;
+
+          .bug-bounty-hero__heading-img {
+            @apply lg:w-[60px] lg:h-[60px];
+          }
         }
 
         .bug-bounty-hero__sub-heading {

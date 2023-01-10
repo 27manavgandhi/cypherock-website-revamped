@@ -95,9 +95,9 @@ export const Articles = () => {
             <p className="bug-bounty-article__paragraph">
               The decision to grant a reward for the discovery of a valid
               security issue is at Cypherock’s sole discretion. The amount of
-              each bounty is based on the classNameification and sensitivity of
-              the data impacted, the completeness of your Submission report,
-              ease of exploit, and overall risk for Cypherock’s users and brand.
+              each bounty is based on the classification and sensitivity of the
+              data impacted, the completeness of your Submission report, ease of
+              exploit, and overall risk for Cypherock’s users and brand.
               Bounties will be paid directly to the researcher.
             </p>
             <p className="bug-bounty-article__paragraph">
