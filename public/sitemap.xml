@@ -7,12 +7,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/affiliate-terms
+            https://www.cypherock.com/bug-bounty
         </loc>
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/affiliate
+            https://www.cypherock.com/cancellation-and-replacement-policy
         </loc>
     </url>
     <url>
@@ -52,17 +52,17 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/refund
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/security
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/blogs
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_5_instances_of_lost_credentials_locking_owners_from_their_crypto_fortunes
         </loc>
     </url>
     <url>
@@ -97,6 +97,11 @@
     </url>
     <url>
         <loc>
+            https://www.cypherock.com/blogs/post_how_to_store_your_crypto_and_nfts
+        </loc>
+    </url>
+    <url>
+        <loc>
             https://www.cypherock.com/blogs/post_keysblog
         </loc>
     </url>
@@ -112,12 +117,72 @@
     </url>
     <url>
         <loc>
+            https://www.cypherock.com/blogs/post_polygon_matic_integrated_with_cypherock_x1
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_private_key_vs_seed_phrase
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_safe_vacation_tips_while_traveling_with_crypto
+        </loc>
+    </url>
+    <url>
+        <loc>
             https://www.cypherock.com/blogs/post_seedless_wallets
         </loc>
     </url>
     <url>
         <loc>
+            https://www.cypherock.com/blogs/post_solana_integrated_with_cypherock_x1
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_what_are_crypto_coins
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_what_are_smart_contracts
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_what_are_stablecoins
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_what_is_bip39
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/post_what_is_seed_phrase
+        </loc>
+    </url>
+    <url>
+        <loc>
             https://www.cypherock.com/blogs/ultimate_guide_to_set_up_crypto_stack_security
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/blogs/what_are_crypto_tokens_and_how_do_they_work
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/best-practices
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/four-wallets
         </loc>
     </url>
     <url>
@@ -138,6 +203,11 @@
     <url>
         <loc>
             https://www.cypherock.com/features/portfolio
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/stress-free
         </loc>
     </url>
     <url>
@@ -173,6 +243,11 @@
     <url>
         <loc>
             https://www.cypherock.com/newsletters/free_mints_are_a_scam_painless_de_fi_and_4_year_old_crypto_traders
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/newsletters/ftx_and_proof_of_reserves_turn_your_community_into_your_investors_through_fairmint_and_more
         </loc>
     </url>
     <url>
@@ -298,6 +373,11 @@
     <url>
         <loc>
             https://www.cypherock.com/newsletters/wtf_is_opsec_and_why_should_you_care_product_hunt_on_farcaster_and_much_more
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/newsletters/you_are_doxxed_learning_privacy_protection_black_friday_sale_75_off_and_more
         </loc>
     </url>
 </urlset>
