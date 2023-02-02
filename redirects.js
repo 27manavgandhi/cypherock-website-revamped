@@ -13,5 +13,9 @@ export default {
     destination: "/blogs/post_hardware_wallet_experience_for_near",
     permanent: true,
   },
+  "/roadmap": {
+    destination: "https://trello.com/b/M4hu4Kcb/cypherock-roadmap",
+    permanent: false,
+  },
   ...tempRedirects,
 };
