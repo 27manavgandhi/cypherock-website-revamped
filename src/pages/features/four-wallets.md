@@ -24,8 +24,6 @@ Other problems revolve around accessibility issues. Using multiple wallets leads
 
 Cypherock allows you to have 4 separate wallet accounts in your single Cypherock X1. The wallet account is created in such a way that each wallet account has a separate seedphrase and each wallet account acts as an individual hardware wallet.
 
-_[this is from the manage portfolio blog: Create an infographic for the difference between wallets, wallet accounts and addresses. Image should also compare the Cypherock model with older wallet models]_
-
 Having four hardware wallets in one opens up an array of possibilities:
 
 ## Using Cypherock X1 as a Seedphrase Vault
