@@ -46,7 +46,10 @@ export const Pagination = React.forwardRef(
               onClick={handlePrevbtn}
               disabled={currentPage == pageNumbers[0] ? true : false}
             >
-              <img src="/assets/images/support-coin/leftarrow.png" />
+              <img
+                src="/assets/images/support-coin/leftarrow.png"
+                alt="left arrow"
+              />
             </button>
           </div>
           {pageDecrementBtn}
@@ -83,7 +86,10 @@ export const Pagination = React.forwardRef(
                   : false
               }
             >
-              <img src="/assets/images/support-coin/Rightarrow.png" />
+              <img
+                src="/assets/images/support-coin/Rightarrow.png"
+                alt="right arrow"
+              />
             </button>
           </div>
         </div>

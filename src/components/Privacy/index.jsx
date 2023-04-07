@@ -17,7 +17,10 @@ export default function Privacy() {
                   </div>
                 </div>
                 <div className="privacy-image">
-                  <img src="/assets/old/privacy_background.png" />
+                  <img
+                    src="/assets/old/privacy_background.png"
+                    alt="Privacy Background"
+                  />
                 </div>
               </div>
             </div>
@@ -26,10 +29,12 @@ export default function Privacy() {
         <img
           src="/assets/old/horizontal_dotted.png"
           className="dotted__horizontal"
+          alt="dotted background"
         />
         <img
           src="/assets/old/semi-background.png"
           className="semi_background"
+          alt="wave background"
         />
         <div className="privacy-frame__1">
           <div className="privacy-1__container-div">

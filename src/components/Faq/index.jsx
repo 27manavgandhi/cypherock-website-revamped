@@ -313,7 +313,10 @@ export default function Faq() {
           <div className="faq-frame__container-div">
             <div className="container-fluid" style={{ padding: "0" }}>
               <div className="faq-background__div">
-                <img src="/assets/old/faq-background.png" />
+                <img
+                  src="/assets/old/faq-background.png"
+                  alt="FAQ background"
+                />
               </div>
             </div>
           </div>
