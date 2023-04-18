@@ -1,4 +1,5 @@
 import tempRedirects from "./tempRedirects.js";
+import underscoreRedirects from "./underscoreRedirects.js";
 
 export default {
   "/getstarted": {
@@ -18,4 +19,5 @@ export default {
     permanent: false,
   },
   ...tempRedirects,
+  ...underscoreRedirects,
 };
