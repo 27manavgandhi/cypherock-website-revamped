@@ -11,50 +11,50 @@ const addCommonParams = (params) => {
   };
 };
 
-const seo = {
-  home: (pathname) =>
+/**
+ * @param params {object}
+ * @param params.title {string}
+ * @param params.description {string}
+ * @param params.image {string}
+ */
+const constructWebsiteSeo = ({ title, description, image }) => {
+  return (pathname) =>
     addCommonParams({
-      title: "Cypherock X1: The world's safest crypto hardware wallet",
-      description:
-        "Cypherock X1 is the First Hardware Wallet without a Seedphrase Backup. It never stores private keys in a single place making it most secure wallet",
+      title,
+      description,
       openGraph: {
         type: "website",
         url: `${URL}${pathname}`,
-        image: `${URL}/assets/old/logo_preview.jpeg`,
+        image: `${URL}${image ?? "/assets/old/logo_preview.jpeg"}`,
       },
-    }),
+    });
+};
 
-  getStarted: addCommonParams({
+const seo = {
+  home: constructWebsiteSeo({
+    title:
+      "Cypherock - World's Safest Hardware Wallet For Storing Your Digital Assets",
+    description:
+      "Welcome to Cypherock, where we are dedicated to building the world's safest cold wallet to protect your crypto. Discover Cypherock X1 with cutting-edge technology and robust security features.",
+  }),
+
+  getStarted: constructWebsiteSeo({
     title: "Getting Started - Download Cysync App | Cypherock",
     description:
       "Download Cypherock Cysync app and get started with your X1. Cysync app is our own software allowing you to set up your X1 and manage your crypto assets.",
-    openGraph: {
-      type: "website",
-      url: `${URL}/get-started`,
-      image: `${URL}/assets/old/logo_preview.jpeg`,
-    },
   }),
 
-  affiliate: addCommonParams({
+  affiliate: constructWebsiteSeo({
     title: "Affiliate Program Registration Form | Cypherock",
     description:
       "Cypherock is proud to announce our affiliate program! Earn $ on every Cypherock X1 sale your traffic generates by joining the Cypherock affiliate program.",
-    openGraph: {
-      type: "website",
-      url: `${URL}/affiliate`,
-      image: `${URL}/assets/old/logo_preview.jpeg`,
-    },
   }),
 
-  security: addCommonParams({
+  security: constructWebsiteSeo({
     title: "Types of attacks on crypto hardware wallets | Cypherock",
     description:
       "Protect your assets by learning the types of hacks on hardware wallets. In the ever changing world of crypto, are you doing enough to keep your assets safe?",
-    openGraph: {
-      type: "website",
-      url: `${URL}/security`,
-      image: `${URL}/assets/old/assets_security/security_bg-min.png`,
-    },
+    image: `/assets/old/assets_security/security_bg-min.png`,
   }),
 
   newsletter: (meta, url) =>
@@ -82,48 +82,63 @@ const seo = {
       },
     }),
 
-  faq: addCommonParams({
-    openGraph: {
-      type: "website",
-      url: `${URL}/faq`,
-      image: `${URL}/assets/old/logo_preview.jpeg`,
-    },
+  faq: constructWebsiteSeo({
     title: "Frequently asked questions | Cypherock",
     description:
       "FAQs about Cypherock - How is Cypherock X1 different? What is Shamir Secret Sharing? What are Seedless wallets? Why hardware wallets are better?",
   }),
 
-  about: addCommonParams({
-    openGraph: {
-      type: "website",
-      image: `${URL}/assets/old/logo_preview.jpeg`,
-      url: `${URL}/about`,
-    },
+  about: constructWebsiteSeo({
     title: "Meet our Team | Cypherock",
     description:
       "Read about the team behind Cypherock, Vision & Mission. People and teams backing us in building the safest crypto hardware wallet.",
   }),
 
-  newsletterHome: addCommonParams({
-    openGraph: {
-      type: "website",
-      image: `${URL}/assets/old/logo_preview.jpeg`,
-      url: `${URL}/newsletters`,
-    },
+  newsletterHome: constructWebsiteSeo({
     title: "Cypherock's weekly crypto round up",
     description:
       "Cypherock's weekly newsletter covering the hottest topics in crypto security, DApps and most intriguing Web3 discussions happening over twitter and reddit.",
   }),
 
-  blogHome: addCommonParams({
-    openGraph: {
-      type: "website",
-      image: `${URL}/assets/old/logo_preview.jpeg`,
-      url: `${URL}/blogs`,
-    },
+  blogHome: constructWebsiteSeo({
     title: "Cypherock Blogs",
     description:
       "Learn here from top cybersecurity global leaders, catch on fast with the ever moving cryptocurrency best industry practices. Product features & updates.",
+  }),
+
+  refundPolicy: constructWebsiteSeo({
+    title:
+      "Cypherock Cancellation and Replacement Policy - Ensuring Peace of Mind",
+    description:
+      "Learn about Cypherock's cancellation and replacement policy, designed to provide you with peace of mind when using the world's safest hardware wallet. Discover our commitment to customer satisfaction, how we handle cancellations and replacements.",
+  }),
+
+  coinSupport: constructWebsiteSeo({
+    title:
+      "Cypherock Wallet Coin Support - 3000+ Cryptocurrency tokens Compatibility",
+    description:
+      "At Cypherock, we believe in inclusivity and security. Our hardware wallet supports over 3000 cryptocurrencies, allowing you to store and manage your diverse crypto portfolio. Learn more about our comprehensive coin support.",
+  }),
+
+  howItWorks: constructWebsiteSeo({
+    title:
+      "How Cypherock Works - Safeguarding Your Crypto with the Cypherock X1",
+    description:
+      "Explore our innovative features, state-of-the-art technology, and user-friendly design and how it works. Discover why Cypherock is trusted by crypto enthusiasts around the world as the best hardware wallet.",
+  }),
+
+  privacyPolicy: constructWebsiteSeo({
+    title:
+      "Privacy Policy - Commitment to Protecting Personal Information and Data",
+    description:
+      "At Cypherock, we value your privacy and are committed to protecting your personal information and data. Our privacy policy outlines how we collect, use, and secure your information. Discover our transparent approach to privacy and our commitment to keeping your data safe and confidential.",
+  }),
+
+  features: constructWebsiteSeo({
+    title:
+      "Features - Discover the Disruptive Technology and Unmatched Security of Cypherock X1",
+    description:
+      "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments.",
   }),
 };
 

@@ -1,4 +1,5 @@
 ---
+import allSeo from "@utils/seo";
 import "@styles/features/index.scss";
 
 import Layout from "@layouts/DefaultLayout.astro";
@@ -9,7 +10,7 @@ import HowItWorks from "@components/Features/HowItWorks.astro";
 import BuyNow from "@components/Common/BuyNow/index.astro";
 ---
 
-<Layout title="Cypherock">
+<Layout seo={allSeo.features}>
   <Hero />
   <Comparison />
   <Features />

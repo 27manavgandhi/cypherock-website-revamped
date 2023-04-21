@@ -7,6 +7,6 @@ import Coin from "@components/Coin";
 const { slug } = Astro.params;
 ---
 
-<Layout title="Cypherock" oldSupport={true} bg="#222427">
+<Layout oldSupport={true} bg="#222427">
   <Coin slug={slug} client:load />
 </Layout>

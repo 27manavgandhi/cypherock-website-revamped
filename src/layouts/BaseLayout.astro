@@ -24,10 +24,14 @@ export interface Props {
   oldSupport: boolean;
 }
 
-let { seo, oldSupport } = Astro.props;
+let { seo: seoFunc, oldSupport } = Astro.props;
+let seo;
 
-if (!seo) {
-  const url = new URL(Astro.request.url);
+const url = new URL(Astro.request.url);
+
+if (seoFunc) {
+  seo = typeof seoFunc === "function" ? seoFunc(url.pathname) : seoFunc;
+} else {
   seo = allSeo.home(url.pathname);
 }
 ---

@@ -1,12 +1,14 @@
 ---
-import Layout from "@layouts/DefaultLayout.astro";
+import allSeo from "@utils/seo";
 import "@styles/coinSupport/index.scss";
+
+import Layout from "@layouts/DefaultLayout.astro";
 import { CoinSupportHero } from "../components/CoinSupport/Hero/CoinSupportHero";
 import BuyNow from "@components/Common/BuyNow/index.astro";
 import { NewToken } from "@components/CoinSupport/NewToken/NewToken";
 ---
 
-<Layout title="CoinSupport">
+<Layout seo={allSeo.coinSupport}>
   <main>
     <CoinSupportHero client:visible />
     <NewToken client:visible />

@@ -1,4 +1,5 @@
 ---
+import allSeo from "@utils/seo";
 import "@styles/howItWorks/index.scss";
 
 import Layout from "@layouts/DefaultLayout.astro";
@@ -10,7 +11,7 @@ import ThreeWayProtection from "@components/HowItWorks/3WayProtection/index.astr
 import BuyNow from "@components/Common/BuyNow/index.astro";
 ---
 
-<Layout title="Cypherock">
+<Layout seo={allSeo.howItWorks}>
   <Hero />
   <Subtext />
   <Security />

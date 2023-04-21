@@ -1,11 +1,13 @@
 ---
+import allSeo from "@utils/seo";
 import "@styles/refundPolicy/index.scss";
+
 import Layout from "@layouts/DefaultLayout.astro";
 import RefundHero from "@components/RefundPolicy/RefundHero.astro";
 import RefundInfo from "@components/RefundPolicy/RefundInfo.astro";
 ---
 
-<Layout title="Cancellation and Replacement Policy">
+<Layout seo={allSeo.refundPolicy}>
   <RefundHero />
   <RefundInfo />
 </Layout>
