@@ -37,7 +37,7 @@ Here are some of the highlights regarding Cypherock that were covered in the sec
 
 "Since Cypherock utilizes a Shamir Secret Sharing protocol for splitting the cryptographic seed, exploiting the physical wallet requires also exploiting at least one of the X1 Cards."
 
-Cypherock wallets being <a href="https://www.cypherock.com/blogs/post_seedless_wallets" target="_blank">seedless</a> ensures that attack vectors on the 24 words recovery phrase are nullified. Cypherock X1 solves the single point of failure both on the hardware as well as on the software layer. The hackers are required to compromise at least 2 of the 5 secure hardware which is practically not possible with sufficient geographical distribution and secure PIN protection to be able to compromise the crypto assets setting a new standard for crypto security.
+Cypherock wallets being <a href="https://www.cypherock.com/blogs/post-seedless-wallets" target="_blank">seedless</a> ensures that attack vectors on the 24 words recovery phrase are nullified. Cypherock X1 solves the single point of failure both on the hardware as well as on the software layer. The hackers are required to compromise at least 2 of the 5 secure hardware which is practically not possible with sufficient geographical distribution and secure PIN protection to be able to compromise the crypto assets setting a new standard for crypto security.
 
 ## Added security for peace of mind
 

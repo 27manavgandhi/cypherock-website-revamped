@@ -13,7 +13,7 @@ Thank you for being a part of the Cypherock family. Come rain, hail or storm, we
 
 Over the next 8-10 minutes, we will be talking about hacks that caught our eye, DApps that we found interesting and our picks from Twitter and Reddit that we enjoyed.
 
-Sharing our newsletter with your friends earns you the status of OG supporter, so if you want to be one of the OGs of Cypherock, please help us share our newsletter with more people curious about everything web3 and security - [https://www.cypherock.com/newsletters/](https://www.cypherock.com/newsletters/)
+Sharing our newsletter with your friends earns you the status of OG supporter, so if you want to be one of the OGs of Cypherock, please help us share our newsletter with more people curious about everything web3 and security - [https://www.cypherock.com/newsletters](https://www.cypherock.com/newsletters)
 
 If you loved the newsletter, message us! If you hated the newsletter, message us! We're always looking for fresh perspective on things to cover and feedback to make your experience better!
 
@@ -85,6 +85,6 @@ Security is our utmost concern. We want to keep your crypto safe and give you th
 
 Cypherock recently launched an affiliate program. You receive a unique code by either signing up on our website, or by purchasing a Cypherock X1. Through your code, your referrals receive 25% off on their purchase and you make $50 per sale!
 
-[Sign up to become a Cypherock Affiliate!](https://www.cypherock.com/affiliate/)
+[Sign up to become a Cypherock Affiliate!](https://www.cypherock.com/affiliate)
 
 Have questions regarding our product, or the affiliate program? Our Growth Lead loves chatting with people, hit him up [here.](https://calendly.com/rishi_thomas/15-min?month=2022-07)

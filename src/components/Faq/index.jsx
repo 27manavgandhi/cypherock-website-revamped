@@ -147,8 +147,8 @@ const originalFaqs = [
         for all the Cryptocurrencies. In fact, if you want you can still carry
         out multisig transaction with your Cypherock X1 wallet. You read more
         about it on our blog -{" "}
-        <a href="/blogs/post_multi_sig_shamir" target="_blank">
-          https://www.cypherock.com/blogs/post_multi_sig_shamir
+        <a href="/blogs/post-multi-sig-shamir" target="_blank">
+          https://www.cypherock.com/blogs/post-multi-sig-shamir
         </a>
       </div>
     ),

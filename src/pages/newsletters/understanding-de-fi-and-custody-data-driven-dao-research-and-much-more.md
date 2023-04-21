@@ -105,7 +105,7 @@ code by either signing up on our website, or by purchasing a Cypherock
 X1. **Through your code, your referrals receive 25% off on their
 purchase and you make \$50 per sale!**
 
-<a href="https://www.cypherock.com/affiliate/">Sign up to
+<a href="https://www.cypherock.com/affiliate">Sign up to
 become a Cypherock Affiliate!</a>
 
 Have questions regarding our product, or the affiliate program? Our

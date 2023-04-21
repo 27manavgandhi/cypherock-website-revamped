@@ -65,7 +65,7 @@ Why are people going mad over NFTs? Check out the thread below.
 ### Cypherock Updates
 
 - **We have added support for Ethereum & ERC20 tokens - [WATCH THE VIDEO](https://www.youtube.com/watch?v=YPKGh3y8s7o)**
-- **We have updated our website - [VISIT HERE](https://cypherock.com/)**
+- **We have updated our website - [VISIT HERE](https://www.cypherock.com/)**
 - **We have started private beta. Please email me at [rohan@cypherock.com](mailto:rohan@cypherock.com) if you want to be part of it.**
 
 ### Is Your Crypto Safe?
