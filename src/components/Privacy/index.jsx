@@ -119,7 +119,7 @@ export default function Privacy() {
                     The following websites: www.cypherock.com,
                     <span style={{ color: "#E0B36A" }}>
                       {" "}
-                      www.shop.cypherock.com
+                      store.cypherock.com
                     </span>
                     , www.preorder.cypherock.com, www.cypherock.io and all
                     subdomains of these Websites, unless they are expressly

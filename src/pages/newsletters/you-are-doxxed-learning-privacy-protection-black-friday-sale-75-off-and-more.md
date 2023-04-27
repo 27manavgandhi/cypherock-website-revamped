@@ -110,7 +110,7 @@ It has been a busy week for Cypherock Social Media. Announcements are flowing fa
 
 [Black Friday Sale] Cypherock X1 at 75% off. Use code NOSEED75
 
-<a href="https://shop.cypherock.com/">Buy Cypherock X1</a>
+<a href="https://store.cypherock.com/">Buy Cypherock X1</a>
 
 Stay tuned for updates.
 
@@ -128,6 +128,6 @@ Security is our utmost concern. We want to keep your crypto safe and give you th
 
 Cypherock recently launched an affiliate program. You receive a unique code by either signing up on our website, or by purchasing a Cypherock X1. Through your code, your referrals receive 10% off on their purchase and you make $25 per sale!
 
-[Sign up to become a Cypherock Affiliate!](https://www.cypherock.com/affiliate)
+[Sign up to become a Cypherock Affiliate!](https://store.cypherock.com/affiliate)
 
 Have questions regarding our product, or the affiliate program? Our Growth Lead loves chatting with people, hit him up [here.](https://calendly.com/rishi_thomas/15-min?month=2022-07)

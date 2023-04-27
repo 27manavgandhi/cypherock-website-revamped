@@ -18,6 +18,10 @@ export default {
     destination: "https://trello.com/b/M4hu4Kcb/cypherock-roadmap",
     permanent: false,
   },
+  "/affiliate": {
+    destination: "https://store.cypherock.com/affiliate",
+    permanent: false,
+  },
   ...tempRedirects,
   ...underscoreRedirects,
 };

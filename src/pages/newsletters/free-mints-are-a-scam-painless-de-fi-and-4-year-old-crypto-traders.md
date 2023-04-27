@@ -37,7 +37,7 @@ Considering that such an ecosystem sounds almost utopic in nature, here are some
 If any mint requires you to have assets in your wallet, other than the currency required to mint the NFT, steer clear from mint. There is a chance that you miss out on a great mint, but there is an even greater chance that you lose your accumulated wealth - given market conditions.
 Do thorough research - take the time to research the team, social media profiles, and if possible the contract that the project has launched. There is ample research available that can help you learn about potential red flags in a project
 Here are some platforms that we personally trust: <a href ="https://twitter.com/PeckShieldAlert">Peckshield Alerts</a>, <a href ="https://twitter.com/cygaar_dev">cygaar</a> and <a href ="https://twitter.com/Mudit__Gupta">Mudit Gupta</a> to name a few.
-Have a multi-wallet infrastructure - use software wallets with minimal assets to mint your NFTs. Store all valuable assets that you would never want anyone to interact with on hardware wallets. Luckily, we can help you with the latter - <a href ="https://shop.cypherock.com/">Cypherock X1</a>
+Have a multi-wallet infrastructure - use software wallets with minimal assets to mint your NFTs. Store all valuable assets that you would never want anyone to interact with on hardware wallets. Luckily, we can help you with the latter - <a href ="https://store.cypherock.com/">Cypherock X1</a>
 
 ### Dapp News
 
@@ -83,6 +83,6 @@ Security is our utmost concern. We want to keep your crypto safe and give you th
 
 Cypherock recently launched an affiliate program. You receive a unique code by either signing up on our website, or by purchasing a Cypherock X1. Through your code, your referrals receive 25% off on their purchase and you make $50 per sale!
 
-[Sign up to become a Cypherock Affiliate!](https://www.cypherock.com/affiliate)
+[Sign up to become a Cypherock Affiliate!](https://store.cypherock.com/affiliate)
 
 Have questions regarding our product, or the affiliate program? Our Growth Lead loves chatting with people, hit him up [here.](https://calendly.com/rishi_thomas/15-min?month=2022-07)
