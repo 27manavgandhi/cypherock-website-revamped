@@ -1,4 +1,5 @@
 import express from "express";
+import querystring from "querystring";
 import { handler as ssrHandler } from "./dist/server/entry.mjs";
 import redirects from "./redirects.js";
 
@@ -16,11 +17,18 @@ app.get("*", (req, res, next) => {
 
   if (redirects) {
     const redirect = redirects[url.pathname];
+    let qString = "";
+
+    const parsedQuery = querystring.encode(req.query);
+    if (parsedQuery) {
+      qString = "?" + parsedQuery;
+    }
+
     if (redirect && redirect.destination) {
       if (redirect.permanent) {
-        return res.redirect(301, redirect.destination);
+        return res.redirect(301, redirect.destination + qString);
       } else {
-        return res.redirect(302, redirect.destination);
+        return res.redirect(302, redirect.destination + qString);
       }
     }
   }

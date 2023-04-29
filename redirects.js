@@ -22,6 +22,10 @@ export default {
     destination: "https://store.cypherock.com/affiliate",
     permanent: false,
   },
+  "/ref": {
+    destination: "https://store.cypherock.com/products/cypherock-x1",
+    permanent: false,
+  },
   ...tempRedirects,
   ...underscoreRedirects,
 };
