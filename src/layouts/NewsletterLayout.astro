@@ -32,7 +32,11 @@ const { frontmatter: meta, url } = Astro.props;
       </h1>
       <div class="container-fluid"></div>
       <div class="blog-image__div">
-        <img alt={meta.title} src={meta.heroImage} style={{ maxHeight: 680 }} />
+        <img
+          alt={meta.title}
+          src={meta.heroImage}
+          style={{ maxHeight: "680px" }}
+        />
       </div>
       <div class={"newsletter-content"}>
         <div class="user_profile-div">
