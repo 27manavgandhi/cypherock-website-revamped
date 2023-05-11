@@ -6,7 +6,7 @@ import Layout from "@layouts/DefaultLayout.astro";
 
 import Blogs from "@components/Blogs";
 
-const posts = (await Astro.glob("./*.mdx")).map((elem) => {
+const posts = (await Astro.glob("./*.md?(x)")).map((elem) => {
   return {
     frontmatter: elem.frontmatter,
     url: elem.url,
