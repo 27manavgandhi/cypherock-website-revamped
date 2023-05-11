@@ -10,7 +10,7 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
             <img
               src={
                 coinDetail.coinIcon === undefined
-                  ? `https://static.cypherock.com/images/erc20/${coinDetail.symbol}.png`
+                  ? `https://static.cypherock.com/images/erc20-by-id/${coinDetail.id}.png`
                   : coinDetail.coinIcon
               }
               alt={coinDetail.name}
