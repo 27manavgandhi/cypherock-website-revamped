@@ -1,0 +1,7 @@
+{
+  "title": "{{ TITLE }}",
+  "slugTitle": "{{ TITLE }}",
+  "doc": "{{ DOC }}",
+  "image": "{{ IMAGE }}",
+  "desc": "{{ DESCRIPTION }}"
+}
