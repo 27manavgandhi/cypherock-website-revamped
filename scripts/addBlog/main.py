@@ -32,7 +32,7 @@ def downloadImage():
 
     download_link = f'https://drive.google.com/uc?id={file_id}'
 
-    imageFolderPath = rootPath + f'/assets/images/blogs/{slug}'
+    imageFolderPath = rootPath + f'/public/assets/images/blogs/{slug}'
 
     if not os.path.exists(imageFolderPath):
         os.makedirs(imageFolderPath)
