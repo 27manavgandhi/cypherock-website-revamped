@@ -19,7 +19,7 @@ jsonObject = json.load(f)
 f.close()
 
 slug = kebab(jsonObject['slugTitle'])
-footerFile = f'footer.txt'
+footerFile = rootPath + f'/scripts/addBlog/footer.txt'
 fileName = f'{slug}.md'
 # Change this link to your Google Doc's sharing link
 google_doc_link = jsonObject['doc'];
