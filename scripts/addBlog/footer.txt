@@ -6,7 +6,6 @@
 <br />
 <strong> Connect with us: </strong>
 <br />
-<br />
 
 <p>Twitter :<a href="https://twitter.com/CypherockWallet" target="_blank">twitter.com/CypherockWallet</a></p>
 <p>Telegram: <a href="http://t.me/cypherock" target="_blank">t.me/cypherock</a></p>

@@ -8,10 +8,19 @@ import requests
 import shutil
 
 def kebab(s):
-  return '-'.join(
-    sub(r"(\s|_|-)+"," ",
-    sub(r"[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+",
-        lambda mo: ' ' + mo.group(0).lower(), s.replace("'", "").replace(":", ""))).split())
+    st = sub('[^A-Za-z0-9]+', '', s)
+
+    return "-".join(
+        sub(
+            r"(\s|_|-)+",
+            " ",
+            sub(
+                r"[A-Z]{2,}(?=[A-Z][a-z]+[0-9]*|\b)|[A-Z]?[a-z]+[0-9]*|[A-Z]|[0-9]+",
+                lambda mo: " " + mo.group(0).lower(),
+                st,
+            ),
+        ).split()
+    )
 
 rootPath = os.getcwd()
 f = open(rootPath + "/scripts/addBlog/input.json" , "rb")
