@@ -41,7 +41,9 @@ const { showFooter = true, ...props } = Astro.props;
           (props.oldSupport || props.withPaddings) &&
           props.withPaddings !== false &&
           props.withMargins !== true,
-        "lg:mt-32 md:mt-[7rem] mt-[6.5rem]": props.withMargins,
+        // With no banner lg:mt-32 md:mt-[7rem] mt-[6.5rem]
+        // With banner lg:mt-32 md:mt-[7rem] mt-[9.5rem]
+        "lg:mt-32 md:mt-[7rem] mt-[9.5rem]": props.withMargins,
       },
     ]}
     style={props.bg ? `background-color: ${props.bg}` : undefined}
