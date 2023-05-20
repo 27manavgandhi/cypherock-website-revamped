@@ -8,7 +8,7 @@ import requests
 import shutil
 
 def kebab(s):
-    st = sub('[^A-Za-z0-9]+', '', s)
+    st = sub('[^A-Za-z0-9\s]+', '', s)
 
     return "-".join(
         sub(
