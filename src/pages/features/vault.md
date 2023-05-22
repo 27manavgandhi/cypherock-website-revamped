@@ -19,7 +19,7 @@ Cypherock has the capability of securing 4 wallets - each with a separate seed p
 You will now be guided through the user flows of how to secure seedphrases of other wallets with Cypherock. You may also choose to watch the user flow video.
 
 <p class="responsive-video-wrapper">
-  <iframe src="https://www.youtube.com/embed/FGorVjaJ0eo" title="Cypherock X1: Import Wallet From Old Seedphrase" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen/>
+  <iframe src="https://www.youtube.com/embed/Jx5j2G469MI" title="Cypherock X1: Import Wallet From Old Seedphrase" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen/>
 </p>
 
 <p></p>
