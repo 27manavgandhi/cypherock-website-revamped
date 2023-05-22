@@ -7,16 +7,17 @@ const links = [
     link: "https://store.cypherock.com#wallet",
   },
   {
-    name: "Security",
-    link: "/security",
-  },
-  {
     name: "How it Works",
     link: "/how-it-works",
   },
   {
     name: "Features",
     link: "/features",
+  },
+  {
+    name: "Docs",
+    link: "https://cypherock.gitbook.io/cypherock/",
+    external: true,
   },
   {
     name: "About Us",
@@ -42,7 +43,9 @@ const links = [
             <li
               class={index === links.length - 1 ? "nav-item-last" : "nav-item"}
             >
-              <a href={elem.link}>{elem.name}</a>
+              <a href={elem.link} target={elem.external ? "_blank" : ""}>
+                {elem.name}
+              </a>
             </li>
           ))
         }
@@ -103,7 +106,9 @@ const links = [
           {
             links.map((elem) => (
               <li class="nav-overlay-link">
-                <a href={elem.link}>{elem.name}</a>
+                <a href={elem.link} target={elem.external ? "_blank" : ""}>
+                  {elem.name}
+                </a>
               </li>
             ))
           }

@@ -2,6 +2,11 @@ import tempRedirects from "./tempRedirects.js";
 import underscoreRedirects from "./underscoreRedirects.js";
 
 export default {
+  "/security": {
+    destination:
+      "https://cypherock.gitbook.io/cypherock/security-overview/keylabs-third-party-security-audit",
+    permanent: true,
+  },
   "/getstarted": {
     destination: "/get-started",
     permanent: true,
