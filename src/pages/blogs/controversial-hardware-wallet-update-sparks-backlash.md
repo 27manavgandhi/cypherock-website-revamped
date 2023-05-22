@@ -91,7 +91,7 @@ with a single point of failure.
 
 **Unparalleled Security:** Cypherock X1 incorporates multi-factor
 authentication, and robust hardware security measures, to fortify the
-protection of your crypto holdings. ARest assured, your assets are
+protection of your crypto holdings. Rest assured, your assets are
 shielded from both digital and physical threats.
 
 **Offline Transaction Signing:** With Cypherock X1, you can confidently
