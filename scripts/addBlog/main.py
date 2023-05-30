@@ -90,7 +90,7 @@ def addToWebsite():
     shutil.copyfile(fileName, rootPath + f'/src/pages/blogs/{fileName}')
     os.remove(fileName)
 
-# downloadImage()
+downloadImage()
 downloadAndFormatDoc()
 addMeta()
 addToWebsite()
