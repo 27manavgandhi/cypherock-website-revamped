@@ -24,11 +24,25 @@ const links = [
     link: "/about",
   },
 ];
+
+const {
+  hideOtherLinks,
+  usecases = [
+    {
+      name: "Wallet Backup",
+      link: "/wallet-backup",
+    },
+    {
+      name: "Portfolio Management",
+      link: "/portfolio-management",
+    },
+  ],
+} = Astro.props;
 ---
 
 <nav class="nav-wrapper">
   <div class="nav-container">
-    <a href="/">
+    <a href="/" tabindex="0">
       <img
         src="/assets/icons/logo_full.svg"
         alt="Cypherock logo"
@@ -36,24 +50,62 @@ const links = [
       />
     </a>
 
-    <div class="flex-center lg:flex hidden">
-      <ul class="flex-center">
+    <div class="flex-center flex-1 lg:flex hidden">
+      <ul class="flex-1 flex justify-end relative mx-10">
         {
-          links.map((elem, index) => (
-            <li
-              class={index === links.length - 1 ? "nav-item-last" : "nav-item"}
-            >
-              <a href={elem.link} target={elem.external ? "_blank" : ""}>
-                {elem.name}
-              </a>
-            </li>
-          ))
+          !hideOtherLinks &&
+            links.map((elem, index) => (
+              <li
+                class={
+                  /*index === links.length - 1 ? "nav-item-last" : */ "nav-item"
+                }
+              >
+                <a
+                  tabindex="0"
+                  href={elem.link}
+                  target={elem.external ? "_blank" : ""}
+                >
+                  {elem.name}
+                </a>
+              </li>
+            ))
         }
+        <li class={"nav-item"} id="usecase-dropdown-container">
+          <input
+            class="hidden"
+            type="checkbox"
+            id="usecase-dropdown-checkbox"
+          />
+          <label
+            for="usecase-dropdown-checkbox"
+            id="usecase-btn"
+            aria-describedby="tooltip"
+            tabindex="0"
+          >
+            Use&nbsp;Cases
+            <img src="/assets/icons/down-chevron.svg" />
+          </label>
+          <div id="usecases" class="nav-item__dropdown">
+            {
+              usecases.map((usecase) => (
+                <a
+                  key={usecase.link}
+                  href={usecase.link}
+                  tabindex="0"
+                  target="_blank"
+                >
+                  {usecase.name}
+                </a>
+              ))
+            }
+          </div>
+        </li>
       </ul>
     </div>
 
-    <div class="flex-center">
+    <div class="flex-center flex-1 lg:flex-initial justify-end">
       <a
+        tabindex="0"
         class="cy-btn cy-btn-primary cy-btn-small lg:block hidden"
         href="https://store.cypherock.com/"
       >
@@ -104,14 +156,38 @@ const links = [
 
         <ul class="mb-5">
           {
-            links.map((elem) => (
-              <li class="nav-overlay-link">
-                <a href={elem.link} target={elem.external ? "_blank" : ""}>
-                  {elem.name}
-                </a>
-              </li>
-            ))
+            !hideOtherLinks &&
+              links.map((elem) => (
+                <li class="nav-overlay-link">
+                  <a href={elem.link} target={elem.external ? "_blank" : ""}>
+                    {elem.name}
+                  </a>
+                </li>
+              ))
           }
+          <li class="flex-col">
+            <input
+              class="hidden"
+              type="checkbox"
+              id="overlay-dropdown-checkbox"
+              checked
+            />
+            <label class="nav-overlay-dropdown" for="overlay-dropdown-checkbox">
+              <span>Use Cases</span>
+              <img src="/assets/icons/down-chevron.svg" />
+            </label>
+            <ul id="overlay-dropdown">
+              {
+                usecases.map((usecase) => (
+                  <li class="nav-overlay-sublink">
+                    <a href={usecase.link} target="_blank">
+                      {usecase.name}
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </li>
         </ul>
 
         <a
@@ -124,6 +200,53 @@ const links = [
     </div>
   </div>
 </nav>
+
+<script>
+  const overlayDropdown = document.querySelector("#overlay-dropdown");
+  const overlayDropdownCheckbox = document.querySelector(
+    "#overlay-dropdown-checkbox"
+  );
+
+  overlayDropdownCheckbox.addEventListener("change", (event) => {
+    if (overlayDropdownCheckbox.checked) {
+      overlayDropdown.style.display = "initial";
+    } else {
+      overlayDropdown.style.display = "none";
+    }
+  });
+</script>
+
+<script>
+  const usecaseDropdownCheckbox = document.getElementById(
+    "usecase-dropdown-checkbox"
+  );
+  const usecaseDropdownContainer = document.querySelector(
+    "#usecase-dropdown-container"
+  );
+  const usecases = document.querySelector("#usecases");
+  const usecasesBtn = document.querySelector("#usecase-btn");
+
+  usecaseDropdownCheckbox.addEventListener("change", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    if (usecaseDropdownCheckbox.checked) {
+      usecases.style.display = "flex";
+      usecases.children[0].focus();
+    } else {
+      usecases.style.display = "none";
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      usecaseDropdownCheckbox.checked &&
+      !usecases.contains(event.target) &&
+      !usecasesBtn.contains(event.target)
+    ) {
+      usecaseDropdownCheckbox.click();
+    }
+  });
+</script>
 
 <script>
   let isOpen = false;

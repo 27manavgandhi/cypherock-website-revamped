@@ -1,0 +1,44 @@
+---
+import BrandCarousel from "@components/Common/BrandCarousel/index.astro";
+---
+
+<section class="seed-phrase-features__wrapper">
+  <div class="seed-phrase-features__container">
+    <div class="seed-phrase-features__text-container">
+      <h2 class="seed-phrase-features__title">And that's not all</h2>
+      <h3 class="seed-phrase-features__subtitle">
+        Cypherock gives you features that others thought was not possible.
+        Without compromising Security.
+      </h3>
+    </div>
+
+    <h3 class="seed-phrase-features__caption">
+      Compatible with all crypto wallets
+    </h3>
+    <BrandCarousel />
+
+    <h3 class="seed-phrase-features__caption">
+      Secure multiple seed phrases inside the same Cypherock X1
+    </h3>
+    <video
+      class="seed-phrase-features__graphics"
+      src="/assets/videos/compatibility.mp4"
+      autoplay={true}
+      loop={true}></video>
+
+    <h3 class="seed-phrase-features__caption">
+      Inheritance for your crypto without ever giving up control
+    </h3>
+    <img
+      class="seed-phrase-features__graphics"
+      src="/assets/images/seed-phrase/inheritance.png"
+      alt="Inheritance for your crypto without ever giving up control"
+    />
+
+    <div class="seed-phrase-features__action">
+      <a class="cy-btn cy-btn-secondary" href="/wallet-backup/features">
+        <span>See full list of features</span>
+      </a>
+    </div>
+  </div>
+</section>

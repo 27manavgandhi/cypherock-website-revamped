@@ -1,0 +1,19 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+}
+
+const { title, image } = Astro.props;
+---
+
+<div class="seed-phrase-not-with-us-heading-card__container">
+  <img class="seed-phrase-not-with-us-heading-card__image" src={image} />
+  <div class="seed-phrase-not-with-us-heading-card__text-container">
+    <h2
+      class="seed-phrase-not-with-us-heading-card__heading-text"
+      set:html={title}
+    >
+    </h2>
+  </div>
+</div>
