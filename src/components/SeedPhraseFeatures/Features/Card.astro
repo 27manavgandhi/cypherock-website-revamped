@@ -1,0 +1,42 @@
+---
+export interface Props {
+  image: string;
+  alt: string;
+  title: string;
+  description: string;
+  link: string;
+  actionText?: string;
+  alternate: boolean;
+}
+
+const { image, alt, title, description, link, alternate, actionText } =
+  Astro.props;
+---
+
+<div
+  class:list={[
+    "seed-phrase-features-card__wrapper",
+    { "seed-phrase-features-card__alternate": alternate },
+  ]}
+>
+  <div class="seed-phrase-features-card__container">
+    <img class="seed-phrase-features-card__image" src={image} alt={alt} />
+    <div class="seed-phrase-features-card__text-container">
+      <h2 class="seed-phrase-features-card__title">{title}</h2>
+      <div
+        class="seed-phrase-features-card__description"
+        set:html={description}
+      >
+      </div>
+      <div class="seed-phrase-features-card__action-container">
+        {
+          link ? (
+            <a href={link}>{actionText || "Learn More..."}</a>
+          ) : actionText ? (
+            <span>{actionText}</span>
+          ) : undefined
+        }
+      </div>
+    </div>
+  </div>
+</div>

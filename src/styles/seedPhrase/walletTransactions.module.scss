@@ -1,0 +1,66 @@
+@use "../global.scss";
+
+@layer components {
+  .seed-phrase-hiw-hero__wrapper {
+    background: linear-gradient(180deg, #111111 0%, #282424 100%);
+    background-image: url("/assets/images/seed-phrase/wallet-transactions.jpg");
+    background-size: cover;
+    background-position: center;
+
+    @apply px-8;
+    @apply sm:px-10;
+    @apply lg:px-[156px];
+    @apply h-screen flex flex-center flex-col;
+
+    .seed-phrase-hiw-hero__container {
+      @apply cy-section-container flex-center flex-col h-[70vh] relative overflow-hidden;
+      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0;
+
+      .seed-phrase-hiw-hero__title-mobile {
+        @apply text-gradient-silver text-center pb-4;
+        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply sm:hidden;
+      }
+
+      .seed-phrase-hiw-hero__title {
+        line-height: 73px !important;
+        @apply hidden;
+        @apply text-center pb-4;
+        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply sm:text-[56px] sm:flex sm:flex-col;
+        @apply lg:text-6xl lg:pt-20 lg:text-left;
+      }
+
+      .seed-phrase-hiw-hero__title-highlight {
+        @apply text-gradient-silver;
+      }
+
+      .seed-phrase-hiw-hero__title-nohighlight {
+        @apply text-cyTextLight font-normal;
+      }
+
+      .seed-phrase-hiw-hero__btn-container {
+        @apply w-full flex-center;
+        @apply lg:justify-start;
+
+        a,
+        button {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
+      }
+    }
+  }
+
+//   @media (max-width: 1024px) {
+//     .seed-phrase-hiw-hero__wrapper {
+//       background-image: url("/assets/images/seed-phrase/cards-full-1.jpg");
+//     }
+//   }
+
+//   @media (max-width: 640px) {
+//     .seed-phrase-hiw-hero__wrapper {
+//       background-image: url("/assets/images/seed-phrase/cards-full-1.jpg");
+//     }
+//   }
+}

@@ -33,7 +33,7 @@ const { showFooter = true, ...props } = Astro.props;
 ---
 
 <BaseLayout {...props}>
-  <Navbar />
+  <Navbar usecases={props.usecases} hideOtherLinks={props.hideOtherLinks} />
   <main
     class:list={[
       {

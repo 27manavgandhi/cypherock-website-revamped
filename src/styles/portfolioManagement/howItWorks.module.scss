@@ -1,0 +1,41 @@
+@use "../global.scss";
+
+@layer components {
+  .portfolio-mng-how-it-works__wrapper {
+    background: #231E1A;
+    .portfolio-mng-how-it-works__container {
+      @apply flex flex-col flex-center max-w-[1200px] mx-[auto];
+      @apply py-[64px] px-[32px] gap-[64px];
+      @apply sm:py-[104px] sm:px-[40px] sm:gap-[104px];
+      @apply xl:px-[156px];
+
+      .portfolio-mng-how-it-works__title {
+        @apply text-gradient-gold;
+        @apply px-[10px] py-[10px] text-[48px] font-bold text-center;
+      }
+
+      .portfolio-mng-how-it-works__steps {
+        @apply flex flex-col flex-center;
+        @apply gap-[64px];
+        @apply sm:gap-[88px];
+
+        .portfolio-mng-how-it-works__step {
+          @apply flex flex-col flex-center;
+          @apply gap-[32px];
+          @apply sm:gap-[48px];
+          
+          .portfolio-mng-how-it-works__number {
+            @apply text-gradient-gold;
+            @apply text-[48px] font-bold text-center;
+          }
+
+          .portfolio-mng-how-it-works__caption {
+            @apply text-gradient-silver;
+            @apply text-[32px] font-bold text-center;
+            @apply sm:text-[40px];
+          }
+        }
+      }
+    }
+  }
+}

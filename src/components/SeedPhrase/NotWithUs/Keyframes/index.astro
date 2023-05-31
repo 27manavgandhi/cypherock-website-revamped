@@ -1,0 +1,53 @@
+---
+import Content from "./Content.astro";
+---
+
+<div class="seed-phrase-not-with-us-keyframes__wrapper">
+  <div class="seed-phrase-not-with-us-keyframes__container">
+    <!-- <Content
+      alt="Your Crypto Private Key"
+      image="/assets/images/home/hiw-1.png"
+      isFirst={true}
+    >
+      <Fragment slot="title">Your Crypto Private Key</Fragment>
+    </Content> -->
+
+    <Content
+      alt="Splitting the Key"
+      image="/assets/images/seed-phrase/cards-1.png"
+      isFirst={false}
+    >
+      <!-- <Fragment slot="title">Splitting the Key</Fragment> -->
+      <Fragment slot="description">
+        <span class="text-gradient-gold">We don't store</span> your seed phrase online
+        like cloud providers
+      </Fragment>
+    </Content>
+
+    <Content
+      reverse={true}
+      alt="Storing the Key"
+      image="/assets/images/seed-phrase/cards-2.png"
+      isFirst={false}
+    >
+      <!-- <Fragment slot="title">Storing it</Fragment> -->
+      <Fragment slot="description">
+        <span class="text-gradient-gold">We don't expose</span> your seed phrase
+        like paper and metal backups
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Distributing the Key"
+      image="/assets/images/seed-phrase/cards-3.png"
+      isFirst={false}
+    >
+      <!-- <Fragment slot="title">Distributing it</Fragment> -->
+      <Fragment slot="description">
+        Most importantly, <span class="text-gradient-gold"
+          >we don't centralize</span
+        > your seed phrases like other backup solutions
+      </Fragment>
+    </Content>
+  </div>
+</div>

@@ -1,0 +1,69 @@
+@use "../global.scss";
+
+@layer components {
+  .seed-phrase-features-card__wrapper {
+    @apply bg-[#000000];
+
+    @apply px-10 py-20;
+    @apply sm:py-[104px];
+    @apply xl:py-[208px] xl:px-[156px];
+
+    &.seed-phrase-features-card__alternate {
+      @apply bg-[#181817];
+
+      .seed-phrase-features-card__container {
+        .seed-phrase-features-card__image {
+          @apply lg:order-2 xl:mr-0 xl:ml-10;
+        }
+
+        .seed-phrase-features-card__text-container {
+          @apply lg:order-1;
+          .seed-phrase-features-card__title {
+            @apply text-gradient-gold;
+          }
+        }
+      }
+    }
+
+    .seed-phrase-features-card__container {
+      @apply cy-section-container;
+      @apply xl:flex-between;
+
+      .seed-phrase-features-card__image {
+        @apply w-full h-auto mb-20 max-w-[500px] max-h-[500px] mx-auto text-center;
+        @apply sm:mb-[104px];
+        @apply xl:mb-0 xl:mr-10 xl:ml-0;
+        object-fit: contain;
+      }
+
+      .seed-phrase-features-card__text-container {
+        @apply xl:w-[60%];
+        .seed-phrase-features-card__title {
+          @apply text-gradient-silver font-bold;
+          @apply text-[36px] mb-6;
+          @apply sm:text-[48px];
+        }
+
+        .seed-phrase-features-card__description {
+          @apply text-[#D3D1DB];
+          @apply text-[20px] mb-6;
+          @apply sm:text-[28px];
+        }
+
+        .seed-phrase-features-card__action-container {
+          @apply flex justify-end text-cyTextLight;
+
+          a {
+            @apply underline text-[20px];
+            @apply sm:text-[28px];
+          }
+
+          span {
+            @apply text-[20px];
+            @apply sm:text-[28px];
+          }
+        }
+      }
+    }
+  }
+}
