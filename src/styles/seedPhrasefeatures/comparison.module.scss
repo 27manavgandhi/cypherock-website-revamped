@@ -1,0 +1,157 @@
+@use "../global.scss";
+
+@layer components {
+  .seed-phrase-features-comparison__wrapper {
+    @apply bg-[#161616];
+
+    @apply px-8 py-16 pt-[156px];
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:py-[156px];
+    .seed-phrase-features-comparison__container {
+      @apply cy-section-container;
+
+      .seed-phrase-features-comparison__title {
+        @apply text-gradient-silver text-center font-bold;
+        @apply text-[40px] mb-16;
+        @apply sm:text-[56px] sm:mb-[104px];
+        @apply lg:text-6xl;
+      }
+
+      .seed-phrase-features-comparison__image {
+        @apply w-full flex-center max-w-[881px] m-auto;
+      }
+
+      .seed-phrase-features-comparison__mobile-wrapper {
+        @apply text-[#AAAAAA] w-full;
+
+        @apply mb-8;
+        @apply md:hidden;
+
+        .seed-phrase-features-comparison__mobile-card {
+          @apply w-full;
+          @apply mb-8;
+
+          &:last-child {
+            @apply mb-0;
+          }
+
+          .seed-phrase-features-comparison__mobile-card-title {
+            @apply bg-[#11100F] text-[#AAAAAA] px-2 py-4;
+            border-bottom: 0.5px solid #aaaaaa;
+
+            strong {
+              @apply text-[#FFFFFF] text-[20px] mr-2;
+            }
+          }
+
+          .seed-phrase-features-comparison__mobile-card-row {
+            border-bottom: 0.5px solid #aaaaaa;
+            @apply p-2 text-[#AAAAAA] text-[14px] flex-between;
+
+            &.seed-phrase-features-comparison__mobile-card-row-active {
+              .seed-phrase-features-comparison__mobile-card-row-text {
+                @apply text-gradient-gold;
+              }
+            }
+
+            &.seed-phrase-features-comparison__mobile-card-row-1 {
+              @apply bg-[#212121];
+            }
+
+            &.seed-phrase-features-comparison__mobile-card-row-2 {
+              @apply bg-[#171614];
+            }
+
+            &.seed-phrase-features-comparison__mobile-card-row-3 {
+              @apply bg-[#000000];
+            }
+
+            .seed-phrase-features-comparison__mobile-card-row-icon {
+              @apply w-[18px] h-[18px];
+            }
+          }
+        }
+      }
+
+      .seed-phrase-features-comparison__desktop-wrapper {
+        @apply hidden;
+        @apply md:block;
+
+        .seed-phrase-features-comparison__desktop-table {
+          @apply w-full text-[#AAAAAA];
+
+          .seed-phrase-features-comparison__desktop-table-heading-row {
+            .seed-phrase-features-comparison__desktop-table-heading-row-item {
+              @apply py-[66px] px-[10px] text-[24px] relative;
+
+              &:after {
+                content: "";
+                border: 1px solid #aaaaaa;
+                width: calc(100% - 20px);
+                @apply absolute bottom-0 left-[50%]
+                translate-x-[-50%];
+              }
+
+              .seed-phrase-features-comparison__desktop-table-heading-row-item-active {
+                @apply text-gradient-gold;
+              }
+            }
+          }
+
+          .seed-phrase-features-comparison__desktop-table-row-item-1 {
+            @apply bg-[#11100F];
+          }
+          .seed-phrase-features-comparison__desktop-table-row-item-2 {
+            @apply bg-[#212121];
+          }
+          .seed-phrase-features-comparison__desktop-table-row-item-3 {
+            @apply bg-[#171614] w-[200px];
+            @apply xl:w-[220px];
+          }
+          .seed-phrase-features-comparison__desktop-table-row-item-4 {
+            @apply bg-[#0F0E0D] w-[200px];
+            @apply xl:w-[220px];
+          }
+          .seed-phrase-features-comparison__desktop-table-row-item-5 {
+            @apply bg-[#000000] w-[200px];
+            @apply xl:w-[220px];
+          }
+
+          .seed-phrase-features-comparison__desktop-table-row {
+            &:last-child {
+              .seed-phrase-features-comparison__desktop-table-row-item {
+                &:after {
+                  border: none;
+                  @apply w-0;
+                }
+              }
+            }
+
+            .seed-phrase-features-comparison__desktop-table-row-item {
+              @apply relative;
+
+              &:after {
+                content: "";
+                border: 1px solid #aaaaaa;
+                width: calc(100% - 20px);
+                @apply absolute bottom-0 left-[50%] translate-x-[-50%];
+              }
+            }
+
+            .seed-phrase-features-comparison__desktop-table-row-item-1 {
+              @apply px-[10px] py-[22px] text-[20px];
+
+              strong {
+                @apply text-[#FFFFFF] mr-2;
+              }
+            }
+
+            img {
+              @apply m-auto;
+            }
+          }
+        }
+      }
+    }
+  }
+}

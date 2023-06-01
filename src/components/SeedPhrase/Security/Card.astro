@@ -1,0 +1,45 @@
+---
+export interface Props {
+  title: string;
+  icon: string;
+  alt: string;
+  description: string;
+  link: {
+    title: string;
+    icon: string;
+    alt: string;
+    link: string;
+  };
+}
+
+const { title, icon, description, link, alt } = Astro.props;
+---
+
+<div class="seed-phrase-hiw-security-card__container">
+  <img class="seed-phrase-hiw-security-card__icon" src={icon} alt={alt} />
+  <h4 class="seed-phrase-hiw-security-card__title">
+    {title}
+  </h4>
+  <p class="seed-phrase-hiw-security-card__description">
+    {description}
+  </p>
+
+  <a
+    class="seed-phrase-hiw-security-card__link-container"
+    href={link.link}
+    target="_blank"
+  >
+    <img
+      class="seed-phrase-hiw-security-card__link-icon"
+      src={link.icon}
+      alt={link.alt}
+    />
+    <p class="seed-phrase-hiw-security-card__link-title" set:html={link.title}>
+    </p>
+    <img
+      class="seed-phrase-hiw-security-card__link-next-icon"
+      src="/assets/icons/arrow-right-white.svg"
+      alt="Next"
+    />
+  </a>
+</div>

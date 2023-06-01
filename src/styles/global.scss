@@ -41,6 +41,14 @@ body {
   background: linear-gradient(146.81deg, #162439 0%, #5b2039 100%);
 }
 
+.bg-gradient-brown-2 {
+  background: linear-gradient(180deg, #27221D 0%, #2f242200 100%);
+}
+
+.bg-gradient-brown-3 {
+  background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
+}
+
 .text-gradient-silver {
   background: linear-gradient(
     90deg,
@@ -110,6 +118,7 @@ body {
   .cy-btn {
     display: inline-block;
     @apply font-bold lg:px-12 lg:py-[1.125rem] rounded-md px-10 py-[18px] text-center;
+    // background: linear-gradient(90deg, #A2ADB3 1.67%, #F3F1F2 35.99%, #BCC3C9 66.2%, #DCDFE4 100%);
 
     .spin {
       border: 4px solid #fedd8f;
@@ -230,6 +239,10 @@ body {
         text-fill-color: inherit;
       }
     }
+  }
+
+  .cy-btn-silver {
+    background: linear-gradient(90deg, #A2ADB3 1.67%, #F3F1F2 35.99%, #BCC3C9 66.2%, #DCDFE4 100%);
   }
 
   .text-h2 {

@@ -1,0 +1,45 @@
+---
+import "@styles/portfolioManagement/index.scss";
+import {
+  testimonials1,
+  testimonials2,
+  // testimonials3,
+} from "@content/testimonials";
+
+import Layout from "@layouts/DefaultLayout.astro";
+import Testimonial from "@components/Common/Testimonial/index.astro";
+import AUM from "@components/Common/AUM/index.astro";
+import SecurityAudit from "@components/Common/SecurityAudit/index.astro";
+import DownloadCySync from "@components/Common/DownloadCySync/index.astro";
+import InNews from "@components/Common/InNews/index.astro";
+import BuyNow from "@components/Common/BuyNow/index.astro";
+import Hero from "@components/PortfolioManagement/Hero.astro";
+import HowItWorks from "@components/PortfolioManagement/HowItWorks/index.astro";
+import WalletsSupported from "@components/PortfolioManagement/WalletsSupported/index.astro";
+import OpenSource from "@components/PortfolioManagement/OpenSource/index.astro";
+
+const usecases = [
+  {
+    name: "Hardware Wallet",
+    link: "/",
+  },
+  {
+    name: "Wallet Backup",
+    link: "/wallet-backup",
+  },
+];
+---
+
+<Layout usecases={usecases} hideOtherLinks={true}>
+  <Hero />
+  <InNews />
+  <SecurityAudit />
+  <Testimonial id="first-carousel" testimonials={testimonials1} />
+  <WalletsSupported />
+  <OpenSource />
+  <HowItWorks />
+  <DownloadCySync />
+  <AUM />
+  <Testimonial id="second-carousel" testimonials={testimonials2} />
+  <BuyNow />
+</Layout>

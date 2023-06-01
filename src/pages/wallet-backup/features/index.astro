@@ -1,0 +1,30 @@
+---
+import allSeo from "@utils/seo";
+import "@styles/seedPhrasefeatures/index.scss";
+
+import Layout from "@layouts/DefaultLayout.astro";
+import Hero from "@components/SeedPhraseFeatures/Hero.astro";
+import Comparison from "@components/SeedPhraseFeatures/Comparison/index.astro";
+import SeedPhraseFeatures from "@components/SeedPhraseFeatures/Features/index.astro";
+import HowItWorks from "@components/SeedPhraseFeatures/HowItWorks.astro";
+import BuyNow from "@components/Common/BuyNow/index.astro";
+
+const usecases = [
+  {
+    name: "Hardware Wallet",
+    link: "/",
+  },
+  {
+    name: "Portfolio Management",
+    link: "/portfolio-management",
+  },
+];
+---
+
+<Layout usecases={usecases} hideOtherLinks={true} seo={allSeo.features}>
+  <!-- <Hero /> -->
+  <Comparison />
+  <SeedPhraseFeatures />
+  <HowItWorks />
+  <BuyNow />
+</Layout>

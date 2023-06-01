@@ -1,0 +1,61 @@
+---
+import Card from "./Card.astro";
+---
+
+<section class="seed-phrase-hiw-seedless__wrapper">
+  <div class="seed-phrase-hiw-seedless__container">
+    <div class="seed-phrase-hiw-seedless__heading-container">
+      <h2 class="seed-phrase-hiw-seedless__heading-title">
+        Cypherock X1 makes your Crypto resilient
+      </h2>
+      <h3 class="seed-phrase-hiw-seedless__heading-subtitle">
+        Cypherock X1 protects your Crypto by decentralizing your seed phrases
+        into five shards using Shamir's Secret Sharing, each stored on a
+        separate tamper-proof hardware for 10x protection. You and only you
+        control these five tamper-proof hardware.
+      </h3>
+    </div>
+
+    <div class="seed-phrase-hiw-seedless__cards-container">
+      <Card
+        index={1}
+        image="/assets/images/seed-phrase/working-1.png"
+        title="Lose a shard? Not a problem."
+        alt="Single point of failure"
+        description="Five shards protect your Crypto seed phrases, but you only need two to recover it. A lost shard doesn't mean lost Crypto, since you still have 4 shards left."
+      />
+      <Card
+        index={2}
+        image="/assets/images/seed-phrase/working-2.png"
+        title="With inbuilt protection against theft."
+        alt="Crypto resilient"
+        description="Even if someone gets access to two of the five shards, you are still protected against the theft of your seed phrases by setting a PIN on top of your cards which encrypts the shards stored inside them."
+      />
+      <Card
+        index={3}
+        image="/assets/images/seed-phrase/working-3.png"
+        alt="Shard"
+        title="Designed to be durable."
+        description="If you do lose a shard or have one stolen, you can replace it easily. Just buy a replacement for the lost X1 Vault or the X1 Cards and follow the step-by-step guide."
+      />
+      <Card
+        index={4}
+        image="/assets/images/seed-phrase/working-4.png"
+        alt="That's not all"
+        title="But that's not all."
+        description="Cypherock gives you trustless inheritance, multi seed phrase storage and more!"
+        actionText="Learn More"
+        actionLink="/wallet-backup/features"
+      />
+    </div>
+
+    <div class="seed-phrase-hiw-seedless__action-container">
+      <button
+        class="cy-btn cy-btn-secondary seed-phrase-hiw-seedless__action-btn"
+        onclick="openVideoPopup('https:\/\/www.youtube.com/embed/AjlXwgBC-_4');"
+      >
+        <span>Watch Demo</span>
+      </button>
+    </div>
+  </div>
+</section>

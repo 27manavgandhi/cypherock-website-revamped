@@ -20,21 +20,67 @@
   }
 
   .nav-container {
-    @apply flex justify-between items-center w-full z-10 relative;
+    @apply flex items-center w-full z-10 relative;
     @apply md:px-12 sm:px-10 px-6 py-6 lg:pt-10 pt-8 px-6;
   }
 
   .nav-item {
     @apply mr-8;
+    @apply cursor-pointer;
     a {
       @apply text-cyTextLight no-underline;
     }
   }
 
-  .nav-item-last {
+  .nav-item:last-child {
     @apply mr-0;
     a {
       @apply text-cyTextLight no-underline;
+    }
+  }
+
+  #usecase-btn {
+    @apply flex gap-[18px] flex-center;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .nav-item__dropdown {
+    position: absolute;
+    top: 32px;
+    right: -8px;
+    @apply min-w-[220px] max-w-[400px];
+    background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
+    box-shadow: 8px 8px 32px 0px #000000;
+    border-radius: 8px;
+    @apply text-cyTextLight no-underline;
+    padding: 16px 0;
+    display: none;
+    flex-direction: column;
+
+    a {
+      padding: 16px 32px;
+      position: relative;
+
+      &::focus {
+        background: darken($color: (#211C18), $amount: 10);
+      }
+
+      &::after, &:first-child::before {
+        position: absolute;
+        left: 0;
+        content: "";
+        width: 100%;
+        height: 1px;
+        background: #2F2C26;
+      }
+
+      &:first-child::before {
+        top: 0;
+      }
+      &::after {
+        bottom: 0;
+      }
     }
   }
 
@@ -57,12 +103,35 @@
       @apply flex-between mb-9 mx-10;
     }
 
-    .nav-overlay-link {
+    .nav-overlay-dropdown {
+      @apply flex flex-center justify-between w-full;
+      @apply px-[48px] py-4 hover:bg-cyNeutral-60;
+      @apply cursor-pointer;
+      user-select: none;
+    }
+
+    #overlay-dropdown-checkbox + label > img {
+      transition: transform 300ms ease;
+      transform-origin: center center;
+    }
+    #overlay-dropdown-checkbox:checked + label > img {
+      transform: rotateZ(180deg);
+    }
+
+    .nav-overlay-link, .nav-overlay-sublink {
       @apply w-full hover:bg-cyNeutral-60;
+      user-select: none;
 
       a {
         color: inherit;
-        @apply w-full inline-block px-10 py-4;
+        @apply w-full inline-block px-[48px] py-4;
+      }
+    }
+
+    .nav-overlay-sublink {
+      @apply bg-[#1E1A15];
+      a {
+        @apply pl-[71px];
       }
     }
 

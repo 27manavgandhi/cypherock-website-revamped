@@ -15,6 +15,9 @@ Inside of your Astro project, you'll see the following folders and files:
 │   │   └── Layout.astro
 │   └── pages/
 │       └── index.astro
+│       └── hardware-wallet/
+│       └── wallet-backup/
+│       └── portfolio-management/
 └── package.json
 ```
 

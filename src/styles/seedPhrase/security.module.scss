@@ -1,0 +1,77 @@
+@use "../global.scss";
+
+@layer components {
+  .seed-phrase-hiw-security__wrapper {
+    @apply bg-cyBackground-dark;
+    @apply px-8 py-[104px];
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .seed-phrase-hiw-security__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+
+      .seed-phrase-hiw-security__title {
+        @apply text-cyTextLight text-center;
+        @apply text-h2 mb-[10px];
+      }
+      .seed-phrase-hiw-security__desc {
+        @apply text-cyTextLight text-center;
+        @apply text-[#ABABAB] text-[22px] mb-[82px];
+      }
+
+      .seed-phrase-hiw-security__cards-container {
+        @apply flex flex-col mb-20;
+        @apply lg:flex-row lg:items-stretch;
+
+        .seed-phrase-hiw-security-card__container {
+          @apply bg-[#201F1B] text-cyTextLight rounded-lg;
+          @apply mb-4 w-full max-w-[500px];
+          @apply lg:flex lg:items-stretch lg:justify-between lg:flex-col lg:mr-4 lg:mb-0;
+
+          &:last-child {
+            @apply mb-0;
+            @apply lg:mr-0;
+          }
+
+          .seed-phrase-hiw-security-card__icon {
+            @apply mb-12 w-full;
+          }
+
+          .seed-phrase-hiw-security-card__title {
+            @apply px-4;
+            @apply sm:px-8;
+            @apply text-[28px] mb-6 font-bold;
+          }
+
+          .seed-phrase-hiw-security-card__description {
+            @apply px-4;
+            @apply sm:px-8;
+            @apply text-[#ABABAB] text-[22px] mb-6;
+          }
+
+          .seed-phrase-hiw-security-card__link-container {
+            border: 1px solid #48453d;
+            @apply bg-[#32302B] flex-between rounded-lg;
+            @apply p-4;
+            @apply mx-4 mb-8;
+            @apply sm:mx-8 sm:mb-8;
+
+            .seed-phrase-hiw-security-card__link-icon {
+              @apply w-[72px] mr-6;
+            }
+
+            .seed-phrase-hiw-security-card__link-title {
+              @apply mr-6;
+
+              strong {
+                @apply text-[20px];
+              }
+            }
+            .seed-phrase-hiw-security-card__link-next-icon {
+            }
+          }
+        }
+      }
+    }
+  }
+}

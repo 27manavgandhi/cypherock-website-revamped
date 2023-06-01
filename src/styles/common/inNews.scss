@@ -1,0 +1,39 @@
+@use "../global.scss";
+
+/**
+  * For use in Common/InNews/index.astro component.
+  */
+@layer components {
+  .in-news-by__wrapper {
+    background: #27221D;
+
+    .in-news-by__container {
+      @apply flex flex-col items-stretch max-w-[1200px] mx-auto;
+      @apply gap-[32px] p-[32px];
+      @apply md:gap-[48px] md:px-[40px] md:py-[64px];
+
+      .in-news-by__title {
+        @apply text-center font-medium;
+        @apply text-[20px] text-[#8B8682];
+      }
+
+      .in-news-by__icons-container {
+        @apply flex flex-between;
+        @apply gap-[16px];
+
+        .in-news-by__icons-item {
+          @apply h-[24px];
+          @apply lg:h-[40px];
+
+          img {
+            @apply h-full w-auto;
+          }
+
+          // &:nth-child(n + 3) {
+          //   @apply hidden sm:block;
+          // }
+        }
+      }
+    }
+  }
+}

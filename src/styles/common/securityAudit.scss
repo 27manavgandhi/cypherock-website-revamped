@@ -1,0 +1,46 @@
+@use "../global.scss";
+
+
+@layer components {
+  .security-audit__wrapper {
+    background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
+    @apply flex flex-center;
+    @apply px-[32px] pt-[40px];
+    @apply sm:pt-[104px] lg:py-[104px];
+    overflow: hidden;
+  }
+
+  .security-audit__container {
+    background: linear-gradient(180deg, #27221D 0%, rgba(47, 36, 34, 0) 100%);
+    @apply flex flex-col  flex-center gap-[48px];
+    @apply pt-[48px] sm:pt-[64px];
+    @apply lg:flex-row lg:p-[64px];
+    @apply max-w-[1200px];
+
+    .security-audit__content {
+      @apply flex flex-col flex-center;
+      @apply gap-[48px] lg:items-start;
+
+      .security-audit__text {
+        @apply flex flex-col flex-center;
+        @apply gap-[16px] p-[8px] sm:p-[16px];
+
+        .security-audit__text_title {
+          @apply text-gradient-silver;
+          @apply text-[48px] font-bold text-center lg:text-left;
+        }
+
+        .security-audit__text_description {
+          @apply text-[#8B8682] text-[28px] text-center lg:text-left;
+        }
+      }
+    }
+
+    .security-audit__image {
+      @apply w-full h-auto scale-[1.5] translate-y-[20%];
+      @apply max-w-[500px];
+      @apply lg:translate-y-[0] lg:scale-[1.3];
+    }
+
+  }
+}
