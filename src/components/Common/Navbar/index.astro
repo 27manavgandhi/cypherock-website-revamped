@@ -226,7 +226,7 @@ const {
   const usecases = document.querySelector("#usecases");
   const usecasesBtn = document.querySelector("#usecase-btn");
 
-  usecaseDropdownCheckbox.addEventListener("change", (event) => {
+  function handleDropdownCheckboxChange(event) {
     event.preventDefault();
     event.stopPropagation();
     if (usecaseDropdownCheckbox.checked) {
@@ -235,17 +235,24 @@ const {
     } else {
       usecases.style.display = "none";
     }
-  });
+  }
 
-  document.addEventListener("click", (event) => {
+  function handleDocumentClick(event) {
     if (
       usecaseDropdownCheckbox.checked &&
       !usecases.contains(event.target) &&
-      !usecasesBtn.contains(event.target)
+      !usecasesBtn.contains(event.target) &&
+      !usecaseDropdownCheckbox.contains(event.target)
     ) {
       usecaseDropdownCheckbox.click();
     }
-  });
+  }
+
+  usecaseDropdownCheckbox.addEventListener(
+    "change",
+    handleDropdownCheckboxChange
+  );
+  document.addEventListener("click", handleDocumentClick);
 </script>
 
 <script>
