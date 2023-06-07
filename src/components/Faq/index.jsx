@@ -662,7 +662,7 @@ export default function Faq() {
 
   const [faqs, setFaqs] = React.useState([...originalFaqs]);
 
-  const [expanded, setExpanded] = React.useState("panel1");
+  const [expanded, setExpanded] = React.useState("panel0");
 
   const handleChange = (panel) => (event, newExpanded) => {
     setExpanded(newExpanded ? panel : false);
