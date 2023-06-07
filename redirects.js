@@ -15,6 +15,10 @@ export default {
     destination: "/get-started",
     permanent: true,
   },
+  "/go": {
+    destination: "/get-started",
+    permanent: true,
+  },
   "/blogs/post_harware_wallet_experience_for_near": {
     destination: "/blogs/post_hardware_wallet_experience_for_near",
     permanent: true,
