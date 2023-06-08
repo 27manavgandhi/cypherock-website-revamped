@@ -7,7 +7,7 @@ export default function GetStartedHide() {
             Visit this page on your PC to get started with your Cypherock X1
           </h1>
           <p className="gs-hide__text-desc">http://cypherock.com/gs</p>
-          <a className="cy-btn cy-btn-secondary z-10" href="/">
+          <a className="cy-btn cy-btn-secondary" style={{ zIndex: 1 }} href="/">
             <span>Return to Home Page</span>
           </a>
         </div>
