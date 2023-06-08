@@ -16,7 +16,7 @@ export default function Tutorial() {
   const [platform, setPlatform] = React.useState("win");
 
   React.useEffect(() => {
-    const platform = window.navigator.platform;
+    const platform = navigator?.userAgentData?.platform ?? navigator?.platform;
     const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K"];
     const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
 
@@ -28,7 +28,7 @@ export default function Tutorial() {
       setPlatform("linux");
     } else {
       // Default to windows
-      setPlatform("win");
+      setPlatform("other");
     }
   }, []);
 
