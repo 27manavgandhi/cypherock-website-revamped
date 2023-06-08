@@ -1,5 +1,3 @@
-import "./gsHide.scss";
-
 export default function GetStartedHide() {
   return (
     <div className="gs-hide__section-wrapper">
