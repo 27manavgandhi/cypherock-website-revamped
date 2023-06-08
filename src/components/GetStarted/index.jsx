@@ -5,6 +5,7 @@ import Sheild from "@assets/icons/shield";
 import Network from "@assets/icons/network";
 import Cancel from "@assets/icons/cancel";
 import Grid from "@mui/material/Grid";
+import GetStatedHide from "./GetStartedHide.jsx";
 
 const releaseUrl =
   "https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.10";
@@ -14,6 +15,7 @@ export default function Tutorial() {
    * Possible values: win, mac, linux, undefined
    */
   const [platform, setPlatform] = React.useState("win");
+  const [loading, setLoading] = React.useState(true);
 
   React.useEffect(() => {
     const platform = navigator?.userAgentData?.platform ?? navigator?.platform;
@@ -30,6 +32,7 @@ export default function Tutorial() {
       // Default to windows
       setPlatform("other");
     }
+    setLoading(false);
   }, []);
 
   /**
@@ -185,6 +188,14 @@ export default function Tutorial() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
+
+  if (loading) {
+    return <div className="h-screen w-full"></div>;
+  }
+
+  if (platform === "other") {
+    return <GetStatedHide />;
+  }
 
   return (
     <main>
