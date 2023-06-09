@@ -5,7 +5,7 @@ import Sheild from "@assets/icons/shield";
 import Network from "@assets/icons/network";
 import Cancel from "@assets/icons/cancel";
 import Grid from "@mui/material/Grid";
-import GetStatedHide from "./GetStartedHide.jsx";
+import GetStartedHide from "./GetStartedHide.jsx";
 
 const releaseUrl =
   "https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.10";
@@ -205,7 +205,7 @@ export default function Tutorial() {
   }
 
   if (!["win", "mac", "linux"].includes(platform)) {
-    return <GetStatedHide />;
+    return <GetStartedHide />;
   }
 
   return (
