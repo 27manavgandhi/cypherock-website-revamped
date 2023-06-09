@@ -50,10 +50,7 @@
 
     .gs-hide__device-image {
       @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%];
-      @apply w-full max-w-[800px];
-      @apply lg:left-[inherit] lg:bottom-[inherit] lg:top-[50%] lg:right-[2%] lg:translate-y-[-50%] lg:translate-x-[0%] lg:max-w-[600px];
-      @apply xl:right-[2vw];
-      @apply 2xl:right-[10vw];
+      @apply w-full max-w-[600px];
     }
   }
 }
