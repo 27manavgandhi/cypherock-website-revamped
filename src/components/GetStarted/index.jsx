@@ -10,6 +10,21 @@ import GetStatedHide from "./GetStartedHide.jsx";
 const releaseUrl =
   "https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.10";
 
+const getPlatformName = (platform) => {
+  const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K", "macOS"];
+  const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
+
+  if (macosPlatforms.indexOf(platform) !== -1) {
+    return "mac";
+  } else if (windowsPlatforms.indexOf(platform) !== -1) {
+    return "win";
+  } else if (/Linux/.test(platform)) {
+    return "linux";
+  } else {
+    return null;
+  }
+};
+
 export default function Tutorial() {
   /**
    * Possible values: win, mac, linux, undefined
@@ -18,20 +33,12 @@ export default function Tutorial() {
   const [loading, setLoading] = React.useState(true);
 
   React.useEffect(() => {
-    const platform = navigator?.userAgentData?.platform ?? navigator?.platform;
-    const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K"];
-    const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
+    const platform =
+      getPlatformName(navigator?.userAgentData?.platform) ??
+      getPlatformName(navigator?.platform) ??
+      "other";
 
-    if (macosPlatforms.indexOf(platform) !== -1) {
-      setPlatform("mac");
-    } else if (windowsPlatforms.indexOf(platform) !== -1) {
-      setPlatform("win");
-    } else if (/Linux/.test(platform)) {
-      setPlatform("linux");
-    } else {
-      // Default to windows
-      setPlatform("other");
-    }
+    setPlatform(platform);
     setLoading(false);
   }, []);
 
