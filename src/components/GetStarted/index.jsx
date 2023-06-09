@@ -20,6 +20,10 @@ const getPlatformName = (platform) => {
     return "win";
   } else if (/Linux/.test(platform)) {
     return "linux";
+  } else if (/android/i.test(platform)) {
+    return "android";
+  } else if (/iphone/i.test(platform)) {
+    return "iphone";
   } else {
     return null;
   }
@@ -200,7 +204,7 @@ export default function Tutorial() {
     return <div className="h-screen w-full"></div>;
   }
 
-  if (platform === "other") {
+  if (!["win", "mac", "linux"].includes(platform)) {
     return <GetStatedHide />;
   }
 
