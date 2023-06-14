@@ -14,16 +14,16 @@ const getPlatformName = (platform) => {
   const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K", "macOS"];
   const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
 
-  if (macosPlatforms.indexOf(platform) !== -1) {
+  if (/android/i.test(platform)) {
+    return "android";
+  } else if (/iphone/i.test(platform)) {
+    return "iphone";
+  } else if (macosPlatforms.indexOf(platform) !== -1) {
     return "mac";
   } else if (windowsPlatforms.indexOf(platform) !== -1) {
     return "win";
   } else if (/Linux/.test(platform)) {
     return "linux";
-  } else if (/android/i.test(platform)) {
-    return "android";
-  } else if (/iphone/i.test(platform)) {
-    return "iphone";
   } else {
     return null;
   }
