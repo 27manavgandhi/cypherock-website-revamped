@@ -52,6 +52,16 @@ const AccordionDetails = styled(MuiAccordionDetails)(() => ({
   "& p": {
     marginBottom: "1rem",
   },
+  "& a": {
+    color: "#e0b36a",
+    textDecoration: "none",
+  },
+  "& a:hover": {
+    color: "#aa813e",
+  },
+  "& ol, & ul": {
+    listStyle: "auto",
+  },
 }));
 
 const CssTextField = styled(TextField)({
@@ -80,172 +90,535 @@ const CssTextField = styled(TextField)({
 
 const originalFaqs = [
   {
-    question: "How is it different from other hardware wallets?",
+    question: "Can I interact with NFTs and DeFi on Cypherock X1?",
     answer: (
       <div>
         <p>
-          All of the other hardware wallets require you to store a seed phrase
-          on a piece of paper which is extremely risky for your Crypto private
-          keys. Cypherock X1 does not require you to store your seed phrases
-          anywhere since the Crypto private keys itself does not have loss and
-          theft risks anymore due to the unique 2-of-5 architecture.
-        </p>
-
-        <p>
-          All of the other hardware wallets require you to store a seed phrase
-          on a piece of paper which is extremely risky for your Crypto private
-          keys. Cypherock X1 does not require you to store your seed phrases
-          anywhere since the Crypto private keys itself does not have loss and
-          theft risks anymore due to the unique 2-of-5 architecture.
-        </p>
-
-        <p>
-          There is no way to carry out inheritance of your assets/old safely and
-          securely with other hardware wallets. Cypherock enables World’s first
-          Inheritance service with your Cypherock X1 wallet that allows you to
-          transfer your Crypto to your nominee without compromising privacy and
-          control. Even we as a company will not be able to access your Crypto.
-          The inheritance service is going to be launched soon.
+          You can interact with NFTs and Defi through Walletconnect. Here is a{" "}
+          <a
+            href="https://twitter.com/CypherockWallet/status/1636704532439629825"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {" "}
+            video tutorial
+          </a>{" "}
+          for Defi and here is a{" "}
+          <a
+            href="https://twitter.com/CypherockWallet/status/1640633609588465664"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {" "}
+            video tutorial
+          </a>{" "}
+          for NFTs of the same.
         </p>
       </div>
     ),
   },
   {
-    question: "Why do I need a hardware solution over a software solution?",
+    question: "Can I still see my seed phrase of the wallet if I want to?",
     answer: (
       <div>
-        The Cypherock X1 device has chosen a hardware based approach to protect
-        you from all kinds of online malware & physical attacks. This is
-        possible since the whole device is offline at all times and there is no
-        single point of failure in storing your Crypto private keys.
-        Additionally by using the X1 cards, you don’t need to rely on a paper or
-        metal sheet, that leaves your seed phrases or 24 recovery words
-        completely exposed to prying eyes. Instead, the X1 cards are protected
-        by a PIN you set that can be either stored in different geographic
-        locations or given to people you trust.
+        <p>
+          Cypherock X1 allows users to be able to view the seed phrase of any of
+          the wallets that are currently being secured. Therefore, having the X1
+          Vault and any one of the X1 Cards in possession, a user can view the
+          seed phrase and transfer assets to another Crypto wallet of their
+          choosing, which is BIP39 compatible. Here is the{" "}
+          <a
+            href="https://www.youtube.com/watch?v=0W22TcY8MtQ&list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            video guide
+          </a>{" "}
+          for the same. To view the seed phrase, you don't even need to connect
+          it to the cySync desktop app. You can view the seed phrase by
+          connecting the device to a power bank as well.
+        </p>
       </div>
     ),
   },
   {
-    question: "Why 2-of-5 Shamir's Secret Sharing (SSS) scheme is chosen?",
+    question: "What happens if Cypherock goes out of business?",
     answer: (
       <div>
-        After extensive user feedback, 2 out of 5 Shamir’s Secret Sharing was
-        found to be the most optimal for most of the users we talked with. We
-        may offer a custom m-of-n scheme in the future.
+        <p>
+          There are a few cases and features that take care of our users even if
+          the company goes bust:
+        </p>
+        <ol>
+          <li>
+            Cypherock X1 is an open-source product that lets developers build on
+            top. So, even if we go bust the software survives for eternity. Here
+            is the{" "}
+            <a
+              href="https://github.com/cypherock"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              link
+            </a>{" "}
+            to the codebase.
+          </li>
+          <li>
+            Cypherock X1 allows users to be able to view the seed phrase of any
+            of the wallets that are currently being secured. Therefore, having
+            the X1 Vault and any one of the X1 Cards in possession, a user can
+            view the seed phrase and transfer assets to another Crypto wallet of
+            their choosing, which is BIP39 compatible. Here is the{" "}
+            <a
+              href="https://youtu.be/0W22TcY8MtQ?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              video guide
+            </a>{" "}
+            for the same. To view the seed phrase, you don't even need to
+            connect it to the cySync desktop app. You can view the seed phrase
+            by connecting the device to a power bank as well.
+          </li>
+          <li>
+            In case Cypherock goes out of business and the user also breaks the
+            X1 Vault, we will soon be releasing an open-source Android and IOS
+            app that will allow the user to tap their X1 cards directly on an
+            NFC-enabled smartphone to recover the seed phrase by entering the
+            PIN and using any 2 X1 Cards. Here is a{" "}
+            <a
+              href="https://www.youtube.com/watch?v=k0MuyWUi2PY"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              prototype video
+            </a>{" "}
+            of the same.
+          </li>
+        </ol>
       </div>
     ),
   },
   {
-    question:
-      "Why not use multisig over SSS for removing a single point of failure?",
+    question: "Can I import my own seed phrase into Cypherock X1?",
     answer: (
-      <div>
-        Multisig is way too complex to set up for most of the users and is
-        blockchain dependent. Not every blockchain has multisig support.
-        Shamir’s Secret Sharing provides similar security as that of Multisig
-        for all the Cryptocurrencies. In fact, if you want you can still carry
-        out multisig transaction with your Cypherock X1 wallet. You read more
-        about it on our blog -{" "}
-        <a href="/blogs/post-multi-sig-shamir" target="_blank">
-          https://www.cypherock.com/blogs/post-multi-sig-shamir
+      <p>
+        Yes, you can import your own seed phrase into Cypherock X1. The product
+        supports 12/18/24 words for your seed phrases. Here is a{" "}
+        <a href="https://youtu.be/Jx5j2G469MI" target="_blank">
+          video tutorial
+        </a>{" "}
+        on how to import a seed phrase into Cypherock X1.
+      </p>
+    ),
+  },
+  {
+    question: "Is Cypherock X1 open source?",
+    answer: (
+      <p>
+        Yes, Cypherock X1 is open-source. To view the GitHub repository, please
+        visit the link -{" "}
+        <a
+          href="https://github.com/Cypherock"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          https://github.com/Cypherock
         </a>
-      </div>
+      </p>
+    ),
+  },
+  {
+    question: "What happens if I break/lose my X1 Vault?",
+    answer: (
+      <p>
+        If your X1 Vault is broken or lost, your funds are still safe as long as
+        you have 2 of the 4 X1 Cards. Although, you will need to buy a new X1
+        Vault. You will be needing any 2 of the 4 X1 Cards in order to restore
+        your recover old lost X1 Vault into the new X1 Vault. Here is the{" "}
+        <a
+          href="https://www.youtube.com/watch?v=TlApEgDzsCQ"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          video tutorial
+        </a>{" "}
+        for the same.
+      </p>
+    ),
+  },
+  {
+    question: "What happens if I break/lose my X1 Card?",
+    answer: (
+      <>
+        <p>
+          If your X1 Card is broken or lost, your funds are still safe as long
+          as you have at least the X1 Vault + 1 X1 Card or 2 X1 Cards. It is
+          highly recommended to buy a new set of X1 Cards and replace them with
+          the existing cards since you will not be able to add new wallets to
+          Cypherock X1 if you don't have all of the 4 cards.
+        </p>
+        <p>
+          In case, you lose or break two or three X1 Cards, it is recommended to
+          use one X1 Card with your X1 Vault to view your seed phrase and record
+          it for safety purposes. You can buy a new Cypherock X1 and restore
+          your wallet accounts on it. Here is the{" "}
+          <a
+            href="https://www.youtube.com/watch?v=8uZmJ-5r_-g"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            video tutorial
+          </a>{" "}
+          if you lost only X1 Cards and here is the{" "}
+          <a
+            href="https://www.youtube.com/watch?v=wg-GD0I59CM"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            video tutorial
+          </a>{" "}
+          if you also lost the X1 Vault along with the X1 Card.
+        </p>
+      </>
+    ),
+  },
+  {
+    question: "Can I buy an extra set of X1 Cards separately?",
+    answer: (
+      <p>
+        Yes, you can buy an extra set of X1 cards from{" "}
+        <a
+          href="https://store.cypherock.com/product/x1-cards"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        . Your old X1 Vault can be synced with this new X1 Cards as well.
+      </p>
+    ),
+  },
+  {
+    question: "Can I buy an extra X1 Vault separately?",
+    answer: (
+      <p>
+        Yes, you can buy an extra X1 Vault from{" "}
+        <a
+          href="https://store.cypherock.com/product/x1-vault"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        . Your old X1 Cards can be synced with this new X1 Vault as well.
+      </p>
+    ),
+  },
+  {
+    question: "Where is Cypherock X1 manufactured?",
+    answer: <p>Cypherock X1 is manufactured in India.</p>,
+  },
+  {
+    question: "How is the Cypherock X1 different from other hardware wallets?",
+    answer: (
+      <p>
+        Unlike other hardware wallets, Cypherock X1 does not require you to back
+        up the seed phrase on a piece of paper. You can check out more detailed
+        differences{" "}
+        <a
+          href="https://www.cypherock.com/features"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
     ),
   },
   {
     question:
-      "If I have a 2 of 4 seed phrase securely stored in\n" +
-      "fireproof/waterproof safes, virtually nothing will cause\n" +
-      "the writing to degrade on the paper (or steel if I" +
-      "mprint it). But can't data corrupt overtime?",
-    answer: "",
-  },
-  {
-    question: "Can I backup my other wallets using Cypherock X1?",
+      "Is there a list of tutorials I can view to see how Cypherock X1 works?",
     answer: (
-      <div>
-        Every software, hardware & paper wallet can be secured and backed up
-        using Cypherock X1. Though Cypherock X1 is a hardware wallet, it can
-        also be used as a backup solution for user’s existing wallets. Check out
-        the demo -{" "}
-        <a href="https://youtu.be/eD3CZMPumCk">https://youtu.be/eD3CZMPumCk</a>
-      </div>
+      <p>
+        Yes, you can view all of the tutorials{" "}
+        <a
+          href="https://www.youtube.com/playlist?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
     ),
   },
   {
-    question: "How many wallets can I generate/backup?",
-    answer:
-      "  Cypherock X1 allows you to store up to 4 wallets per\n" +
-      "  device. Each wallet can store multiple coins.",
+    question: "Does Cypherock X1 come with a warranty?",
+    answer: (
+      <p>
+        Yes, Cypherock X1 comes with a warranty of 1 year. You can read more
+        about it in the{" "}
+        <a
+          href="https://www.cypherock.com/cancellation-and-replacement-policy"
+          target="_blank"
+        >
+          replacement policy
+        </a>
+        .
+      </p>
+    ),
+  },
+  {
+    question: "What happens if someone gets access to my X1 Vault or X1 Cards?",
+    answer: (
+      <>
+        <p>
+          If a malicious person gets access to either your X1 Vault or X1 Card,
+          your funds are safe because none of the individual components have the
+          complete private key to compromise your assets. Unlike other wallets,
+          Cypherock X1 never stores your private keys permanently in a single
+          place.
+        </p>
+        <p>
+          If a malicious person gets access to more than one component, your
+          funds are still safe if you have set up PIN protection over your
+          wallet. Therefore, it is highly recommended to set up a Wallet PIN.
+          You can read more about PIN protection{" "}
+          <a
+            href="https://cypherock.gitbook.io/cypherock/design-decisions/pin-protection-on-cypherock-x1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            here
+          </a>
+          .
+        </p>
+      </>
+    ),
   },
   {
     question:
-      "Can the company somehow steal the digital assets/old of the user?",
-    answer:
-      " It is not possible for the company to steal the\n" +
-      " digital assets/old of the users. You can use Cypherock X1\n" +
-      " without internet access. The device would need to be\n" +
-      " connected to an internet connected device just for\n" +
-      " broadcasting the transaction. The private keys need\n" +
-      " not ever come in contact with an internet connected\n" +
-      " device.",
-  },
-  {
-    question: "What if my X1 wallet gets stolen or lost?",
+      "What happens with my personal data like my physical address after I receive my order?",
     answer: (
-      <div>
-        Your funds are safe as long as any 2 X1 cards are safe. Your Crypto is
-        never stored on the X1 wallet. The thief would need a minimum of 2 out
-        of the 5 components (4 X1 cards + 1 X1 Wallet) and the PIN that is set
-        by you to get their hands on your Crypto. The geographical distribution
-        of the secrets stored in the X1 wallet & the 4 X1 cards makes this
-        practically impossible. If your X1 wallet is stolen or lost, your Crypto
-        is still safe and secure. You can buy another X1 wallet device from us
-        and it will work the same as the old one.
-      </div>
+      <p>
+        Cypherock team believes in customer data protection and therefore
+        deletes personal data like physical address after one month of order
+        delivery. We do retain email addresses for any emergency purposes.
+        Please read our{" "}
+        <a href="https://www.cypherock.com/privacy" target="_blank">
+          privacy policy
+        </a>{" "}
+        for more details.
+      </p>
     ),
   },
   {
-    question: "What happens if 3 of the X1 cards are lost and/or broken?",
-    answer: "",
-  },
-  {
-    question: "Is it necessary to set up a PIN associated with the wallet?",
+    question: "Is there a Cypherock community I can join?",
     answer: (
-      <div>
-        It is recommended to set a PIN for your wallets in Cypherock X1,
-        especially if you plan to use the Cypherock X1 for making transactions.
-        However, setting a PIN is optional and if you are using Cypherock X1 for
-        just storing your seed phrases, then you may not set a PIN protection
-        for your wallets.
-      </div>
+      <p>
+        You can join our telegram community{" "}
+        <a
+          href="https://t.me/cypherock"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
     ),
   },
   {
-    question: "How can I store my X1 cards?",
+    question: "Which coins or tokens does Cypherock X1 support?",
     answer: (
-      <div>
-        The recommended method for storing X1 cards is to keep them separate at
-        different locations or distribute them among your trusted individuals.
-        As an example, you can keep one at your home, another one in your
-        office, another in a bank locker and the last one with your parents or
-        any other trusted guardian.
-      </div>
+      <p>
+        Cypherock X1 currently supports Bitcoin, Ethereum, and all of the major
+        chains today. You can find the complete list{" "}
+        <a
+          href="https://www.cypherock.com/coin-support"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
     ),
   },
   {
-    question: "What if my X1 cards gets stolen or lost?",
+    question: "Does Cypherock have an affiliate program?",
     answer: (
-      <div>
-        As long as you have access to atleast 2 out of the 5 components (4 X1
-        cards + 1 X1 Wallet), your funds are secure. In case you are not able to
-        locate all of your X1 cards, it is advised to buy another set of 4 X1
-        cards to transfer the wallets from the remaining cards to this new set
-        of X1 cards, set a new PIN for these wallets and then destroy the old
-        set of cards to be sure that no hacker can access your Crypto private
-        keys.
-      </div>
+      <p>
+        Yes, Cypherock has an affiliate program and it offers one of the highest
+        affiliate commissions in the industry. Once you order a Cypherock X1,
+        you have an option to automatically become a Cypherock affiliate.
+        Alternatively, you can sign up to become an affiliate{" "}
+        <a
+          href="https://store.cypherock.com/affiliate"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
+    ),
+  },
+  {
+    question: "Does Cypherock X1 have a public roadmap?",
+    answer: (
+      <p>
+        Yes, you can contribute to the public roadmap of Cypherock X1{" "}
+        <a
+          href="https://cypherock.com/roadmap"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
+    ),
+  },
+  {
+    question: "Does Cypherock X1 have a bug bounty program?",
+    answer: (
+      <p>
+        We at Cypherock build everything with security as a core value. We are
+        successfully audited by{" "}
+        <a
+          href="https://www.cypherock.com/keylabs"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Keylabs
+        </a>
+        , who have found vulnerabilities in Ledger and Trezor wallets before. We
+        have a live bug bounty program as well which you can find{" "}
+        <a
+          href="https://www.cypherock.com/bug-bounty"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
+    ),
+  },
+  {
+    question:
+      "How to move my assets from another hardware wallet to Cypherock X1?",
+    answer: (
+      <p>
+        For transferring the assets from another hardware wallet to Cypherock
+        X1, just import the seed phrase of that wallet into Cypherock. Here is a{" "}
+        <a
+          href="https://youtu.be/Jx5j2G469MI"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          video tutorial
+        </a>{" "}
+        on how to import a seed phrase into Cypherock X1.
+      </p>
+    ),
+  },
+  {
+    question: "Can Cypherock somehow steal the digital assets of the users?",
+    answer: (
+      <p>
+        To prevent the scenario where a rogue employee from Cypherock themselves
+        pushes a malicious software update, unlike other wallets, Cypherock X1
+        is designed such that the private keys are never permanently stored on
+        upgradable hardware. X1 Vault is an upgradable hardware that stores 1
+        key shard out of the 5 and the 4 X1 Cards once shipped cannot be
+        upgraded even by Cypherock, which stores the rest of the 4 key shards
+        each. Additionally, Cypherock is{" "}
+        <a
+          href="https://github.com/cypherock"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          open-source
+        </a>{" "}
+        and has its software builds{" "}
+        <a
+          href="https://walletscrutiny.com/hardware/cypherockx1/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          reproduced by Wallet Scrutiny
+        </a>{" "}
+        to ensure that the firmware running on the hardware is the same as what
+        Cypherock claims in its open-source codebase.
+      </p>
+    ),
+  },
+  {
+    question: "What if I forget my PIN for my Cypherock X1?",
+    answer: (
+      <p>
+        If you forget the PIN you had set over your Cypherock X1, since this is
+        decentralized product, even the Cypherock team cannot recover the assets
+        on behalf of you. If you think you can forget the PIN, it is recommended
+        to back up the PIN somewhere. Backing up a PIN is still 100 times more
+        secure than backing up a seed phrase, since if a malicious person gets
+        access to the seed phrase your assets can be compromised. But if he gets
+        access to the PIN, he will still not be able to compromise the assets
+        without getting access to at least 2 of the 5 components physically.
+      </p>
+    ),
+  },
+  {
+    question:
+      "What if my PC is hacked? Can my assets stored on the Cypherock X1 be compromised?",
+    answer: (
+      <p>
+        No, the private keys are always offline in Cypherock X1. Even if your PC
+        has been infected with a virus, it is not possible for the virus to
+        compromise your Cypherock X1.
+      </p>
+    ),
+  },
+  {
+    question: "Can Cypherock X1 be used as a seed phrase backup? ",
+    answer: (
+      <p>
+        Yes, you can secure multiple seed phrases inside Cypherock X1 and use it
+        as a seed phrase backup manager for all of your other wallets as well.
+        You can read more about it{" "}
+        <a
+          href="https://www.cypherock.com/wallet-backup"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
+    ),
+  },
+  {
+    question: "Does Cypherock X1 have a mobile app?",
+    answer: (
+      <p>
+        Cypherock X1 does not have an IOS / Android app currently. We are in the
+        process of launching a mobile app soon.
+      </p>
+    ),
+  },
+  {
+    question: "What is Shamir's Secret Sharing?",
+    answer: (
+      <p>
+        Shamir's Secret Sharing (SSS) is used to secure a secret in a
+        distributed way. The secret is split into multiple parts, called
+        shares/shards, which individually should not give any information about
+        the secret. In our case, the secret is the private keys to your wallet.
+      </p>
     ),
   },
 ];
@@ -289,7 +662,7 @@ export default function Faq() {
 
   const [faqs, setFaqs] = React.useState([...originalFaqs]);
 
-  const [expanded, setExpanded] = React.useState("panel1");
+  const [expanded, setExpanded] = React.useState("panel0");
 
   const handleChange = (panel) => (event, newExpanded) => {
     setExpanded(newExpanded ? panel : false);

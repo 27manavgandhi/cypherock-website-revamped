@@ -25,7 +25,7 @@
   }
 
   .nav-item {
-    @apply mr-8;
+    @apply mr-8 relative;
     @apply cursor-pointer;
     a {
       @apply text-cyTextLight no-underline;
@@ -48,8 +48,7 @@
   .nav-item__dropdown {
     position: absolute;
     top: 32px;
-    right: -8px;
-    @apply min-w-[220px] max-w-[400px];
+    @apply min-w-[250px] max-w-[400px];
     background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
     box-shadow: 8px 8px 32px 0px #000000;
     border-radius: 8px;

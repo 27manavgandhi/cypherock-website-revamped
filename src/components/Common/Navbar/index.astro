@@ -20,8 +20,12 @@ const links = [
     external: true,
   },
   {
-    name: "About Us",
-    link: "/about",
+    name: "FAQs",
+    link: "/faq",
+  },
+  {
+    name: "Is my Crypto Secure?",
+    link: "https://quiz.cypherock.com/",
   },
 ];
 
@@ -50,8 +54,48 @@ const {
       />
     </a>
 
-    <div class="flex-center flex-1 lg:flex hidden">
-      <ul class="flex-1 flex justify-end relative mx-10">
+    <div class="flex-center flex-1 xl:flex hidden">
+      <ul
+        class={`flex-1 flex ${
+          hideOtherLinks ? "justify-end" : "justify-center"
+        } relative mx-10`}
+      >
+        <li class={"nav-item"} id="usecase-dropdown-container">
+          <input
+            class="hidden"
+            type="checkbox"
+            id="usecase-dropdown-checkbox"
+          />
+          <label
+            for="usecase-dropdown-checkbox"
+            id="usecase-btn"
+            aria-describedby="tooltip"
+            tabindex="0"
+          >
+            Use&nbsp;Cases
+            <img src="/assets/icons/down-chevron.svg" />
+          </label>
+          <div
+            id="usecases"
+            class="nav-item__dropdown"
+            style={hideOtherLinks
+              ? { right: "-8px", left: "auto" }
+              : { left: "0", right: "auto" }}
+          >
+            {
+              usecases.map((usecase) => (
+                <a
+                  key={usecase.link}
+                  href={usecase.link}
+                  tabindex="0"
+                  target="_blank"
+                >
+                  {usecase.name}
+                </a>
+              ))
+            }
+          </div>
+        </li>
         {
           !hideOtherLinks &&
             links.map((elem, index) => (
@@ -70,50 +114,20 @@ const {
               </li>
             ))
         }
-        <li class={"nav-item"} id="usecase-dropdown-container">
-          <input
-            class="hidden"
-            type="checkbox"
-            id="usecase-dropdown-checkbox"
-          />
-          <label
-            for="usecase-dropdown-checkbox"
-            id="usecase-btn"
-            aria-describedby="tooltip"
-            tabindex="0"
-          >
-            Use&nbsp;Cases
-            <img src="/assets/icons/down-chevron.svg" />
-          </label>
-          <div id="usecases" class="nav-item__dropdown">
-            {
-              usecases.map((usecase) => (
-                <a
-                  key={usecase.link}
-                  href={usecase.link}
-                  tabindex="0"
-                  target="_blank"
-                >
-                  {usecase.name}
-                </a>
-              ))
-            }
-          </div>
-        </li>
       </ul>
     </div>
 
-    <div class="flex-center flex-1 lg:flex-initial justify-end">
+    <div class="flex-center flex-1 xl:flex-initial justify-end">
       <a
         tabindex="0"
-        class="cy-btn cy-btn-primary cy-btn-small lg:block hidden"
+        class="cy-btn cy-btn-primary cy-btn-small xl:block hidden"
         href="https://store.cypherock.com/"
       >
         <span>Buy Now</span>
       </a>
 
       <a
-        class="cy-btn cy-btn-primary cy-btn-small lg:hidden md:block hidden mr-4"
+        class="cy-btn cy-btn-primary cy-btn-small xl:hidden md:block hidden mr-4"
         href="https://store.cypherock.com/"
       >
         <span>Buy Now</span>
@@ -122,18 +136,18 @@ const {
       <img
         src="/assets/icons/hamburger.svg"
         alt="Hamburger Icon"
-        class="cursor-pointer lg:hidden block"
+        class="cursor-pointer xl:hidden block"
         id="nav-ham"
       />
     </div>
 
     <div
-      class="nav-overlay-bg lg:hidden hidden animate__animated"
+      class="nav-overlay-bg xl:hidden hidden animate__animated"
       id="nav-overlay-bg"
     >
     </div>
     <div
-      class="nav-overlay-container lg:hidden hidden animate__animated"
+      class="nav-overlay-container xl:hidden hidden animate__animated"
       id="nav-overlay-container"
     >
       <div class="nav-overlay-content">
@@ -149,22 +163,12 @@ const {
           <img
             src="/assets/icons/close.svg"
             alt="Close Icon"
-            class="cursor-pointer lg:hidden block"
+            class="cursor-pointer xl:hidden block"
             id="nav-close"
           />
         </div>
 
         <ul class="mb-5">
-          {
-            !hideOtherLinks &&
-              links.map((elem) => (
-                <li class="nav-overlay-link">
-                  <a href={elem.link} target={elem.external ? "_blank" : ""}>
-                    {elem.name}
-                  </a>
-                </li>
-              ))
-          }
           <li class="flex-col">
             <input
               class="hidden"
@@ -188,6 +192,16 @@ const {
               }
             </ul>
           </li>
+          {
+            !hideOtherLinks &&
+              links.map((elem) => (
+                <li class="nav-overlay-link">
+                  <a href={elem.link} target={elem.external ? "_blank" : ""}>
+                    {elem.name}
+                  </a>
+                </li>
+              ))
+          }
         </ul>
 
         <a

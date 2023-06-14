@@ -5,31 +5,45 @@ import Sheild from "@assets/icons/shield";
 import Network from "@assets/icons/network";
 import Cancel from "@assets/icons/cancel";
 import Grid from "@mui/material/Grid";
+import GetStartedHide from "./GetStartedHide.jsx";
 
 const releaseUrl =
   "https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.10";
+
+const getPlatformName = (platform) => {
+  const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K", "macOS"];
+  const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
+
+  if (/android/i.test(platform)) {
+    return "android";
+  } else if (/iphone/i.test(platform)) {
+    return "iphone";
+  } else if (macosPlatforms.indexOf(platform) !== -1) {
+    return "mac";
+  } else if (windowsPlatforms.indexOf(platform) !== -1) {
+    return "win";
+  } else if (/Linux/.test(platform)) {
+    return "linux";
+  } else {
+    return null;
+  }
+};
 
 export default function Tutorial() {
   /**
    * Possible values: win, mac, linux, undefined
    */
   const [platform, setPlatform] = React.useState("win");
+  const [loading, setLoading] = React.useState(true);
 
   React.useEffect(() => {
-    const platform = window.navigator.platform;
-    const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K"];
-    const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
+    const platform =
+      getPlatformName(navigator?.userAgentData?.platform) ??
+      getPlatformName(navigator?.platform) ??
+      "other";
 
-    if (macosPlatforms.indexOf(platform) !== -1) {
-      setPlatform("mac");
-    } else if (windowsPlatforms.indexOf(platform) !== -1) {
-      setPlatform("win");
-    } else if (/Linux/.test(platform)) {
-      setPlatform("linux");
-    } else {
-      // Default to windows
-      setPlatform("win");
-    }
+    setPlatform(platform);
+    setLoading(false);
   }, []);
 
   /**
@@ -185,6 +199,14 @@ export default function Tutorial() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
+
+  if (loading) {
+    return <div className="h-screen w-full"></div>;
+  }
+
+  if (!["win", "mac", "linux"].includes(platform)) {
+    return <GetStartedHide />;
+  }
 
   return (
     <main>
