@@ -35,7 +35,7 @@ app.get("*", (req, res, next) => {
 
   if (url.pathname.endsWith("/") && url.pathname !== "/") {
     const newUrl = url.pathname.slice(0, url.pathname.length - 1) + url.search;
-    return res.redirect(301, newUrl);
+    return res.redirect(301, url.origin + newUrl);
   }
 
   next();
