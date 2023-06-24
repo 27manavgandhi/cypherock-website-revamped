@@ -32,7 +32,7 @@ Having multiple software and hardware wallets can be frustrating since all these
 
 With Cypherock X1, you can back up up to four of your seed phrases of any of your BIP39 supported existing hardware wallets like Metamask, Ledger, Phantom Wallet, Trezor, etc.
 
-Interested in learning more about how to use Cypherock X1 as a seed phrase vault? Read the blog here.
+Interested in learning more about how to use Cypherock X1 as a seed phrase vault? Read the blog [here](https://cypherock.com/wallet-backup).
 
 ## Manage Multiple Portfolio
 
@@ -40,4 +40,4 @@ Investors tend to have multiple portfolios that they may need to manage at once.
 
 With a single Cypherock X1 device, users can create up to 4 independent wallets that can be managed from one single place - Cypherock's desktop application CySync.
 
-Read how you can manage your crypto portfolio, across wallets using Cypherock.
+Read [here](https://cypherock.com/portfolio-management) how you can manage your crypto portfolio, across wallets using Cypherock.
