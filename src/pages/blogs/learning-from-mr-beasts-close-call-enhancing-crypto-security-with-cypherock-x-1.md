@@ -23,6 +23,11 @@ most was the fact that he had left his Bitcoin private key written on
 his laptop. The private key is crucial for accessing and controlling
 one\'s cryptocurrency holdings.
 
+Watch MrBeast talking about the incident:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=ghG6Uv_j5Xw" target="_blank"><img src="http://img.youtube.com/vi/ghG6Uv_j5Xw/0.jpg" 
+alt="MrBeast talking about the incident youtube video" /></a>
+
 Despite the break-in, MrBeast was relieved to find that his Bitcoin were
 still secure. He had written his private key next to his laptop, which
 posed a significant security risk. Luckily, the thief overlooked the
