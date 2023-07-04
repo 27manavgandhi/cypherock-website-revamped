@@ -1,90 +1,89 @@
 ---
-import Card from "./Card.astro";
+import Card from "./Card.astro"
 const cardContents = [
-  {
-    image: "/assets/images/seed-phrase/feature-1.png",
-    alt: "Compatible with every BIP39-based Crypto Wallet",
-    title: "Compatible with every BIP39-based Crypto Wallet",
-    description:
-      "From software wallets like Metamask, Phantom wallet, Rainbow & Exodus to Hardware wallets like Ledger, Trezor and Coldcard, Cypherock X1 supports storage of all kinds of seed phrases.",
-    // link: "/features/no-backup",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-2.png",
-    alt: "Protect your seed phrases with an additional PIN protection",
-    title: "Protect your seed phrases with an additional PIN protection",
-    description:
-      "Unlike other backup solutions which expose your Crypto to prying eyes, with Cypherock X1 you can set up a PIN on top of your seed phrases. Even if someone manages to get hold of more than 1 X1 Cards, they will not be able to get access to your seed phrase without knowing the PIN.",
-    // link: "/features/four-wallets",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-3.png",
-    alt: "Backup upto four seed phrases in a single Cypherock X1",
-    title: "Backup upto four seed phrases in a single Cypherock X1",
-    description:
-      "Unlike other seed phrase backup solutions where you can store only one seed phrase, you can store up to 4 different seed phrases in a single Cypherock X1, all 4 having different PIN configurations. Just like how your browser allows you to have multiple Google accounts.",
-    // link: "/features/vault",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-4.png",
-    alt: "Transfer your funds out instantly in case you lose your Crypto wallet",
-    title:
-      "Transfer your funds out instantly in case you lose your Crypto wallet",
-    description:
-      "In case you lose your primary hardware wallet like your Trezor or Ledger device, you need not wait for another hardware wallet to arrive. In case you have backed up the seed phrase of your wallet with Cypherock X1, you can create a separate wallet account and transfer your Crypto assets from one wallet account to another in the same product. When that is done, even if someone hacks your Ledger or Trezor device, they will not find any Crypto assets there.",
-    // actionText: "Coming soon",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-5.png",
-    alt: "No More Losing Crypto In Case Something Happens To You",
-    title: "No More Losing Crypto In Case Something Happens To You",
-    description:
-      "You have to safeguard your Crypto while you are alive and only transfer them after you are dead which is impossible if you are the only one knowing your keys. Cypherock eliminates fear around loss of Crypto in case you die and allows the assets stored in your Crypto wallets like Metamask and Ledger to be inheritable. With our beneficiary service, the assets can be transferred without Cypherock or any other party ever knowing the amount you HODL in the Cypherock X1 (Go Privacy!) or controlling the assets.",
-    actionText: "Coming soon",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-6.png",
-    alt: "Manage All your Crypto portfolios in a single place",
-    title: "Manage All your Crypto portfolios in a single place",
-    description:
-      "Is your crypto scattered across different wallets and do you find it difficult to track everything? With Cypherock, you will be able to manage the portfolio of your Ledger, Metamask and Phantom wallet (amongst others) all through a single cySync app. Just import the seed phrases of all the wallets you own into Cypherock X1 to do seamless portfolio management.",
-    link: "/features/portfolio",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-7.png",
-    alt: "New Standard of Environment Damage Proof",
-    title: "New Standard of Environment Damage Proof",
-    description:
-      "Due to the distributed architecture of the cards, you can keep them in different locations completely isolated and cold. Till any 2 cards are safe, no level of natural calamity can make you lose your Crypto.",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-9.png",
-    alt: "Choose Your Own Haven For the Cards.",
-    title: "Choose Your Own Haven For the Cards.",
-    description:
-      "You can either give the X1 Card to someone to protect it for you (Guardian) or keep it in a safe place. Don’t worry about your guardians colluding against you to steal your funds. Even if a guardian or a group of guardians come together and try to compromise the private keys, it is almost impossible to steal your assets without your PIN.",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-8.png",
-    alt: "Maintain cold storage of your seed phrases by using a battery pack",
-    title: "Maintain cold storage of your seed phrases by using a battery pack",
-    description:
-      "With Cypherock X1, you don't need a PC to store your seed phrases. Use any standard battery pack to power the X1 Vault and store your seed phrases without connecting to a PC ever again.",
-  },
-  {
-    image: "/assets/images/seed-phrase/feature-10.png",
-    alt: "Travel without worrying about your seed phrase",
-    title: "Travel without worrying about your seed phrase",
-    description:
-      "Ever wondered what may happen to your seed phrase in case it becomes inaccessible to you while you are traveling? With Cypherock X1, you can enjoy your peace of mind since your seed phrases are never exposed and never kept in a single place for anyone to take control of them.",
-  },
-];
+	{
+		image: "/assets/images/seed-phrase/feature-1.png",
+		alt: "Compatible with every BIP39-based Crypto Wallet",
+		title: "Compatible with every BIP39-based Crypto Wallet",
+		description:
+			"From software wallets like Metamask, Phantom wallet, Rainbow & Exodus to Hardware wallets like Ledger, Trezor and Coldcard, Cypherock X1 supports storage of all kinds of seed phrases.",
+		// link: "/features/no-backup",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-2.png",
+		alt: "Protect your seed phrases with an additional PIN protection",
+		title: "Protect your seed phrases with an additional PIN protection",
+		description:
+			"Unlike other backup solutions which expose your Crypto to prying eyes, with Cypherock X1 you can set up a PIN on top of your seed phrases. Even if someone manages to get hold of more than 1 X1 Cards, they will not be able to get access to your seed phrase without knowing the PIN.",
+		// link: "/features/four-wallets",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-3.png",
+		alt: "Backup upto four seed phrases in a single Cypherock X1",
+		title: "Backup upto four seed phrases in a single Cypherock X1",
+		description:
+			"Unlike other seed phrase backup solutions where you can store only one seed phrase, you can store up to 4 different seed phrases in a single Cypherock X1, all 4 having different PIN configurations. Just like how your browser allows you to have multiple Google accounts.",
+		// link: "/features/vault",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-4.png",
+		alt: "Transfer your funds out instantly in case you lose your Crypto wallet",
+		title: "Transfer your funds out instantly in case you lose your Crypto wallet",
+		description:
+			"In case you lose your primary hardware wallet like your Trezor or Ledger device, you need not wait for another hardware wallet to arrive. In case you have backed up the seed phrase of your wallet with Cypherock X1, you can create a separate wallet account and transfer your Crypto assets from one wallet account to another in the same product. When that is done, even if someone hacks your Ledger or Trezor device, they will not find any Crypto assets there.",
+		// actionText: "Coming soon",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-5.png",
+		alt: "No More Losing Crypto In Case Something Happens To You",
+		title: "No More Losing Crypto In Case Something Happens To You",
+		description:
+			"You have to safeguard your Crypto while you are alive and only transfer them after you are dead which is impossible if you are the only one knowing your keys. Cypherock eliminates fear around loss of Crypto in case you die and allows the assets stored in your Crypto wallets like Metamask and Ledger to be inheritable. With our beneficiary service, the assets can be transferred without Cypherock or any other party ever knowing the amount you HODL in the Cypherock X1 (Go Privacy!) or controlling the assets.",
+		actionText: "Coming soon",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-6.png",
+		alt: "Manage all of your Crypto portfolios in a single place",
+		title: "Manage all of your Crypto portfolios in a single place",
+		description:
+			"Is your crypto scattered across different wallets and do you find it difficult to track everything? With Cypherock, you will be able to manage the portfolio of your Ledger, Metamask and Phantom wallet (amongst others) all through a single cySync app. Just import the seed phrases of all the wallets you own into Cypherock X1 to do seamless portfolio management.",
+		link: "/features/portfolio",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-7.png",
+		alt: "New Standard of Environment Damage Proof",
+		title: "New Standard of Environment Damage Proof",
+		description:
+			"Due to the distributed architecture of the cards, you can keep them in different locations completely isolated and cold. Till any 2 cards are safe, no level of natural calamity can make you lose your Crypto.",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-9.png",
+		alt: "Choose Your Own Haven For the Cards.",
+		title: "Choose Your Own Haven For the Cards.",
+		description:
+			"You can either give the X1 Card to someone to protect it for you (Guardian) or keep it in a safe place. Don’t worry about your guardians colluding against you to steal your funds. Even if a guardian or a group of guardians come together and try to compromise the private keys, it is almost impossible to steal your assets without your PIN.",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-8.png",
+		alt: "Maintain cold storage of your seed phrases by using a battery pack",
+		title: "Maintain cold storage of your seed phrases by using a battery pack",
+		description:
+			"With Cypherock X1, you don't need a PC to store your seed phrases. Use any standard battery pack to power the X1 Vault and store your seed phrases without connecting to a PC ever again.",
+	},
+	{
+		image: "/assets/images/seed-phrase/feature-10.png",
+		alt: "Travel without worrying about your seed phrase",
+		title: "Travel without worrying about your seed phrase",
+		description:
+			"Ever wondered what may happen to your seed phrase in case it becomes inaccessible to you while you are traveling? With Cypherock X1, you can enjoy your peace of mind since your seed phrases are never exposed and never kept in a single place for anyone to take control of them.",
+	},
+]
 ---
 
 <div class="seed-phrase-features-cards__wrapper">
-  {
-    cardContents.map((elem, index) => (
-      <Card {...elem} alternate={index % 2 !== 0} />
-    ))
-  }
+	{
+		cardContents.map((elem, index) => (
+			<Card {...elem} alternate={index % 2 !== 0} />
+		))
+	}
 </div>
