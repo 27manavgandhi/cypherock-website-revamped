@@ -339,7 +339,7 @@ seamlessly link their Cypherock X1 to leading DEX platforms like
 [RocketX Exchange](https://www.rocketx.exchange/). By
 leveraging the power of WalletConnect, users can confidently execute
 transactions on these decentralized exchanges and store crypto securely
-on their Cypherock X1 Wallet. This integration allows users to enjoy the
+on their Cypherock X1 Vault. This integration allows users to enjoy the
 benefits of both a hardware wallet and the liquidity and flexibility
 offered by decentralized exchanges, making it a preferred choice for
 those seeking a robust and user-friendly decentralized trading
