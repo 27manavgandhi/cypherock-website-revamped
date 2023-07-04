@@ -102,7 +102,7 @@ control their crypto assets effortlessly.
 Cypherock X1 also prioritizes user convenience through its unique
 approach to transaction authorization. Instead of the traditional method
 of physically connecting the device to a computer, X1 Cards are
-NFC-based smartcards with EAL 5+ secure elements. Which simply means,
+NFC-based smartcards with EAL 6+ secure elements. Which simply means,
 they have the exactly same secure hardware as that of your bank\'s
 credit card.
 
