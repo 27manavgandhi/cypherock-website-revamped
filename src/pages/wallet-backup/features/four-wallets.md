@@ -22,7 +22,7 @@ Having multiple wallets can be frantic, simply because the user needs to safegua
 
 Other problems revolve around accessibility issues. Using multiple wallets leads to the dilution of portfolio funds into multiple wallets that are usually stored separately and not always readily accessible. As the user could have multiple wallets stored on multiple desktops and find it difficult to keep all of them accessible at all points in time.
 
-Cypherock allows you to have 4 separate wallet accounts in your single Cypherock X1. The wallet account is created in such a way that each wallet account has a separate seedphrase and each wallet account acts as an individual hardware wallet.
+Cypherock allows you to have 4 separate wallet accounts in your single Cypherock X1. The wallet account is created in such a way that each wallet account has a separate seedphrase and each wallet account acts as an individual hardware wallet. Each wallet uses the Hierarchical Deterministic (HD) Wallet algorithm in accordance with BIP44 to create a new wallet set, each with a different seed phrase.
 
 Having four hardware wallets in one opens up an array of possibilities:
 
