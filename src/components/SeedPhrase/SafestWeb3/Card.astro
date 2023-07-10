@@ -5,7 +5,7 @@ export interface Props {
   alt: string;
   description: string;
   link: string;
-  color: "green" | "purple";
+  color: 'green' | 'purple';
 }
 
 const { title, image, description, link, color, alt } = Astro.props;
@@ -13,9 +13,9 @@ const { title, image, description, link, color, alt } = Astro.props;
 
 <div
   class:list={[
-    "seed-phrase-safest-web3-card__container",
-    { "seed-phrase-safest-web3-card__green": color === "green" },
-    { "seed-phrase-safest-web3-card__purple": color === "purple" },
+    'seed-phrase-safest-web3-card__container',
+    { 'seed-phrase-safest-web3-card__green': color === 'green' },
+    { 'seed-phrase-safest-web3-card__purple': color === 'purple' }
   ]}
 >
   <div class="seed-phrase-safest-web3-card__text-container">

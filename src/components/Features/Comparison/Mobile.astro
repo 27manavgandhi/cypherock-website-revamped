@@ -22,9 +22,9 @@ const { comparison } = Astro.props;
           </div>
           <div
             class:list={[
-              "features-comparison__mobile-card-row",
-              "features-comparison__mobile-card-row-1",
-              "features-comparison__mobile-card-row-active",
+              'features-comparison__mobile-card-row',
+              'features-comparison__mobile-card-row-1',
+              'features-comparison__mobile-card-row-active'
             ]}
           >
             <p class="features-comparison__mobile-card-row-text">
@@ -34,18 +34,18 @@ const { comparison } = Astro.props;
               <img
                 src={
                   elem.cypherock
-                    ? "/assets/icons/check.svg"
-                    : "/assets/icons/cross.svg"
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
                 }
-                alt={elem.cypherock ? "Checkmark" : "Cross"}
+                alt={elem.cypherock ? 'Checkmark' : 'Cross'}
               />
             </p>
           </div>
 
           <div
             class:list={[
-              "features-comparison__mobile-card-row",
-              "features-comparison__mobile-card-row-2",
+              'features-comparison__mobile-card-row',
+              'features-comparison__mobile-card-row-2'
             ]}
           >
             <p class="features-comparison__mobile-card-row-text">Ledger</p>
@@ -53,18 +53,18 @@ const { comparison } = Astro.props;
               <img
                 src={
                   elem.ledger
-                    ? "/assets/icons/check.svg"
-                    : "/assets/icons/cross.svg"
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
                 }
-                alt={elem.ledger ? "Checkmark" : "Cross"}
+                alt={elem.ledger ? 'Checkmark' : 'Cross'}
               />
             </p>
           </div>
 
           <div
             class:list={[
-              "features-comparison__mobile-card-row",
-              "features-comparison__mobile-card-row-3",
+              'features-comparison__mobile-card-row',
+              'features-comparison__mobile-card-row-3'
             ]}
           >
             <p class="features-comparison__mobile-card-row-text">Trezor</p>
@@ -72,10 +72,10 @@ const { comparison } = Astro.props;
               <img
                 src={
                   elem.trezor
-                    ? "/assets/icons/check.svg"
-                    : "/assets/icons/cross.svg"
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
                 }
-                alt={elem.trezor ? "Checkmark" : "Cross"}
+                alt={elem.trezor ? 'Checkmark' : 'Cross'}
               />
             </p>
           </div>

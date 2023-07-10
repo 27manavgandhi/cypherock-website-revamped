@@ -1,29 +1,29 @@
-import React from "react";
+import React from 'react';
 
-import Pointer from "@assets/icons/pointer";
-import Sheild from "@assets/icons/shield";
-import Network from "@assets/icons/network";
-import Cancel from "@assets/icons/cancel";
-import Grid from "@mui/material/Grid";
-import GetStartedHide from "./GetStartedHide.jsx";
+import Pointer from '@assets/icons/pointer';
+import Sheild from '@assets/icons/shield';
+import Network from '@assets/icons/network';
+import Cancel from '@assets/icons/cancel';
+import Grid from '@mui/material/Grid';
+import GetStartedHide from './GetStartedHide.jsx';
 
 const releaseUrl =
-  "https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.259";
+  'https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.259';
 
-const getPlatformName = (platform) => {
-  const macosPlatforms = ["Macintosh", "MacIntel", "MacPPC", "Mac68K", "macOS"];
-  const windowsPlatforms = ["Win32", "Win64", "Windows", "WinCE"];
+const getPlatformName = platform => {
+  const macosPlatforms = ['Macintosh', 'MacIntel', 'MacPPC', 'Mac68K', 'macOS'];
+  const windowsPlatforms = ['Win32', 'Win64', 'Windows', 'WinCE'];
 
   if (/android/i.test(platform)) {
-    return "android";
+    return 'android';
   } else if (/iphone/i.test(platform)) {
-    return "iphone";
+    return 'iphone';
   } else if (macosPlatforms.indexOf(platform) !== -1) {
-    return "mac";
+    return 'mac';
   } else if (windowsPlatforms.indexOf(platform) !== -1) {
-    return "win";
+    return 'win';
   } else if (/Linux/.test(platform)) {
-    return "linux";
+    return 'linux';
   } else {
     return null;
   }
@@ -33,14 +33,14 @@ export default function Tutorial() {
   /**
    * Possible values: win, mac, linux, undefined
    */
-  const [platform, setPlatform] = React.useState("win");
+  const [platform, setPlatform] = React.useState('win');
   const [loading, setLoading] = React.useState(true);
 
   React.useEffect(() => {
     const platform =
       getPlatformName(navigator?.userAgentData?.platform) ??
       getPlatformName(navigator?.platform) ??
-      "other";
+      'other';
 
     setPlatform(platform);
     setLoading(false);
@@ -52,60 +52,60 @@ export default function Tutorial() {
    * @param {('win'|'mac-m1'|'mac-intel'|'linux-deb'|'linux-rpm')} _platform - Platform
    * @returns {string|undefined} - Download link
    */
-  const getDownloadLink = (_platform) => {
+  const getDownloadLink = _platform => {
     switch (_platform) {
-      case "mac-m1":
+      case 'mac-m1':
         return `${releaseUrl}/cypherock-cysync-1.2.259-arm64.dmg`;
-      case "mac-intel":
+      case 'mac-intel':
         return `${releaseUrl}/cypherock-cysync-1.2.259-x64.dmg`;
-      case "linux-deb":
+      case 'linux-deb':
         return `${releaseUrl}/cypherock-cysync_1.2.259_amd64.deb`;
-      case "linux-rpm":
+      case 'linux-rpm':
         return `${releaseUrl}/cypherock-cysync-1.2.259-1.x86_64.rpm`;
-      case "win":
+      case 'win':
       default:
         return `${releaseUrl}/Cypherock.CySync-1.2.259.Setup.exe`;
     }
   };
 
-  const getOtherDownloadText = (currentPlatform) => {
-    const allPlatforms = ["win", "mac", "linux"];
+  const getOtherDownloadText = currentPlatform => {
+    const allPlatforms = ['win', 'mac', 'linux'];
 
     const allSpans = [];
     for (const plat of allPlatforms) {
       if (plat === currentPlatform) continue;
 
       switch (plat) {
-        case "win":
+        case 'win':
           allSpans.push({
             component: (
               <span>
-                Windows (<a href={getDownloadLink("win")}>x64</a>)
+                Windows (<a href={getDownloadLink('win')}>x64</a>)
               </span>
             ),
-            id: "win",
+            id: 'win'
           });
           break;
-        case "mac":
+        case 'mac':
           allSpans.push({
             component: (
               <span>
-                Mac (<a href={getDownloadLink("mac-intel")}>Intel</a>,{" "}
-                <a href={getDownloadLink("mac-m1")}>M1</a>)
+                Mac (<a href={getDownloadLink('mac-intel')}>Intel</a>,{' '}
+                <a href={getDownloadLink('mac-m1')}>M1</a>)
               </span>
             ),
-            id: "mac",
+            id: 'mac'
           });
           break;
-        case "linux":
+        case 'linux':
           allSpans.push({
             component: (
               <span>
-                Linux (<a href={getDownloadLink("linux-deb")}>.deb</a>,{" "}
-                <a href={getDownloadLink("linux-rpm")}>.rpm</a>)
+                Linux (<a href={getDownloadLink('linux-deb')}>.deb</a>,{' '}
+                <a href={getDownloadLink('linux-rpm')}>.rpm</a>)
               </span>
             ),
-            id: "linux",
+            id: 'linux'
           });
           break;
       }
@@ -113,7 +113,7 @@ export default function Tutorial() {
 
     return (
       <div className="download-other-container">
-        Not your OS? Download for{" "}
+        Not your OS? Download for{' '}
         {allSpans.map((sp, index) => {
           if (index === allSpans.length - 1) {
             return <span key={sp.id}>{sp.component}</span>;
@@ -126,14 +126,14 @@ export default function Tutorial() {
 
   const getDownloadBtn = () => {
     switch (platform) {
-      case "mac":
+      case 'mac':
         return (
           <div>
             <div className="download-div">
-              <Grid container spacing={2} justifyContent={"center"} wrap="wrap">
+              <Grid container spacing={2} justifyContent={'center'} wrap="wrap">
                 <Grid item>
                   <a
-                    href={getDownloadLink("mac-intel")}
+                    href={getDownloadLink('mac-intel')}
                     className="download-button-small download-button-xs"
                   >
                     Download for Mac Intel Chip
@@ -141,7 +141,7 @@ export default function Tutorial() {
                 </Grid>
                 <Grid item>
                   <a
-                    href={getDownloadLink("mac-m1")}
+                    href={getDownloadLink('mac-m1')}
                     className="download-button-small download-button-xs"
                   >
                     Download for Mac M1 Chip
@@ -149,17 +149,17 @@ export default function Tutorial() {
                 </Grid>
               </Grid>
             </div>
-            {getOtherDownloadText("mac")}
+            {getOtherDownloadText('mac')}
           </div>
         );
-      case "linux":
+      case 'linux':
         return (
           <div>
             <div className="download-div">
-              <Grid container spacing={2} justifyContent={"center"} wrap="wrap">
+              <Grid container spacing={2} justifyContent={'center'} wrap="wrap">
                 <Grid item>
                   <a
-                    href={getDownloadLink("linux-deb")}
+                    href={getDownloadLink('linux-deb')}
                     className="download-button-small download-button-xs"
                   >
                     Download for Linux (.deb)
@@ -167,7 +167,7 @@ export default function Tutorial() {
                 </Grid>
                 <Grid item>
                   <a
-                    href={getDownloadLink("linux-rpm")}
+                    href={getDownloadLink('linux-rpm')}
                     className="download-button-small download-button-xs"
                   >
                     Download for Linux (.rpm)
@@ -175,36 +175,36 @@ export default function Tutorial() {
                 </Grid>
               </Grid>
             </div>
-            {getOtherDownloadText("linux")}
+            {getOtherDownloadText('linux')}
           </div>
         );
-      case "win":
+      case 'win':
       default:
         return (
           <div>
             <div className="download-div">
               <a
-                href={getDownloadLink("win")}
+                href={getDownloadLink('win')}
                 className="download-button-small"
               >
                 Download for Windows
               </a>
             </div>
-            {getOtherDownloadText("win")}
+            {getOtherDownloadText('win')}
           </div>
         );
     }
   };
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   if (loading) {
     return <div className="h-screen w-full"></div>;
   }
 
-  if (!["win", "mac", "linux"].includes(platform)) {
+  if (!['win', 'mac', 'linux'].includes(platform)) {
     return <GetStartedHide />;
   }
 
@@ -229,8 +229,8 @@ export default function Tutorial() {
                     <img
                       src="/assets/old/tutorial_background.png"
                       style={{
-                        height: "90%",
-                        marginTop: "-65px",
+                        height: '90%',
+                        marginTop: '-65px'
                       }}
                       alt="cysync screen"
                     />
@@ -250,14 +250,14 @@ export default function Tutorial() {
                 </div>
                 <div className="row benefits-row">
                   <div className="benefit-div">
-                    <Pointer style={{ fontSize: "50" }} />
+                    <Pointer style={{ fontSize: '50' }} />
                     <div className="benefit-text">Easy to Use </div>
                   </div>
                   <div className="benefit-div">
                     <Sheild
                       style={{
-                        fontSize: "50",
-                        fill: "none",
+                        fontSize: '50',
+                        fill: 'none'
                       }}
                     />
                     <div className="benefit-text">Less Steps More Secure </div>
@@ -265,8 +265,8 @@ export default function Tutorial() {
                   <div className="benefit-div">
                     <Network
                       style={{
-                        fontSize: "50",
-                        fill: "none",
+                        fontSize: '50',
+                        fill: 'none'
                       }}
                     />
                     <div className="benefit-text">Easy to send & receive </div>
@@ -274,8 +274,8 @@ export default function Tutorial() {
                   <div className="benefit-div">
                     <Cancel
                       style={{
-                        fontSize: "50",
-                        fill: "none",
+                        fontSize: '50',
+                        fill: 'none'
                       }}
                     />
                     <div className="benefit-text">Single point of failure </div>
@@ -288,7 +288,7 @@ export default function Tutorial() {
             <div className="frame-3__container-div">
               <div className="container-fluid frame__container-3">
                 <div className="tutorial-heading">
-                  Get start With following Steps{" "}
+                  Get start With following Steps{' '}
                 </div>
               </div>
 
@@ -314,8 +314,8 @@ export default function Tutorial() {
                     <img
                       src="/assets/old/getStarted1.png"
                       style={{
-                        width: "100%",
-                        marginRight: "50px",
+                        width: '100%',
+                        marginRight: '50px'
                       }}
                       alt="cysync screen"
                     />
@@ -343,8 +343,8 @@ export default function Tutorial() {
                     <img
                       src="/assets/old/getStarted2.png"
                       style={{
-                        width: "100%",
-                        marginRight: "50px",
+                        width: '100%',
+                        marginRight: '50px'
                       }}
                       alt="cysync screen"
                     />
@@ -373,8 +373,8 @@ export default function Tutorial() {
                     <img
                       src="/assets/old/getStarted3.png"
                       style={{
-                        width: "100%",
-                        marginRight: "50px",
+                        width: '100%',
+                        marginRight: '50px'
                       }}
                       alt="cysync screen"
                     />
@@ -404,8 +404,8 @@ export default function Tutorial() {
                     <img
                       src="/assets/old/getStarted4.png"
                       style={{
-                        width: "100%",
-                        marginRight: "50px",
+                        width: '100%',
+                        marginRight: '50px'
                       }}
                       alt="cysync screen"
                     />
@@ -416,9 +416,9 @@ export default function Tutorial() {
                 <div>
                   <div
                     style={{
-                      display: "flex",
-                      justifyContent: "center",
-                      marginTop: "120px",
+                      display: 'flex',
+                      justifyContent: 'center',
+                      marginTop: '120px'
                     }}
                   >
                     <div className="download-heading">

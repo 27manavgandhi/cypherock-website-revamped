@@ -1,13 +1,13 @@
-import React from "react";
-import clsx from "clsx";
+import React from 'react';
+import clsx from 'clsx';
 
 // Material UI Imports
-import { Grid, Typography, Button, Avatar, Paper } from "@mui/material";
+import { Grid, Typography, Button, Avatar, Paper } from '@mui/material';
 
-import millify from "millify";
-import getCoinData from "@utils/getCoinData";
+import millify from 'millify';
+import getCoinData from '@utils/getCoinData';
 
-const PREFIX = "Coin";
+const PREFIX = 'Coin';
 
 const classes = {
   seoRoot: `${PREFIX}-seoRoot`,
@@ -39,7 +39,7 @@ const classes = {
   contentText: `${PREFIX}-contentText`,
   contentHeading: `${PREFIX}-contentHeading`,
   contentButton: `${PREFIX}-contentButton`,
-  heroImage: `${PREFIX}-heroImage`,
+  heroImage: `${PREFIX}-heroImage`
 };
 
 const Coin = ({ slug }) => {
@@ -49,9 +49,9 @@ const Coin = ({ slug }) => {
   React.useEffect(() => {
     console.log(slug);
 
-    getCoinData(slug).then((res) => {
+    getCoinData(slug).then(res => {
       setCoinData({
-        ...res,
+        ...res
       });
       setLoading(false);
     });
@@ -59,7 +59,7 @@ const Coin = ({ slug }) => {
 
   React.useEffect(() => {
     if (document && !isLoading) {
-      const element = document.getElementById("description_text");
+      const element = document.getElementById('description_text');
       element.innerHTML = coinData.description.en;
     }
   }, [coinData, isLoading]);
@@ -86,7 +86,7 @@ const Coin = ({ slug }) => {
               className={clsx(classes.secondaryText, classes.text)}
             >
               Secure your {coinData.name} assets without a single point of
-              failure in backing up the seed phrase! Secure{" "}
+              failure in backing up the seed phrase! Secure{' '}
               {coinData.symbol.toUpperCase()} with Cypherock X1 and experience
               best in class security while using a hardware wallet. Cold storage
               wallets provide security from threats that arise from being
@@ -95,7 +95,7 @@ const Coin = ({ slug }) => {
             </Typography>
             <Button
               className={classes.button}
-              variant={"contained"}
+              variant={'contained'}
               href="https://store.cypherock.com/"
               target="_blank"
             >
@@ -137,10 +137,10 @@ const Coin = ({ slug }) => {
             <Grid
               container
               style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                padding: 20,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: 20
               }}
             >
               <img
@@ -155,8 +155,8 @@ const Coin = ({ slug }) => {
         <Grid container className={classes.contentWrapper3}>
           <Grid item sm={6}>
             <Typography variant="h4" className={classes.text}>
-              What is{" "}
-              {coinData.name + " " + `(${coinData.symbol.toUpperCase()})`}
+              What is{' '}
+              {coinData.name + ' ' + `(${coinData.symbol.toUpperCase()})`}
             </Typography>
             <Typography
               variant="body1"
@@ -170,14 +170,14 @@ const Coin = ({ slug }) => {
             item
             sm={6}
             style={{
-              display: "flex",
-              justifyContent: "flex-end",
-              alignItems: "center",
+              display: 'flex',
+              justifyContent: 'flex-end',
+              alignItems: 'center'
             }}
           >
             <Paper className={classes.dataCapsule}>
               <Grid
-                sx={{ p: "10px" }}
+                sx={{ p: '10px' }}
                 container
                 className={classes.dataCapsuleHeader}
               >
@@ -194,13 +194,13 @@ const Coin = ({ slug }) => {
                     gutterBottom
                     className={clsx(classes.dataCapsuleText)}
                   >
-                    {coinData.name + " " + `(${coinData.symbol.toUpperCase()})`}
+                    {coinData.name + ' ' + `(${coinData.symbol.toUpperCase()})`}
                   </Typography>
                   <Grid
                     container
                     style={{
-                      display: "flex",
-                      alignItems: "flex-end",
+                      display: 'flex',
+                      alignItems: 'flex-end'
                     }}
                   >
                     <Typography
@@ -215,7 +215,7 @@ const Coin = ({ slug }) => {
                       className={classes.text}
                       style={{ marginBottom: 2 }}
                     >
-                      {" "}
+                      {' '}
                       {`USD (${coinData.market_data.price_change_24h_in_currency.usd.toPrecision(
                         5
                       )} $)`}
@@ -252,8 +252,8 @@ const Coin = ({ slug }) => {
               <Grid container className={classes.poweredWrapper}>
                 <a href="https://www.coingecko.com/" target="_blank">
                   <Typography className={classes.dataCapsuleText2}>
-                    Powered by{" "}
-                    <strong style={{ marginLeft: "0.3rem" }}>CoinGecko</strong>
+                    Powered by{' '}
+                    <strong style={{ marginLeft: '0.3rem' }}>CoinGecko</strong>
                   </Typography>
                 </a>
               </Grid>

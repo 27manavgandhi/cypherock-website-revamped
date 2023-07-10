@@ -1,47 +1,47 @@
-import React from "react";
-import { CircularProgress } from "@mui/material";
-import Snackbar from "@mui/material/Snackbar";
-import MuiAlert from "@mui/material/Alert";
+import React from 'react';
+import { CircularProgress } from '@mui/material';
+import Snackbar from '@mui/material/Snackbar';
+import MuiAlert from '@mui/material/Alert';
 
-import axios from "axios";
+import axios from 'axios';
 
 function Alert(props) {
   return <MuiAlert elevation={6} variant="filled" {...props} />;
 }
 
-const PREFIX = "NewsletterSubscriptionBox";
+const PREFIX = 'NewsletterSubscriptionBox';
 
 const classes = {
   container: `${PREFIX}-container`,
   input: `${PREFIX}-input`,
   inputSm: `${PREFIX}-inputSm`,
   button: `${PREFIX}-button`,
-  buttonSm: `${PREFIX}-buttonSm`,
+  buttonSm: `${PREFIX}-buttonSm`
 };
 
 const NewsletterSubscriptionBox = ({ variant, size }) => {
-  const [email, setEmail] = React.useState("");
+  const [email, setEmail] = React.useState('');
   const [isLoading, setLoading] = React.useState(false);
 
   const [snackbar, setSnackbar] = React.useState({
     open: false,
-    severity: "success",
-    message: "",
+    severity: 'success',
+    message: ''
   });
 
   const handleCloseSnackbar = () => {
     setSnackbar({
       ...snackbar,
-      open: false,
+      open: false
     });
   };
 
-  const handleChange = (e) => {
+  const handleChange = e => {
     setEmail(e.target.value);
   };
 
-  const onKeyDown = (e) => {
-    if (e.key === "Enter") {
+  const onKeyDown = e => {
+    if (e.key === 'Enter') {
       subscribe();
     }
   };
@@ -51,49 +51,49 @@ const NewsletterSubscriptionBox = ({ variant, size }) => {
       setSnackbar({
         ...snackbar,
         open: true,
-        severity: "error",
-        message: "Please enter your email and try again",
+        severity: 'error',
+        message: 'Please enter your email and try again'
       });
       return;
     }
     setLoading(true);
 
     var data = {
-      email: email,
+      email: email
     };
 
     var config = {
-      method: "post",
-      url: "https://quiz.cypherock.com/contact-list",
-      data: data,
+      method: 'post',
+      url: 'https://quiz.cypherock.com/contact-list',
+      data: data
     };
 
     axios(config)
       .then(function (response) {
         if (response?.data?.status !== 1) {
-          throw new Error("Status 0 from server");
+          throw new Error('Status 0 from server');
         }
 
         setSnackbar({
           ...snackbar,
           open: true,
-          severity: "success",
-          message: "Successfully Subscribed. Thanks for Subscribing :)",
+          severity: 'success',
+          message: 'Successfully Subscribed. Thanks for Subscribing :)'
         });
-        localStorage.setItem("subs", true);
+        localStorage.setItem('subs', true);
         setLoading(false);
-        setEmail("");
+        setEmail('');
       })
       .catch(function (error) {
         console.error(error);
         setSnackbar({
           ...snackbar,
           open: true,
-          severity: "error",
-          message: "Some Error Occured. Please Try Again Later :(",
+          severity: 'error',
+          message: 'Some Error Occured. Please Try Again Later :('
         });
         setLoading(false);
-        setEmail("");
+        setEmail('');
       });
   };
 
@@ -112,28 +112,28 @@ const NewsletterSubscriptionBox = ({ variant, size }) => {
         <input
           onChange={handleChange}
           value={email}
-          className={size === "sm" ? classes.inputSm : classes.input}
+          className={size === 'sm' ? classes.inputSm : classes.input}
           placeholder="Your Email"
           disabled={isLoading}
           onKeyDown={onKeyDown}
           style={
-            variant === "white"
+            variant === 'white'
               ? {
-                  backgroundColor: "#fff",
+                  backgroundColor: '#fff'
                 }
               : undefined
           }
         />
         <div>
           <button
-            className={size === "sm" ? classes.buttonSm : classes.button}
+            className={size === 'sm' ? classes.buttonSm : classes.button}
             onClick={subscribe}
             disabled={isLoading}
           >
             {isLoading ? (
-              <CircularProgress size={25} style={{ color: "#fff" }} />
+              <CircularProgress size={25} style={{ color: '#fff' }} />
             ) : (
-              "Subscribe"
+              'Subscribe'
             )}
           </button>
         </div>

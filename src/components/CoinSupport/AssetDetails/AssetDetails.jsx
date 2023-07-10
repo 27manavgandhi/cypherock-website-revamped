@@ -1,6 +1,6 @@
-import { useState, useEffect, useRef } from "react";
-import { AssetCard } from "./AssetCard";
-import { Pagination } from "./Pagination";
+import { useState, useEffect, useRef } from 'react';
+import { AssetCard } from './AssetCard';
+import { Pagination } from './Pagination';
 
 export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
   const [currentPage, setCurrentPage] = useState(1);
@@ -40,14 +40,14 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
         const rect = tableRef.current.getBoundingClientRect();
         if (!isInViewport(paginationRef.current)) {
           window.scroll({
-            top: rect.y + currentScroll,
+            top: rect.y + currentScroll
           });
         }
       }
     }, 0);
   };
 
-  const paginate = (pageNumber) => {
+  const paginate = pageNumber => {
     setCurrentPage(pageNumber);
     onPaginateClick();
   };

@@ -1,22 +1,22 @@
-@import "./navbar.css";
-@import "./footer.css";
-@import "./landing.css";
-@import "./about.css";
-@import "./black_footer.css";
-@import "./security.css";
-@import "./hardware.css";
-@import "./inheritance.css";
-@import "./faq.css";
-@import "./refund.css";
-@import "./privacy.css";
-@import "./blacknavbar.css";
-@import "./blogs.css";
-@import "./newsletter.css";
-@import "./tutorial.css";
-@import "./middleinfo.css";
-@import "./quiz.css";
-@import "./orderCyCards.css";
-@import "./coin.css";
+@import './navbar.css';
+@import './footer.css';
+@import './landing.css';
+@import './about.css';
+@import './black_footer.css';
+@import './security.css';
+@import './hardware.css';
+@import './inheritance.css';
+@import './faq.css';
+@import './refund.css';
+@import './privacy.css';
+@import './blacknavbar.css';
+@import './blogs.css';
+@import './newsletter.css';
+@import './tutorial.css';
+@import './middleinfo.css';
+@import './quiz.css';
+@import './orderCyCards.css';
+@import './coin.css';
 
 body {
   margin: 0px !important;
@@ -60,7 +60,7 @@ html {
 /* The moving element */
 .loading-skeleton::after {
   display: block;
-  content: "";
+  content: '';
   position: absolute;
   top: 0;
   left: 0;

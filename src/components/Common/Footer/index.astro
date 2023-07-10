@@ -1,18 +1,18 @@
 ---
-import "@styles/common/footer.scss";
+import '@styles/common/footer.scss';
 // import Card from "./Card.astro";
-import SocialIcons from "./SocialIcons.astro";
-import Links from "./Links.astro";
+import SocialIcons from './SocialIcons.astro';
+import Links from './Links.astro';
 
 const endLinks = [
   {
-    link: "/cancellation-and-replacement-policy",
-    name: "Replacement",
+    link: '/cancellation-and-replacement-policy',
+    name: 'Replacement'
   },
   {
-    link: "/privacy",
-    name: "Privacy",
-  },
+    link: '/privacy',
+    name: 'Privacy'
+  }
 ];
 ---
 
@@ -30,7 +30,7 @@ const endLinks = [
 
     <div class="footer-end__container">
       <div class="footer-end-links__container">
-        {endLinks.map((e) => <a href={e.link}>{e.name}</a>)}
+        {endLinks.map(e => <a href={e.link}>{e.name}</a>)}
       </div>
 
       <div class="footer-end-credits__container">

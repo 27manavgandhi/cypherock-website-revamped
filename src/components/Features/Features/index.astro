@@ -1,103 +1,103 @@
 ---
-import Card from "./Card.astro";
+import Card from './Card.astro';
 const cardContents = [
   {
-    image: "/assets/images/features/feat-1.png",
-    alt: "No more messy backups",
-    title: "No More Messy Paper Backups",
+    image: '/assets/images/features/feat-1.png',
+    alt: 'No more messy backups',
+    title: 'No More Messy Paper Backups',
     description:
-      "Seed phrases suck. They expose your Crypto to trust issues, hacks, thefts, fire, earthquakes et al and hence it becomes a single point of failure. So we got rid of it. With Cypherock X1, since your private key does not have a single point of failure, you don’t require backing it up.",
-    link: "/features/no-backup",
+      'Seed phrases suck. They expose your Crypto to trust issues, hacks, thefts, fire, earthquakes et al and hence it becomes a single point of failure. So we got rid of it. With Cypherock X1, since your private key does not have a single point of failure, you don’t require backing it up.',
+    link: '/features/no-backup'
   },
   {
-    image: "/assets/images/features/feat-2.png",
-    alt: "Four Hardware Wallets in One Wallet.",
-    title: "Four Hardware Wallets in One Wallet",
+    image: '/assets/images/features/feat-2.png',
+    alt: 'Four Hardware Wallets in One Wallet.',
+    title: 'Four Hardware Wallets in One Wallet',
     description:
-      "Unlike other hardware wallets where you get one wallet account per hardware, you can create 4 different wallet accounts in a single Cypherock X1. Each wallet uses the Hierarchical Deterministic (HD) Wallet algorithm in accordance with BIP44 to create a new wallet set. Use one wallet account for storing NFTs and maybe use another one for storing just Bitcoins.",
-    link: "/features/four-wallets",
+      'Unlike other hardware wallets where you get one wallet account per hardware, you can create 4 different wallet accounts in a single Cypherock X1. Each wallet uses the Hierarchical Deterministic (HD) Wallet algorithm in accordance with BIP44 to create a new wallet set. Use one wallet account for storing NFTs and maybe use another one for storing just Bitcoins.',
+    link: '/features/four-wallets'
   },
   {
-    image: "/assets/images/features/feat-3.png",
-    alt: "Use It as Vault to Secure Other Seed Phrases.",
-    title: "Use It as Vault to Secure Other Seed Phrases",
+    image: '/assets/images/features/feat-3.png',
+    alt: 'Use It as Vault to Secure Other Seed Phrases.',
+    title: 'Use It as Vault to Secure Other Seed Phrases',
     description:
-      "Say Goodbye to insecure wallet backup solutions like a paper or metal plate. Cypherock X1 can also function as a Seed Phrase backup for your other Crypto wallets.",
-    link: "/features/vault",
+      'Say Goodbye to insecure wallet backup solutions like a paper or metal plate. Cypherock X1 can also function as a Seed Phrase backup for your other Crypto wallets.',
+    link: '/features/vault'
   },
   {
-    image: "/assets/images/features/feat-4.png",
-    alt: "No More Losing Crypto In Case Something Happens To You.",
-    title: "No More Losing Crypto In Case Something Happens To You",
+    image: '/assets/images/features/feat-4.png',
+    alt: 'No More Losing Crypto In Case Something Happens To You.',
+    title: 'No More Losing Crypto In Case Something Happens To You',
     description:
-      "You have to safeguard your Crypto while you are alive and only transfer them after you are dead which is impossible if you are the only one knowing your keys. Cypherock eliminates fear around loss of Crypto in case you die. With our beneficiary service, the assets can be transferred without Cypherock or any other party ever knowing the amount you HODL in the X1 wallet (Go Privacy!) or controlling the assets.",
-    actionText: "Coming soon",
+      'You have to safeguard your Crypto while you are alive and only transfer them after you are dead which is impossible if you are the only one knowing your keys. Cypherock eliminates fear around loss of Crypto in case you die. With our beneficiary service, the assets can be transferred without Cypherock or any other party ever knowing the amount you HODL in the X1 wallet (Go Privacy!) or controlling the assets.',
+    actionText: 'Coming soon'
   },
   {
-    image: "/assets/images/features/feat-5.png",
-    alt: "Manage all of your Crypto Portfolio in a single place.",
-    title: "Manage all of your Crypto Portfolio in a single place",
+    image: '/assets/images/features/feat-5.png',
+    alt: 'Manage all of your Crypto Portfolio in a single place.',
+    title: 'Manage all of your Crypto Portfolio in a single place',
     description:
-      "Is your crypto scattered across different wallets and do you find it difficult to track everything? Manage them all within CySync App by securing your existing seed phrases with Cypherock X1.",
-    link: "/features/portfolio",
+      'Is your crypto scattered across different wallets and do you find it difficult to track everything? Manage them all within CySync App by securing your existing seed phrases with Cypherock X1.',
+    link: '/features/portfolio'
   },
   {
-    image: "/assets/images/features/feat-6.png",
-    alt: "More than 3000+ Crypto assets supported.",
-    title: "More than 3000+ Crypto assets supported",
+    image: '/assets/images/features/feat-6.png',
+    alt: 'More than 3000+ Crypto assets supported.',
+    title: 'More than 3000+ Crypto assets supported',
     description:
-      "With 3000 assets and 10 different Blockchains supported, Cypherock X1 already offers one of the most exhaustive support for different tokens. More support coming soon.",
-    link: "/coin-support",
+      'With 3000 assets and 10 different Blockchains supported, Cypherock X1 already offers one of the most exhaustive support for different tokens. More support coming soon.',
+    link: '/coin-support'
   },
   {
-    image: "/assets/images/features/feat-7.png",
-    alt: "Buy Crypto directly from the cySync App.",
-    title: "Buy Crypto directly from the cySync App",
+    image: '/assets/images/features/feat-7.png',
+    alt: 'Buy Crypto directly from the cySync App.',
+    title: 'Buy Crypto directly from the cySync App',
     description:
-      "CySync app will support 20 different payment methods through our On-Ramp/Off-Ramp partners, for you to directly buy Crypto in 15 different currencies directly on the app in case you already do not have Crypto.",
-    actionText: "Coming soon",
+      'CySync app will support 20 different payment methods through our On-Ramp/Off-Ramp partners, for you to directly buy Crypto in 15 different currencies directly on the app in case you already do not have Crypto.',
+    actionText: 'Coming soon'
   },
   {
-    image: "/assets/images/features/feat-8.png",
-    alt: "Best Of Both World - Open Source With Secure Elements.",
-    title: "Best Of Both World - Open Source With Secure Elements",
+    image: '/assets/images/features/feat-8.png',
+    alt: 'Best Of Both World - Open Source With Secure Elements.',
+    title: 'Best Of Both World - Open Source With Secure Elements',
     description:
-      "No more dilemma to choose between open source & secure elements. Open-sourced wallets have the risk of physical attacks and wallets with secure elements are close sourced which may have backdoors. We took the best of both worlds and decoupled computation & storage. X1 wallet is open source and is used for computation. X1 cards have EAL 6+ secure elements and are used for storage.",
-    link: "/features/open-source",
+      'No more dilemma to choose between open source & secure elements. Open-sourced wallets have the risk of physical attacks and wallets with secure elements are close sourced which may have backdoors. We took the best of both worlds and decoupled computation & storage. X1 wallet is open source and is used for computation. X1 cards have EAL 6+ secure elements and are used for storage.',
+    link: '/features/open-source'
   },
   {
-    image: "/assets/images/features/feat-9.png",
-    alt: "New Standard of Environment Damage Proof.",
-    title: "New Standard of Environment Damage Proof",
+    image: '/assets/images/features/feat-9.png',
+    alt: 'New Standard of Environment Damage Proof.',
+    title: 'New Standard of Environment Damage Proof',
     description:
-      "Due to the distributed architecture of the cards, you can keep them in different locations completely isolated and cold. Till any 2 cards are safe, no level of natural calamity can make you lose your Crypto.",
-    link: "/features/best-practices",
+      'Due to the distributed architecture of the cards, you can keep them in different locations completely isolated and cold. Till any 2 cards are safe, no level of natural calamity can make you lose your Crypto.',
+    link: '/features/best-practices'
   },
   {
-    image: "/assets/images/features/feat-10.png",
+    image: '/assets/images/features/feat-10.png',
     alt: "Stress-Free Wallet Updates. Other Wallets can steal your funds. We can't.",
     title:
       "Stress-Free Wallet Updates. Other Wallets can steal your funds. We can't.",
     description:
-      "Ever got a panic attack when there is a new software update from your Wallet? What if the new update steals the private key? Not with Cypherock X1. Your X1 cards which stores your Crypto is never Upgradable and remains Cold at all times. Hence your keys are always safe even if you add a new coin on your X1 wallet device.",
-    link: "/features/stress-free",
+      'Ever got a panic attack when there is a new software update from your Wallet? What if the new update steals the private key? Not with Cypherock X1. Your X1 cards which stores your Crypto is never Upgradable and remains Cold at all times. Hence your keys are always safe even if you add a new coin on your X1 wallet device.',
+    link: '/features/stress-free'
   },
   {
-    image: "/assets/images/features/feat-11.png",
-    alt: "Similar security to Multi-sig wallets without the complexity",
-    title: "Similar security to Multi-sig wallets without the complexity",
+    image: '/assets/images/features/feat-11.png',
+    alt: 'Similar security to Multi-sig wallets without the complexity',
+    title: 'Similar security to Multi-sig wallets without the complexity',
     description:
       "Multisig wallets provide great security for the safety of the funds by eliminating single point of failure. But it comes with its own risks due to its complex process. Additionally, not every Blockchain supports multi-sig today and even if it does, not every blockchain has a standard and battle-tested multisig implementation which has resulted in millions of dollars getting hacked in the past (<a href='https://news.bitcoin.com/ethereums-parity-client-users-lose-millions-multi-sig-hack/' target='blank' class='underline'><strong>Courtesy - Parity Hack</strong></a>). On the other hand, single signature wallets store the private keys in a single place increasing the risks of theft and loss. Cypherock X1, like multi-sig, does not store your private keys in a single place and like single-sig, is easy to use, supports every Blockchain and has a standard implementation for all the Blockchains.",
-    link: "/blogs/post-multi-sig-shamir",
+    link: '/blogs/post-multi-sig-shamir'
   },
   {
-    image: "/assets/images/features/feat-12.png",
-    alt: "Choose Your Own Haven For the Cards.",
-    title: "Choose Your Own Haven For the Cards",
+    image: '/assets/images/features/feat-12.png',
+    alt: 'Choose Your Own Haven For the Cards.',
+    title: 'Choose Your Own Haven For the Cards',
     description:
       "You can either give the X1 card to someone to protect it for you (Guardian) or keep it in a safe place. Don't worry about your guardians colluding against you to steal your funds. Even if a guardian or a group of guardians come together and try to compromise the private keys, it is almost impossible to steal your assets without your PIN.",
-    link: "/features/best-practices",
-  },
+    link: '/features/best-practices'
+  }
 ];
 ---
 

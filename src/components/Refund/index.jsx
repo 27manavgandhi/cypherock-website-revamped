@@ -1,4 +1,4 @@
-import RefundIcon from "@assets/icons/refundicon";
+import RefundIcon from '@assets/icons/refundicon';
 
 export default function Refund() {
   return (
@@ -30,16 +30,16 @@ export default function Refund() {
                 <div className="refund-item">
                   <div className="refund-option__heading">
                     <div className="refund-logo__div">
-                      <RefundIcon style={{ fontSize: "90" }} />
+                      <RefundIcon style={{ fontSize: '90' }} />
                     </div>
                     <div
                       style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
+                        display: 'flex',
+                        justifyContent: 'center',
+                        alignItems: 'center'
                       }}
                     >
-                      Full Return - No Questions Asked{" "}
+                      Full Return - No Questions Asked{' '}
                     </div>
                   </div>
                   <div className="refund-option">
@@ -70,16 +70,16 @@ export default function Refund() {
                 <div className="refund-item">
                   <div className="refund-option__heading">
                     <div className="refund-logo__div">
-                      <RefundIcon style={{ fontSize: "90" }} />
+                      <RefundIcon style={{ fontSize: '90' }} />
                     </div>
                     <div
                       style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
+                        display: 'flex',
+                        justifyContent: 'center',
+                        alignItems: 'center'
                       }}
                     >
-                      Full Refund{" "}
+                      Full Refund{' '}
                     </div>
                   </div>
                   <div className="refund-option">
@@ -112,16 +112,16 @@ export default function Refund() {
                 <div className="refund-item">
                   <div className="refund-option__heading">
                     <div className="refund-logo__div">
-                      <RefundIcon style={{ fontSize: "90" }} />
+                      <RefundIcon style={{ fontSize: '90' }} />
                     </div>
                     <div
                       style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
+                        display: 'flex',
+                        justifyContent: 'center',
+                        alignItems: 'center'
                       }}
                     >
-                      Partial Refund{" "}
+                      Partial Refund{' '}
                     </div>
                   </div>
                   <div className="refund-option">
@@ -151,16 +151,16 @@ export default function Refund() {
                 <div className="refund-item">
                   <div className="refund-option__heading">
                     <div className="refund-logo__div">
-                      <RefundIcon style={{ fontSize: "90" }} />
+                      <RefundIcon style={{ fontSize: '90' }} />
                     </div>
                     <div
                       style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
+                        display: 'flex',
+                        justifyContent: 'center',
+                        alignItems: 'center'
                       }}
                     >
-                      Defective Product and Returns Due to Product Error{" "}
+                      Defective Product and Returns Due to Product Error{' '}
                     </div>
                   </div>
                   <div className="refund-option">
@@ -191,7 +191,7 @@ export default function Refund() {
                     <div className="option">
                       (ii) or was damaged under Warranty limitations, the costs
                       for returning the product shall be carried out by the
-                      product owner.{" "}
+                      product owner.{' '}
                     </div>
                   </div>
                   <div className="refund-condition">
@@ -212,16 +212,16 @@ export default function Refund() {
                 <div className="refund-item">
                   <div className="refund-option__heading">
                     <div className="refund-logo__div">
-                      <RefundIcon style={{ fontSize: "90" }} />
+                      <RefundIcon style={{ fontSize: '90' }} />
                     </div>
                     <div
                       style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
+                        display: 'flex',
+                        justifyContent: 'center',
+                        alignItems: 'center'
                       }}
                     >
-                      Refund Credit{" "}
+                      Refund Credit{' '}
                     </div>
                   </div>
                   <div className="refund-option">
@@ -242,20 +242,20 @@ export default function Refund() {
                 </div>
               </div>
 
-              <div className="refund-row" style={{ marginTop: "80px" }}>
+              <div className="refund-row" style={{ marginTop: '80px' }}>
                 <div className="refund-item">
                   <div className="refund-option__heading">
                     <div className="refund-logo__div">
-                      <RefundIcon style={{ fontSize: "90" }} />
+                      <RefundIcon style={{ fontSize: '90' }} />
                     </div>
                     <div
                       style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
+                        display: 'flex',
+                        justifyContent: 'center',
+                        alignItems: 'center'
                       }}
                     >
-                      Returns of Merchandise{" "}
+                      Returns of Merchandise{' '}
                     </div>
                   </div>
                   <div className="refund-option">

@@ -1,21 +1,21 @@
 ---
 const icons = [
   {
-    image: "/assets/images/portfolio-management/ledger.svg",
-    name: "Ledger",
+    image: '/assets/images/portfolio-management/ledger.svg',
+    name: 'Ledger'
   },
   {
-    image: "/assets/images/portfolio-management/trezor.svg",
-    name: "Trezor",
+    image: '/assets/images/portfolio-management/trezor.svg',
+    name: 'Trezor'
   },
   {
-    image: "/assets/images/portfolio-management/trust.svg",
-    name: "Trust Wallet",
+    image: '/assets/images/portfolio-management/trust.svg',
+    name: 'Trust Wallet'
   },
   {
-    image: "/assets/images/portfolio-management/metamask.svg",
-    name: "MetaMask",
-  },
+    image: '/assets/images/portfolio-management/metamask.svg',
+    name: 'MetaMask'
+  }
 ];
 ---
 
@@ -23,7 +23,7 @@ const icons = [
   <div class="portfolio-mng-wallets-supported__container">
     <div class="portfolio-mng-wallets-supported__icons">
       {
-        icons.map((elem) => (
+        icons.map(elem => (
           <img
             src={elem.image}
             alt={elem.name}

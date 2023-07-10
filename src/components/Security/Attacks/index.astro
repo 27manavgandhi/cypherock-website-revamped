@@ -1,49 +1,49 @@
 ---
-import Card from "./Card.astro";
+import Card from './Card.astro';
 
 const cardContents = [
   {
-    title: "Supply chain attack",
-    alt: "Supply chain attack",
-    image: "/assets/images/security/supply-chain-attack.png",
+    title: 'Supply chain attack',
+    alt: 'Supply chain attack',
+    image: '/assets/images/security/supply-chain-attack.png',
     description:
-      "The X1 wallet comes preloaded with a non replaceable bootloader. On first boot, the device instructs the user to download the desktop application from Cypherock’s website. When the X1 wallet detects the application, user can verify their new device securely. Every X1 wallet and X1 card could be uniquely verified by our server using 256 bit elliptic curve digital signature algorithm. Once the X1 wallet gets verified through the desktop app, user can download the latest signed firmware into the device.",
+      'The X1 wallet comes preloaded with a non replaceable bootloader. On first boot, the device instructs the user to download the desktop application from Cypherock’s website. When the X1 wallet detects the application, user can verify their new device securely. Every X1 wallet and X1 card could be uniquely verified by our server using 256 bit elliptic curve digital signature algorithm. Once the X1 wallet gets verified through the desktop app, user can download the latest signed firmware into the device.'
   },
   {
-    title: "Evil maid attack",
-    alt: "Evil maid attack",
-    image: "/assets/images/security/evil-maid-attack.png",
+    title: 'Evil maid attack',
+    alt: 'Evil maid attack',
+    image: '/assets/images/security/evil-maid-attack.png',
     description:
-      "Evil maid attack happens when a hacker gets physical access to an unattended device and alters it in some undetectable way, so that the hacker can remotely access it later. Let's assume, if the X1 wallet is embedded with a wireless transmitter, the compromised X1 wallet could transmit any PIN it received. To prevent that happening user is instructed to verify the X1 wallet on every boot. Every wallet and card has a serial number and a unique 256 bit private key.",
+      "Evil maid attack happens when a hacker gets physical access to an unattended device and alters it in some undetectable way, so that the hacker can remotely access it later. Let's assume, if the X1 wallet is embedded with a wireless transmitter, the compromised X1 wallet could transmit any PIN it received. To prevent that happening user is instructed to verify the X1 wallet on every boot. Every wallet and card has a serial number and a unique 256 bit private key."
   },
   {
-    title: "Side channel analysis",
-    alt: "Side channel analysis",
-    image: "/assets/images/security/side-channel-analysis.png",
+    title: 'Side channel analysis',
+    alt: 'Side channel analysis',
+    image: '/assets/images/security/side-channel-analysis.png',
     description:
-      "X1 does not store any private information like wallet seed, PIN or PIN attempt counter etc. Hence there is no useful data to extract or glitch upon. PIN authentication takes place inside the EAL 6+ secure element on X1 card.",
+      'X1 does not store any private information like wallet seed, PIN or PIN attempt counter etc. Hence there is no useful data to extract or glitch upon. PIN authentication takes place inside the EAL 6+ secure element on X1 card.'
   },
   {
-    title: "Pin bruteforce attack",
-    alt: "Pin bruteforce attack",
-    image: "/assets/images/security/pin-bruteforce-attack.png",
+    title: 'Pin bruteforce attack',
+    alt: 'Pin bruteforce attack',
+    image: '/assets/images/security/pin-bruteforce-attack.png',
     description:
-      "It is important to note that PIN authentication takes place inside the X1 card. Every time a wrong PIN is entered, the waiting time between the attempts increases exponentially.",
+      'It is important to note that PIN authentication takes place inside the X1 card. Every time a wrong PIN is entered, the waiting time between the attempts increases exponentially.'
   },
   {
-    title: "Flashing malicious firmware",
-    alt: "Flashing malicious firmware",
-    image: "/assets/images/security/flashing-malicious-firmware.png",
+    title: 'Flashing malicious firmware',
+    alt: 'Flashing malicious firmware',
+    image: '/assets/images/security/flashing-malicious-firmware.png',
     description:
-      "Official firmware is signed by the Cypherock master key. Installing unofficial firmware is not possible on genuine X1 wallet since wallet comes preloaded with a secure bootloader.",
+      'Official firmware is signed by the Cypherock master key. Installing unofficial firmware is not possible on genuine X1 wallet since wallet comes preloaded with a secure bootloader.'
   },
   {
-    title: "$5 wrench attack",
-    alt: "$5 wrench attack",
-    image: "/assets/images/security/wrench-attack.png",
+    title: '$5 wrench attack',
+    alt: '$5 wrench attack',
+    image: '/assets/images/security/wrench-attack.png',
     description:
-      "A $5 wrench attack occurs when an attacker physically threatens you using a deadly weapon to hand over your private keys or send over the funds.<br /> <br/>For maximum security, it is recommended to store X1 card at different locations. This increases the time required to get access to the keys and in turn increases the risk for the attacker. Further you can maintain multiple wallets in single Cypherock X1, one of which can be used as a dummy wallet for which the keys can be handed over.",
-  },
+      'A $5 wrench attack occurs when an attacker physically threatens you using a deadly weapon to hand over your private keys or send over the funds.<br /> <br/>For maximum security, it is recommended to store X1 card at different locations. This increases the time required to get access to the keys and in turn increases the risk for the attacker. Further you can maintain multiple wallets in single Cypherock X1, one of which can be used as a dummy wallet for which the keys can be handed over.'
+  }
 ];
 ---
 

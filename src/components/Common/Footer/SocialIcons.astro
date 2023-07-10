@@ -1,43 +1,43 @@
 ---
 const socialLinks = [
   {
-    link: "https://t.me/cypherock",
-    image: "/assets/icons/logos/telegram.svg",
+    link: 'https://t.me/cypherock',
+    image: '/assets/icons/logos/telegram.svg'
   },
   {
-    link: "https://github.com/Cypherock",
-    image: "/assets/icons/logos/github.svg",
+    link: 'https://github.com/Cypherock',
+    image: '/assets/icons/logos/github.svg'
   },
   {
-    link: "https://angel.co/company/cypherock-wallet",
-    image: "/assets/icons/logos/angelist.svg",
+    link: 'https://angel.co/company/cypherock-wallet',
+    image: '/assets/icons/logos/angelist.svg'
   },
   {
-    link: "https://www.linkedin.com/company/cypherock",
-    image: "/assets/icons/logos/linkedin.svg",
+    link: 'https://www.linkedin.com/company/cypherock',
+    image: '/assets/icons/logos/linkedin.svg'
   },
   {
-    link: "https://www.facebook.com/cypherock/",
-    image: "/assets/icons/logos/facebook.svg",
+    link: 'https://www.facebook.com/cypherock/',
+    image: '/assets/icons/logos/facebook.svg'
   },
   {
-    link: "https://twitter.com/CypherockWallet",
-    image: "/assets/icons/logos/twitter.svg",
+    link: 'https://twitter.com/CypherockWallet',
+    image: '/assets/icons/logos/twitter.svg'
   },
   {
-    link: "https://www.youtube.com/@cypherock4458",
-    image: "/assets/icons/logos/youtube.svg",
+    link: 'https://www.youtube.com/@cypherock4458',
+    image: '/assets/icons/logos/youtube.svg'
   },
   {
-    link: "https://instagram.com/cypherockwallet",
-    image: "/assets/icons/logos/instagram.svg",
-  },
+    link: 'https://instagram.com/cypherockwallet',
+    image: '/assets/icons/logos/instagram.svg'
+  }
 ];
 ---
 
 <div class="footer-icon__container">
   {
-    socialLinks.map((elem) => (
+    socialLinks.map(elem => (
       <a class="footer-icon__btn" target="_blank" href={elem.link}>
         <img src={elem.image} />
       </a>

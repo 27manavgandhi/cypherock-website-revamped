@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react';
 
 export const Pagination = React.forwardRef(
   (
@@ -10,7 +10,7 @@ export const Pagination = React.forwardRef(
       handleNextbtn,
       maxPageNumberLimit,
       minPageNumberLimit,
-      currentPage,
+      currentPage
     },
     ref
   ) => {
@@ -23,7 +23,7 @@ export const Pagination = React.forwardRef(
     let pageIncrementBtn = null;
     if (pageNumbers.length > maxPageNumberLimit) {
       pageIncrementBtn = (
-        <li style={{ listStyleType: "none" }} onClick={handleNextbtn}>
+        <li style={{ listStyleType: 'none' }} onClick={handleNextbtn}>
           <span>...</span>
         </li>
       );
@@ -32,7 +32,7 @@ export const Pagination = React.forwardRef(
     let pageDecrementBtn = null;
     if (minPageNumberLimit >= 1) {
       pageDecrementBtn = (
-        <li style={{ listStyleType: "none" }} onClick={handlePrevbtn}>
+        <li style={{ listStyleType: 'none' }} onClick={handlePrevbtn}>
           <span>...</span>
         </li>
       );
@@ -54,20 +54,20 @@ export const Pagination = React.forwardRef(
           </div>
           {pageDecrementBtn}
           {pageNumbers
-            .filter((pageNumber) => {
+            .filter(pageNumber => {
               return (
                 pageNumber < maxPageNumberLimit + 1 &&
                 pageNumber > minPageNumberLimit
               );
             })
-            .map((pageNumber) => {
+            .map(pageNumber => {
               return (
                 <div
                   key={pageNumber}
                   className={
                     currentPage === pageNumber
                       ? `pagination-number-active`
-                      : "pagination-number"
+                      : 'pagination-number'
                   }
                 >
                   <button onClick={() => paginate(pageNumber)}>

@@ -1,5 +1,5 @@
 ---
-import "@styles/quizAndNewsletterPopup/index.scss";
+import '@styles/quizAndNewsletterPopup/index.scss';
 ---
 
 <section id="quiz-newsletter-popup"></section>
@@ -124,51 +124,51 @@ import "@styles/quizAndNewsletterPopup/index.scss";
   const timePopup = false;
 
   function handleKeyDown(e) {
-    if (e.code === "Escape") {
+    if (e.code === 'Escape') {
       closePopup();
     }
   }
 
   function closePopup() {
-    const body = document.getElementsByTagName("body")[0];
-    const element = document.getElementById("quiz-newsletter-popup");
-    element.innerHTML = "";
-    window.removeEventListener("keydown", handleKeyDown);
-    body.style["overflow-y"] = "scroll";
+    const body = document.getElementsByTagName('body')[0];
+    const element = document.getElementById('quiz-newsletter-popup');
+    element.innerHTML = '';
+    window.removeEventListener('keydown', handleKeyDown);
+    body.style['overflow-y'] = 'scroll';
   }
 
   function openPopup() {
-    const body = document.getElementsByTagName("body")[0];
-    const element = document.getElementById("quiz-newsletter-popup");
+    const body = document.getElementsByTagName('body')[0];
+    const element = document.getElementById('quiz-newsletter-popup');
     element.innerHTML = popupHtml;
-    localStorage.setItem("quiz-newsletter-open-at", new Date().getTime());
+    localStorage.setItem('quiz-newsletter-open-at', new Date().getTime());
 
-    const bg = document.getElementById("quiz-newsletter-popup-bg");
-    const closeIcon = document.getElementById("quiz-newsletter-popup-close");
+    const bg = document.getElementById('quiz-newsletter-popup-bg');
+    const closeIcon = document.getElementById('quiz-newsletter-popup-close');
     closeIcon.onclick = closePopup;
     bg.onclick = closePopup;
-    window.addEventListener("keydown", handleKeyDown);
-    body.style["overflow-y"] = "hidden";
+    window.addEventListener('keydown', handleKeyDown);
+    body.style['overflow-y'] = 'hidden';
     afterPopupOpen();
   }
 
   function afterPopupOpen() {
-    const form = document.getElementById("quiz-and-newsletter-form");
-    const btn = document.getElementById("quiz-and-newsletter-submit");
-    const input = document.getElementById("quiz-and-newsletter-email");
-    const loader = document.getElementById("quiz-and-newsletter-submit-loader");
-    const text = document.getElementById("quiz-and-newsletter-submit-text");
+    const form = document.getElementById('quiz-and-newsletter-form');
+    const btn = document.getElementById('quiz-and-newsletter-submit');
+    const input = document.getElementById('quiz-and-newsletter-email');
+    const loader = document.getElementById('quiz-and-newsletter-submit-loader');
+    const text = document.getElementById('quiz-and-newsletter-submit-text');
 
     let isLoading = false;
 
     function showLoading() {
       if (isLoading) {
-        text.className = text.className + " hidden";
-        loader.className = loader.className.replace("hidden", "");
+        text.className = text.className + ' hidden';
+        loader.className = loader.className.replace('hidden', '');
         btn.disabled = true;
       } else {
-        loader.className = loader.className + " hidden";
-        text.className = text.className.replace("hidden", "");
+        loader.className = loader.className + ' hidden';
+        text.className = text.className.replace('hidden', '');
         btn.disabled = false;
       }
     }
@@ -184,32 +184,32 @@ import "@styles/quizAndNewsletterPopup/index.scss";
         const email = input.value;
         const data = { email: email };
 
-        let response = await fetch("https://quiz.cypherock.com/contact-list", {
-          method: "POST",
+        let response = await fetch('https://quiz.cypherock.com/contact-list', {
+          method: 'POST',
           headers: {
-            "Content-Type": "application/json;charset=utf-8",
+            'Content-Type': 'application/json;charset=utf-8'
           },
-          body: JSON.stringify(data),
+          body: JSON.stringify(data)
         });
 
         if (response.ok) {
-          input.value = "";
+          input.value = '';
           window.showSnackbar(
-            "Successfully Subscribed. Thanks for Subscribing :)",
-            "success"
+            'Successfully Subscribed. Thanks for Subscribing :)',
+            'success'
           );
-          sessionStorage.setItem("subs", "true");
+          sessionStorage.setItem('subs', 'true');
         } else {
           window.showSnackbar(
-            "Some Error Occured. Please Try Again Later :(",
-            "error"
+            'Some Error Occured. Please Try Again Later :(',
+            'error'
           );
         }
       } catch (error) {
         console.error(error);
         window.showSnackbar(
-          "Some Error Occured. Please Try Again Later :(",
-          "error"
+          'Some Error Occured. Please Try Again Later :(',
+          'error'
         );
       } finally {
         isLoading = false;
@@ -217,23 +217,23 @@ import "@styles/quizAndNewsletterPopup/index.scss";
       }
     }
 
-    form.addEventListener("submit", onSubmit);
+    form.addEventListener('submit', onSubmit);
   }
 
   const handleOpenPopupTrigger = () => {
-    const lastCount = sessionStorage.getItem("countPopped");
-    const isSubscribed = sessionStorage.getItem("subs");
+    const lastCount = sessionStorage.getItem('countPopped');
+    const isSubscribed = sessionStorage.getItem('subs');
 
     if (lastCount === null) {
-      sessionStorage.setItem("countPopped", 1);
-      if (isSubscribed !== "true") {
+      sessionStorage.setItem('countPopped', 1);
+      if (isSubscribed !== 'true') {
         openPopup();
       }
     } else {
-      const count = parseInt(sessionStorage.getItem("countPopped"));
-      sessionStorage.setItem("countPopped", count + 1);
+      const count = parseInt(sessionStorage.getItem('countPopped'));
+      sessionStorage.setItem('countPopped', count + 1);
       if (count < 1) {
-        if (isSubscribed !== "true") {
+        if (isSubscribed !== 'true') {
           openPopup();
         }
       }
@@ -248,13 +248,13 @@ import "@styles/quizAndNewsletterPopup/index.scss";
       wait = setTimeout(cb, ms);
     }
 
-    document.addEventListener("scroll", onAcitivity);
-    document.addEventListener("mousemove", onAcitivity);
-    document.addEventListener("mousedown", onAcitivity);
-    document.addEventListener("mouseup", onAcitivity);
-    document.addEventListener("keydown", onAcitivity);
-    document.addEventListener("keyup", onAcitivity);
-    document.addEventListener("focus", onAcitivity);
+    document.addEventListener('scroll', onAcitivity);
+    document.addEventListener('mousemove', onAcitivity);
+    document.addEventListener('mousedown', onAcitivity);
+    document.addEventListener('mouseup', onAcitivity);
+    document.addEventListener('keydown', onAcitivity);
+    document.addEventListener('keyup', onAcitivity);
+    document.addEventListener('focus', onAcitivity);
   }
 
   let reachedBottom = false;
@@ -283,7 +283,7 @@ import "@styles/quizAndNewsletterPopup/index.scss";
   }
 
   setTimeout(() => {
-    document.addEventListener("scroll", onScroll);
+    document.addEventListener('scroll', onScroll);
   }, 2000);
 
   setTimeout(() => {

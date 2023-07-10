@@ -16,8 +16,8 @@ const { comparison } = Astro.props;
     <tr class="seed-phrase-features-comparison__desktop-table-heading-row">
       <th
         class:list={[
-          "seed-phrase-features-comparison__desktop-table-heading-row-item",
-          "seed-phrase-features-comparison__desktop-table-row-item-1",
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-1'
         ]}
       >
         <p
@@ -27,8 +27,8 @@ const { comparison } = Astro.props;
       </th>
       <th
         class:list={[
-          "seed-phrase-features-comparison__desktop-table-heading-row-item",
-          "seed-phrase-features-comparison__desktop-table-row-item-2",
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-2'
         ]}
       >
         <p
@@ -42,8 +42,8 @@ const { comparison } = Astro.props;
       </th>
       <th
         class:list={[
-          "seed-phrase-features-comparison__desktop-table-heading-row-item",
-          "seed-phrase-features-comparison__desktop-table-row-item-3",
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-3'
         ]}
       >
         <p
@@ -54,8 +54,8 @@ const { comparison } = Astro.props;
       </th>
       <th
         class:list={[
-          "seed-phrase-features-comparison__desktop-table-heading-row-item",
-          "seed-phrase-features-comparison__desktop-table-row-item-4",
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-4'
         ]}
       >
         <p
@@ -66,8 +66,8 @@ const { comparison } = Astro.props;
       </th>
       <th
         class:list={[
-          "seed-phrase-features-comparison__desktop-table-heading-row-item",
-          "seed-phrase-features-comparison__desktop-table-row-item-5",
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-5'
         ]}
       >
         <p
@@ -86,25 +86,25 @@ const { comparison } = Astro.props;
               {elem.parameter}
             </td>
 
-            {["cypherock", "cryptosteel", "paper", "drive"].map(
+            {['cypherock', 'cryptosteel', 'paper', 'drive'].map(
               (key, index) => {
                 return (
                   <td
                     class:list={[
-                      "seed-phrase-features-comparison__desktop-table-row-item",
+                      'seed-phrase-features-comparison__desktop-table-row-item',
                       `seed-phrase-features-comparison__desktop-table-row-item-${
                         index + 2
-                      }`,
+                      }`
                     ]}
                   >
                     <p class="seed-phrase-features-comparison__desktop-table-row-item-content">
                       <img
                         src={
                           elem[key]
-                            ? "/assets/icons/check.svg"
-                            : "/assets/icons/cross.svg"
+                            ? '/assets/icons/check.svg'
+                            : '/assets/icons/cross.svg'
                         }
-                        alt={elem[key] ? "Checkmark" : "Cross"}
+                        alt={elem[key] ? 'Checkmark' : 'Cross'}
                       />
                     </p>
                   </td>

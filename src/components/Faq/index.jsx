@@ -1,124 +1,124 @@
-import React from "react";
+import React from 'react';
 
-import DarkExpand from "@assets/icons/darkexpand";
-import DarkCollapse from "@assets/icons/darkcollapse";
+import DarkExpand from '@assets/icons/darkexpand';
+import DarkCollapse from '@assets/icons/darkcollapse';
 
 // Material UI Imports
-import MuiAccordion from "@mui/material/Accordion";
-import MuiAccordionSummary from "@mui/material/AccordionSummary";
-import MuiAccordionDetails from "@mui/material/AccordionDetails";
-import Typography from "@mui/material/Typography";
-import { Grid, styled } from "@mui/material";
-import TextField from "@mui/material/TextField";
+import MuiAccordion from '@mui/material/Accordion';
+import MuiAccordionSummary from '@mui/material/AccordionSummary';
+import MuiAccordionDetails from '@mui/material/AccordionDetails';
+import Typography from '@mui/material/Typography';
+import { Grid, styled } from '@mui/material';
+import TextField from '@mui/material/TextField';
 
 const Accordion = styled(MuiAccordion)({
-  margin: "1.5rem 0rem",
-  background: "rgba(0,0,0,0)",
-  color: "#FFFFFF",
-  border: "1px solid rgba(0, 0, 0, .125)",
-  boxShadow: "none",
-  "&:not(:last-child)": {
-    borderBottom: 0,
+  margin: '1.5rem 0rem',
+  background: 'rgba(0,0,0,0)',
+  color: '#FFFFFF',
+  border: '1px solid rgba(0, 0, 0, .125)',
+  boxShadow: 'none',
+  '&:not(:last-child)': {
+    borderBottom: 0
   },
-  "&:before": {
-    display: "none",
+  '&:before': {
+    display: 'none'
   },
-  "& .Mui-expanded": {
-    margin: "auto",
-  },
+  '& .Mui-expanded': {
+    margin: 'auto'
+  }
 });
 
 const AccordionSummary = styled(MuiAccordionSummary)({
-  backgroundColor: "rgba(0,0,0,0)",
-  borderBottom: "1px solid rgba(0, 0, 0, .125)",
+  backgroundColor: 'rgba(0,0,0,0)',
+  borderBottom: '1px solid rgba(0, 0, 0, .125)',
   marginBottom: -1,
   minHeight: 56,
-  "& .Mui-expanded": {
-    minHeight: 56,
+  '& .Mui-expanded': {
+    minHeight: 56
   },
-  "& .MuiAccordionSummary-content": {
-    display: "flex",
-    justifyContent: "space-between",
-    alignItems: "center",
-    "&$expanded": {
-      margin: "12px 0",
-    },
-  },
+  '& .MuiAccordionSummary-content': {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    '&$expanded': {
+      margin: '12px 0'
+    }
+  }
 });
 
 const AccordionDetails = styled(MuiAccordionDetails)(() => ({
-  padding: "16px",
-  borderBottom: "0.5px solid rgba(255,255,255,0.4)",
-  "& p": {
-    marginBottom: "1rem",
+  padding: '16px',
+  borderBottom: '0.5px solid rgba(255,255,255,0.4)',
+  '& p': {
+    marginBottom: '1rem'
   },
-  "& a": {
-    color: "#e0b36a",
-    textDecoration: "none",
+  '& a': {
+    color: '#e0b36a',
+    textDecoration: 'none'
   },
-  "& a:hover": {
-    color: "#aa813e",
+  '& a:hover': {
+    color: '#aa813e'
   },
-  "& ol, & ul": {
-    listStyle: "auto",
-  },
+  '& ol, & ul': {
+    listStyle: 'auto'
+  }
 }));
 
 const CssTextField = styled(TextField)({
-  "& label.Mui-focused": {
-    color: "rgba(255,255,255,0.5)",
+  '& label.Mui-focused': {
+    color: 'rgba(255,255,255,0.5)'
   },
-  "& .MuiInput-underline:after": {
-    borderBottomColor: "rgba(255,255,255,0.5)",
+  '& .MuiInput-underline:after': {
+    borderBottomColor: 'rgba(255,255,255,0.5)'
   },
-  "& .MuiOutlinedInput-root": {
-    "& fieldset": {
-      borderColor: "#1A1919",
+  '& .MuiOutlinedInput-root': {
+    '& fieldset': {
+      borderColor: '#1A1919'
     },
-    "&:hover fieldset": {
-      borderColor: "rgba(255,255,255,0.4)",
+    '&:hover fieldset': {
+      borderColor: 'rgba(255,255,255,0.4)'
     },
-    "&.Mui-focused fieldset": {
-      borderColor: "rgba(255,255,255,0.5)",
+    '&.Mui-focused fieldset': {
+      borderColor: 'rgba(255,255,255,0.5)'
     },
-    color: "#FFFFFF",
+    color: '#FFFFFF'
   },
   input: {
-    color: "#FFFFFF",
-  },
+    color: '#FFFFFF'
+  }
 });
 
 const originalFaqs = [
   {
-    question: "Can I interact with NFTs and DeFi on Cypherock X1?",
+    question: 'Can I interact with NFTs and DeFi on Cypherock X1?',
     answer: (
       <div>
         <p>
-          You can interact with NFTs and Defi through Walletconnect. Here is a{" "}
+          You can interact with NFTs and Defi through Walletconnect. Here is a{' '}
           <a
             href="https://twitter.com/CypherockWallet/status/1636704532439629825"
             target="_blank"
             rel="noopener noreferrer"
           >
-            {" "}
+            {' '}
             video tutorial
-          </a>{" "}
-          for Defi and here is a{" "}
+          </a>{' '}
+          for Defi and here is a{' '}
           <a
             href="https://twitter.com/CypherockWallet/status/1640633609588465664"
             target="_blank"
             rel="noopener noreferrer"
           >
-            {" "}
+            {' '}
             video tutorial
-          </a>{" "}
+          </a>{' '}
           for NFTs of the same.
         </p>
       </div>
-    ),
+    )
   },
   {
-    question: "Can I still see my seed phrase of the wallet if I want to?",
+    question: 'Can I still see my seed phrase of the wallet if I want to?',
     answer: (
       <div>
         <p>
@@ -126,23 +126,23 @@ const originalFaqs = [
           the wallets that are currently being secured. Therefore, having the X1
           Vault and any one of the X1 Cards in possession, a user can view the
           seed phrase and transfer assets to another Crypto wallet of their
-          choosing, which is BIP39 compatible. Here is the{" "}
+          choosing, which is BIP39 compatible. Here is the{' '}
           <a
             href="https://www.youtube.com/watch?v=0W22TcY8MtQ&list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
             target="_blank"
             rel="noopener noreferrer"
           >
             video guide
-          </a>{" "}
+          </a>{' '}
           for the same. To view the seed phrase, you don't even need to connect
           it to the cySync desktop app. You can view the seed phrase by
           connecting the device to a power bank as well.
         </p>
       </div>
-    ),
+    )
   },
   {
-    question: "What happens if Cypherock goes out of business?",
+    question: 'What happens if Cypherock goes out of business?',
     answer: (
       <div>
         <p>
@@ -153,14 +153,14 @@ const originalFaqs = [
           <li>
             Cypherock X1 is an open-source product that lets developers build on
             top. So, even if we go bust the software survives for eternity. Here
-            is the{" "}
+            is the{' '}
             <a
               href="https://github.com/cypherock"
               target="_blank"
               rel="noopener noreferrer"
             >
               link
-            </a>{" "}
+            </a>{' '}
             to the codebase.
           </li>
           <li>
@@ -168,14 +168,14 @@ const originalFaqs = [
             of the wallets that are currently being secured. Therefore, having
             the X1 Vault and any one of the X1 Cards in possession, a user can
             view the seed phrase and transfer assets to another Crypto wallet of
-            their choosing, which is BIP39 compatible. Here is the{" "}
+            their choosing, which is BIP39 compatible. Here is the{' '}
             <a
               href="https://youtu.be/0W22TcY8MtQ?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
               target="_blank"
               rel="noopener noreferrer"
             >
               video guide
-            </a>{" "}
+            </a>{' '}
             for the same. To view the seed phrase, you don't even need to
             connect it to the cySync desktop app. You can view the seed phrase
             by connecting the device to a power bank as well.
@@ -185,39 +185,39 @@ const originalFaqs = [
             X1 Vault, we will soon be releasing an open-source Android and IOS
             app that will allow the user to tap their X1 cards directly on an
             NFC-enabled smartphone to recover the seed phrase by entering the
-            PIN and using any 2 X1 Cards. Here is a{" "}
+            PIN and using any 2 X1 Cards. Here is a{' '}
             <a
               href="https://www.youtube.com/watch?v=k0MuyWUi2PY"
               target="_blank"
               rel="noopener noreferrer"
             >
               prototype video
-            </a>{" "}
+            </a>{' '}
             of the same.
           </li>
         </ol>
       </div>
-    ),
+    )
   },
   {
-    question: "Can I import my own seed phrase into Cypherock X1?",
+    question: 'Can I import my own seed phrase into Cypherock X1?',
     answer: (
       <p>
         Yes, you can import your own seed phrase into Cypherock X1. The product
-        supports 12/18/24 words for your seed phrases. Here is a{" "}
+        supports 12/18/24 words for your seed phrases. Here is a{' '}
         <a href="https://youtu.be/Jx5j2G469MI" target="_blank">
           video tutorial
-        </a>{" "}
+        </a>{' '}
         on how to import a seed phrase into Cypherock X1.
       </p>
-    ),
+    )
   },
   {
-    question: "Is Cypherock X1 open source?",
+    question: 'Is Cypherock X1 open source?',
     answer: (
       <p>
         Yes, Cypherock X1 is open-source. To view the GitHub repository, please
-        visit the link -{" "}
+        visit the link -{' '}
         <a
           href="https://github.com/Cypherock"
           target="_blank"
@@ -226,29 +226,29 @@ const originalFaqs = [
           https://github.com/Cypherock
         </a>
       </p>
-    ),
+    )
   },
   {
-    question: "What happens if I break/lose my X1 Vault?",
+    question: 'What happens if I break/lose my X1 Vault?',
     answer: (
       <p>
         If your X1 Vault is broken or lost, your funds are still safe as long as
         you have 2 of the 4 X1 Cards. Although, you will need to buy a new X1
         Vault. You will be needing any 2 of the 4 X1 Cards in order to restore
-        your recover old lost X1 Vault into the new X1 Vault. Here is the{" "}
+        your recover old lost X1 Vault into the new X1 Vault. Here is the{' '}
         <a
           href="https://www.youtube.com/watch?v=TlApEgDzsCQ"
           target="_blank"
           rel="noopener noreferrer"
         >
           video tutorial
-        </a>{" "}
+        </a>{' '}
         for the same.
       </p>
-    ),
+    )
   },
   {
-    question: "What happens if I break/lose my X1 Card?",
+    question: 'What happens if I break/lose my X1 Card?',
     answer: (
       <>
         <p>
@@ -262,32 +262,32 @@ const originalFaqs = [
           In case, you lose or break two or three X1 Cards, it is recommended to
           use one X1 Card with your X1 Vault to view your seed phrase and record
           it for safety purposes. You can buy a new Cypherock X1 and restore
-          your wallet accounts on it. Here is the{" "}
+          your wallet accounts on it. Here is the{' '}
           <a
             href="https://www.youtube.com/watch?v=8uZmJ-5r_-g"
             target="_blank"
             rel="noopener noreferrer"
           >
             video tutorial
-          </a>{" "}
-          if you lost only X1 Cards and here is the{" "}
+          </a>{' '}
+          if you lost only X1 Cards and here is the{' '}
           <a
             href="https://www.youtube.com/watch?v=wg-GD0I59CM"
             target="_blank"
             rel="noopener noreferrer"
           >
             video tutorial
-          </a>{" "}
+          </a>{' '}
           if you also lost the X1 Vault along with the X1 Card.
         </p>
       </>
-    ),
+    )
   },
   {
-    question: "Can I buy an extra set of X1 Cards separately?",
+    question: 'Can I buy an extra set of X1 Cards separately?',
     answer: (
       <p>
-        Yes, you can buy an extra set of X1 cards from{" "}
+        Yes, you can buy an extra set of X1 cards from{' '}
         <a
           href="https://store.cypherock.com/product/x1-cards"
           target="_blank"
@@ -297,13 +297,13 @@ const originalFaqs = [
         </a>
         . Your old X1 Vault can be synced with this new X1 Cards as well.
       </p>
-    ),
+    )
   },
   {
-    question: "Can I buy an extra X1 Vault separately?",
+    question: 'Can I buy an extra X1 Vault separately?',
     answer: (
       <p>
-        Yes, you can buy an extra X1 Vault from{" "}
+        Yes, you can buy an extra X1 Vault from{' '}
         <a
           href="https://store.cypherock.com/product/x1-vault"
           target="_blank"
@@ -313,19 +313,19 @@ const originalFaqs = [
         </a>
         . Your old X1 Cards can be synced with this new X1 Vault as well.
       </p>
-    ),
+    )
   },
   {
-    question: "Where is Cypherock X1 manufactured?",
-    answer: <p>Cypherock X1 is manufactured in India.</p>,
+    question: 'Where is Cypherock X1 manufactured?',
+    answer: <p>Cypherock X1 is manufactured in India.</p>
   },
   {
-    question: "How is the Cypherock X1 different from other hardware wallets?",
+    question: 'How is the Cypherock X1 different from other hardware wallets?',
     answer: (
       <p>
         Unlike other hardware wallets, Cypherock X1 does not require you to back
         up the seed phrase on a piece of paper. You can check out more detailed
-        differences{" "}
+        differences{' '}
         <a
           href="https://www.cypherock.com/features"
           target="_blank"
@@ -335,14 +335,14 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
     question:
-      "Is there a list of tutorials I can view to see how Cypherock X1 works?",
+      'Is there a list of tutorials I can view to see how Cypherock X1 works?',
     answer: (
       <p>
-        Yes, you can view all of the tutorials{" "}
+        Yes, you can view all of the tutorials{' '}
         <a
           href="https://www.youtube.com/playlist?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
           target="_blank"
@@ -352,14 +352,14 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "Does Cypherock X1 come with a warranty?",
+    question: 'Does Cypherock X1 come with a warranty?',
     answer: (
       <p>
         Yes, Cypherock X1 comes with a warranty of 1 year. You can read more
-        about it in the{" "}
+        about it in the{' '}
         <a
           href="https://www.cypherock.com/cancellation-and-replacement-policy"
           target="_blank"
@@ -368,10 +368,10 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "What happens if someone gets access to my X1 Vault or X1 Cards?",
+    question: 'What happens if someone gets access to my X1 Vault or X1 Cards?',
     answer: (
       <>
         <p>
@@ -385,7 +385,7 @@ const originalFaqs = [
           If a malicious person gets access to more than one component, your
           funds are still safe if you have set up PIN protection over your
           wallet. Therefore, it is highly recommended to set up a Wallet PIN.
-          You can read more about PIN protection{" "}
+          You can read more about PIN protection{' '}
           <a
             href="https://cypherock.gitbook.io/cypherock/design-decisions/pin-protection-on-cypherock-x1"
             target="_blank"
@@ -396,29 +396,29 @@ const originalFaqs = [
           .
         </p>
       </>
-    ),
+    )
   },
   {
     question:
-      "What happens with my personal data like my physical address after I receive my order?",
+      'What happens with my personal data like my physical address after I receive my order?',
     answer: (
       <p>
         Cypherock team believes in customer data protection and therefore
         deletes personal data like physical address after one month of order
         delivery. We do retain email addresses for any emergency purposes.
-        Please read our{" "}
+        Please read our{' '}
         <a href="https://www.cypherock.com/privacy" target="_blank">
           privacy policy
-        </a>{" "}
+        </a>{' '}
         for more details.
       </p>
-    ),
+    )
   },
   {
-    question: "Is there a Cypherock community I can join?",
+    question: 'Is there a Cypherock community I can join?',
     answer: (
       <p>
-        You can join our telegram community{" "}
+        You can join our telegram community{' '}
         <a
           href="https://t.me/cypherock"
           target="_blank"
@@ -428,14 +428,14 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "Which coins or tokens does Cypherock X1 support?",
+    question: 'Which coins or tokens does Cypherock X1 support?',
     answer: (
       <p>
         Cypherock X1 currently supports Bitcoin, Ethereum, and all of the major
-        chains today. You can find the complete list{" "}
+        chains today. You can find the complete list{' '}
         <a
           href="https://www.cypherock.com/coin-support"
           target="_blank"
@@ -445,16 +445,16 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "Does Cypherock have an affiliate program?",
+    question: 'Does Cypherock have an affiliate program?',
     answer: (
       <p>
         Yes, Cypherock has an affiliate program and it offers one of the highest
         affiliate commissions in the industry. Once you order a Cypherock X1,
         you have an option to automatically become a Cypherock affiliate.
-        Alternatively, you can sign up to become an affiliate{" "}
+        Alternatively, you can sign up to become an affiliate{' '}
         <a
           href="https://store.cypherock.com/affiliate"
           target="_blank"
@@ -464,13 +464,13 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "Does Cypherock X1 have a public roadmap?",
+    question: 'Does Cypherock X1 have a public roadmap?',
     answer: (
       <p>
-        Yes, you can contribute to the public roadmap of Cypherock X1{" "}
+        Yes, you can contribute to the public roadmap of Cypherock X1{' '}
         <a
           href="https://cypherock.com/roadmap"
           target="_blank"
@@ -480,14 +480,14 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "Does Cypherock X1 have a bug bounty program?",
+    question: 'Does Cypherock X1 have a bug bounty program?',
     answer: (
       <p>
         We at Cypherock build everything with security as a core value. We are
-        successfully audited by{" "}
+        successfully audited by{' '}
         <a
           href="https://www.cypherock.com/keylabs"
           target="_blank"
@@ -496,7 +496,7 @@ const originalFaqs = [
           Keylabs
         </a>
         , who have found vulnerabilities in Ledger and Trezor wallets before. We
-        have a live bug bounty program as well which you can find{" "}
+        have a live bug bounty program as well which you can find{' '}
         <a
           href="https://www.cypherock.com/bug-bounty"
           target="_blank"
@@ -506,28 +506,28 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
     question:
-      "How to move my assets from another hardware wallet to Cypherock X1?",
+      'How to move my assets from another hardware wallet to Cypherock X1?',
     answer: (
       <p>
         For transferring the assets from another hardware wallet to Cypherock
-        X1, just import the seed phrase of that wallet into Cypherock. Here is a{" "}
+        X1, just import the seed phrase of that wallet into Cypherock. Here is a{' '}
         <a
           href="https://youtu.be/Jx5j2G469MI"
           target="_blank"
           rel="noopener noreferrer"
         >
           video tutorial
-        </a>{" "}
+        </a>{' '}
         on how to import a seed phrase into Cypherock X1.
       </p>
-    ),
+    )
   },
   {
-    question: "Can Cypherock somehow steal the digital assets of the users?",
+    question: 'Can Cypherock somehow steal the digital assets of the users?',
     answer: (
       <p>
         To prevent the scenario where a rogue employee from Cypherock themselves
@@ -536,29 +536,29 @@ const originalFaqs = [
         upgradable hardware. X1 Vault is an upgradable hardware that stores 1
         key shard out of the 5 and the 4 X1 Cards once shipped cannot be
         upgraded even by Cypherock, which stores the rest of the 4 key shards
-        each. Additionally, Cypherock is{" "}
+        each. Additionally, Cypherock is{' '}
         <a
           href="https://github.com/cypherock"
           target="_blank"
           rel="noopener noreferrer"
         >
           open-source
-        </a>{" "}
-        and has its software builds{" "}
+        </a>{' '}
+        and has its software builds{' '}
         <a
           href="https://walletscrutiny.com/hardware/cypherockx1/"
           target="_blank"
           rel="noopener noreferrer"
         >
           reproduced by Wallet Scrutiny
-        </a>{" "}
+        </a>{' '}
         to ensure that the firmware running on the hardware is the same as what
         Cypherock claims in its open-source codebase.
       </p>
-    ),
+    )
   },
   {
-    question: "What if I forget my PIN for my Cypherock X1?",
+    question: 'What if I forget my PIN for my Cypherock X1?',
     answer: (
       <p>
         If you forget the PIN you had set over your Cypherock X1, since this is
@@ -570,26 +570,26 @@ const originalFaqs = [
         access to the PIN, he will still not be able to compromise the assets
         without getting access to at least 2 of the 5 components physically.
       </p>
-    ),
+    )
   },
   {
     question:
-      "What if my PC is hacked? Can my assets stored on the Cypherock X1 be compromised?",
+      'What if my PC is hacked? Can my assets stored on the Cypherock X1 be compromised?',
     answer: (
       <p>
         No, the private keys are always offline in Cypherock X1. Even if your PC
         has been infected with a virus, it is not possible for the virus to
         compromise your Cypherock X1.
       </p>
-    ),
+    )
   },
   {
-    question: "Can Cypherock X1 be used as a seed phrase backup? ",
+    question: 'Can Cypherock X1 be used as a seed phrase backup? ',
     answer: (
       <p>
         Yes, you can secure multiple seed phrases inside Cypherock X1 and use it
         as a seed phrase backup manager for all of your other wallets as well.
-        You can read more about it{" "}
+        You can read more about it{' '}
         <a
           href="https://www.cypherock.com/wallet-backup"
           target="_blank"
@@ -599,16 +599,16 @@ const originalFaqs = [
         </a>
         .
       </p>
-    ),
+    )
   },
   {
-    question: "Does Cypherock X1 have a mobile app?",
+    question: 'Does Cypherock X1 have a mobile app?',
     answer: (
       <p>
         Cypherock X1 does not have an IOS / Android app currently. We are in the
         process of launching a mobile app soon.
       </p>
-    ),
+    )
   },
   {
     question: "What is Shamir's Secret Sharing?",
@@ -619,19 +619,19 @@ const originalFaqs = [
         shares/shards, which individually should not give any information about
         the secret. In our case, the secret is the private keys to your wallet.
       </p>
-    ),
-  },
+    )
+  }
 ];
 
 const NoResultComponent = ({ search }) => {
   return (
     <div className="faq-no-result__container">
       <Typography
-        variant={"h5"}
+        variant={'h5'}
         className="faq-no-result__text"
-        component={"div"}
+        component={'div'}
       >
-        Have a question that has not been answered? Write to us at{" "}
+        Have a question that has not been answered? Write to us at{' '}
         <a
           href={`mailto:support@cypherock.com?subject=${encodeURIComponent(
             search
@@ -658,18 +658,18 @@ const NoResultComponent = ({ search }) => {
 };
 
 export default function Faq() {
-  const [search, setSearch] = React.useState("");
+  const [search, setSearch] = React.useState('');
 
   const [faqs, setFaqs] = React.useState([...originalFaqs]);
 
-  const [expanded, setExpanded] = React.useState("panel0");
+  const [expanded, setExpanded] = React.useState('panel0');
 
-  const handleChange = (panel) => (event, newExpanded) => {
+  const handleChange = panel => (event, newExpanded) => {
     setExpanded(newExpanded ? panel : false);
   };
 
   React.useEffect(() => {
-    const queryResult = originalFaqs.filter((faq) => {
+    const queryResult = originalFaqs.filter(faq => {
       const ques = faq.question.toUpperCase();
       if (ques.includes(search.toUpperCase())) {
         return faq;
@@ -684,7 +684,7 @@ export default function Faq() {
       <div className="faq-frame">
         <div className="faq-contents">
           <div className="faq-frame__container-div">
-            <div className="container-fluid" style={{ padding: "0" }}>
+            <div className="container-fluid" style={{ padding: '0' }}>
               <div className="faq-background__div">
                 <img
                   src="/assets/old/faq-background.png"
@@ -709,7 +709,7 @@ export default function Faq() {
                     variant="outlined"
                     placeholder="Search your question....."
                     value={search}
-                    onChange={(event) => {
+                    onChange={event => {
                       setSearch(event.target.value);
                     }}
                     InputProps={{
@@ -720,13 +720,13 @@ export default function Faq() {
                           view-box="0 0 24 24"
                           aria-hidden="true"
                           style={{
-                            color: "rgba(255,255,255,0.4)",
-                            marginRight: "1rem",
+                            color: 'rgba(255,255,255,0.4)',
+                            marginRight: '1rem'
                           }}
                         >
                           <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
                         </svg>
-                      ),
+                      )
                     }}
                     id="faq_input"
                   />
@@ -749,24 +749,24 @@ export default function Faq() {
                               id={`panel${index}d-header`}
                             >
                               <Typography
-                                variant={"h5"}
-                                className={"question-text content"}
-                                component={"div"}
+                                variant={'h5'}
+                                className={'question-text content'}
+                                component={'div'}
                               >
                                 {faq.question}
                               </Typography>
                               {expanded === `panel${index}` ? (
                                 <DarkCollapse
-                                  style={{ fill: "rgba(0,0,0, 0)" }}
+                                  style={{ fill: 'rgba(0,0,0, 0)' }}
                                 />
                               ) : (
                                 <DarkExpand
-                                  style={{ fill: "rgba(0,0,0, 0)" }}
+                                  style={{ fill: 'rgba(0,0,0, 0)' }}
                                 />
                               )}
                             </AccordionSummary>
                             <AccordionDetails>
-                              <Typography component={"div"}>
+                              <Typography component={'div'}>
                                 {faq.answer}
                               </Typography>
                             </AccordionDetails>

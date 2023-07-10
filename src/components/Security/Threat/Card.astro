@@ -22,14 +22,14 @@ const {
   mainDescriptionList,
   subDescription1,
   subDescription2,
-  alternate,
+  alternate
 } = Astro.props;
 ---
 
 <section
   class:list={[
-    "security-threat-card__wrapper",
-    { "security-threat-card__wrapper-alternate": alternate },
+    'security-threat-card__wrapper',
+    { 'security-threat-card__wrapper-alternate': alternate }
   ]}
 >
   <div class="security-threat-card__container">
@@ -54,7 +54,7 @@ const {
       {
         mainDescriptionList && (
           <div class="security-threat-card__image-description-list">
-            {mainDescriptionList.map((elem) => (
+            {mainDescriptionList.map(elem => (
               <div class="security-threat-card__image-description-list-item">
                 <img
                   class="security-threat-card__image-description-list-icon"

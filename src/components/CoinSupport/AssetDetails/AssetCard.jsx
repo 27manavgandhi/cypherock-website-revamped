@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState } from 'react';
 
 //@ts-ignore
 export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
@@ -27,7 +27,7 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
             <button
               className="coin-support__assets-coin-desktop-btn"
               value={coinDetail.chain}
-              onClick={(e) => {
+              onClick={e => {
                 e.preventDefault();
                 chainBtnHandler(e.target.value);
               }}

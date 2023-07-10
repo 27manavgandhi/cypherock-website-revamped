@@ -1,8 +1,8 @@
 ---
-import { URL } from "url";
-import allSeo from "@utils/seo";
-import Analytics from "@components/Analytics.astro";
-import "@styles/global.scss";
+import { URL } from 'url';
+import allSeo from '@utils/seo';
+import Analytics from '@components/Analytics.astro';
+import '@styles/global.scss';
 
 export interface Props {
   seo?: {
@@ -30,7 +30,7 @@ let seo;
 const url = new URL(Astro.request.url);
 
 if (seoFunc) {
-  seo = typeof seoFunc === "function" ? seoFunc(url.pathname) : seoFunc;
+  seo = typeof seoFunc === 'function' ? seoFunc(url.pathname) : seoFunc;
 } else {
   seo = allSeo.home(url.pathname);
 }

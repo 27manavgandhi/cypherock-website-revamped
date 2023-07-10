@@ -1,10 +1,10 @@
-import React from "react";
+import React from 'react';
 
-import OpenInNewIcon from "@mui/icons-material/OpenInNew";
-import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
-import NewsletterSubscriptionBox from "@components/Common/NewsletterSubscriptionBox";
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
+import ArrowRightAltIcon from '@mui/icons-material/ArrowRightAlt';
+import NewsletterSubscriptionBox from '@components/Common/NewsletterSubscriptionBox';
 
-import { Grid } from "@mui/material";
+import { Grid } from '@mui/material';
 
 export default function Newsletters({ posts }) {
   const [sortedIndices, setSortedIndices] = React.useState([]);
@@ -28,7 +28,7 @@ export default function Newsletters({ posts }) {
       <div className="blog-frame">
         <div className="blog-frame__container-div">
           <div className="newsletter-heading-div">
-            <h1 className={"newsletter-heading"}>Cypherock Newsletter</h1>
+            <h1 className={'newsletter-heading'}>Cypherock Newsletter</h1>
             <div className="newsletter-signup-container">
               <NewsletterSubscriptionBox />
             </div>
@@ -46,7 +46,7 @@ export default function Newsletters({ posts }) {
                     <div
                       className="preview-image__div-sm preview-image__bg col-md-6"
                       style={{
-                        backgroundImage: `url("${frontmatter.heroImage}")`,
+                        backgroundImage: `url("${frontmatter.heroImage}")`
                       }}
                     ></div>
                     <div className="col-md-6 blog-preview__div blog-preview__div-sm">
@@ -64,12 +64,12 @@ export default function Newsletters({ posts }) {
                       <a className="open-blog__button cool-link" href={url}>
                         <OpenInNewIcon
                           style={{
-                            fill: "#DAA147",
-                            fontSize: "30px",
-                            marginTop: -3,
+                            fill: '#DAA147',
+                            fontSize: '30px',
+                            marginTop: -3
                           }}
                         />
-                        <span style={{ marginLeft: "20px" }}>Know More</span>
+                        <span style={{ marginLeft: '20px' }}>Know More</span>
                       </a>
                     </div>
                   </a>
@@ -78,11 +78,11 @@ export default function Newsletters({ posts }) {
             }
           })}
 
-          <div className={"blogs-menu"}>
+          <div className={'blogs-menu'}>
             <Grid
               container
               spacing={3}
-              style={{ padding: "20px 0px !important" }}
+              style={{ padding: '20px 0px !important' }}
             >
               {sortedIndices.map((indice, index) => {
                 if (index !== 0) {
@@ -93,16 +93,16 @@ export default function Newsletters({ posts }) {
                       <div
                         className="sample-post"
                         style={{
-                          background: `url(${frontmatter.heroImage})`,
+                          background: `url(${frontmatter.heroImage})`
                         }}
                       >
                         <a className="post-content" href={url}>
                           <h3 className="post-text">{frontmatter.title}</h3>
-                          <p className="post-text" style={{ color: "#E0B36A" }}>
+                          <p className="post-text" style={{ color: '#E0B36A' }}>
                             {frontmatter.date}
                           </p>
                           <a href={url} className="post-link cool-link">
-                            {" "}
+                            {' '}
                             Read More
                             <ArrowRightAltIcon className="read-more-arrow" />
                           </a>

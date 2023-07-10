@@ -52,7 +52,7 @@
 }
 
 .landing-heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 700;
   font-size: 62px;
@@ -65,7 +65,7 @@
 }
 
 .landing-heading__info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 800;
   font-size: 30px;
@@ -80,7 +80,7 @@
 }
 
 .landing-heading__para {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 400;
   font-size: 17px;
@@ -116,7 +116,7 @@
   background: #e0b36a;
   border: 1px solid #e0b36a !important;
   border-radius: 40px;
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 24px;
@@ -155,7 +155,7 @@
 }
 
 .support-text {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -184,7 +184,7 @@
 
 .discount-div > div.row {
   background: linear-gradient(90deg, #040609 53.97%, rgba(7, 10, 13, 0) 100%),
-    url("/assets/preorder-bg.svg");
+    url('/assets/preorder-bg.svg');
   background-blend-mode: color-burn;
   background-repeat: no-repeat;
 }
@@ -198,7 +198,7 @@
 }
 
 .info__div {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 24px;
@@ -212,7 +212,7 @@
 }
 
 .discount-condition {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 45px;
@@ -230,7 +230,7 @@
   border: 1px solid #e0b36a;
   outline: none !important;
   padding: 15px 30px;
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 20px;
@@ -270,7 +270,7 @@
 }
 
 .middle-heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 45px;
@@ -292,7 +292,7 @@
 }
 
 .middle-para {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -368,7 +368,7 @@
 
 .tweet-div {
   width: 50%;
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: italic;
   font-weight: normal;
   font-size: 16px;
@@ -389,7 +389,7 @@
 }
 
 .tweet {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: italic;
   font-weight: normal;
   font-size: 16px;
@@ -423,7 +423,7 @@
 }
 
 .cust-name {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 22px;
@@ -435,7 +435,7 @@
 }
 
 .cust-profile {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -447,7 +447,7 @@
 }
 
 .info__heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 24px;
@@ -457,7 +457,7 @@
 }
 
 .info__info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -607,7 +607,7 @@
 
 /* Space Container */
 .space-frame {
-  background: url("/assets/space_background.svg");
+  background: url('/assets/space_background.svg');
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -634,7 +634,7 @@
 }
 
 .space-heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 24px;
@@ -652,7 +652,7 @@
 }
 
 .space-info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -786,7 +786,7 @@
 }
 
 .backup-heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 24px;
@@ -799,7 +799,7 @@
 }
 
 .backup-info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -891,7 +891,7 @@
 }
 
 .working-heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 45px;
@@ -933,7 +933,7 @@
 }
 
 .tab-button__active {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 16px;
@@ -947,7 +947,7 @@
 }
 
 .tab-button__disable {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -965,7 +965,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: url("/assets/howitworks_image_wrapper.svg") no-repeat;
+  background: url('/assets/howitworks_image_wrapper.svg') no-repeat;
   background-position: center center;
   height: 500px;
   background-size: contain;
@@ -979,7 +979,7 @@
 }
 
 .list__item {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -1032,7 +1032,7 @@
 }
 
 .mobile__heading {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 41px;
@@ -1043,7 +1043,7 @@
 }
 
 .mobile__info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 16px;
@@ -1060,7 +1060,7 @@
 }
 
 .mobile-option {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 24px;
@@ -1076,7 +1076,7 @@
 }
 
 .contact-button {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 16px;
@@ -1136,7 +1136,7 @@
 }
 
 .pre-info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 40px;
@@ -1147,7 +1147,7 @@
 }
 
 .pre-sub__info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 16px;
@@ -1171,7 +1171,7 @@
   padding: 20px 40px 20px 40px;
   background: #232222;
   border-radius: 50px;
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 20px;
@@ -1208,7 +1208,7 @@
   cursor: pointer;
   outline: none !important;
 
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -1233,7 +1233,7 @@
 }
 
 .footer__info {
-  font-family: "Lato", sans-serif;
+  font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 24px;
@@ -1283,7 +1283,7 @@
 }
 
 .cool-link::after {
-  content: "";
+  content: '';
   display: block;
   width: 0;
   height: 2px;
@@ -1850,7 +1850,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: url("/assets/video_bg.svg");
+    background: url('/assets/video_bg.svg');
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
