@@ -1,47 +1,47 @@
 @use "../global.scss";
 
 @layer components {
-  .seed-phrase-features__wrapper {
-    @apply bg-[#231E1A];
-    @apply px-8 py-16;
-    @apply sm:px-10 sm:py-[104px];
-    @apply lg:px-[156px] lg:py-[104px];
-    .seed-phrase-features__container {
-      @apply cy-section-container;
+	.seed-phrase-features__wrapper {
+		@apply bg-[#231E1A];
+		@apply px-8 py-16;
+		@apply sm:px-10 sm:py-[104px];
+		@apply lg:px-[156px] lg:py-[104px];
+		.seed-phrase-features__container {
+			@apply cy-section-container;
 
-      .seed-phrase-features__text-container {
-        @apply mb-20 text-center;
+			.seed-phrase-features__text-container {
+				@apply mb-20 text-center;
 
-        .seed-phrase-features__title {
-          @apply text-gradient-gold font-bold;
-          @apply text-[40px] mb-2;
-          @apply sm:text-6xl;
-        }
-        .seed-phrase-features__subtitle {
-          @apply text-[#968F8C];
-          @apply text-[20px];
-          @apply sm:text-[32px];
-        }
-      }
+				.seed-phrase-features__title {
+					@apply text-gradient-gold font-bold;
+					@apply text-[40px] mb-2;
+					@apply sm:text-6xl;
+				}
+				.seed-phrase-features__subtitle {
+					@apply text-[#968F8C];
+					@apply text-[20px];
+					@apply sm:text-[32px];
+				}
+			}
 
-      .seed-phrase-features__caption {
-        @apply text-[40px] text-gradient-silver text-center mt-[208px] mb-[96px];
-      }
+			.seed-phrase-features__caption {
+				@apply text-[40px] text-gradient-silver text-center mt-[208px] mb-[96px];
+			}
 
-      .seed-phrase-features__graphics {
-        @apply text-center w-[100%] max-w-[800px] mx-[auto];
-      }
+			.seed-phrase-features__graphics {
+				@apply text-center w-[100%] max-w-[1200px] mx-[auto];
+			}
 
-      .seed-phrase-features__action {
-        @apply flex-center mt-[152px];
-        @apply w-full;
+			.seed-phrase-features__action {
+				@apply flex-center mt-[152px];
+				@apply w-full;
 
-        a,
-        btn {
-          @apply w-full;
-          @apply sm:w-fit;
-        }
-      }
-    }
-  }
+				a,
+				btn {
+					@apply w-full;
+					@apply sm:w-fit;
+				}
+			}
+		}
+	}
 }

@@ -9,6 +9,7 @@
     @apply lg:py-[66px] lg:px-[156px];
 
     .works-with__container {
+      @apply cy-section-container;
       @apply flex flex-col gap-[56px];
       .works-with__title {
         @apply text-center;
