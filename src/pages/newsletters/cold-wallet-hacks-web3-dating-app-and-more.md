@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Cold wallet hacks, Web3 Dating App, and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Cold wallet hacks, Web3 Dating App, and more!'
 date: March 13, 2022
 heroImage: /assets/images/newsletters/family_loses_life_saving.png
-seoTitle: "Cold wallet hacks, Web3 Dating App, and more | Cypherock"
+seoTitle: 'Cold wallet hacks, Web3 Dating App, and more | Cypherock'
 seoDescription: "Discussions for this week revolve around Family loses life savings after crypto wallet gets compromised, Web3's own dating app - The Lonely Ape Dating Club"
 ---
 

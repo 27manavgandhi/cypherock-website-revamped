@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Web3 and the Future of Decentralized Applications (DApps)"
-description: "Learn about Web3 and the latest advancements in decentralized applications (DApps). Explore the potential of DApps and how they can be used to facilitate faster, more secure transactions. Understand the implications for the future of blockchain technology and Web3..."
-date: "May 24, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Web3 and the Future of Decentralized Applications (DApps)'
+description: 'Learn about Web3 and the latest advancements in decentralized applications (DApps). Explore the potential of DApps and how they can be used to facilitate faster, more secure transactions. Understand the implications for the future of blockchain technology and Web3...'
+date: 'May 24, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/web3-and-the-future-of-decentralized-applications/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/web3-and-the-future-of-decentralized-applications/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Web3 and the Future of Decentralized Applications (DApps)"
-seoDescription: "Learn about Web3 and the latest advancements in decentralized applications (DApps). Explore the potential of DApps and how they can be used to facilitate faster, more secure transactions. Understand the implications for the future of blockchain technology and Web3."
+seoTitle: 'Web3 and the Future of Decentralized Applications (DApps)'
+seoDescription: 'Learn about Web3 and the latest advancements in decentralized applications (DApps). Explore the potential of DApps and how they can be used to facilitate faster, more secure transactions. Understand the implications for the future of blockchain technology and Web3.'
 ---
 
 ## Introduction
@@ -305,7 +305,7 @@ digital landscape. It is an exciting time to be part of this
 transformative journey as we witness the evolution of Web3 and the
 continued growth of decentralized applications.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

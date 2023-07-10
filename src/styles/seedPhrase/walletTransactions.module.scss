@@ -1,9 +1,9 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .seed-phrase-hiw-hero__wrapper {
     background: linear-gradient(180deg, #111111 0%, #282424 100%);
-    background-image: url("/assets/images/seed-phrase/wallet-transactions.jpg");
+    background-image: url('/assets/images/seed-phrase/wallet-transactions.jpg');
     background-size: cover;
     background-position: center;
 
@@ -52,15 +52,15 @@
     }
   }
 
-//   @media (max-width: 1024px) {
-//     .seed-phrase-hiw-hero__wrapper {
-//       background-image: url("/assets/images/seed-phrase/cards-full-1.jpg");
-//     }
-//   }
+  //   @media (max-width: 1024px) {
+  //     .seed-phrase-hiw-hero__wrapper {
+  //       background-image: url("/assets/images/seed-phrase/cards-full-1.jpg");
+  //     }
+  //   }
 
-//   @media (max-width: 640px) {
-//     .seed-phrase-hiw-hero__wrapper {
-//       background-image: url("/assets/images/seed-phrase/cards-full-1.jpg");
-//     }
-//   }
+  //   @media (max-width: 640px) {
+  //     .seed-phrase-hiw-hero__wrapper {
+  //       background-image: url("/assets/images/seed-phrase/cards-full-1.jpg");
+  //     }
+  //   }
 }

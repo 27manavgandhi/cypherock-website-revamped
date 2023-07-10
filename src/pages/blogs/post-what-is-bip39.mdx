@@ -1,8 +1,7 @@
 ---
 layout: '@layouts/BlogLayout.astro'
 title: 'What is BIP39?  '
-description:
-  'BIP39 is a wallet standard created to make crypto recovery simpler. In this blog, we explore what BIP39 is, and how it works with wallets....'
+description: 'BIP39 is a wallet standard created to make crypto recovery simpler. In this blog, we explore what BIP39 is, and how it works with wallets....'
 date: 'December 17, 2022'
 readTime: 5
 heroImage: '/assets/images/blogs/post_what_is_bip39/bip39.png'
@@ -10,8 +9,7 @@ creator: 'Team Cypherock'
 creatorImg: '/assets/images/personalities/cypherock.png'
 
 seoTitle: 'What is BIP39?'
-seoDescription:
-  'BIP39 is a wallet standard created to make crypto recovery simpler. In this blog, we explore what BIP39 is, and how it works with wallets.'
+seoDescription: 'BIP39 is a wallet standard created to make crypto recovery simpler. In this blog, we explore what BIP39 is, and how it works with wallets.'
 ---
 
 import { Box, Text, Heading, Image } from 'rebass';
@@ -25,7 +23,10 @@ import { Box, Text, Heading, Image } from 'rebass';
     paddingLeft: '0.7rem'
   }}
 >
-A majority of crypto wallets today use BIP39 as a standard industry practice. But what exactly is it? Understanding it helps you keep security and portability in mind when choosing wallets and managing your crypto. This article explains all you need to know about BIP39.
+  A majority of crypto wallets today use BIP39 as a standard industry practice.
+  But what exactly is it? Understanding it helps you keep security and
+  portability in mind when choosing wallets and managing your crypto. This
+  article explains all you need to know about BIP39.
 </Text>
 
 <Heading
@@ -42,12 +43,15 @@ A majority of crypto wallets today use BIP39 as a standard industry practice. Bu
   sx={{
     fontFamily: 'Lato',
     marginBottom: '1.5rem',
-    color: '#364454',
+    color: '#364454'
   }}
 >
-BIPs stand for Bitcoin Improvement Proposals, which are design documents introducing features to Bitcoin. BIP39 is the implementation of a mnemonic sentence also known as a seed phrase to generate wallets. BIP39 has become an industry standard among a majority of wallets in use today to simplify the management of cryptocurrencies and NFTs across blockchains. 
+  BIPs stand for Bitcoin Improvement Proposals, which are design documents
+  introducing features to Bitcoin. BIP39 is the implementation of a mnemonic
+  sentence also known as a seed phrase to generate wallets. BIP39 has become an
+  industry standard among a majority of wallets in use today to simplify the
+  management of cryptocurrencies and NFTs across blockchains. 
 </Text>
-
 
 <Heading
   sx={{
@@ -63,68 +67,85 @@ BIPs stand for Bitcoin Improvement Proposals, which are design documents introdu
   sx={{
     fontFamily: 'Lato',
     marginBottom: '1.5rem',
-    color: '#364454',
+    color: '#364454'
   }}
 >
-BIP39 was introduced to simplify wallet and key management. It is a substitute for private keys whose hexadecimal representation is hard to remember and difficult to use. Instead we use seed phrases, which are easy to remember and user-friendly since they use natural language words, that are then translated by the wallet’s algorithm to generate deterministic wallet addresses. In short, they convert computer-generated randomness to a human-readable form.
+  BIP39 was introduced to simplify wallet and key management. It is a substitute
+  for private keys whose hexadecimal representation is hard to remember and
+  difficult to use. Instead we use seed phrases, which are easy to remember and
+  user-friendly since they use natural language words, that are then translated
+  by the wallet’s algorithm to generate deterministic wallet addresses. In
+  short, they convert computer-generated randomness to a human-readable form.
 </Text>
 
 <Text
   sx={{
     fontFamily: 'Lato',
     marginBottom: '1.5rem',
-    color: '#364454',
+    color: '#364454'
   }}
 >
-To demonstrate, consider the following 12-word BIP39 mnemonic:<br />
-penalty shaft veteran knee inquiry pyramid soul warm add planet pottery thank
-</Text>
-
-
-<Text
-  sx={{
-    fontFamily: 'Lato',
-    marginBottom: '1.5rem',
-    color: '#364454',
-  }}
->
-The generated BIP39 seed is: <br />
-3a43fced052690635cc9fdce418514528b000dff3eaa5b986ea7be809062e775f2fe99c767<br />33ff200b56fb70cac7c6ac7818b1e8139192a70fe274f5bf57fa46
-</Text>
-
-
-<Text
-  sx={{
-    fontFamily: 'Lato',
-    marginBottom: '1.5rem',
-    color: '#364454',
-  }}
->
-The BIP32 root key is:<br />
-xprv9s21ZrQH143K3JfwCxGtoVjKvm6X5PQ9UFhxZtpVRGSYaxj4uzkTAdKPUZ5qkAkxdmcu<br />AYPTz1PbbhGB9qX9KsQ26ugKLaLXnCaYWeXL61J
+  To demonstrate, consider the following 12-word BIP39 mnemonic:
+  <br />
+  penalty shaft veteran knee inquiry pyramid soul warm add planet pottery thank
 </Text>
 
 <Text
   sx={{
     fontFamily: 'Lato',
     marginBottom: '1.5rem',
-    color: '#364454',
+    color: '#364454'
   }}
 >
-In comparison to this overly complicated hexadecimal sequence, the 12-word mnemonic is much easier to remember and much less likely to result in errors when typing, which goes to prove the utility of seed phrases and BIP39.
+  The generated BIP39 seed is: <br />
+  3a43fced052690635cc9fdce418514528b000dff3eaa5b986ea7be809062e775f2fe99c767
+  <br />
+  33ff200b56fb70cac7c6ac7818b1e8139192a70fe274f5bf57fa46
 </Text>
 
 <Text
   sx={{
     fontFamily: 'Lato',
     marginBottom: '1.5rem',
-    color: '#364454',
+    color: '#364454'
   }}
 >
-In addition, its standardization and widespread adoption allows easy migration of your keys to a different wallet using the BIP39 seed phrase. This means that any 2 wallets using the same BIP39 standard are intercompatible and entering your seed phrase in a new wallet will give you access to your crypto there. This is because all private keys associated with an HD wallet are controlled by the seed phrase. However, not all wallets use the BIP39 standard. Therefore, if you are using a wallet which does not follow this standard you may face vendor lock-ins, forcing you to buy another wallet from the same vendor in case of mishaps.
+  The BIP32 root key is:
+  <br />
+  xprv9s21ZrQH143K3JfwCxGtoVjKvm6X5PQ9UFhxZtpVRGSYaxj4uzkTAdKPUZ5qkAkxdmcu
+  <br />
+  AYPTz1PbbhGB9qX9KsQ26ugKLaLXnCaYWeXL61J
 </Text>
 
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  In comparison to this overly complicated hexadecimal sequence, the 12-word
+  mnemonic is much easier to remember and much less likely to result in errors
+  when typing, which goes to prove the utility of seed phrases and BIP39.
+</Text>
 
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  In addition, its standardization and widespread adoption allows easy migration
+  of your keys to a different wallet using the BIP39 seed phrase. This means
+  that any 2 wallets using the same BIP39 standard are intercompatible and
+  entering your seed phrase in a new wallet will give you access to your crypto
+  there. This is because all private keys associated with an HD wallet are
+  controlled by the seed phrase. However, not all wallets use the BIP39
+  standard. Therefore, if you are using a wallet which does not follow this
+  standard you may face vendor lock-ins, forcing you to buy another wallet from
+  the same vendor in case of mishaps.
+</Text>
 
 <Heading
   sx={{
@@ -153,7 +174,6 @@ Although the seed phrase generated seems arbitrary, they are actually selected f
 
 </Text>
 
-
 <Text
   sx={{
     fontFamily: 'Lato',
@@ -163,15 +183,20 @@ Although the seed phrase generated seems arbitrary, they are actually selected f
 >
 
 The entire official English word list is available here:<br />
-<a href="https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt">https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt</a>
+
+<a href="https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt">
+  https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt
+</a>
 
 A more convenient Single-page PDF is available here: <br />
-<a href="https://getcoinplate.com/blog/bip39-wordlist-in-english-printable-one-page-pdf/">https://getcoinplate.com/blog/bip39-wordlist-in-english-printable-one-page-pdf/</a>
+
+<a href="https://getcoinplate.com/blog/bip39-wordlist-in-english-printable-one-page-pdf/">
+  https://getcoinplate.com/blog/bip39-wordlist-in-english-printable-one-page-pdf/
+</a>
 
 The word list is also sorted allowing better compression and efficient/quick lookup of words such as the use of binary sort involving a smaller time complexity. Moreover, a brute force attack on a BIP39 seed phrase is impossible due to the sheer number of possibilities, provided it follows a suitable randomness. For reference, a 12-word seed phrase has 204812 permutations making it resistant against such cryptanalytic guessing attacks.
 
 </Text>
-
 
 <Heading
   sx={{
@@ -187,13 +212,15 @@ The word list is also sorted allowing better compression and efficient/quick loo
   sx={{
     fontFamily: 'Lato',
     marginBottom: '1.5rem',
-    color: '#364454',
+    color: '#364454'
   }}
 >
-In summary, BIP39 is a standard used to generate your seed phrase with reference to a 2048-word list. It introduces user-friendliness without compromising on security through the use of a “seed mnemonic” as well as simplifies wallet migration and key management issues such as transcription, remembering and storing.
+  In summary, BIP39 is a standard used to generate your seed phrase with
+  reference to a 2048-word list. It introduces user-friendliness without
+  compromising on security through the use of a “seed mnemonic” as well as
+  simplifies wallet migration and key management issues such as transcription,
+  remembering and storing.
 </Text>
-
-
 
 <Text sx={{
   fontFamily: 'Lato',

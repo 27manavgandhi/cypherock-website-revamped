@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Navigating Challenges: Understanding Crypto Exchanges, Bitcoin Supply Slump, and the Rise of Self-Custody"
-description: "Discover the latest challenges impacting the cryptocurrency market, including the lowest trading volumes in years, a slump in Bitcoin supply on exchanges, and the rise of self-custody solutions. Gain insights into the dynamics shaping crypto exchanges, investor behavior, and the importance of regulatory compliance. Explore how these developments affect market sentiment and long-term potential. Stay informed, adapt to changing trends, and navigate the evolving landscape of cryptocurrencies..."
-date: "Jun 29, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Navigating Challenges: Understanding Crypto Exchanges, Bitcoin Supply Slump, and the Rise of Self-Custody'
+description: 'Discover the latest challenges impacting the cryptocurrency market, including the lowest trading volumes in years, a slump in Bitcoin supply on exchanges, and the rise of self-custody solutions. Gain insights into the dynamics shaping crypto exchanges, investor behavior, and the importance of regulatory compliance. Explore how these developments affect market sentiment and long-term potential. Stay informed, adapt to changing trends, and navigate the evolving landscape of cryptocurrencies...'
+date: 'Jun 29, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/navigating-challenges-understanding-crypto-exchanges-bitcoin-supply-slump-and-the-rise-of-self-custody/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/navigating-challenges-understanding-crypto-exchanges-bitcoin-supply-slump-and-the-rise-of-self-custody/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Navigating Challenges: Understanding Crypto Exchanges, Bitcoin Supply Slump, and the Rise of Self-Custody"
-seoDescription: "Discover the latest challenges impacting the cryptocurrency market, including the lowest trading volumes in years, a slump in Bitcoin supply on exchanges, and the rise of self-custody solutions. Gain insights into the dynamics shaping crypto exchanges, investor behavior, and the importance of regulatory compliance. Explore how these developments affect market sentiment and long-term potential. Stay informed, adapt to changing trends, and navigate the evolving landscape of cryptocurrencies."
+seoTitle: 'Navigating Challenges: Understanding Crypto Exchanges, Bitcoin Supply Slump, and the Rise of Self-Custody'
+seoDescription: 'Discover the latest challenges impacting the cryptocurrency market, including the lowest trading volumes in years, a slump in Bitcoin supply on exchanges, and the rise of self-custody solutions. Gain insights into the dynamics shaping crypto exchanges, investor behavior, and the importance of regulatory compliance. Explore how these developments affect market sentiment and long-term potential. Stay informed, adapt to changing trends, and navigate the evolving landscape of cryptocurrencies.'
 ---
 
 ## Introduction
@@ -129,7 +129,7 @@ cryptocurrencies. By fostering collaboration between exchanges,
 regulators, and users, we can build a resilient and secure crypto
 ecosystem that fuels innovation and drives widespread adoption.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

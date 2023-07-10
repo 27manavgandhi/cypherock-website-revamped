@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
+layout: '@layouts/NewsletterLayout.astro'
 title: DeFi Hacks, Crypto Hackers, BAYC Tokens, & much more!
 date: March 20, 2022
 heroImage: /assets/images/newsletters/defi_hacked.jpg
-seoTitle: "DeFi Hacks, Crypto Hackers, BAYC Token, & more | Cypherock"
-seoDescription: "Discussions for this week revolve around 2 DeFi Protocols hack - Agave & Hundred Finance, Why Crypto Hackers Always End Up Getting Caught, ApeCoin"
+seoTitle: 'DeFi Hacks, Crypto Hackers, BAYC Token, & more | Cypherock'
+seoDescription: 'Discussions for this week revolve around 2 DeFi Protocols hack - Agave & Hundred Finance, Why Crypto Hackers Always End Up Getting Caught, ApeCoin'
 ---
 
 gm 👋

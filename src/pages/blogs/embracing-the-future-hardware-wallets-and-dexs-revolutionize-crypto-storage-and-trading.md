@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Embracing the Future: Hardware Wallets and DEXs Revolutionize Crypto Storage and Trading"
-description: "Embrace the Future: Hardware Wallets and DEX - Safeguard Your Cryptocurrency and Explore Decentralized Trading. Discover the power of hardware wallets and decentralized exchanges (DEX) to secure your digital assets and unlock the potential of cryptocurrency trading. .."
-date: "Jun 10, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Embracing the Future: Hardware Wallets and DEXs Revolutionize Crypto Storage and Trading'
+description: 'Embrace the Future: Hardware Wallets and DEX - Safeguard Your Cryptocurrency and Explore Decentralized Trading. Discover the power of hardware wallets and decentralized exchanges (DEX) to secure your digital assets and unlock the potential of cryptocurrency trading. ..'
+date: 'Jun 10, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/embracing-the-future-hardware-wallets-and-dexs-revolutionize-crypto-storage-and-trading/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/embracing-the-future-hardware-wallets-and-dexs-revolutionize-crypto-storage-and-trading/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Embracing the Future: Hardware Wallets and DEXs Revolutionize Crypto Storage and Trading"
-seoDescription: "Embrace the Future: Hardware Wallets and DEX - Safeguard Your Cryptocurrency and Explore Decentralized Trading. Discover the power of hardware wallets and decentralized exchanges (DEX) to secure your digital assets and unlock the potential of cryptocurrency trading. "
+seoTitle: 'Embracing the Future: Hardware Wallets and DEXs Revolutionize Crypto Storage and Trading'
+seoDescription: 'Embrace the Future: Hardware Wallets and DEX - Safeguard Your Cryptocurrency and Explore Decentralized Trading. Discover the power of hardware wallets and decentralized exchanges (DEX) to secure your digital assets and unlock the potential of cryptocurrency trading. '
 ---
 
 ## Introduction:
@@ -139,7 +139,7 @@ improved user experiences, hardware wallet companies and DEXs can shape
 a future where users have full control over their financial destinies,
 unlocking the full potential of the Web3 economy.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

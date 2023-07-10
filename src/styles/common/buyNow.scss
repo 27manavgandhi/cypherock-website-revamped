@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 /**
   * For use in Common/BuyNow/index.astro component.
@@ -11,7 +11,7 @@
     @apply lg:px-[156px];
 
     .buy-now__container {
-      background: url("/assets/images/home/buy-now-bg.png");
+      background: url('/assets/images/home/buy-now-bg.png');
       background-size: cover;
       background-position: center;
       @apply cy-section-container py-[60px] px-6 rounded-lg w-full relative overflow-hidden;

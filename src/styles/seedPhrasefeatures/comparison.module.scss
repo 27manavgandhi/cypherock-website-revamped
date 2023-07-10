@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .seed-phrase-features-comparison__wrapper {
@@ -85,7 +85,7 @@
               @apply py-[66px] px-[10px] text-[24px] relative;
 
               &:after {
-                content: "";
+                content: '';
                 border: 1px solid #aaaaaa;
                 width: calc(100% - 20px);
                 @apply absolute bottom-0 left-[50%]
@@ -131,7 +131,7 @@
               @apply relative;
 
               &:after {
-                content: "";
+                content: '';
                 border: 1px solid #aaaaaa;
                 width: calc(100% - 20px);
                 @apply absolute bottom-0 left-[50%] translate-x-[-50%];

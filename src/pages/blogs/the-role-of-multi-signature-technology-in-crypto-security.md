@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "The Role of Multi-Signature Technology in Crypto Security"
-description: "Multi-signature technology is a key feature of crypto security, allowing users to require multiple sign-offs on transactions. Learn how multi-signature technology works, its benefits, and how it can help keep your assets safe..."
-date: "May 13, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'The Role of Multi-Signature Technology in Crypto Security'
+description: 'Multi-signature technology is a key feature of crypto security, allowing users to require multiple sign-offs on transactions. Learn how multi-signature technology works, its benefits, and how it can help keep your assets safe...'
+date: 'May 13, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/the-role-of-multi-signature-technology-in-crypto-security/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/the-role-of-multi-signature-technology-in-crypto-security/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "The Role of Multi-Signature Technology in Crypto Security"
-seoDescription: "Multi-signature technology is a key feature of crypto security, allowing users to require multiple sign-offs on transactions. Learn how multi-signature technology works, its benefits, and how it can help keep your assets safe."
+seoTitle: 'The Role of Multi-Signature Technology in Crypto Security'
+seoDescription: 'Multi-signature technology is a key feature of crypto security, allowing users to require multiple sign-offs on transactions. Learn how multi-signature technology works, its benefits, and how it can help keep your assets safe.'
 ---
 
 ## Introduction
@@ -242,7 +242,7 @@ protect against potential risks and provides peace of mind for
 individuals and institutions alike in the rapidly evolving crypto
 landscape.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

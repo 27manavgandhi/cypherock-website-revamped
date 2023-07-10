@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "NFTs in the Mainstream: Trends, Challenges, and Adoption in the Digital Art World"
-description: "Explore the world of digital art with NFTs. Learn about trends, challenges, and adoption in the industry and discover new ways to create and collect digital assets. Get started with our comprehensive guide on NFTs in the mainstream..."
-date: "May 25, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'NFTs in the Mainstream: Trends, Challenges, and Adoption in the Digital Art World'
+description: 'Explore the world of digital art with NFTs. Learn about trends, challenges, and adoption in the industry and discover new ways to create and collect digital assets. Get started with our comprehensive guide on NFTs in the mainstream...'
+date: 'May 25, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/nfts-in-the-mainstream/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/nfts-in-the-mainstream/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "NFTs in the Mainstream: Trends, Challenges, and Adoption in the Digital Art World"
-seoDescription: "Explore the world of digital art with NFTs. Learn about trends, challenges, and adoption in the industry and discover new ways to create and collect digital assets. Get started with our comprehensive guide on NFTs in the mainstream."
+seoTitle: 'NFTs in the Mainstream: Trends, Challenges, and Adoption in the Digital Art World'
+seoDescription: 'Explore the world of digital art with NFTs. Learn about trends, challenges, and adoption in the industry and discover new ways to create and collect digital assets. Get started with our comprehensive guide on NFTs in the mainstream.'
 ---
 
 ## Introduction
@@ -213,7 +213,7 @@ By fostering inclusivity, addressing environmental concerns, and
 promoting responsible practices, the NFT ecosystem can continue to
 evolve and thrive, shaping the future of digital art and beyond.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

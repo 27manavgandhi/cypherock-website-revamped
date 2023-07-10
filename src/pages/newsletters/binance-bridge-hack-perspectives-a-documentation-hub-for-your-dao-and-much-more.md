@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Binance Bridge hack perspectives, a documentation hub for your DAO and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Binance Bridge hack perspectives, a documentation hub for your DAO and much more!'
 date: Oct 10, 2022
 heroImage: /assets/images/newsletters/cz.jpeg
 ---

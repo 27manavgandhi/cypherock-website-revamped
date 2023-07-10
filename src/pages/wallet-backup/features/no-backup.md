@@ -1,11 +1,11 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Cypherock eliminates traditional seed phrase backups"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Cypherock eliminates traditional seed phrase backups'
 description: "Cypherock uses a decentralized key management architecture that ensures that there is no single point of failure with your seed phrase. Learn how Cypherock is building the world's safest hardware wallet."
-date: "November 07, 2022"
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/no-backup.jpeg"
-seoTitle: "Cypherock eliminates traditional seed phrase backups"
+heroImage: '/assets/images/features/blogs/no-backup.jpeg'
+seoTitle: 'Cypherock eliminates traditional seed phrase backups'
 seoDescription: "Cypherock uses a decentralized key management architecture that ensures that there is no single point of failure with your seed phrase. Learn how Cypherock is building the world's safest hardware wallet."
 noSubscriptionBox: true
 ---

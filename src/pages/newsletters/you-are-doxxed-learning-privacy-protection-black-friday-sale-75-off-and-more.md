@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
+layout: '@layouts/NewsletterLayout.astro'
 title: "You're DOXXed, Learning Privacy Protection; Black Friday Sale@75% off and more!"
 date: Nov 28, 2022
 heroImage: /assets/images/newsletters/dox.png
-seoTitle: "Metamask Privacy Concerns, AAVE Attacked | Cypherock"
-seoDescription: " Discussions for this week revolve around the Consensys Privacy Policy Change, Nym, Attack on AAVe, and concerns surrounding Binance Proof of Reserves. "
+seoTitle: 'Metamask Privacy Concerns, AAVE Attacked | Cypherock'
+seoDescription: ' Discussions for this week revolve around the Consensys Privacy Policy Change, Nym, Attack on AAVe, and concerns surrounding Binance Proof of Reserves. '
 ---
 
 gm 👋

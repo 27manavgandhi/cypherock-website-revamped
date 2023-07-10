@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "NFT Marketplaces: A Comprehensive Comparison and Review"
-description: "Discover the top NFT marketplaces through our comprehensive comparison and review. Explore the features, benefits, and drawbacks of each platform to make informed decisions. Find the perfect marketplace for your NFT needs today!.."
-date: "Jun 13, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'NFT Marketplaces: A Comprehensive Comparison and Review'
+description: 'Discover the top NFT marketplaces through our comprehensive comparison and review. Explore the features, benefits, and drawbacks of each platform to make informed decisions. Find the perfect marketplace for your NFT needs today!..'
+date: 'Jun 13, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/nftmarketplacesacomprehensivecomparisonandreview/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/nftmarketplacesacomprehensivecomparisonandreview/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "NFT Marketplaces: A Comprehensive Comparison and Review"
-seoDescription: "Discover the top NFT marketplaces through our comprehensive comparison and review. Explore the features, benefits, and drawbacks of each platform to make informed decisions. Find the perfect marketplace for your NFT needs today!"
+seoTitle: 'NFT Marketplaces: A Comprehensive Comparison and Review'
+seoDescription: 'Discover the top NFT marketplaces through our comprehensive comparison and review. Explore the features, benefits, and drawbacks of each platform to make informed decisions. Find the perfect marketplace for your NFT needs today!'
 ---
 
 ## NFT Marketplaces: A Comprehensive Comparison and Review
@@ -227,7 +227,7 @@ emerge while existing ones continue to evolve. Stay informed, stay
 curious, and embrace the exciting possibilities that NFTs offer in the
 digital art and collectibles space.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

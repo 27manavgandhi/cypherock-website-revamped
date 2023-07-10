@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/BlogLayout.astro"
+layout: '@layouts/BlogLayout.astro'
 title: "Bittrex's Bankruptcy: A Wake-Up Call for Cryptocurrency Security and the Rise of Cypherock Wallet"
 description: "Bittrex's bankruptcy filing is a reminder to all crypto investors of the importance of security. Learn how you can protect your crypto investments from fraud and theft, and what steps you should take when investing in any digital asset..."
-date: "May 13, 2023"
+date: 'May 13, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/bittrexs-bankruptcy-a-wake-up-call-for-cryptocurrency-security-and-the-rise-of-cypherock-wallet/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/bittrexs-bankruptcy-a-wake-up-call-for-cryptocurrency-security-and-the-rise-of-cypherock-wallet/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
 seoTitle: "Bittrex's Bankruptcy: A Wake-Up Call for Cryptocurrency Security and the Rise of Cypherock Wallet"
 seoDescription: "Bittrex's bankruptcy filing is a reminder to all crypto investors of the importance of security. Learn how you can protect your crypto investments from fraud and theft, and what steps you should take when investing in any digital asset."
@@ -187,7 +187,7 @@ exchanges and hardware wallets provide a secure way to manage
 cryptocurrency assets, and users should consider using them to safeguard
 their funds.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

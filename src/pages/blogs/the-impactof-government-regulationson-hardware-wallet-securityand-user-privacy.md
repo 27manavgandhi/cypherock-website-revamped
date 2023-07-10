@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "The Impact of Government Regulations on Hardware Wallet Security and User Privacy"
-description: "Learn how government regulations can protect and improve hardware wallet security. Understand the implications of compliance, and find out what steps need to be taken to ensure that your hardware wallet is secure. Get the facts and make informed decisions about your hardware wallet security..."
-date: "May 20, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'The Impact of Government Regulations on Hardware Wallet Security and User Privacy'
+description: 'Learn how government regulations can protect and improve hardware wallet security. Understand the implications of compliance, and find out what steps need to be taken to ensure that your hardware wallet is secure. Get the facts and make informed decisions about your hardware wallet security...'
+date: 'May 20, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/the-impactof-government-regulationson-hardware-wallet-securityand-user-privacy/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/the-impactof-government-regulationson-hardware-wallet-securityand-user-privacy/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "The Impact of Government Regulations on Hardware Wallet Security and User Privacy"
-seoDescription: "Learn how government regulations can protect and improve hardware wallet security. Understand the implications of compliance, and find out what steps need to be taken to ensure that your hardware wallet is secure. Get the facts and make informed decisions about your hardware wallet security."
+seoTitle: 'The Impact of Government Regulations on Hardware Wallet Security and User Privacy'
+seoDescription: 'Learn how government regulations can protect and improve hardware wallet security. Understand the implications of compliance, and find out what steps need to be taken to ensure that your hardware wallet is secure. Get the facts and make informed decisions about your hardware wallet security.'
 ---
 
 ## Introduction
@@ -313,7 +313,7 @@ contribute to the development of a robust and user-centric regulatory
 framework, ensuring the continued growth and adoption of hardware
 wallets as secure storage solutions for cryptocurrencies.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

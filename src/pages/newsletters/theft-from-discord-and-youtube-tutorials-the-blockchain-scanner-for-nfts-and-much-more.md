@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Theft from Discord and Youtube tutorials, the blockchain scanner for NFTs and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Theft from Discord and Youtube tutorials, the blockchain scanner for NFTs and much more!'
 date: Sept 26, 2022
 heroImage: /assets/images/newsletters/lost_money.jpeg
 ---

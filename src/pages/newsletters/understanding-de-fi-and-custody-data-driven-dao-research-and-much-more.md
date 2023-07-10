@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Understanding DeFi and custody, Data driven DAO research and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Understanding DeFi and custody, Data driven DAO research and much more!'
 date: June 19, 2022
 heroImage: /assets/images/newsletters/defimap.png
-seoTitle: "Understanding DeFi and custody, Data driven DAO research"
-seoDescription: "Discussions for this week revolve around Not your keys, Not your crypto - Decentralised Finance Edition , DAO database of your favourite DAOs"
+seoTitle: 'Understanding DeFi and custody, Data driven DAO research'
+seoDescription: 'Discussions for this week revolve around Not your keys, Not your crypto - Decentralised Finance Edition , DAO database of your favourite DAOs'
 ---
 
 gm 👋

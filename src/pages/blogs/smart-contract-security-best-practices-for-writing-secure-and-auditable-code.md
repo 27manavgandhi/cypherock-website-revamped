@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Smart Contract Security: Best Practices for Writing Secure and Auditable Code"
-description: "Learn the essential best practices for writing secure and auditable code in smart contracts. Discover how to ensure the safety and integrity of your smart contracts with this comprehensive guide..."
-date: "Jun 07, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Smart Contract Security: Best Practices for Writing Secure and Auditable Code'
+description: 'Learn the essential best practices for writing secure and auditable code in smart contracts. Discover how to ensure the safety and integrity of your smart contracts with this comprehensive guide...'
+date: 'Jun 07, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/smart-contract-security-best-practices-for-writing-secure-and-auditable-code/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/smart-contract-security-best-practices-for-writing-secure-and-auditable-code/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Smart Contract Security: Best Practices for Writing Secure and Auditable Code"
-seoDescription: "Learn the essential best practices for writing secure and auditable code in smart contracts. Discover how to ensure the safety and integrity of your smart contracts with this comprehensive guide."
+seoTitle: 'Smart Contract Security: Best Practices for Writing Secure and Auditable Code'
+seoDescription: 'Learn the essential best practices for writing secure and auditable code in smart contracts. Discover how to ensure the safety and integrity of your smart contracts with this comprehensive guide.'
 ---
 
 ## Introduction
@@ -320,7 +320,7 @@ standards and techniques, developers can ensure the trustworthiness and
 reliability of smart contracts, paving the way for a secure and thriving
 decentralized ecosystem.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

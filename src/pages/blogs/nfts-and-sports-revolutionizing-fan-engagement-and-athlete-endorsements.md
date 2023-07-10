@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "NFTs and Sports: Revolutionizing Fan Engagement and Athlete Endorsements"
-description: "Discover how NFTs are transforming the sports industry, revolutionizing fan engagement and athlete endorsements. Explore the impact, statistics, and companies driving this exciting change in sports fan culture..."
-date: "Jun 15, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'NFTs and Sports: Revolutionizing Fan Engagement and Athlete Endorsements'
+description: 'Discover how NFTs are transforming the sports industry, revolutionizing fan engagement and athlete endorsements. Explore the impact, statistics, and companies driving this exciting change in sports fan culture...'
+date: 'Jun 15, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/nfts-and-sports-revolutionizing-fan-engagement-and-athlete-endorsements/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/nfts-and-sports-revolutionizing-fan-engagement-and-athlete-endorsements/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "NFTs and Sports: Revolutionizing Fan Engagement and Athlete Endorsements"
-seoDescription: "Discover how NFTs are transforming the sports industry, revolutionizing fan engagement and athlete endorsements. Explore the impact, statistics, and companies driving this exciting change in sports fan culture."
+seoTitle: 'NFTs and Sports: Revolutionizing Fan Engagement and Athlete Endorsements'
+seoDescription: 'Discover how NFTs are transforming the sports industry, revolutionizing fan engagement and athlete endorsements. Explore the impact, statistics, and companies driving this exciting change in sports fan culture.'
 ---
 
 ## Introduction
@@ -123,7 +123,7 @@ industry. As NFT technology continues to evolve, we can expect even more
 innovative ways for fans to engage with sports and athletes, shaping the
 future of the sports industry.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

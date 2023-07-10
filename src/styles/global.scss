@@ -1,13 +1,13 @@
-@use "./node_modules/animate.css/source/fading_entrances/fadeInDown.css";
-@use "./node_modules/animate.css/source/fading_exits/fadeOutUp.css";
-@use "./variables";
+@use './node_modules/animate.css/source/fading_entrances/fadeInDown.css';
+@use './node_modules/animate.css/source/fading_exits/fadeOutUp.css';
+@use './variables';
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
-  font-family: "DM Sans", sans-serif;
+  font-family: 'DM Sans', sans-serif;
   // max-width: variables.$maxWidth;
   margin: auto;
   overflow-x: hidden;
@@ -42,11 +42,16 @@ body {
 }
 
 .bg-gradient-brown-2 {
-  background: linear-gradient(180deg, #27221D 0%, #2f242200 100%);
+  background: linear-gradient(180deg, #27221d 0%, #2f242200 100%);
 }
 
 .bg-gradient-brown-3 {
-  background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
+  background: linear-gradient(
+    102.78deg,
+    #211c18 0%,
+    #211a16 59.38%,
+    #252219 100%
+  );
 }
 
 .text-gradient-silver {
@@ -77,7 +82,7 @@ body {
 }
 
 .text-gradient-highlight-1 {
-  background: url("/assets/images/home/highlight.png");
+  background: url('/assets/images/home/highlight.png');
   background-position: center;
   background-size: cover;
   -webkit-background-clip: text;
@@ -163,7 +168,7 @@ body {
     );
 
     &:after {
-      content: "";
+      content: '';
       opacity: 0;
       position: absolute;
       z-index: 1;
@@ -242,7 +247,13 @@ body {
   }
 
   .cy-btn-silver {
-    background: linear-gradient(90deg, #A2ADB3 1.67%, #F3F1F2 35.99%, #BCC3C9 66.2%, #DCDFE4 100%);
+    background: linear-gradient(
+      90deg,
+      #a2adb3 1.67%,
+      #f3f1f2 35.99%,
+      #bcc3c9 66.2%,
+      #dcdfe4 100%
+    );
   }
 
   .text-h2 {

@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "FTX and Proof of Reserves, Turn your community into your investors through Fairmint and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'FTX and Proof of Reserves, Turn your community into your investors through Fairmint and more!'
 date: Nov 14, 2022
 heroImage: /assets/images/newsletters/por.jpeg
 ---

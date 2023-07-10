@@ -1,11 +1,11 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "How to use Cypherock as a seedphrase vault"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'How to use Cypherock as a seedphrase vault'
 description: "Cypherock X1 is capable of creating upto 4 independent wallets within 1 X1 wallet. You can use Cypherock X1 to secure existing seed phrases using Cypherock's decentralized architecture."
-date: "November 07, 2022"
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/vault.jpeg"
-seoTitle: "Cypherock has the capability to secure your existing seed phrases"
+heroImage: '/assets/images/features/blogs/vault.jpeg'
+seoTitle: 'Cypherock has the capability to secure your existing seed phrases'
 seoDescription: "Cypherock X1 is capable of creating upto 4 independent wallets within 1 X1 wallet. You can use Cypherock X1 to secure existing seed phrases using Cypherock's decentralized architecture."
 noSubscriptionBox: true
 ---

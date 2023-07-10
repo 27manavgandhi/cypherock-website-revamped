@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Examining the Potential Impact of DEXs on the Future of Finance"
-description: "Explore the potential effects of decentralized exchanges (DEXs) on the future of finance. Analyze the impact of DEXs on global markets, trading platforms, and financial institutions. Learn how DEXs could shape the way we interact with money..."
-date: "May 22, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Examining the Potential Impact of DEXs on the Future of Finance'
+description: 'Explore the potential effects of decentralized exchanges (DEXs) on the future of finance. Analyze the impact of DEXs on global markets, trading platforms, and financial institutions. Learn how DEXs could shape the way we interact with money...'
+date: 'May 22, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/examining-the-potential-impact-of-de-xs-on-the-future-of-finance/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/examining-the-potential-impact-of-de-xs-on-the-future-of-finance/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Examining the Potential Impact of DEXs on the Future of Finance"
-seoDescription: "Explore the potential effects of decentralized exchanges (DEXs) on the future of finance. Analyze the impact of DEXs on global markets, trading platforms, and financial institutions. Learn how DEXs could shape the way we interact with money."
+seoTitle: 'Examining the Potential Impact of DEXs on the Future of Finance'
+seoDescription: 'Explore the potential effects of decentralized exchanges (DEXs) on the future of finance. Analyze the impact of DEXs on global markets, trading platforms, and financial institutions. Learn how DEXs could shape the way we interact with money.'
 ---
 
 ## Introduction
@@ -379,7 +379,7 @@ bridge the gap between traditional finance and decentralized systems,
 creating a more inclusive, efficient, and transparent financial
 ecosystem.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com">store.cypherock.com </a></strong>
 <br />

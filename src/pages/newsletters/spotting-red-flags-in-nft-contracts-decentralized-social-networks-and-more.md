@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Spotting red flags in NFT contracts, Decentralized social networks and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Spotting red flags in NFT contracts, Decentralized social networks and more!'
 date: July 17, 2022
 heroImage: /assets/images/newsletters/Specky.jpeg
-seoTitle: "Spot red flags in NFT contracts, Decentralized social networks"
-seoDescription: "Discussions for this week revolve around setApprovalForAll: The double edged sword in NFT ecosystem, Farcaster: A sufficiently decentralised social network"
+seoTitle: 'Spot red flags in NFT contracts, Decentralized social networks'
+seoDescription: 'Discussions for this week revolve around setApprovalForAll: The double edged sword in NFT ecosystem, Farcaster: A sufficiently decentralised social network'
 ---
 
 gm 👋

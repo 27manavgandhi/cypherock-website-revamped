@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "OpenSea Security Concerns, Experimental DAOs, and other tips!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'OpenSea Security Concerns, Experimental DAOs, and other tips!'
 date: February 27, 2022
 heroImage: /assets/images/newsletters/nft_stolen_opensea.png
-seoTitle: "OpenSea Security Concerns, Experimental DAOs & other tips!"
-seoDescription: "Discussions for this week revolve around $1.7 million in NFTs stolen on OpenSea - Wyvern Protocol Attack , Fast Food Franchise in the Metaverse - FriesDAO"
+seoTitle: 'OpenSea Security Concerns, Experimental DAOs & other tips!'
+seoDescription: 'Discussions for this week revolve around $1.7 million in NFTs stolen on OpenSea - Wyvern Protocol Attack , Fast Food Franchise in the Metaverse - FriesDAO'
 ---
 
 gm 👋

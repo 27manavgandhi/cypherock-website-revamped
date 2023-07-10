@@ -10,12 +10,14 @@
 .brand-carousel__wrapper {
   max-width: 900px;
   width: 100%;
-  background-color: #2A2726;
+  background-color: #2a2726;
   padding: 64px;
   margin: auto;
   border-radius: 20px;
 
-  &:hover, &:active, &:focus {
+  &:hover,
+  &:active,
+  &:focus {
     .brand-carousel__items__wrapper {
       .brand-carousel__items {
         animation-play-state: paused;
@@ -28,8 +30,9 @@
   position: relative;
   overflow-x: hidden;
 
-  &::after, &::before {
-    content: "";
+  &::after,
+  &::before {
+    content: '';
     position: absolute;
     top: 0;
     z-index: 1;
@@ -39,12 +42,12 @@
 
   &::after {
     right: 0;
-    background: linear-gradient(-90deg, #2A2726 0%, rgb(35 30 26 / 0%) 100%);
+    background: linear-gradient(-90deg, #2a2726 0%, rgb(35 30 26 / 0%) 100%);
   }
-  
+
   &::before {
     left: 0;
-    background: linear-gradient(90deg, #2A2726 0%, rgb(35 30 26 / 0%) 100%);
+    background: linear-gradient(90deg, #2a2726 0%, rgb(35 30 26 / 0%) 100%);
   }
 
   .brand-carousel__items__wrapper {

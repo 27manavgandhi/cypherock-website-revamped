@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Narratives surrounding Tornado Cash, Proof-of-skill and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Narratives surrounding Tornado Cash, Proof-of-skill and much more!'
 date: Aug 21, 2022
 heroImage: /assets/images/newsletters/tornado.jpeg
 seoTitle: "Narratives surrounding Tornado Cash, What's Proof-of-skill"

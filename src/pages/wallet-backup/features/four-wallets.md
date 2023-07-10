@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Create 4 independent wallets within 1 Cypherock X1"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Create 4 independent wallets within 1 Cypherock X1'
 description: "Cypherock uses a decentralized key management architecture that ensures that there is no single point of failure with your seed phrase. Learn how Cypherock is building the world's safest hardware wallet."
-date: "November 07, 2022"
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/four-wallets.jpeg"
-seoTitle: "Create 4 independent wallets within 1 Cypherock X1"
-seoDescription: "Cypherock X1 allows you to create 4 independent wallets and manage your crypto portfolio within 1 Cypherock X1 hardware wallet."
+heroImage: '/assets/images/features/blogs/four-wallets.jpeg'
+seoTitle: 'Create 4 independent wallets within 1 Cypherock X1'
+seoDescription: 'Cypherock X1 allows you to create 4 independent wallets and manage your crypto portfolio within 1 Cypherock X1 hardware wallet.'
 noSubscriptionBox: true
 ---
 

@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Beyond the Hype: Why Cypherock X1 Stands Out as the Best Hardware Wallet"
-description: "Discover the true essence of security with Cypherock X1, the ultimate hardware wallet. Unveiling the reasons why it surpasses all others, explore its cutting-edge features and advanced encryption technology. Safeguard your digital assets with confidence and embark on a new era of secure crypto storage..."
-date: "May 31, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Beyond the Hype: Why Cypherock X1 Stands Out as the Best Hardware Wallet'
+description: 'Discover the true essence of security with Cypherock X1, the ultimate hardware wallet. Unveiling the reasons why it surpasses all others, explore its cutting-edge features and advanced encryption technology. Safeguard your digital assets with confidence and embark on a new era of secure crypto storage...'
+date: 'May 31, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/beyond-the-hype-why-cypherock-x1-stands-out-as-the-best-hardware-wallet/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/beyond-the-hype-why-cypherock-x1-stands-out-as-the-best-hardware-wallet/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Beyond the Hype: Why Cypherock X1 Stands Out as the Best Hardware Wallet"
-seoDescription: "Discover the true essence of security with Cypherock X1, the ultimate hardware wallet. Unveiling the reasons why it surpasses all others, explore its cutting-edge features and advanced encryption technology. Safeguard your digital assets with confidence and embark on a new era of secure crypto storage."
+seoTitle: 'Beyond the Hype: Why Cypherock X1 Stands Out as the Best Hardware Wallet'
+seoDescription: 'Discover the true essence of security with Cypherock X1, the ultimate hardware wallet. Unveiling the reasons why it surpasses all others, explore its cutting-edge features and advanced encryption technology. Safeguard your digital assets with confidence and embark on a new era of secure crypto storage.'
 ---
 
 ## Introduction
@@ -168,7 +168,7 @@ terms of security, convenience, and innovative features. Check out this
 for detailed comparison of Cypherock X1 with leading hardware wallets in
 the market right now.
 
-[![Features](/assets/images/blogs/post_hardware_wallet_smackdown_cypherock_vs_ledger_trezor_and_keepkey/comparison_table.png "Features")](https://www.cypherock.com/blogs/post-hardware-wallet-smackdown-cypherock-vs-ledger-trezor-and-keepkey)
+[![Features](/assets/images/blogs/post_hardware_wallet_smackdown_cypherock_vs_ledger_trezor_and_keepkey/comparison_table.png 'Features')](https://www.cypherock.com/blogs/post-hardware-wallet-smackdown-cypherock-vs-ledger-trezor-and-keepkey)
 
 In terms of security, the use of the Shamir Secret Sharing scheme and
 the multi-signature security model provide an unmatched level of
@@ -241,7 +241,7 @@ passed on to their beneficiaries. As the cryptocurrency landscape
 continues to evolve, Cypherock X1 remains at the forefront, providing
 the ultimate solution for secure and convenient cryptocurrency storage.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

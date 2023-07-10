@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "QR Codes can be evil, Web3 emailing and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'QR Codes can be evil, Web3 emailing and more!'
 date: Sept 6, 2022
 heroImage: /assets/images/newsletters/qr_Code.jpeg
-seoTitle: "QR Codes can be evil, Web3 emailing and more | Cypherock"
+seoTitle: 'QR Codes can be evil, Web3 emailing and more | Cypherock'
 seoDescription: "Discussions for this week revolve around QR Codes: The silent killer, You've got MetaMail, Avoiding impermanent loss in liquidity pools"
 ---
 

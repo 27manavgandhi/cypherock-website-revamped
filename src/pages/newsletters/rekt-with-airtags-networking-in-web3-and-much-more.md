@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Rekt with Airtags, networking in web3 and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Rekt with Airtags, networking in web3 and much more!'
 date: Sept 19, 2022
 heroImage: /assets/images/newsletters/man_standing.jpeg
-seoTitle: "Rekt with Airtags, networking in web3 and much more!"
+seoTitle: 'Rekt with Airtags, networking in web3 and much more!'
 seoDescription: "Discussions for this week revolve around Tag, you're it , Networking, but make it web3 , ETH MERGE SUCCESSFUL , 33 major events in crypto adoption "
 ---
 

@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "TV Actor kidnapped through NFT hack, Soul Bound Tokens and much more"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'TV Actor kidnapped through NFT hack, Soul Bound Tokens and much more'
 date: May 30, 2022
 heroImage: /assets/images/newsletters/bayc.png
-seoTitle: "TV Actor kidnap in NFT hack, Soul Bound Token & more"
+seoTitle: 'TV Actor kidnap in NFT hack, Soul Bound Token & more'
 seoDescription: "Discussions for this week revolve around TV actor kidnapped in NFT hack, NFTs that bound to your soul?, $1.57B stolen in Jan-April'22, JP Morgan backs Bitcoin"
 ---
 

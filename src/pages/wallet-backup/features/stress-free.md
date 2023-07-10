@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "How Cypherock provides stress free wallet updates"
-description: "Learn how Cypherock ensures that any software updates made to Cypherock X1 does not cause any loss of crypto"
-date: "November 07, 2022"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'How Cypherock provides stress free wallet updates'
+description: 'Learn how Cypherock ensures that any software updates made to Cypherock X1 does not cause any loss of crypto'
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/stress-free.jpeg"
-seoTitle: "Stress-free wallet updates with Cypherock X1"
-seoDescription: "Learn how Cypherock ensures that any software updates made to Cypherock X1 does not cause any loss of crypto"
+heroImage: '/assets/images/features/blogs/stress-free.jpeg'
+seoTitle: 'Stress-free wallet updates with Cypherock X1'
+seoDescription: 'Learn how Cypherock ensures that any software updates made to Cypherock X1 does not cause any loss of crypto'
 noSubscriptionBox: true
 ---
 

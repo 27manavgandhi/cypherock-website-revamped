@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Phishing on Socials, NFT Marketplaces Conundrum, and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Phishing on Socials, NFT Marketplaces Conundrum, and more!'
 date: February 20, 2022
 heroImage: /assets/images/newsletters/telegram_bots.png
-seoTitle: "Phishing on Socials, NFT Marketplaces Conundrum & more!"
-seoDescription: "Discussions for this week revolve around A new way to dupe investors - Telegram Bots, Riding the NFT Craze, curated list of web3 readings by Gaby Goldberg"
+seoTitle: 'Phishing on Socials, NFT Marketplaces Conundrum & more!'
+seoDescription: 'Discussions for this week revolve around A new way to dupe investors - Telegram Bots, Riding the NFT Craze, curated list of web3 readings by Gaby Goldberg'
 ---
 
 gm 👋

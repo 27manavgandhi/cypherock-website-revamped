@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Half a billion gone, Web3 Newsletters, Millennials and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Half a billion gone, Web3 Newsletters, Millennials and much more!'
 date: Nov 7, 2022
 heroImage: /assets/images/newsletters/hacks.jpeg
-seoTitle: "Crypto Hack Report Q3 2022 | Cypherock"
-seoDescription: "Discussions for this week revolve around the state of web3 hacks in Quarter 3 of 2022, Newsletters for private crypto wallet, and Millenials losing interest"
+seoTitle: 'Crypto Hack Report Q3 2022 | Cypherock'
+seoDescription: 'Discussions for this week revolve around the state of web3 hacks in Quarter 3 of 2022, Newsletters for private crypto wallet, and Millenials losing interest'
 ---
 
 gm 👋

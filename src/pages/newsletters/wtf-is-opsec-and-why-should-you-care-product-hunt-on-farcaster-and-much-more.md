@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "WTF is OpSec and why should you care, Product Hunt on Farcaster and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'WTF is OpSec and why should you care, Product Hunt on Farcaster and much more!'
 date: Oct 31, 2022
 heroImage: /assets/images/newsletters/opsec.jpeg
 ---

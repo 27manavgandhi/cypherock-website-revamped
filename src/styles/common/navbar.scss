@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .nav-wrapper {
@@ -49,7 +49,12 @@
     position: absolute;
     top: 32px;
     @apply min-w-[250px] max-w-[400px];
-    background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
+    background: linear-gradient(
+      102.78deg,
+      #211c18 0%,
+      #211a16 59.38%,
+      #252219 100%
+    );
     box-shadow: 8px 8px 32px 0px #000000;
     border-radius: 8px;
     @apply text-cyTextLight no-underline;
@@ -62,16 +67,22 @@
       position: relative;
 
       &::focus {
-        background: darken($color: (#211C18), $amount: 10);
+        background: darken(
+          $color: (
+            #211c18
+          ),
+          $amount: 10
+        );
       }
 
-      &::after, &:first-child::before {
+      &::after,
+      &:first-child::before {
         position: absolute;
         left: 0;
-        content: "";
+        content: '';
         width: 100%;
         height: 1px;
-        background: #2F2C26;
+        background: #2f2c26;
       }
 
       &:first-child::before {
@@ -117,7 +128,8 @@
       transform: rotateZ(180deg);
     }
 
-    .nav-overlay-link, .nav-overlay-sublink {
+    .nav-overlay-link,
+    .nav-overlay-sublink {
       @apply w-full hover:bg-cyNeutral-60;
       user-select: none;
 

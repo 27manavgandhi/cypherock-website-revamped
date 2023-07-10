@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/BlogLayout.astro"
+layout: '@layouts/BlogLayout.astro'
 title: "Audited and Approved: Understanding the Importance of Keylabs' Audit for Cypherock X1"
 description: "Explore the importance of Keylabs' audit for Cypherock X1. Discover how its hardware architecture prevents supply chain compromise and ensures secure storage of your digital assets. Trust in Cypherock's audited and approved hardware wallet for peace of mind..."
-date: "May 30, 2023"
+date: 'May 30, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/audited-and-approved-understanding-the-importance-of-keylabs-audit-for-cypherock-x1/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/audited-and-approved-understanding-the-importance-of-keylabs-audit-for-cypherock-x1/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
 seoTitle: "Audited and Approved: Understanding the Importance of Keylabs' Audit for Cypherock X1"
 seoDescription: "Explore the importance of Keylabs' audit for Cypherock X1. Discover how its hardware architecture prevents supply chain compromise and ensures secure storage of your digital assets. Trust in Cypherock's audited and approved hardware wallet for peace of mind."
@@ -123,7 +123,7 @@ ahead of evolving cybersecurity risks. By continuously improving the
 device\'s security posture, Keylabs ensures that the Cypherock X1
 remains a reliable and trusted key management solution.
 
-[![Cypherock X1 x Keylabs](/assets/images/blogs/keylabs-cypherock.jpeg "Cypherock X1 x Keylabs")](https://www.cypherock.com/keylabs)
+[![Cypherock X1 x Keylabs](/assets/images/blogs/keylabs-cypherock.jpeg 'Cypherock X1 x Keylabs')](https://www.cypherock.com/keylabs)
 
 ## 4. Keylabs\' Audit Process
 
@@ -186,7 +186,7 @@ breaches and cyberattacks. With the Cypherock X1 and Keylabs\' audit,
 organizations can safeguard their sensitive information and establish a
 robust foundation for their overall cybersecurity strategy.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "White Hat Hacking, UBI-based DeFi project, and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'White Hat Hacking, UBI-based DeFi project, and more!'
 date: March 6, 2022
 heroImage: /assets/images/newsletters/white_hat_hacker.jpg
-seoTitle: "White Hat Hacking, UBI-based DeFi project | Cypherock"
-seoDescription: "Discussions for this week revolve around White Hat Hackers’ contribution to safer blockchains, GoodDollar, avoid getting hacked by signature attacks"
+seoTitle: 'White Hat Hacking, UBI-based DeFi project | Cypherock'
+seoDescription: 'Discussions for this week revolve around White Hat Hackers’ contribution to safer blockchains, GoodDollar, avoid getting hacked by signature attacks'
 ---
 
 gm 👋

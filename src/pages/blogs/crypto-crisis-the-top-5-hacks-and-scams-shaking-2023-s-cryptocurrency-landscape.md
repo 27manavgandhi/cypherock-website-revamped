@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
+layout: '@layouts/BlogLayout.astro'
 title: "Crypto Crisis: The Top 5 Hacks and Scams Shaking 2023's Cryptocurrency Landscape"
-description: "Discover the top 5 hacks and scams that are causing a crypto crisis in 2023. Uncover the vulnerabilities in the cryptocurrency landscape and learn how to safeguard yourself from these malicious activities. Stay informed and protect your investments in the ever-evolving world of cryptocurrencies..."
-date: "Jun 28, 2023"
+description: 'Discover the top 5 hacks and scams that are causing a crypto crisis in 2023. Uncover the vulnerabilities in the cryptocurrency landscape and learn how to safeguard yourself from these malicious activities. Stay informed and protect your investments in the ever-evolving world of cryptocurrencies...'
+date: 'Jun 28, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/crypto-crisis-the-top-5-hacks-and-scams-shaking-2023-s-cryptocurrency-landscape/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/crypto-crisis-the-top-5-hacks-and-scams-shaking-2023-s-cryptocurrency-landscape/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
 seoTitle: "Crypto Crisis: The Top 5 Hacks and Scams Shaking 2023's Cryptocurrency Landscape"
-seoDescription: "Discover the top 5 hacks and scams that are causing a crypto crisis in 2023. Uncover the vulnerabilities in the cryptocurrency landscape and learn how to safeguard yourself from these malicious activities. Stay informed and protect your investments in the ever-evolving world of cryptocurrencies."
+seoDescription: 'Discover the top 5 hacks and scams that are causing a crypto crisis in 2023. Uncover the vulnerabilities in the cryptocurrency landscape and learn how to safeguard yourself from these malicious activities. Stay informed and protect your investments in the ever-evolving world of cryptocurrencies.'
 ---
 
 ## Introduction
@@ -163,7 +163,7 @@ individuals and businesses can navigate the crypto landscape with
 increased confidence and minimize the risk of falling victim to
 malicious activities.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/BlogLayout.astro"
+layout: '@layouts/BlogLayout.astro'
 title: "Shamir Secret Sharing in Hardware Wallets: How it Works and Why it's Important"
 description: "Shamir Secret Sharing is a secure and reliable method for storing digital assets. Learn how it works and why it's important to use it in hardware wallets to protect your cryptocurrency..."
-date: "May 11, 2023"
+date: 'May 11, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/shamir-secret-sharing-in-hardware-wallets/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/shamir-secret-sharing-in-hardware-wallets/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
 seoTitle: "Shamir Secret Sharing in Hardware Wallets: How it Works and Why it's Important"
 seoDescription: "Shamir Secret Sharing is a secure and reliable method for storing digital assets. Learn how it works and why it's important to use it in hardware wallets to protect your cryptocurrency."
@@ -161,7 +161,7 @@ and all five shards are required to make a transaction. In the event of
 theft or loss, an attacker would need to obtain three of the five shards
 to gain access to your funds.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 ## V. Comparing Shamir Secret Sharing with Other Security Techniques
 
@@ -318,7 +318,7 @@ value of digital assets, the integration of Shamir Secret Sharing in
 hardware wallets serves as a crucial step towards achieving robust
 security and peace of mind for cryptocurrency users worldwide.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

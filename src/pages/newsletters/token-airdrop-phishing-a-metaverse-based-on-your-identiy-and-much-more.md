@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Token airdrop phishing, a metaverse based on your identiy and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Token airdrop phishing, a metaverse based on your identiy and much more!'
 date: Oct 03, 2022
 heroImage: /assets/images/newsletters/clicked.jpeg
 ---

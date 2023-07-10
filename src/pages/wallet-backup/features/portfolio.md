@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Use Cypherock as your all-in-one crypto portfolio manager"
-description: "Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync."
-date: "November 07, 2022"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Use Cypherock as your all-in-one crypto portfolio manager'
+description: 'Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync.'
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/portfolio.jpeg"
+heroImage: '/assets/images/features/blogs/portfolio.jpeg'
 seoTitle: "Cypherock's All-in-one crypto portfolio manager"
-seoDescription: "Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync."
+seoDescription: 'Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync.'
 noSubscriptionBox: true
 ---
 
@@ -50,18 +50,18 @@ Each of the generated wallets and imported wallets is added in Cypherock X1 and 
 
 ### Case Study:
 
--   Web3 Founder:
+- Web3 Founder:
 
-    Web3 founders usually are in charge of keeping custody of company funds as well as their own personal funds. These lead to confusion and can cause funds to get meshed. To keep the funds independent, founders need to buy a new hardware wallet. To use those two hardware wallets, founders usually buy separate desktops because of being unable to use both of them over a single desktop.
+  Web3 founders usually are in charge of keeping custody of company funds as well as their own personal funds. These lead to confusion and can cause funds to get meshed. To keep the funds independent, founders need to buy a new hardware wallet. To use those two hardware wallets, founders usually buy separate desktops because of being unable to use both of them over a single desktop.
 
-    With Cypherock X1, the process is as simple as buying an X1 and creating two unique wallets, setting up your Cysync, and using both the unique wallets as distinguished portfolios. Users can create sub-portfolios for further dividing their company funds into different sub-portfolios like Marketing funds, development funds, Legal funds,s, etc. Users can use all these sub-portfolios from within their main portfolio.
+  With Cypherock X1, the process is as simple as buying an X1 and creating two unique wallets, setting up your Cysync, and using both the unique wallets as distinguished portfolios. Users can create sub-portfolios for further dividing their company funds into different sub-portfolios like Marketing funds, development funds, Legal funds,s, etc. Users can use all these sub-portfolios from within their main portfolio.
 
--   Personal User:
+- Personal User:
 
-    It is hard to keep your funds safe and independent of each other while using private wallets as a tool for self-custody. This leads to your portfolios like NFTs, DeFi, Trading & Hodling getting intertwingled. Unable to track your portfolios leads to mismanagement of your funds.
+  It is hard to keep your funds safe and independent of each other while using private wallets as a tool for self-custody. This leads to your portfolios like NFTs, DeFi, Trading & Hodling getting intertwingled. Unable to track your portfolios leads to mismanagement of your funds.
 
-    Moreover, with some wallets, users risk getting hacked by indulging in degen activities. In case, hackers are able to fetch private keys of the hacked wallet, these keys can potentially be used to decode keys for all other wallets. Leading to all their wallets being generated with a single seedphrase getting drained.
+  Moreover, with some wallets, users risk getting hacked by indulging in degen activities. In case, hackers are able to fetch private keys of the hacked wallet, these keys can potentially be used to decode keys for all other wallets. Leading to all their wallets being generated with a single seedphrase getting drained.
 
-    Cypherock X1, allows users to generate four unique wallets each with a unique master seedphrase, therefore, one wallet getting hacked doesn't mean the other three get drained too, simply because they are sandboxed from one another.
+  Cypherock X1, allows users to generate four unique wallets each with a unique master seedphrase, therefore, one wallet getting hacked doesn't mean the other three get drained too, simply because they are sandboxed from one another.
 
 Now with Cypherock X1, users do not need four separate pieces of hardware connected to four different devices to manage their portfolio. Users can manage all of their portfolios independently from a single computer and a single Cypherock X1.

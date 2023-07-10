@@ -1,11 +1,11 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "How Cypherock ensures security while being open-source"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'How Cypherock ensures security while being open-source'
 description: "How Cypherock's unique hardware components and infrastructure enables the Cypherock X1 wallet to be open-source and maintain security."
-date: "November 07, 2022"
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/open-source.jpeg"
-seoTitle: "How Cypherock ensures security while being open-source"
+heroImage: '/assets/images/features/blogs/open-source.jpeg'
+seoTitle: 'How Cypherock ensures security while being open-source'
 seoDescription: "How Cypherock's unique hardware components and infrastructure enables the Cypherock X1 wallet to be open-source and maintain security."
 noSubscriptionBox: true
 ---

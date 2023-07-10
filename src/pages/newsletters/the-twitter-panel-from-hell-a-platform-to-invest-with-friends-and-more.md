@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "The Twitter Panel from hell, a platform to invest with friends and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'The Twitter Panel from hell, a platform to invest with friends and more!'
 date: Aug 30, 2022
 heroImage: /assets/images/newsletters/Twitter_Portal.jpeg
-seoTitle: "Twitter Panel from hell, platform to invest with friends"
+seoTitle: 'Twitter Panel from hell, platform to invest with friends'
 seoDescription: "Discussions for this week revolve around The Twitter Panel from hell, Invest in NFTs with friends with Fragments, CIA Officer's guide to staying safe on internet"
 ---
 

@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Nirvana Fi rekt, Tools to raise a Twitter army and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Nirvana Fi rekt, Tools to raise a Twitter army and much more!'
 date: July 31, 2022
 heroImage: /assets/images/newsletters/Flash_Loan_Attack.jpeg
-seoTitle: "Nirvana Fi rekt, Tools to raise a Twitter army and more!"
+seoTitle: 'Nirvana Fi rekt, Tools to raise a Twitter army and more!'
 seoDescription: "Discussions for this week revolve around 'Why flash loans are a bullet to the knee for DeFi' , 'Turn your Discord server into a Tweeting army'"
 ---
 
