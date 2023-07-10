@@ -101,7 +101,7 @@ control their crypto assets effortlessly.
 
 Cypherock X1 also prioritizes user convenience through its unique
 approach to transaction authorization. Instead of the traditional method
-of physically connecting the device to a computer, X1 Cards are
+of physically connecting the device to a computer, X1 Cards are encrypted
 NFC-based smartcards with EAL 6+ secure elements. Which simply means,
 they have the exactly same secure hardware as that of your bank\'s
 credit card.
@@ -178,7 +178,7 @@ further enhances security against unauthorized access.
 
 The user-friendly experience offered by Cypherock X1, from the seamless
 setup process to the intuitive interface and the convenience of the
-CySync app, sets it apart from competitors. The tap-to-authorize NFC
+CySync app, sets it apart from competitors. The tap-to-authorize encrypted NFC
 feature streamlines transaction approvals, eliminating the need for
 physical connections and making it a more convenient option for users.
 
