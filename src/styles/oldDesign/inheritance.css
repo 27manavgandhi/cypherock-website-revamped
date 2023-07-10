@@ -32,7 +32,7 @@
 }
 
 .inheritance-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 50px;
@@ -49,7 +49,7 @@
 }
 
 .inheritance-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 24px;
@@ -89,7 +89,7 @@
 }
 
 .implementation-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 36px;
@@ -105,7 +105,7 @@
 }
 
 .implementation-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bolder;
   font-size: 20px;
@@ -122,7 +122,7 @@
 }
 
 .implementation-sub-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -144,7 +144,7 @@
   background: transparent;
   border: 0;
   outline: none !important;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 14px;
@@ -174,7 +174,7 @@
 
 .inheritance-step__active {
   display: flex;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 20px;
@@ -189,7 +189,7 @@
 }
 
 .inheritance-step__info {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -202,7 +202,7 @@
 
 .inheritance-step__disable {
   display: flex;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 20px;
@@ -234,7 +234,7 @@
 }
 
 .fear-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 36px;
@@ -244,7 +244,7 @@
 }
 
 .fear-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 20px;
@@ -255,7 +255,7 @@
 }
 
 .fear-sub-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -317,7 +317,7 @@
 }
 
 .option-heading {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 36px;
@@ -329,7 +329,7 @@
 }
 
 .option-rate {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 800;
   font-size: 24px;
@@ -341,7 +341,7 @@
 }
 
 .option-condition {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 15px;
@@ -367,7 +367,7 @@
   box-sizing: border-box;
   border-radius: 5px;
   outline: none !important;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 22px;
@@ -384,7 +384,7 @@
   border: 0;
   border-radius: 5px;
   outline: none !important;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 22px;
@@ -394,7 +394,7 @@
 }
 
 .option-info {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -420,7 +420,7 @@
   border-top: 1px solid #efebeb;
   width: 67%;
   height: 60px;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -439,7 +439,7 @@
 }
 
 .all-features__button {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 14px;
@@ -475,7 +475,7 @@
 }
 
 .custom-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 36px;
@@ -485,7 +485,7 @@
 }
 
 .custom-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 20px;
@@ -509,7 +509,7 @@
 }
 
 .beneficiary-sub-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -543,7 +543,7 @@
 }
 
 .respnse-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 36px;
@@ -559,7 +559,7 @@
 }
 
 .respnse-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 900;
   font-size: 20px;
@@ -576,7 +576,7 @@
 }
 
 .respnse-sub-info__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: normal;
   font-size: 18px;
@@ -622,7 +622,7 @@
 }
 
 .questions-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 70px;
@@ -649,7 +649,7 @@
   box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
   border-radius: 4px;
   padding-left: 97px;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 300;
   font-size: 15px;
@@ -667,7 +667,7 @@
   align-items: center;
   width: 80%;
   margin-left: 10%;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 32px;
@@ -684,7 +684,7 @@
   position: relative !important;
   transform: unset !important;
   margin-top: 20px;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 800;
   font-size: 20px;
@@ -716,7 +716,7 @@
 }
 
 .demo-heading__text {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: bold;
   font-size: 50px;
@@ -735,7 +735,7 @@
 }
 
 .demo-button {
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
   font-style: normal;
   font-weight: 600;
   font-size: 22px;

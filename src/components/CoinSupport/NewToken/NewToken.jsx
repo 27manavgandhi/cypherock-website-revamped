@@ -135,7 +135,7 @@ export const NewToken = () => {
                       <input
                         type="text"
                         className="coin-support-new-token__input basis-1/2"
-                        placeholder="Coin Name"
+                        placeholder="Name"
                         value={coins[i].name}
                         onInput={(e) => setCoinName(e.target.value, i)}
                         required
@@ -157,7 +157,7 @@ export const NewToken = () => {
                         {i === 0 ? <span>+</span> : <span>-</span>}
                       </button>
                       <span className="coin-support-new-token__span">
-                        Add another token
+                        Add another coin/token
                       </span>
                     </div>
                   </div>

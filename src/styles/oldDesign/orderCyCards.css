@@ -91,7 +91,7 @@
 }
 
 .frame_1_main_1 {
-  background: url('/assets/ordercycards_frame_1.svg') no-repeat;
+  background: url("/assets/ordercycards_frame_1.svg") no-repeat;
   background-position: bottom right;
   height: 600px;
 }

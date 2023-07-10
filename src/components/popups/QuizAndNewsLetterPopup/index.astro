@@ -1,11 +1,11 @@
 ---
-import "@styles/quizAndNewsletterPopup/index.scss"
+import "@styles/quizAndNewsletterPopup/index.scss";
 ---
 
 <section id="quiz-newsletter-popup"></section>
 
 <script>
-	const popupHtml = `
+  const popupHtml = `
     <div class="quiz-newsletter-popup__bg" id="quiz-newsletter-popup-bg"></div>
     <section class="quiz-newsletter-popup__container">
       <div class="quiz-newsletter-popup__body">
@@ -119,179 +119,174 @@ import "@styles/quizAndNewsletterPopup/index.scss"
         <img class="quiz-newsletter-popup__image" src="/assets/images/popup/device_cards.png" alt="Cypherock X1 Vault and X1 Cards" />
       </div>
     </section>
-  `
+  `;
 
-	const timePopup = false
+  const timePopup = false;
 
-	function handleKeyDown(e) {
-		if (e.code === "Escape") {
-			closePopup()
-		}
-	}
+  function handleKeyDown(e) {
+    if (e.code === "Escape") {
+      closePopup();
+    }
+  }
 
-	function closePopup() {
-		const body = document.getElementsByTagName("body")[0]
-		const element = document.getElementById("quiz-newsletter-popup")
-		element.innerHTML = ""
-		window.removeEventListener("keydown", handleKeyDown)
-		body.style["overflow-y"] = "scroll"
-	}
+  function closePopup() {
+    const body = document.getElementsByTagName("body")[0];
+    const element = document.getElementById("quiz-newsletter-popup");
+    element.innerHTML = "";
+    window.removeEventListener("keydown", handleKeyDown);
+    body.style["overflow-y"] = "scroll";
+  }
 
-	function openPopup() {
-		const body = document.getElementsByTagName("body")[0]
-		const element = document.getElementById("quiz-newsletter-popup")
-		element.innerHTML = popupHtml
-		localStorage.setItem("quiz-newsletter-open-at", new Date().getTime())
+  function openPopup() {
+    const body = document.getElementsByTagName("body")[0];
+    const element = document.getElementById("quiz-newsletter-popup");
+    element.innerHTML = popupHtml;
+    localStorage.setItem("quiz-newsletter-open-at", new Date().getTime());
 
-		const bg = document.getElementById("quiz-newsletter-popup-bg")
-		const closeIcon = document.getElementById("quiz-newsletter-popup-close")
-		closeIcon.onclick = closePopup
-		bg.onclick = closePopup
-		window.addEventListener("keydown", handleKeyDown)
-		body.style["overflow-y"] = "hidden"
-		afterPopupOpen()
-	}
+    const bg = document.getElementById("quiz-newsletter-popup-bg");
+    const closeIcon = document.getElementById("quiz-newsletter-popup-close");
+    closeIcon.onclick = closePopup;
+    bg.onclick = closePopup;
+    window.addEventListener("keydown", handleKeyDown);
+    body.style["overflow-y"] = "hidden";
+    afterPopupOpen();
+  }
 
-	function afterPopupOpen() {
-		const form = document.getElementById("quiz-and-newsletter-form")
-		const btn = document.getElementById("quiz-and-newsletter-submit")
-		const input = document.getElementById("quiz-and-newsletter-email")
-		const loader = document.getElementById(
-			"quiz-and-newsletter-submit-loader"
-		)
-		const text = document.getElementById("quiz-and-newsletter-submit-text")
+  function afterPopupOpen() {
+    const form = document.getElementById("quiz-and-newsletter-form");
+    const btn = document.getElementById("quiz-and-newsletter-submit");
+    const input = document.getElementById("quiz-and-newsletter-email");
+    const loader = document.getElementById("quiz-and-newsletter-submit-loader");
+    const text = document.getElementById("quiz-and-newsletter-submit-text");
 
-		let isLoading = false
+    let isLoading = false;
 
-		function showLoading() {
-			if (isLoading) {
-				text.className = text.className + " hidden"
-				loader.className = loader.className.replace("hidden", "")
-				btn.disabled = true
-			} else {
-				loader.className = loader.className + " hidden"
-				text.className = text.className.replace("hidden", "")
-				btn.disabled = false
-			}
-		}
+    function showLoading() {
+      if (isLoading) {
+        text.className = text.className + " hidden";
+        loader.className = loader.className.replace("hidden", "");
+        btn.disabled = true;
+      } else {
+        loader.className = loader.className + " hidden";
+        text.className = text.className.replace("hidden", "");
+        btn.disabled = false;
+      }
+    }
 
-		async function onSubmit(e) {
-			e.preventDefault()
+    async function onSubmit(e) {
+      e.preventDefault();
 
-			if (isLoading) return
-			isLoading = true
-			showLoading()
+      if (isLoading) return;
+      isLoading = true;
+      showLoading();
 
-			try {
-				const email = input.value
-				const data = { email: email }
+      try {
+        const email = input.value;
+        const data = { email: email };
 
-				let response = await fetch(
-					"https://quiz.cypherock.com/contact-list",
-					{
-						method: "POST",
-						headers: {
-							"Content-Type": "application/json;charset=utf-8",
-						},
-						body: JSON.stringify(data),
-					}
-				)
+        let response = await fetch("https://quiz.cypherock.com/contact-list", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json;charset=utf-8",
+          },
+          body: JSON.stringify(data),
+        });
 
-				if (response.ok) {
-					input.value = ""
-					window.showSnackbar(
-						"Successfully Subscribed. Thanks for Subscribing :)",
-						"success"
-					)
-					sessionStorage.setItem("subs", "true")
-				} else {
-					window.showSnackbar(
-						"Some Error Occured. Please Try Again Later :(",
-						"error"
-					)
-				}
-			} catch (error) {
-				console.error(error)
-				window.showSnackbar(
-					"Some Error Occured. Please Try Again Later :(",
-					"error"
-				)
-			} finally {
-				isLoading = false
-				showLoading()
-			}
-		}
+        if (response.ok) {
+          input.value = "";
+          window.showSnackbar(
+            "Successfully Subscribed. Thanks for Subscribing :)",
+            "success"
+          );
+          sessionStorage.setItem("subs", "true");
+        } else {
+          window.showSnackbar(
+            "Some Error Occured. Please Try Again Later :(",
+            "error"
+          );
+        }
+      } catch (error) {
+        console.error(error);
+        window.showSnackbar(
+          "Some Error Occured. Please Try Again Later :(",
+          "error"
+        );
+      } finally {
+        isLoading = false;
+        showLoading();
+      }
+    }
 
-		form.addEventListener("submit", onSubmit)
-	}
+    form.addEventListener("submit", onSubmit);
+  }
 
-	const handleOpenPopupTrigger = () => {
-		const lastCount = sessionStorage.getItem("countPopped")
-		const isSubscribed = sessionStorage.getItem("subs")
+  const handleOpenPopupTrigger = () => {
+    const lastCount = sessionStorage.getItem("countPopped");
+    const isSubscribed = sessionStorage.getItem("subs");
 
-		if (lastCount === null) {
-			sessionStorage.setItem("countPopped", 1)
-			if (isSubscribed !== "true") {
-				openPopup()
-			}
-		} else {
-			const count = parseInt(sessionStorage.getItem("countPopped"))
-			sessionStorage.setItem("countPopped", count + 1)
-			if (count < 1) {
-				if (isSubscribed !== "true") {
-					openPopup()
-				}
-			}
-		}
-	}
+    if (lastCount === null) {
+      sessionStorage.setItem("countPopped", 1);
+      if (isSubscribed !== "true") {
+        openPopup();
+      }
+    } else {
+      const count = parseInt(sessionStorage.getItem("countPopped"));
+      sessionStorage.setItem("countPopped", count + 1);
+      if (count < 1) {
+        if (isSubscribed !== "true") {
+          openPopup();
+        }
+      }
+    }
+  };
 
-	function onInactive(cb, ms) {
-		var wait = setTimeout(cb, ms)
+  function onInactive(cb, ms) {
+    var wait = setTimeout(cb, ms);
 
-		function onAcitivity() {
-			clearTimeout(wait)
-			wait = setTimeout(cb, ms)
-		}
+    function onAcitivity() {
+      clearTimeout(wait);
+      wait = setTimeout(cb, ms);
+    }
 
-		document.addEventListener("scroll", onAcitivity)
-		document.addEventListener("mousemove", onAcitivity)
-		document.addEventListener("mousedown", onAcitivity)
-		document.addEventListener("mouseup", onAcitivity)
-		document.addEventListener("keydown", onAcitivity)
-		document.addEventListener("keyup", onAcitivity)
-		document.addEventListener("focus", onAcitivity)
-	}
+    document.addEventListener("scroll", onAcitivity);
+    document.addEventListener("mousemove", onAcitivity);
+    document.addEventListener("mousedown", onAcitivity);
+    document.addEventListener("mouseup", onAcitivity);
+    document.addEventListener("keydown", onAcitivity);
+    document.addEventListener("keyup", onAcitivity);
+    document.addEventListener("focus", onAcitivity);
+  }
 
-	let reachedBottom = false
-	let prevHeight = 0
-	let isTriggred = false
+  let reachedBottom = false;
+  let prevHeight = 0;
+  let isTriggred = false;
 
-	function onScroll() {
-		const scrollHeight = window.pageYOffset
-		const totalHeight = document.documentElement.scrollHeight
+  function onScroll() {
+    const scrollHeight = window.pageYOffset;
+    const totalHeight = document.documentElement.scrollHeight;
 
-		if (!reachedBottom) {
-			reachedBottom = totalHeight <= scrollHeight * 1.1
-		}
+    if (!reachedBottom) {
+      reachedBottom = totalHeight <= scrollHeight * 1.1;
+    }
 
-		if (
-			reachedBottom &&
-			prevHeight > scrollHeight &&
-			scrollHeight < totalHeight * 0.9 &&
-			!isTriggred
-		) {
-			isTriggred = true
-			handleOpenPopupTrigger()
-		}
+    if (
+      reachedBottom &&
+      prevHeight > scrollHeight &&
+      scrollHeight < totalHeight * 0.9 &&
+      !isTriggred
+    ) {
+      isTriggred = true;
+      handleOpenPopupTrigger();
+    }
 
-		prevHeight = scrollHeight
-	}
+    prevHeight = scrollHeight;
+  }
 
-	setTimeout(() => {
-		document.addEventListener("scroll", onScroll)
-	}, 2000)
+  setTimeout(() => {
+    document.addEventListener("scroll", onScroll);
+  }, 2000);
 
-	setTimeout(() => {
-		onInactive(handleOpenPopupTrigger, 30000)
-	}, 30 * 1000)
+  setTimeout(() => {
+    onInactive(handleOpenPopupTrigger, 30000);
+  }, 30 * 1000);
 </script>

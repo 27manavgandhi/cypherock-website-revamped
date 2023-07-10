@@ -523,17 +523,12 @@ p.post-text {
   }
 }
 
-
-.table_seedPhraseBlog{
-    border: 1px solid black;
-    border-collapse: collapse;
-  
-}
-
-.table_cypherock-x1-traditional-wallet{
+.table_seedPhraseBlog {
   border: 1px solid black;
   border-collapse: collapse;
-
 }
 
-
+.table_cypherock-x1-traditional-wallet {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
