@@ -133,9 +133,8 @@
         }
 
         .seed-phrase-not-with-us-keyframes-item__description {
-          @apply text-[#EEE8DB] text-xl text-center;
-          @apply sm:text-[28px];
-          @apply lg:text-left lg:text-[46px] lg:leading-[60px];
+          @apply text-[#EEE8DB] text-[28px] text-center;
+          @apply lg:text-left sm:text-[46px] sm:leading-[60px];
         }
       }
     }

@@ -25,7 +25,8 @@
       }
 
       .seed-phrase-features__caption {
-        @apply text-[40px] text-gradient-silver text-center mt-[208px] mb-[96px];
+        @apply text-[40px] text-gradient-silver text-center font-medium mt-28 mb-12 leading-9;
+        @apply md:mt-56 md:mb-24 md:leading-normal;
       }
 
       .seed-phrase-features__graphics {

@@ -24,7 +24,8 @@
         @apply flex-row;
 
         .works-with__icons-item {
-          @apply mr-0 h-[42px] w-auto;
+          @apply mr-0 h-[34px] w-auto;
+          @apply lg:h-[42px];
           @apply lg:mr-4 lg:mb-0;
 
           &:last-child {
