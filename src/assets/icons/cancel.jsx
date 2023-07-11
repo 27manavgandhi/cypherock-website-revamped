@@ -1,6 +1,6 @@
-import SvgIcon from "@mui/material/SvgIcon";
+import SvgIcon from '@mui/material/SvgIcon';
 
-export default (props) => (
+export default props => (
   <SvgIcon viewBox="0 0 35 35" style={props.style}>
     <circle cx="17.5" cy="17.5" r="16.5" stroke="#303C42" strokeWidth="2" />
     <line

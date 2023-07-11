@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Unleashing the Potential of Web3: Decentralization and Its Impact on User Control"
-description: "Decentralization has the potential to unlock a new era of innovation on the web. Learn how Web3 is already changing the user experience, and how developers can use decentralization to create new tools, services, and business models that will benefit users..."
-date: "May 24, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Unleashing the Potential of Web3: Decentralization and Its Impact on User Control'
+description: 'Decentralization has the potential to unlock a new era of innovation on the web. Learn how Web3 is already changing the user experience, and how developers can use decentralization to create new tools, services, and business models that will benefit users...'
+date: 'May 24, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/unleashing-the-potential-of-web3/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/unleashing-the-potential-of-web3/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Unleashing the Potential of Web3: Decentralization and Its Impact on User Control"
-seoDescription: "Decentralization has the potential to unlock a new era of innovation on the web. Learn how Web3 is already changing the user experience, and how developers can use decentralization to create new tools, services, and business models that will benefit users."
+seoTitle: 'Unleashing the Potential of Web3: Decentralization and Its Impact on User Control'
+seoDescription: 'Decentralization has the potential to unlock a new era of innovation on the web. Learn how Web3 is already changing the user experience, and how developers can use decentralization to create new tools, services, and business models that will benefit users.'
 ---
 
 ## Introduction
@@ -441,7 +441,7 @@ user-centric internet. As we navigate the future, Web3 holds the promise
 of unleashing the full potential of the internet and empowering
 individuals to have greater control over their online lives.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

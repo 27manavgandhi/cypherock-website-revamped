@@ -1,4 +1,4 @@
-@use "./global.scss";
+@use './global.scss';
 
 /**
   * For use in Popups/Video/index.astro component.
@@ -16,7 +16,7 @@
     -webkit-backdrop-filter: blur(8px);
     @apply p-[10px] flex-center;
 
-    .video-popup__heading-container{
+    .video-popup__heading-container {
       @apply flex justify-end mb-8;
     }
 

@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Software wallet stores private key in plain text, Sleep-to-earn and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Software wallet stores private key in plain text, Sleep-to-earn and much more!'
 date: Aug 07, 2022
 heroImage: /assets/images/newsletters/slope_Finance.jpeg
-seoTitle: "Software wallet stores pvt key in plain text, Sleep-to-earn"
-seoDescription: "Discussions for this week revolve around Got your keys? Still not your crypto - Solana private keys gone, Sleep-to-Earn with Sleepagotchi, crypto cards in EU"
+seoTitle: 'Software wallet stores pvt key in plain text, Sleep-to-earn'
+seoDescription: 'Discussions for this week revolve around Got your keys? Still not your crypto - Solana private keys gone, Sleep-to-Earn with Sleepagotchi, crypto cards in EU'
 ---
 
 gm 👋

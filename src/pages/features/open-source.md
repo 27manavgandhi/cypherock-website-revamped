@@ -1,11 +1,11 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "How Cypherock ensures security while being open-source"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'How Cypherock ensures security while being open-source'
 description: "How Cypherock's unique hardware components and infrastructure enables the Cypherock X1 wallet to be open-source and maintain security."
-date: "November 07, 2022"
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/open-source.jpeg"
-seoTitle: "How Cypherock ensures security while being open-source"
+heroImage: '/assets/images/features/blogs/open-source.jpeg'
+seoTitle: 'How Cypherock ensures security while being open-source'
 seoDescription: "How Cypherock's unique hardware components and infrastructure enables the Cypherock X1 wallet to be open-source and maintain security."
 noSubscriptionBox: true
 ---
@@ -26,4 +26,4 @@ To mitigate security risks, crypto wallets take the closed-source approach and u
 
 Cypherock X1 has a unique architecture when it comes to managing private keys because, unlike other wallets, the private key does not suffer from a single point of failure. Cypherock uses an algorithm called Shamir Secret Sharing that splits the private key upon wallet creation into 5 shards, which are independently stored on 5 hardware components - the X1 wallet and 4 X1 cards. Each individual component has a secure element, but their nature in regard to NDAs is different. The X1 wallet utilizes a secure element called ATECC608A which does not require NDAs to be signed by Cypherock whereas, the X1 cards possess an EAL5+ secure element which does require NDAs to be signed by Cypherock but is significantly proven to be more secure than ATECC608A.
 
-The advantage of this architecture is that Cypherock can make the X1 wallet code open for review while keeping the code for the X1 cards proprietary. Making the X1 wallet open source ensures that anyone can verify the wallet operations performed with the private keys while ensuring that 4 out of 5 shards are stored securely on the 4 X1 cards which have EAL 5+ secure elements. Hence, any associated risks of being open source become futile for the Crypto private keys secured through Cypherock. Since the private keys are sharded into the X1 wallet alongside the X1 cards, keeping the X1 card code proprietary, and not upgradeable helps Cypherock be open source, as well as secure.
+The advantage of this architecture is that Cypherock can make the X1 wallet code open for review while keeping the code for the X1 cards proprietary. Making the X1 wallet open source ensures that anyone can verify the wallet operations performed with the private keys while ensuring that 4 out of 5 shards are stored securely on the 4 X1 cards which have EAL 6+ secure elements. Hence, any associated risks of being open source become futile for the Crypto private keys secured through Cypherock. Since the private keys are sharded into the X1 wallet alongside the X1 cards, keeping the X1 card code proprietary, and not upgradeable helps Cypherock be open source, as well as secure.

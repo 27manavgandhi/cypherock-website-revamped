@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Criminal activity revealed through Telegram snooping, Bloomberg terminals for your NFTs and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Criminal activity revealed through Telegram snooping, Bloomberg terminals for your NFTs and more!'
 date: June 15, 2022
 heroImage: /assets/images/newsletters/cybercity.png
-seoTitle: "Criminal activity on Telegram, Bloomberg terminals for NFTs"
+seoTitle: 'Criminal activity on Telegram, Bloomberg terminals for NFTs'
 seoDescription: "Discussions for this week revolve around Discord and Telegram are the backbone of web3 communities. But, are they safe? , Curio - The NFT tool you'll enjoy"
 ---
 

@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Not so stablecoin, the new standard of web3 marketing, and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Not so stablecoin, the new standard of web3 marketing, and much more!'
 date: Aug 16, 2022
 heroImage: /assets/images/newsletters/Acala_Ausd.png
-seoTitle: "Not so stablecoin, new standard of web3 marketing, and more"
-seoDescription: "Discussions for this week revolve around Acala Network compromised, hackers try to steal ~$1.2B , Airdropr: The marketing stack made for web3"
+seoTitle: 'Not so stablecoin, new standard of web3 marketing, and more'
+seoDescription: 'Discussions for this week revolve around Acala Network compromised, hackers try to steal ~$1.2B , Airdropr: The marketing stack made for web3'
 ---
 
 gm 👋

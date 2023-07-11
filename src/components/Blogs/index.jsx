@@ -1,8 +1,8 @@
-import React from "react";
-import OpenInNewIcon from "@mui/icons-material/OpenInNew";
-import ArrowRightAltIcon from "@mui/icons-material/ArrowRightAlt";
+import React from 'react';
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
+import ArrowRightAltIcon from '@mui/icons-material/ArrowRightAlt';
 
-import { Grid } from "@mui/material";
+import { Grid } from '@mui/material';
 
 export default function Blogs({ posts }) {
   const [sortedIndices, setSortedIndices] = React.useState([]);
@@ -11,7 +11,7 @@ export default function Blogs({ posts }) {
     let dates = [];
     posts.map((post, index) => {
       const { frontmatter: meta } = post;
-      const datex = meta.date + " 00:00:00";
+      const datex = meta.date + ' 00:00:00';
       dates.push([index, new Date(datex)]);
     });
 
@@ -28,7 +28,7 @@ export default function Blogs({ posts }) {
         <div className="blog-frame">
           <div className="blog-frame__container-div">
             <div className="blog-heading-div">
-              <h1 className={"blog-heading"}>Cypherock Blog</h1>
+              <h1 className={'blog-heading'}>Cypherock Blog</h1>
             </div>
             {sortedIndices.map((indice, index) => {
               if (index === 0) {
@@ -58,7 +58,7 @@ export default function Blogs({ posts }) {
                           </div>
                           <div className="blog-time__limit">
                             <img src="/assets/images/blogs/timer.svg" />
-                            <span style={{ marginLeft: "5px" }}>
+                            <span style={{ marginLeft: '5px' }}>
                               {meta.readTime} min read
                             </span>
                           </div>
@@ -72,12 +72,12 @@ export default function Blogs({ posts }) {
                         <a className="open-blog__button cool-link" href={url}>
                           <OpenInNewIcon
                             style={{
-                              fill: "#DAA147",
-                              fontSize: "30px",
-                              marginTop: -3,
+                              fill: '#DAA147',
+                              fontSize: '30px',
+                              marginTop: -3
                             }}
                           />
-                          <span style={{ marginLeft: "20px" }}>Know More</span>
+                          <span style={{ marginLeft: '20px' }}>Know More</span>
                         </a>
                       </div>
                     </a>
@@ -86,7 +86,7 @@ export default function Blogs({ posts }) {
               }
             })}
 
-            <div className={"blogs-menu"}>
+            <div className={'blogs-menu'}>
               {/*
                 <StyledTabs value={value} onChange={handleChange} aria-label="styled tabs example">
                   <StyledTab label="All" />
@@ -97,7 +97,7 @@ export default function Blogs({ posts }) {
               <Grid
                 container
                 spacing={3}
-                style={{ padding: "20px 0px !important" }}
+                style={{ padding: '20px 0px !important' }}
               >
                 {sortedIndices.map((indice, index) => {
                   if (index !== 0) {
@@ -113,13 +113,13 @@ export default function Blogs({ posts }) {
                             <h3 className="post-text">{meta.title}</h3>
                             <p
                               className="post-text"
-                              style={{ color: "#E0B36A" }}
+                              style={{ color: '#E0B36A' }}
                             >
                               {meta.date}
                             </p>
                             <p className="post-text">{meta.description}</p>
                             <a href={url} className="post-link cool-link">
-                              {" "}
+                              {' '}
                               Read More
                               <ArrowRightAltIcon className="read-more-arrow" />
                             </a>

@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Cypherock Security Digest - PAID Network Crypto Hack, NFT sells for almost $70 Million and many more"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Cypherock Security Digest - PAID Network Crypto Hack, NFT sells for almost $70 Million and many more'
 date: March 14, 2021
 heroImage: /assets/images/newsletters/paid_network_attack.jpg
-seoTitle: "PAID Network Crypto Hack, NFT sells for almost $70 Million"
-seoDescription: "Discussions for this week revolve around PAID Network Attack Postmortem, Beeple NFT Sells For $69.3 Million, blockchain based Dapps, NFT Madness"
+seoTitle: 'PAID Network Crypto Hack, NFT sells for almost $70 Million'
+seoDescription: 'Discussions for this week revolve around PAID Network Attack Postmortem, Beeple NFT Sells For $69.3 Million, blockchain based Dapps, NFT Madness'
 ---
 
 Hi,

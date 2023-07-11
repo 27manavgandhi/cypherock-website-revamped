@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "NFTs and the Future of Virtual Reality: Exploring the Synergy"
-description: "Unlock the boundless possibilities of NFTs and immerse yourself in the future of virtual reality! Delve into the captivating synergy between NFT technology and the virtual realm, discovering how they revolutionize experiences..."
-date: "Jun 17, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'NFTs and the Future of Virtual Reality: Exploring the Synergy'
+description: 'Unlock the boundless possibilities of NFTs and immerse yourself in the future of virtual reality! Delve into the captivating synergy between NFT technology and the virtual realm, discovering how they revolutionize experiences...'
+date: 'Jun 17, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/nfts-and-the-future-of-virtual-reality-exploring-the-synergy/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/nfts-and-the-future-of-virtual-reality-exploring-the-synergy/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "NFTs and the Future of Virtual Reality: Exploring the Synergy"
-seoDescription: "Unlock the boundless possibilities of NFTs and immerse yourself in the future of virtual reality! Delve into the captivating synergy between NFT technology and the virtual realm, discovering how they revolutionize experiences."
+seoTitle: 'NFTs and the Future of Virtual Reality: Exploring the Synergy'
+seoDescription: 'Unlock the boundless possibilities of NFTs and immerse yourself in the future of virtual reality! Delve into the captivating synergy between NFT technology and the virtual realm, discovering how they revolutionize experiences.'
 ---
 
 ## Introduction
@@ -176,7 +176,7 @@ users alike. The future of NFTs and VR is undoubtedly exciting,
 promising a new era of immersive, interconnected, and monetizable
 virtual experiences.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

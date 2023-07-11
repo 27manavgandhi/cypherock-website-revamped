@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 @layer components {
   .seed-phrase-safest-web3__wrapper {
     @apply bg-[#231E1A];
@@ -44,7 +44,7 @@
       @apply xl:basis-1/3 xl:mr-4 xl:mb-0;
 
       .seed-phrase-safest-web3-card__description {
-        @apply text-[#92B199];
+        @apply text-[#8B8682];
       }
     }
 
@@ -57,7 +57,7 @@
       }
 
       .seed-phrase-safest-web3-card__description {
-        @apply text-[#AB92B1];
+        @apply text-[#8B8682];
       }
 
       .seed-phrase-safest-web3-card__text-container {

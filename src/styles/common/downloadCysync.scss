@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 /**
   * For use in Home/CySync/index.astro component.
@@ -10,7 +10,7 @@
       @apply px-[32px] py-[64px] gap-[16px];
       @apply sm:px-[40px] sm:py-[104px] sm:gap-[64px];
       @apply xl:px-[156px];
-      
+
       .download-cysync__title {
         @apply text-gradient-silver;
         @apply text-[48px] font-bold text-center;

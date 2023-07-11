@@ -1,46 +1,47 @@
 ---
-import "@styles/common/navbar.scss";
+import '@styles/common/navbar.scss';
 
 const links = [
   {
-    name: "Product",
-    link: "https://store.cypherock.com#wallet",
+    name: 'Product',
+    link: 'https://store.cypherock.com#wallet'
   },
   {
-    name: "How it Works",
-    link: "/how-it-works",
+    name: 'How it Works',
+    link: '/how-it-works'
   },
   {
-    name: "Features",
-    link: "/features",
+    name: 'Features',
+    link: '/features'
   },
   {
-    name: "Docs",
-    link: "https://cypherock.gitbook.io/cypherock/",
-    external: true,
+    name: 'Docs',
+    link: 'https://cypherock.gitbook.io/cypherock/',
+    external: true
   },
   {
-    name: "FAQs",
-    link: "/faq",
+    name: 'FAQs',
+    link: '/faq'
   },
   {
-    name: "Is my Crypto Secure?",
-    link: "https://quiz.cypherock.com/",
-  },
+    name: 'Is my Crypto Secure?',
+    link: 'https://quiz.cypherock.com/',
+    external: true
+  }
 ];
 
 const {
   hideOtherLinks,
   usecases = [
     {
-      name: "Wallet Backup",
-      link: "/wallet-backup",
+      name: 'Wallet Backup',
+      link: '/wallet-backup'
     },
     {
-      name: "Portfolio Management",
-      link: "/portfolio-management",
-    },
-  ],
+      name: 'Portfolio Management',
+      link: '/portfolio-management'
+    }
+  ]
 } = Astro.props;
 ---
 
@@ -57,10 +58,10 @@ const {
     <div class="flex-center flex-1 xl:flex hidden">
       <ul
         class={`flex-1 flex ${
-          hideOtherLinks ? "justify-end" : "justify-center"
+          hideOtherLinks ? 'justify-end' : 'justify-center'
         } relative mx-10`}
       >
-        <li class={"nav-item"} id="usecase-dropdown-container">
+        <li class={'nav-item'} id="usecase-dropdown-container">
           <input
             class="hidden"
             type="checkbox"
@@ -79,11 +80,11 @@ const {
             id="usecases"
             class="nav-item__dropdown"
             style={hideOtherLinks
-              ? { right: "-8px", left: "auto" }
-              : { left: "0", right: "auto" }}
+              ? { right: '-8px', left: 'auto' }
+              : { left: '0', right: 'auto' }}
           >
             {
-              usecases.map((usecase) => (
+              usecases.map(usecase => (
                 <a
                   key={usecase.link}
                   href={usecase.link}
@@ -101,13 +102,13 @@ const {
             links.map((elem, index) => (
               <li
                 class={
-                  /*index === links.length - 1 ? "nav-item-last" : */ "nav-item"
+                  /*index === links.length - 1 ? "nav-item-last" : */ 'nav-item'
                 }
               >
                 <a
                   tabindex="0"
                   href={elem.link}
-                  target={elem.external ? "_blank" : ""}
+                  target={elem.external ? '_blank' : ''}
                 >
                   {elem.name}
                 </a>
@@ -177,12 +178,12 @@ const {
               checked
             />
             <label class="nav-overlay-dropdown" for="overlay-dropdown-checkbox">
-              <span>Use Cases</span>
+              <span>Other Use Cases</span>
               <img src="/assets/icons/down-chevron.svg" />
             </label>
             <ul id="overlay-dropdown">
               {
-                usecases.map((usecase) => (
+                usecases.map(usecase => (
                   <li class="nav-overlay-sublink">
                     <a href={usecase.link} target="_blank">
                       {usecase.name}
@@ -194,9 +195,9 @@ const {
           </li>
           {
             !hideOtherLinks &&
-              links.map((elem) => (
+              links.map(elem => (
                 <li class="nav-overlay-link">
-                  <a href={elem.link} target={elem.external ? "_blank" : ""}>
+                  <a href={elem.link} target={elem.external ? '_blank' : ''}>
                     {elem.name}
                   </a>
                 </li>
@@ -216,38 +217,38 @@ const {
 </nav>
 
 <script>
-  const overlayDropdown = document.querySelector("#overlay-dropdown");
+  const overlayDropdown = document.querySelector('#overlay-dropdown');
   const overlayDropdownCheckbox = document.querySelector(
-    "#overlay-dropdown-checkbox"
+    '#overlay-dropdown-checkbox'
   );
 
-  overlayDropdownCheckbox.addEventListener("change", (event) => {
+  overlayDropdownCheckbox.addEventListener('change', event => {
     if (overlayDropdownCheckbox.checked) {
-      overlayDropdown.style.display = "initial";
+      overlayDropdown.style.display = 'initial';
     } else {
-      overlayDropdown.style.display = "none";
+      overlayDropdown.style.display = 'none';
     }
   });
 </script>
 
 <script>
   const usecaseDropdownCheckbox = document.getElementById(
-    "usecase-dropdown-checkbox"
+    'usecase-dropdown-checkbox'
   );
   const usecaseDropdownContainer = document.querySelector(
-    "#usecase-dropdown-container"
+    '#usecase-dropdown-container'
   );
-  const usecases = document.querySelector("#usecases");
-  const usecasesBtn = document.querySelector("#usecase-btn");
+  const usecases = document.querySelector('#usecases');
+  const usecasesBtn = document.querySelector('#usecase-btn');
 
   function handleDropdownCheckboxChange(event) {
     event.preventDefault();
     event.stopPropagation();
     if (usecaseDropdownCheckbox.checked) {
-      usecases.style.display = "flex";
+      usecases.style.display = 'flex';
       usecases.children[0].focus();
     } else {
-      usecases.style.display = "none";
+      usecases.style.display = 'none';
     }
   }
 
@@ -263,22 +264,22 @@ const {
   }
 
   usecaseDropdownCheckbox.addEventListener(
-    "change",
+    'change',
     handleDropdownCheckboxChange
   );
-  document.addEventListener("click", handleDocumentClick);
+  document.addEventListener('click', handleDocumentClick);
 </script>
 
 <script>
   let isOpen = false;
 
-  const openBtn = document.getElementById("nav-ham");
-  const closeBtn = document.getElementById("nav-close");
+  const openBtn = document.getElementById('nav-ham');
+  const closeBtn = document.getElementById('nav-close');
 
   function applyNavChange() {
-    const overlayBg = document.getElementById("nav-overlay-bg");
-    const overlayContainer = document.getElementById("nav-overlay-container");
-    const bodyTags = document.getElementsByTagName("body");
+    const overlayBg = document.getElementById('nav-overlay-bg');
+    const overlayContainer = document.getElementById('nav-overlay-container');
+    const bodyTags = document.getElementsByTagName('body');
     let body;
 
     if (bodyTags && bodyTags.length > 0) {
@@ -286,34 +287,34 @@ const {
     }
 
     if (isOpen) {
-      overlayBg.classList.remove("hidden");
-      overlayBg.classList.remove("nav-overlay-animate-out");
+      overlayBg.classList.remove('hidden');
+      overlayBg.classList.remove('nav-overlay-animate-out');
 
-      overlayBg.classList.add("flex");
-      overlayBg.classList.add("nav-overlay-animate-in");
+      overlayBg.classList.add('flex');
+      overlayBg.classList.add('nav-overlay-animate-in');
 
-      overlayContainer.classList.remove("hidden");
-      overlayContainer.classList.remove("nav-overlay-animate-out");
+      overlayContainer.classList.remove('hidden');
+      overlayContainer.classList.remove('nav-overlay-animate-out');
 
-      overlayContainer.classList.add("flex");
-      overlayContainer.classList.add("nav-overlay-animate-in");
+      overlayContainer.classList.add('flex');
+      overlayContainer.classList.add('nav-overlay-animate-in');
 
-      body.classList.add("noscroll");
+      body.classList.add('noscroll');
     } else {
-      body.classList.remove("noscroll");
+      body.classList.remove('noscroll');
 
-      overlayBg.classList.remove("nav-overlay-animate-in");
-      overlayBg.classList.add("nav-overlay-animate-out");
+      overlayBg.classList.remove('nav-overlay-animate-in');
+      overlayBg.classList.add('nav-overlay-animate-out');
 
-      overlayContainer.classList.remove("nav-overlay-animate-in");
-      overlayContainer.classList.add("nav-overlay-animate-out");
+      overlayContainer.classList.remove('nav-overlay-animate-in');
+      overlayContainer.classList.add('nav-overlay-animate-out');
 
       setTimeout(() => {
-        overlayBg.classList.remove("flex");
-        overlayBg.classList.add("hidden");
+        overlayBg.classList.remove('flex');
+        overlayBg.classList.add('hidden');
 
-        overlayContainer.classList.remove("flex");
-        overlayContainer.classList.add("hidden");
+        overlayContainer.classList.remove('flex');
+        overlayContainer.classList.add('hidden');
       }, 200);
     }
   }

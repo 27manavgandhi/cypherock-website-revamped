@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Self-Custody, Web3 mobile phones and everything in the middle"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Self-Custody, Web3 mobile phones and everything in the middle'
 date: June 28, 2022
 heroImage: /assets/images/newsletters/EUflag.png
-seoTitle: "Self-Custody, Web3 mobile phones and everything | Cypherock"
-seoDescription: "Discussions for this week revolve around Discussion about crypto on self custody - EU Regulations and Centralised Exchange activity, Missed call from Solana"
+seoTitle: 'Self-Custody, Web3 mobile phones and everything | Cypherock'
+seoDescription: 'Discussions for this week revolve around Discussion about crypto on self custody - EU Regulations and Centralised Exchange activity, Missed call from Solana'
 ---
 
 gm 👋

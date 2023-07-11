@@ -16,7 +16,9 @@ const { title, image, description, link, actionText } = Astro.props;
       <img class="hero-hackable-card__heading-image" src={image} />
     </div>
     <div class="hero-hackable-card__heading-text-container">
-      <h2 class="hero-hackable-card__heading-text" set:html={title}></h2>
+      <a href={link} target="_blank">
+        <h2 class="hero-hackable-card__heading-text" set:html={title}></h2>
+      </a>
       <div class="hero-hackable-card__heading-underline"></div>
     </div>
   </div>

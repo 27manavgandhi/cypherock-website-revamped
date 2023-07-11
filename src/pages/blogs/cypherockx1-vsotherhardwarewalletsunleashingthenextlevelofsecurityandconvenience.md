@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Cypherock X1 vs Other Hardware Wallets: Unleashing the Next Level of Security and Convenience"
-description: "Meta Description: Discover the key differences between Cypherock and other hardware wallets in this informative blog post. Explore the unique features, security measures, and user experience of both options to make an informed decision for safeguarding your cryptocurrencies. Find out which hardware wallet offers the superior protection, ease of use, and peace of mind for your digital assets..."
-date: "Jun 13, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Cypherock X1 vs Other Hardware Wallets: Unleashing the Next Level of Security and Convenience'
+description: 'Meta Description: Discover the key differences between Cypherock and other hardware wallets in this informative blog post. Explore the unique features, security measures, and user experience of both options to make an informed decision for safeguarding your cryptocurrencies. Find out which hardware wallet offers the superior protection, ease of use, and peace of mind for your digital assets...'
+date: 'Jun 13, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/cypherockx1-vsotherhardwarewalletsunleashingthenextlevelofsecurityandconvenience/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/cypherockx1-vsotherhardwarewalletsunleashingthenextlevelofsecurityandconvenience/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Cypherock X1 vs Other Hardware Wallets: Unleashing the Next Level of Security and Convenience"
-seoDescription: "Meta Description: Discover the key differences between Cypherock and other hardware wallets in this informative blog post. Explore the unique features, security measures, and user experience of both options to make an informed decision for safeguarding your cryptocurrencies. Find out which hardware wallet offers the superior protection, ease of use, and peace of mind for your digital assets."
+seoTitle: 'Cypherock X1 vs Other Hardware Wallets: Unleashing the Next Level of Security and Convenience'
+seoDescription: 'Meta Description: Discover the key differences between Cypherock and other hardware wallets in this informative blog post. Explore the unique features, security measures, and user experience of both options to make an informed decision for safeguarding your cryptocurrencies. Find out which hardware wallet offers the superior protection, ease of use, and peace of mind for your digital assets.'
 ---
 
 ## Introduction
@@ -270,7 +270,7 @@ your crypto holdings remain safe, secure, and easily accessible.
 Invest in the future of crypto security with Cypherock X1 and take
 control of your digital assets like never before.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

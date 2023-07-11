@@ -1,15 +1,15 @@
 ---
 // Old Design, need to be replaced
-import "@styles/oldDesign/app.css";
-import allSeo from "@utils/seo";
-import Layout from "@layouts/DefaultLayout.astro";
+import '@styles/oldDesign/app.css';
+import allSeo from '@utils/seo';
+import Layout from '@layouts/DefaultLayout.astro';
 
-import Blogs from "@components/Blogs";
+import Blogs from '@components/Blogs';
 
-const posts = (await Astro.glob("./*.md?(x)")).map((elem) => {
+const posts = (await Astro.glob('./*.md?(x)')).map(elem => {
   return {
     frontmatter: elem.frontmatter,
-    url: elem.url,
+    url: elem.url
   };
 });
 ---

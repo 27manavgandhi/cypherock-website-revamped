@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 /**
   * For use in HowItWorks/hero.astro component.
@@ -6,7 +6,7 @@
 @layer components {
   .hiw-hero__wrapper {
     background: linear-gradient(180deg, #111111 0%, #282424 100%);
-    background-image: url("/assets/images/how-it-works/bg.png");
+    background-image: url('/assets/images/how-it-works/bg.png');
     background-size: cover;
     background-position: center;
 
@@ -56,13 +56,13 @@
 
   @media (max-width: 1024px) {
     .hiw-hero__wrapper {
-      background-image: url("/assets/images/how-it-works/bg-tab.png");
+      background-image: url('/assets/images/how-it-works/bg-tab.png');
     }
   }
 
   @media (max-width: 640px) {
     .hiw-hero__wrapper {
-      background-image: url("/assets/images/how-it-works/bg-mobile.png");
+      background-image: url('/assets/images/how-it-works/bg-mobile.png');
     }
   }
 }

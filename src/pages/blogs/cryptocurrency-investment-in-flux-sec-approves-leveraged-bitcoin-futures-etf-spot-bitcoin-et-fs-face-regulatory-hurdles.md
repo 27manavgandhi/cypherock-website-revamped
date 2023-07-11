@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Cryptocurrency Investment in Flux: SEC Approves Leveraged Bitcoin Futures ETF, Spot Bitcoin ETFs Face Regulatory Hurdles"
-description: "Explore the latest developments in the US cryptocurrency market as the SEC grants approval for the first-ever leveraged Bitcoin futures ETF. Discover the challenges spot Bitcoin ETFs are encountering and the implications for the cryptocurrency industry. Stay updated with the evolving landscape of regulated cryptocurrency investments..."
-date: "Jul 03, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Cryptocurrency Investment in Flux: SEC Approves Leveraged Bitcoin Futures ETF, Spot Bitcoin ETFs Face Regulatory Hurdles'
+description: 'Explore the latest developments in the US cryptocurrency market as the SEC grants approval for the first-ever leveraged Bitcoin futures ETF. Discover the challenges spot Bitcoin ETFs are encountering and the implications for the cryptocurrency industry. Stay updated with the evolving landscape of regulated cryptocurrency investments...'
+date: 'Jul 03, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/cryptocurrency-investment-in-flux-sec-approves-leveraged-bitcoin-futures-etf-spot-bitcoin-et-fs-face-regulatory-hurdles/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/cryptocurrency-investment-in-flux-sec-approves-leveraged-bitcoin-futures-etf-spot-bitcoin-et-fs-face-regulatory-hurdles/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Cryptocurrency Investment in Flux: SEC Approves Leveraged Bitcoin Futures ETF, Spot Bitcoin ETFs Face Regulatory Hurdles"
-seoDescription: "Explore the latest developments in the US cryptocurrency market as the SEC grants approval for the first-ever leveraged Bitcoin futures ETF. Discover the challenges spot Bitcoin ETFs are encountering and the implications for the cryptocurrency industry. Stay updated with the evolving landscape of regulated cryptocurrency investments."
+seoTitle: 'Cryptocurrency Investment in Flux: SEC Approves Leveraged Bitcoin Futures ETF, Spot Bitcoin ETFs Face Regulatory Hurdles'
+seoDescription: 'Explore the latest developments in the US cryptocurrency market as the SEC grants approval for the first-ever leveraged Bitcoin futures ETF. Discover the challenges spot Bitcoin ETFs are encountering and the implications for the cryptocurrency industry. Stay updated with the evolving landscape of regulated cryptocurrency investments.'
 ---
 
 ## Introduction
@@ -78,7 +78,7 @@ regular people to have the same investment opportunities. The important
 thing is that regulators and the Bitcoin industry need to work together
 to make sure everyone can invest safely.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 **Cypherock for Bitcoin Holdings**
 
 ## Conclusion:

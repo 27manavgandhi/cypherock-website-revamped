@@ -3,7 +3,7 @@ export interface Props {
   title: string;
   image: string;
   alt: string;
-  color: "green1" | "green2" | "purple1" | "purple2";
+  color: 'green1' | 'green2' | 'purple1' | 'purple2';
   link?: string;
 }
 
@@ -12,8 +12,8 @@ const { title, image, alt, color, link } = Astro.props;
 
 <section
   class:list={[
-    "hero-features-subsidiary-card__wrapper",
-    `hero-features-subsidiary-card__wrapper-${color}`,
+    'hero-features-subsidiary-card__wrapper',
+    `hero-features-subsidiary-card__wrapper-${color}`
   ]}
 >
   {

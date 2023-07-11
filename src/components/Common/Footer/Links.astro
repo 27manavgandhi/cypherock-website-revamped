@@ -1,96 +1,96 @@
 ---
 const links = [
   {
-    title: "Product",
+    title: 'Product',
     links: [
       {
-        link: "https://store.cypherock.com#wallet",
-        name: "Product",
+        link: 'https://store.cypherock.com#wallet',
+        name: 'Product'
       },
       {
-        link: "/security",
-        name: "Security",
+        link: '/security',
+        name: 'Security'
       },
       {
-        link: "/how-it-works",
-        name: "How it works",
+        link: '/how-it-works',
+        name: 'How it works'
       },
       {
-        link: "/features",
-        name: "Features",
+        link: '/features',
+        name: 'Features'
       },
       {
-        link: "/get-started",
-        name: "CySync",
+        link: '/get-started',
+        name: 'CySync'
       },
       {
-        link: "/coin-support",
-        name: "Coin Support",
-      },
-    ],
+        link: '/coin-support',
+        name: 'Coin Support'
+      }
+    ]
   },
   {
-    title: "Information",
+    title: 'Information',
     links: [
       {
-        link: "/get-started",
-        name: "Get Started",
+        link: '/get-started',
+        name: 'Get Started'
       },
       {
-        link: "/faq",
-        name: "FAQs",
+        link: '/faq',
+        name: 'FAQs'
       },
       {
-        link: "https://store.cypherock.com/affiliate",
-        name: "Affiliate",
-        external: true,
+        link: 'https://store.cypherock.com/affiliate',
+        name: 'Affiliate',
+        external: true
       },
       {
-        link: "/blogs",
-        name: "Blogs",
+        link: '/blogs',
+        name: 'Blogs'
       },
       {
-        link: "/newsletters",
-        name: "Newsletters",
+        link: '/newsletters',
+        name: 'Newsletters'
       },
       {
-        link: "https://trello.com/b/M4hu4Kcb/cypherock-roadmap",
-        name: "Roadmap",
-        external: true,
-      },
-    ],
+        link: 'https://trello.com/b/M4hu4Kcb/cypherock-roadmap',
+        name: 'Roadmap',
+        external: true
+      }
+    ]
   },
   {
-    title: "Company",
+    title: 'Company',
     isFlat: true,
     links: [
       {
-        link: "/about",
-        name: "About us",
+        link: '/about',
+        name: 'About us'
       },
       {
-        link: "https://angel.co/company/cypherock-wallet",
+        link: 'https://angel.co/company/cypherock-wallet',
         external: true,
-        name: "Careers",
+        name: 'Careers'
       },
       {
-        link: "/bug-bounty",
-        name: "Bug bounty",
-      },
-    ],
-  },
+        link: '/bug-bounty',
+        name: 'Bug bounty'
+      }
+    ]
+  }
 ];
 ---
 
 {
-  links.map((elem) => (
+  links.map(elem => (
     <div
       class={`footer-links__item ${
-        elem.isFlat ? "footer-links__item-flat" : ""
+        elem.isFlat ? 'footer-links__item-flat' : ''
       }`}
     >
       <div class={`footer-links__item-content`}>
-        {elem.links.map((e) => {
+        {elem.links.map(e => {
           if (e.external) {
             return (
               <a href={e.link} target="_blank">

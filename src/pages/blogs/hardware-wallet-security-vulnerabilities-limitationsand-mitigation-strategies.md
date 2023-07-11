@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Hardware Wallet Security: Vulnerabilities, Limitations, and Mitigation Strategies"
-description: "Hardware wallets provide a secure way to store cryptocurrency. Learn about the vulnerabilities and limitations of hardware wallets, and how to mitigate them for maximum security. Get the latest tips and best practices for keeping your digital assets safe..."
-date: "May 17, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Hardware Wallet Security: Vulnerabilities, Limitations, and Mitigation Strategies'
+description: 'Hardware wallets provide a secure way to store cryptocurrency. Learn about the vulnerabilities and limitations of hardware wallets, and how to mitigate them for maximum security. Get the latest tips and best practices for keeping your digital assets safe...'
+date: 'May 17, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/hardware-wallet-security-vulnerabilities-limitationsand-mitigation-strategies/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/hardware-wallet-security-vulnerabilities-limitationsand-mitigation-strategies/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Hardware Wallet Security: Vulnerabilities, Limitations, and Mitigation Strategies"
-seoDescription: "Hardware wallets provide a secure way to store cryptocurrency. Learn about the vulnerabilities and limitations of hardware wallets, and how to mitigate them for maximum security. Get the latest tips and best practices for keeping your digital assets safe."
+seoTitle: 'Hardware Wallet Security: Vulnerabilities, Limitations, and Mitigation Strategies'
+seoDescription: 'Hardware wallets provide a secure way to store cryptocurrency. Learn about the vulnerabilities and limitations of hardware wallets, and how to mitigate them for maximum security. Get the latest tips and best practices for keeping your digital assets safe.'
 ---
 
 ## Introduction
@@ -341,7 +341,7 @@ a multi-faceted security strategy, hardware wallet manufacturers and
 users can reduce the risk of attacks and ensure the safe storage of
 their digital assets.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

@@ -3,7 +3,7 @@ layout: '@layouts/BlogLayout.astro'
 title: 'Securing Your Keys: Multi-Sig Vs Shamir Secret Sharing'
 description: 'Cryptocurrencies work on the basic cryptographic principle of public-key and private key pairs that enables people to accept and send transactions. Public-keys can be thought of like a username ...'
 date: 'September 26, 2019'
-readTime: 2 
+readTime: 2
 heroImage: '/assets/images/blogs/blog_multi_sig_shamir/hero.jpeg'
 creator: 'Rohan Agarwal'
 creatorImg: '/assets/images/personalities/rohan.png'
@@ -11,47 +11,69 @@ seoTitle: 'Multi-Sig Vs Shamir Secret Sharing | Cypherock'
 seoDescription: 'Learn about Multi-Signature and Shamir Secret Sharing(SSS). Advantages of Shamir secret sharing over MultiSig Approach. Which security approach is better?'
 ---
 
-import { Box, Text, Heading, Image } from 'rebass'
+import { Box, Text, Heading, Image } from 'rebass';
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454',
-  borderLeft: '1px solid #364454',
-  paddingLeft: '0.7rem'
-}}>
-   <strong> Cryptocurrencies </strong> work on the basic cryptographic principle of public-key and private key pairs that enables people to accept and send transactions. <strong> Public-keys </strong> can be thought of like a username of the email-id, available for everyone to see and send cryptocurrency. Whereas, <strong> private-keys </strong> are known only by the user (kind of like a password) and help the user to authorize the transaction. But when it comes to recovery, unlike passwords, private keys cannot be regenerated to regain access to the funds/accounts.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454',
+    borderLeft: '1px solid #364454',
+    paddingLeft: '0.7rem'
+  }}
+>
+  <strong> Cryptocurrencies </strong> work on the basic cryptographic principle
+  of public-key and private key pairs that enables people to accept and send
+  transactions. <strong> Public-keys </strong> can be thought of like a username
+  of the email-id, available for everyone to see and send cryptocurrency.
+  Whereas, <strong> private-keys </strong> are known only by the user (kind of
+  like a password) and help the user to authorize the transaction. But when it
+  comes to recovery, unlike passwords, private keys cannot be regenerated to
+  regain access to the funds/accounts.
 </Text>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    The drawback of keeping any sensitive information like private keys securely is the data security problem:
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  The drawback of keeping any sensitive information like private keys securely
+  is the data security problem:
 </Text>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1rem',
-  color: '#364454'
-}}>
-    <strong> DATA LOSS: </strong>Losing access to data one should have had access to.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1rem',
+    color: '#364454'
+  }}
+>
+  <strong> DATA LOSS: </strong>Losing access to data one should have had access
+  to.
 </Text>
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    <strong> DATA THEFT:</strong> Other people getting access to data they shouldn’t have had access to.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  <strong> DATA THEFT:</strong> Other people getting access to data they
+  shouldn’t have had access to.
 </Text>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-  Let’s assume that you have to guard something valuable like the recipe of coke. You only have one copy with you. You may choose to safeguard the recipe in any of the following ways mentioned below.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  Let’s assume that you have to guard something valuable like the recipe of
+  coke. You only have one copy with you. You may choose to safeguard the recipe
+  in any of the following ways mentioned below.
 </Text>
 
 <Box
@@ -64,58 +86,110 @@ import { Box, Text, Heading, Image } from 'rebass'
     }}
 >
 
-1. <strong> Taking the recipe and securing it through encryption. </strong> This method seems an obvious way to secure it, but conversely, it just shifts the attack vector from the recipe to the encryption key.
+1. <strong> Taking the recipe and securing it through encryption. </strong> This
+   method seems an obvious way to secure it, but conversely, it just shifts the attack
+   vector from the recipe to the encryption key.
 
-2. <strong> Taking the recipe and storing it securely in a bank vault. </strong> This approach is inherently based on the fact that bank vaults are perceived to be very safe. But what happens in the case the vault gets destroyed due to any reason like natural calamity? You lose the recipe, and this becomes a problem since you only had one copy of the recipe. What happens in the case someone breaks into the vault and empties every locker? In such a case, not only did you lose the only copy of the recipe, someone else may have the recipe and figure out its true value. Furthermore, the recipe was so complex that you don’t remember it exactly. This approach does not solve both data loss problem and data theft problem.
+2. <strong> Taking the recipe and storing it securely in a bank vault. </strong> This
+   approach is inherently based on the fact that bank vaults are perceived to be
+   very safe. But what happens in the case the vault gets destroyed due to any reason
+   like natural calamity? You lose the recipe, and this becomes a problem since you
+   only had one copy of the recipe. What happens in the case someone breaks into
+   the vault and empties every locker? In such a case, not only did you lose the
+   only copy of the recipe, someone else may have the recipe and figure out its true
+   value. Furthermore, the recipe was so complex that you don’t remember it exactly.
+   This approach does not solve both data loss problem and data theft problem.
 
-3. <strong> Deciding to make more copies of the recipe and then storing them at different vaults around the world. </strong> Now in case if any of the vaults are broken in, you still have your recipe and hence have mitigated the risk of data loss (losing the recipe in this case) due to a single point of failure. Although you still have access to the original recipe, there is someone out there who also has an exact copy of the said recipe and that person can use the recipe without your permission which is a major downside. Hence, this approach does not solve the data theft problem.
+3. <strong>{' '}Deciding to make more copies of the recipe and then storing them at 
+   different vaults around the world.{' '}</strong> Now in case if any of the vaults 
+   are broken in, you still have your recipe and hence have mitigated the risk of data loss (losing the recipe in this
+   case) due to a single point of failure. Although you still have access to the
+   original recipe, there is someone out there who also has an exact copy of the
+   said recipe and that person can use the recipe without your permission which is
+   a major downside. Hence, this approach does not solve the data theft problem.
 
-4. <strong> Deciding to break the complex recipe in different parts and storing different parts at different locations. </strong> Now if something happens to any one of the vaults, you will only lose part of the recipe but have the rest. The downside of such an approach is that the recipe is useless in parts and only holds value as a whole. And it would be very difficult for you to replicate the missing part and thus make the recipe whole again. Hence, this approach does not solve the data loss problem.
+4. <strong>{' '}
+     Deciding to break the complex recipe in different parts and storing different
+     parts at different locations.{' '}</strong> Now if something happens to any one of the vaults, you will only lose
+   part of the recipe but have the rest. The downside of such an approach is that
+   the recipe is useless in parts and only holds value as a whole. And it would be
+   very difficult for you to replicate the missing part and thus make the recipe
+   whole again. Hence, this approach does not solve the data loss problem.
 
 </Box>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    Something similar could be argued for Blockchain private keys as well which have a single point of failure. For a more nuanced explanation, it is recommended to go through the <a href="https://medium.com/cypherock/why-the-blockchain-wallet-architecture-is-broken-for-mass-adoption-d06561d8af11" target="_blank"> blog </a>where we compare a centralized architecture with a decentralized one.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  Something similar could be argued for Blockchain private keys as well which
+  have a single point of failure. For a more nuanced explanation, it is
+  recommended to go through the{' '}
+  <a
+    href="https://medium.com/cypherock/why-the-blockchain-wallet-architecture-is-broken-for-mass-adoption-d06561d8af11"
+    target="_blank"
+  >
+    {' '}
+    blog{' '}
+  </a>
+  where we compare a centralized architecture with a decentralized one.
 </Text>
 
-<Heading sx={{
-  fontWeight: 900,
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454',
-  fontSize: '1.3rem'
-}}>
-    Multi-Sig
+<Heading
+  sx={{
+    fontWeight: 900,
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454',
+    fontSize: '1.3rem'
+  }}
+>
+  Multi-Sig
 </Heading>
 
-<Box sx={{
+<Box
+  sx={{
     display: 'flex',
     flexDirection: 'column',
     alignItems: 'center',
     justifyContent: 'center',
     margin: '1rem 0rem'
-}} >
-    <Image src="/assets/images/blogs/blog_multi_sig_shamir/image1.png" alt="Multisig" />
-    <p>Fig. Multisig | Source: en.bitcoinwiki.org</p>
+  }}
+>
+  <Image
+    src="/assets/images/blogs/blog_multi_sig_shamir/image1.png"
+    alt="Multisig"
+  />
+  <p>Fig. Multisig | Source: en.bitcoinwiki.org</p>
 </Box>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    To overcome this, Bitcoin developers implemented <strong>multi-signature</strong> or <strong>multi-sig</strong>, as it is commonly known. The intuition behind the implementation of multi-sig can be understood by taking a safety-deposit box at a bank as an example. To open the box, we would need 2 keys; one from the customer and another from the bank. Similarly, using multi-sig, a person can ensure that transactions can take place only when approved by the minimum number of people that are already assigned to the keys.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  To overcome this, Bitcoin developers implemented{' '}
+  <strong>multi-signature</strong> or <strong>multi-sig</strong>, as it is
+  commonly known. The intuition behind the implementation of multi-sig can be
+  understood by taking a safety-deposit box at a bank as an example. To open the
+  box, we would need 2 keys; one from the customer and another from the bank.
+  Similarly, using multi-sig, a person can ensure that transactions can take
+  place only when approved by the minimum number of people that are already
+  assigned to the keys.
 </Text>
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    Although multi-sig is very secure in its approach, there are drawbacks to it.    
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  Although multi-sig is very secure in its approach, there are drawbacks to it.
 </Text>
 
 <Box sx={{
@@ -139,49 +213,75 @@ import { Box, Text, Heading, Image } from 'rebass'
 
 </Box>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    A major alternative proposed for multi-signatures is the <strong> Shamir Secret Sharing Scheme. </strong>
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  A major alternative proposed for multi-signatures is the{' '}
+  <strong> Shamir Secret Sharing Scheme. </strong>
 </Text>
 
-<Heading sx={{
-  fontWeight: 900,
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454',
-  fontSize: '1.3rem'
-}}>
-    Shamir Secret Sharing
+<Heading
+  sx={{
+    fontWeight: 900,
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454',
+    fontSize: '1.3rem'
+  }}
+>
+  Shamir Secret Sharing
 </Heading>
 
-<Box sx={{
+<Box
+  sx={{
     display: 'flex',
     flexDirection: 'column',
     alignItems: 'center',
     justifyContent: 'center',
     margin: '1rem 0rem'
-}} >
-    <Image src="/assets/images/blogs/blog_multi_sig_shamir/image2.png" alt="Shamir Secret Sharing" />
-    <p>Fig. SSS | Source: Ethos</p>
+  }}
+>
+  <Image
+    src="/assets/images/blogs/blog_multi_sig_shamir/image2.png"
+    alt="Shamir Secret Sharing"
+  />
+  <p>Fig. SSS | Source: Ethos</p>
 </Box>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    <strong> Shamir Secret Sharing (SSS) </strong> allows us to split a secret into n parts such that with any m-out-of-n pieces you can reconstruct the original secret, but with only m-1 pieces, no information is exposed about the secret. This allows the user to set up a safety threshold of ‘m’ number of pieces required. The original secret is decoded by the owners after reaching threshold shares using Lagrange polynomial. Method-wise it is very similar to Multi-sig, but SSS is carried out off-chain whereas Multi-sig is completely implemented on-chain. In multi-sig, different private keys contribute towards generating a multi-sig address, whereas, in SSS, a single private key is sharded into multiple shares. To balance between accessibility and security, SSS is more preferred for individuals whereas multi-sig is preferred more for enterprises.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  <strong> Shamir Secret Sharing (SSS) </strong> allows us to split a secret
+  into n parts such that with any m-out-of-n pieces you can reconstruct the
+  original secret, but with only m-1 pieces, no information is exposed about the
+  secret. This allows the user to set up a safety threshold of ‘m’ number of
+  pieces required. The original secret is decoded by the owners after reaching
+  threshold shares using Lagrange polynomial. Method-wise it is very similar to
+  Multi-sig, but SSS is carried out off-chain whereas Multi-sig is completely
+  implemented on-chain. In multi-sig, different private keys contribute towards
+  generating a multi-sig address, whereas, in SSS, a single private key is
+  sharded into multiple shares. To balance between accessibility and security,
+  SSS is more preferred for individuals whereas multi-sig is preferred more for
+  enterprises.
 </Text>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    There are some advantages of SSS which <strong> makes it superior to multi-sig: </strong>
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  There are some advantages of SSS which{' '}
+  <strong> makes it superior to multi-sig: </strong>
 </Text>
 
 <Box sx={{
@@ -207,25 +307,48 @@ import { Box, Text, Heading, Image } from 'rebass'
 
 </Box>
 
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-    At <strong> Cypherock, </strong> SSS is used in <strong> Cypherock X1 </strong> to create cryptographic shares to ensure that the recovery phase of a wallet is split among different tamper-proof devices to have an effective and fail-safe mechanism for wallet recovery. It intends to solve the Blockchain wallet recovery and inheritance problem with cryptocurrencies and wants users to have the same peace of mind and confidence in holding their own Crypto that they have with their fiat money in the banks.
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  At <strong> Cypherock, </strong> SSS is used in{' '}
+  <strong> Cypherock X1 </strong> to create cryptographic shares to ensure that
+  the recovery phase of a wallet is split among different tamper-proof devices
+  to have an effective and fail-safe mechanism for wallet recovery. It intends
+  to solve the Blockchain wallet recovery and inheritance problem with
+  cryptocurrencies and wants users to have the same peace of mind and confidence
+  in holding their own Crypto that they have with their fiat money in the banks.
 </Text>
 <br />
-<Text sx={{
-  fontFamily: 'Lato',
-  marginBottom: '1.5rem',
-  color: '#364454'
-}}>
-<strong>Sign up for early beta today @ <a href="https://cyhperock.com"> Cypherock.com </a> </strong>
-<br />
-<br />
-<strong> Connect with us: </strong>
-<br />
-<br />
-<p>Twitter : <a href="https://twitter.com/CypherockWallet" target="_blank">twitter.com/CypherockWallet</a></p>
-<p>Telegram: <a href="http://t.me/cypherock" target="_blank">t.me/cypherock</a></p>
+<Text
+  sx={{
+    fontFamily: 'Lato',
+    marginBottom: '1.5rem',
+    color: '#364454'
+  }}
+>
+  <strong>
+    Sign up for early beta today @{' '}
+    <a href="https://cyhperock.com"> Cypherock.com </a>{' '}
+  </strong>
+  <br />
+  <br />
+  <strong> Connect with us: </strong>
+  <br />
+  <br />
+  <p>
+    Twitter :{' '}
+    <a href="https://twitter.com/CypherockWallet" target="_blank">
+      twitter.com/CypherockWallet
+    </a>
+  </p>
+  <p>
+    Telegram:{' '}
+    <a href="http://t.me/cypherock" target="_blank">
+      t.me/cypherock
+    </a>
+  </p>
 </Text>

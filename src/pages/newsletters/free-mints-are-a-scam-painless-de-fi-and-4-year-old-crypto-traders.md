@@ -1,9 +1,9 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Free Mints are a scam, Painless DeFi and 4 year old crypto traders 👶🏽"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Free Mints are a scam, Painless DeFi and 4 year old crypto traders 👶🏽'
 date: July 11, 2022
 heroImage: /assets/images/newsletters/Crypto_kitty.jpg
-seoTitle: "Free Mints are scam, Painless DeFi & 4 yr old crypto traders"
+seoTitle: 'Free Mints are scam, Painless DeFi & 4 yr old crypto traders'
 seoDescription: "Discussions for this week revolve around 'Another Day, Another Hack - Who is Responsible?' , Via Protocol - Making Cross Chain Easy & 4 yr old crypto trader"
 ---
 

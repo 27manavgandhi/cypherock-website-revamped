@@ -1,21 +1,21 @@
-import axios from "axios";
-import fs from "fs/promises";
+import axios from 'axios';
+import fs from 'fs/promises';
 
 export function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
+  return new Promise(resolve => setTimeout(resolve, ms));
 }
 
 const PER_PAGE = 250;
 
-const getMarketCaps = async (coinList) => {
-  const coinNames = coinList.map((elem) => elem.id).join(",");
+const getMarketCaps = async coinList => {
+  const coinNames = coinList.map(elem => elem.id).join(',');
   const API = `https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=${coinNames}&order=market_cap_desc&per_page=${PER_PAGE}&page=1&sparkline=false`;
 
   const response = await axios.get(API);
   const coinMarketCaps = [];
 
   for (const coin of coinList) {
-    const coinGeckoCoin = response.data.find((elem) => elem.id === coin.id);
+    const coinGeckoCoin = response.data.find(elem => elem.id === coin.id);
     if (coinGeckoCoin) {
       coinMarketCaps.push({ ...coin, market_cap: coinGeckoCoin.market_cap });
     } else {
@@ -27,7 +27,7 @@ const getMarketCaps = async (coinList) => {
 };
 
 const run = async () => {
-  const coinData = JSON.parse(await fs.readFile("coinData.json"));
+  const coinData = JSON.parse(await fs.readFile('coinData.json'));
   const newList = [];
   let i = 0;
 
@@ -40,19 +40,19 @@ const run = async () => {
         len: newList.length,
         i,
         coins: coins.length,
-        res: marketCaps.length,
+        res: marketCaps.length
       });
       await sleep(4000);
       i += PER_PAGE;
     } catch (error) {
       console.log(error);
-      console.log("Retrying...");
+      console.log('Retrying...');
       await sleep(4000);
     }
   }
 
   fs.writeFile(
-    "coinWithMarketCap.json",
+    'coinWithMarketCap.json',
     JSON.stringify(
       newList.sort((a, b) => b.market_cap - a.market_cap),
       undefined,

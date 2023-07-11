@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "NFT email scam breakdown, concierge service for your web3 questions and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'NFT email scam breakdown, concierge service for your web3 questions and more!'
 date: June 7, 2022
 heroImage: /assets/images/newsletters/goblintown_hero.png
-seoTitle: "NFT email scam breakdown, Crypto concierge service and more!"
-seoDescription: "Discussions for this week revolve around GoblinTown Scam, concierge service for your web3 questions, time to look at your portfolio and re-evaluate positions"
+seoTitle: 'NFT email scam breakdown, Crypto concierge service and more!'
+seoDescription: 'Discussions for this week revolve around GoblinTown Scam, concierge service for your web3 questions, time to look at your portfolio and re-evaluate positions'
 ---
 
 gm 👋

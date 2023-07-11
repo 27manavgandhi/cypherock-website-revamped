@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "NFTs and the Empowerment of Content Creators: Unlocking New Opportunities"
-description: "NFTs are bringing a new level of recognition to content creators. Learn how NFTs are changing the way people create and monetize content, and why they could be the future of digital ownership..."
-date: "May 26, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'NFTs and the Empowerment of Content Creators: Unlocking New Opportunities'
+description: 'NFTs are bringing a new level of recognition to content creators. Learn how NFTs are changing the way people create and monetize content, and why they could be the future of digital ownership...'
+date: 'May 26, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/nfts-and-the-empowerment-of-content-creators/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/nfts-and-the-empowerment-of-content-creators/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "NFTs and the Empowerment of Content Creators: Unlocking New Opportunities"
-seoDescription: "NFTs are bringing a new level of recognition to content creators. Learn how NFTs are changing the way people create and monetize content, and why they could be the future of digital ownership."
+seoTitle: 'NFTs and the Empowerment of Content Creators: Unlocking New Opportunities'
+seoDescription: 'NFTs are bringing a new level of recognition to content creators. Learn how NFTs are changing the way people create and monetize content, and why they could be the future of digital ownership.'
 ---
 
 ## Introduction
@@ -237,7 +237,7 @@ creators in the digital age. NFTs have the power to reshape the creative
 landscape, empower creators, and create a more equitable and vibrant
 ecosystem for content creation.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

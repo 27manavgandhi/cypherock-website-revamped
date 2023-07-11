@@ -17,14 +17,14 @@ const {
   alt,
   linkedin,
   twitter,
-  alternate,
+  alternate
 } = Astro.props;
 ---
 
 <div
   class:list={[
-    "about-founders-card__container",
-    { "about-founders-card__container-alternate": alternate },
+    'about-founders-card__container',
+    { 'about-founders-card__container-alternate': alternate }
   ]}
 >
   <img class="about-founders-card__image" src={image} alt={alt} />

@@ -1,20 +1,20 @@
-import { useEffect, useState } from "react";
-import { AssetDetails } from "../AssetDetails/AssetDetails";
-import coinDetail from "./coinData.json";
+import { useEffect, useState } from 'react';
+import { AssetDetails } from '../AssetDetails/AssetDetails';
+import coinDetail from './coinData.json';
 
 export const CoinSupportHero = () => {
-  const [inputFeild, setInputFeild] = useState("");
+  const [inputFeild, setInputFeild] = useState('');
   const [searchToken, setSearchToken] = useState(coinDetail);
-  const chainBtnHandler = (value) => {
+  const chainBtnHandler = value => {
     setInputFeild(value);
   };
-  const inputHandler = (value) => {
+  const inputHandler = value => {
     setInputFeild(value);
   };
 
   useEffect(() => {
     const data = coinDetail.filter(
-      (coin) =>
+      coin =>
         coin.symbol.toLowerCase().includes(inputFeild.toLowerCase()) ||
         coin.name.toLowerCase().includes(inputFeild.toLowerCase()) ||
         coin.chain.toLocaleLowerCase().includes(inputFeild.toLowerCase())
@@ -34,7 +34,7 @@ export const CoinSupportHero = () => {
                   className="coin-support-hero__input-box"
                   placeholder="Search your favourite tokens"
                   value={inputFeild}
-                  onChange={(e) => inputHandler(e.target.value)}
+                  onChange={e => inputHandler(e.target.value)}
                 />
                 <button className="coin-support-hero__input-btn">
                   <img src="/assets/icons/arrow-right-2.svg" />
@@ -49,7 +49,7 @@ export const CoinSupportHero = () => {
                 className="coin-support-hero__input-box"
                 placeholder="Search your favourite tokens"
                 value={inputFeild}
-                onChange={(e) => inputHandler(e.target.value)}
+                onChange={e => inputHandler(e.target.value)}
               />
               <button className="coin-support-hero__input-btn">
                 <img src="/assets/icons/arrow-right-2.svg" />

@@ -1,9 +1,13 @@
-@use "../global.scss";
-
+@use '../global.scss';
 
 @layer components {
   .security-audit__wrapper {
-    background: linear-gradient(102.78deg, #211C18 0%, #211A16 59.38%, #252219 100%);
+    background: linear-gradient(
+      102.78deg,
+      #211c18 0%,
+      #211a16 59.38%,
+      #252219 100%
+    );
     @apply flex flex-center;
     @apply px-[32px] pt-[40px];
     @apply sm:pt-[104px] lg:py-[104px];
@@ -11,7 +15,7 @@
   }
 
   .security-audit__container {
-    background: linear-gradient(180deg, #27221D 0%, rgba(47, 36, 34, 0) 100%);
+    background: linear-gradient(180deg, #27221d 0%, rgba(47, 36, 34, 0) 100%);
     @apply flex flex-col  flex-center gap-[48px];
     @apply pt-[48px] sm:pt-[64px];
     @apply lg:flex-row lg:p-[64px];
@@ -41,6 +45,5 @@
       @apply max-w-[500px];
       @apply lg:translate-y-[0] lg:scale-[1.3];
     }
-
   }
 }

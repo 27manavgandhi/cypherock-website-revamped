@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 /**
   * For use in Home/Coins/index.astro component.
@@ -23,7 +23,7 @@
       }
 
       .hero-coins__bg {
-        background: url("/assets/images/home/coin-bg.png");
+        background: url('/assets/images/home/coin-bg.png');
         background-position: center;
         background-size: cover;
         @apply absolute z-0 w-full h-full top-0 left-0;

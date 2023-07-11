@@ -1,11 +1,11 @@
-@use "../global.scss";
+@use '../global.scss';
 
 /**
   * For use in Common/InNews/index.astro component.
   */
 @layer components {
   .in-news-by__wrapper {
-    background: #27221D;
+    background: #27221d;
 
     .in-news-by__container {
       @apply flex flex-col items-stretch max-w-[1200px] mx-auto;

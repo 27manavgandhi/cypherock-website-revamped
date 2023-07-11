@@ -9,9 +9,9 @@ export interface Props {
 const { alt, image, isFirst, reverse = false } = Astro.props;
 
 const baseClassName = `seed-phrase-not-with-us-keyframes${
-  isFirst ? "-first" : ""
+  isFirst ? '-first' : ''
 }-item`;
-const reverseClassName = reverse ? `${baseClassName}__container_reverse` : "";
+const reverseClassName = reverse ? `${baseClassName}__container_reverse` : '';
 ---
 
 <div class={`${baseClassName}__container ${reverseClassName}`}>

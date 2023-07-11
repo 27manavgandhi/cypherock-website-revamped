@@ -1,4 +1,4 @@
-import Planner from "@assets/icons/planner";
+import Planner from '@assets/icons/planner';
 
 export default function Privacy() {
   return (
@@ -11,7 +11,7 @@ export default function Privacy() {
                 <div className="privacy-top">
                   <h1 className="privacy-heading">Privacy Policy</h1>
                   <div className="privacy-info__text">
-                    Cypherock hereinafter regards as of paramount importance the{" "}
+                    Cypherock hereinafter regards as of paramount importance the{' '}
                     <br />
                     protection and security of information about you.
                   </div>
@@ -40,7 +40,7 @@ export default function Privacy() {
           <div className="privacy-1__container-div">
             <div className="container-fluid privacy-frame__container-1">
               <div className="planner-div">
-                <Planner style={{ fontSize: "128", fill: "none" }} />
+                <Planner style={{ fontSize: '128', fill: 'none' }} />
               </div>
               <div className="privacy-row">
                 <div className="privacy-item">
@@ -95,8 +95,8 @@ export default function Privacy() {
                     the Website is carried out under the supervision of
                     Cypherock (HODL Tech Pvt. Limited) whose head office is
                     located at
-                    <span style={{ color: "#E0B36A" }}>
-                      {" "}
+                    <span style={{ color: '#E0B36A' }}>
+                      {' '}
                       68 Circular Road, #02-01, 049422, Singapore
                     </span>
                   </div>
@@ -117,8 +117,8 @@ export default function Privacy() {
                   <div className="definition-sub__heading">WEBSITE</div>
                   <div className="privacy-info">
                     The following websites: www.cypherock.com,
-                    <span style={{ color: "#E0B36A" }}>
-                      {" "}
+                    <span style={{ color: '#E0B36A' }}>
+                      {' '}
                       store.cypherock.com
                     </span>
                     , www.preorder.cypherock.com, www.cypherock.io and all
@@ -176,26 +176,26 @@ export default function Privacy() {
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       To handle orders,
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
-                      To deliver our products and/or provide our services,{" "}
+                    <span style={{ marginLeft: '11px' }}>
+                      To deliver our products and/or provide our services,{' '}
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
-                      To process invoices, payments and transactions history,{" "}
+                    <span style={{ marginLeft: '11px' }}>
+                      To process invoices, payments and transactions history,{' '}
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
-                      To manage unpaid bills, returns and claims.{" "}
+                    <span style={{ marginLeft: '11px' }}>
+                      To manage unpaid bills, returns and claims.{' '}
                     </span>
                   </div>
                   <div className="privacy-info">
@@ -205,22 +205,22 @@ export default function Privacy() {
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Communicating with you about our products, services and
-                      send you promotional offers;{" "}
+                      send you promotional offers;{' '}
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
-                      Developing our products and services further;{" "}
+                    <span style={{ marginLeft: '11px' }}>
+                      Developing our products and services further;{' '}
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Continuously improving our Websites and offer you more
-                      enjoyable shopping experience.{" "}
+                      enjoyable shopping experience.{' '}
                     </span>
                   </div>
                   <div className="privacy-info">
@@ -240,29 +240,29 @@ export default function Privacy() {
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Your surname and first name;
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Your contact information such as your address, email and
                       telephone numbers;
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Your financial information such as your credit/debit card
                       number.
                     </span>
                   </div>
                   <div className="privacy-info">
-                    -{" "}
+                    -{' '}
                     <b>
                       Information resulting from your activity on our Website:
-                    </b>{" "}
+                    </b>{' '}
                     We receive and store certain types of information every time
                     you interact with us. For example, like many websites, we
                     use Cookies and we obtain certain types of information when
@@ -272,25 +272,25 @@ export default function Privacy() {
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       IP address (automatically collected);
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Web browser type and version (automatically collected);
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Operating system (automatically collected);
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
-                    <span style={{ marginLeft: "11px" }}>
+                    <span style={{ marginLeft: '11px' }}>
                       Your browsing history to and from the Website;
                     </span>
                   </div>
@@ -396,8 +396,8 @@ export default function Privacy() {
                     provided to us.
                   </div>
                   <div className="privacy-info">
-                    You can address your requests to:{" "}
-                    <span style={{ color: "#E0B36A" }}>
+                    You can address your requests to:{' '}
+                    <span style={{ color: '#E0B36A' }}>
                       support@cypherock.com
                     </span>
                     .

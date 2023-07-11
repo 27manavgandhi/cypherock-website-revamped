@@ -1,5 +1,5 @@
-import { AffiliateCard } from "./AffiliateFaqCard";
-import AffiliateQuestions from "./AffiliateFaq.json";
+import { AffiliateCard } from './AffiliateFaqCard';
+import AffiliateQuestions from './AffiliateFaq.json';
 
 export const AffiliateMain = () => {
   return (

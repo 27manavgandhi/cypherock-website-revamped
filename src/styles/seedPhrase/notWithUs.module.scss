@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .seed-phrase-not-with-us-heading__wrapper {
@@ -91,7 +91,7 @@
     @apply cy-section-container bg-[#231E1A] text-cyTextLight;
 
     .seed-phrase-not-with-us-keyframes-first-item__container {
-      @apply flex-center flex-col md:flex-row mb-[36px];
+      @apply flex-center flex-col lg:flex-row mb-[36px];
       @apply sm:mb-[160px];
 
       .seed-phrase-not-with-us-keyframes-first-item__img {
@@ -107,7 +107,7 @@
     }
 
     .seed-phrase-not-with-us-keyframes-item__container {
-      @apply flex-center flex-col md:flex-row mb-[104px];
+      @apply flex-center flex-col lg:flex-row mb-[104px];
       @apply sm:mb-[64px];
       @apply lg:flex-row;
       // @apply outline outline-offset-2 outline-1;
@@ -133,14 +133,13 @@
         }
 
         .seed-phrase-not-with-us-keyframes-item__description {
-          @apply text-[#EEE8DB] text-xl text-center;
-          @apply sm:text-[28px];
-          @apply lg:text-left lg:text-[46px] lg:leading-[60px];
+          @apply text-[#EEE8DB] text-[28px] text-center;
+          @apply lg:text-left sm:text-[46px] sm:leading-[60px];
         }
       }
     }
-    .seed-phrase-not-with-us-keyframes-item__container_reverse  {
-      @apply md:flex-row-reverse;
+    .seed-phrase-not-with-us-keyframes-item__container_reverse {
+      @apply lg:flex-row-reverse;
     }
   }
 

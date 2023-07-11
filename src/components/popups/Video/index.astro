@@ -1,5 +1,5 @@
 ---
-import "@styles/videoPopup.scss";
+import '@styles/videoPopup.scss';
 ---
 
 <section id="video-popup"></section>
@@ -30,28 +30,28 @@ import "@styles/videoPopup.scss";
   const timePopup = false;
 
   function handleKeyDown(e) {
-    if (e.code === "Escape") {
+    if (e.code === 'Escape') {
       closePopup();
     }
   }
 
   function closePopup() {
-    const body = document.getElementsByTagName("body")[0];
-    const element = document.getElementById("video-popup");
-    element.innerHTML = "";
-    window.removeEventListener("keydown", handleKeyDown);
-    body.style["overflow-y"] = "scroll";
+    const body = document.getElementsByTagName('body')[0];
+    const element = document.getElementById('video-popup');
+    element.innerHTML = '';
+    window.removeEventListener('keydown', handleKeyDown);
+    body.style['overflow-y'] = 'scroll';
   }
 
   function openPopup(videoLink) {
-    const body = document.getElementsByTagName("body")[0];
-    const element = document.getElementById("video-popup");
+    const body = document.getElementsByTagName('body')[0];
+    const element = document.getElementById('video-popup');
     element.innerHTML = popupHtml(videoLink);
 
-    const closeIcon = document.getElementById("video-popup-close");
+    const closeIcon = document.getElementById('video-popup-close');
     closeIcon.onclick = closePopup;
-    window.addEventListener("keydown", handleKeyDown);
-    body.style["overflow-y"] = "hidden";
+    window.addEventListener('keydown', handleKeyDown);
+    body.style['overflow-y'] = 'hidden';
   }
 
   window.openVideoPopup = openPopup;

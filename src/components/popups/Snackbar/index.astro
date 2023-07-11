@@ -1,5 +1,5 @@
 ---
-import "@styles/snackbar.scss";
+import '@styles/snackbar.scss';
 ---
 
 <div id="snackbar"></div>
@@ -14,7 +14,7 @@ import "@styles/snackbar.scss";
       `,
     warn: `
     <svg style="width: 1.2em;height: 1.2em;fill: currentColor; color: #fff;" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="ReportProblemOutlinedIcon"><path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"></path></svg>
-      `,
+      `
   };
 
   const getHtml = (text, severity) => {
@@ -25,31 +25,31 @@ import "@styles/snackbar.scss";
   let timeout = undefined;
 
   function closePopup() {
-    const element = document.getElementById("snackbar");
-    element.className = "";
-    window.removeEventListener("keydown", closePopup);
+    const element = document.getElementById('snackbar');
+    element.className = '';
+    window.removeEventListener('keydown', closePopup);
   }
 
   function showSnackbar(text, severity) {
-    if (!["success", "error", "warn"].includes(severity)) {
-      throw new Error("Invalid severity in snackbar");
+    if (!['success', 'error', 'warn'].includes(severity)) {
+      throw new Error('Invalid severity in snackbar');
     }
 
     if (timeout) {
       clearTimeout(timeout);
     }
 
-    const element = document.getElementById("snackbar");
+    const element = document.getElementById('snackbar');
 
     element.innerHTML = getHtml(text, severity);
-    element.className = element.className = "show " + severity;
+    element.className = element.className = 'show ' + severity;
 
     // After 3 seconds, remove the show class from DIV
     timeout = setTimeout(function () {
       closePopup();
     }, 3000);
 
-    window.addEventListener("keydown", closePopup);
+    window.addEventListener('keydown', closePopup);
   }
 
   window.showSnackbar = showSnackbar;

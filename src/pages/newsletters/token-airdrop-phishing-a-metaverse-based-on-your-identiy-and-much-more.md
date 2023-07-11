@@ -1,6 +1,6 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Token airdrop phishing, a metaverse based on your identiy and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Token airdrop phishing, a metaverse based on your identiy and much more!'
 date: Oct 03, 2022
 heroImage: /assets/images/newsletters/clicked.jpeg
 ---
@@ -71,7 +71,7 @@ Here is an interesting read on the top winners on Uniswap in the month of Septem
 
 We are really excited to launch new features to Cypherock X1 customers. We will soon be releasing information regarding connect-ability with the DApp ecosystem, on/off-ramp capabilities, UI overhauls and much more. Additionally, stay tuned for updates from our security update. Here's a sneak peak quote from our auditors:
 
-"The Cypherock X1 has some of the most innovative security measures we've seen in hardware wallets. It not only combines several paired and provisioned chips, but also incorporates NFC based JavaCards with a Shamir's Split scheme to further protect user's wallet seed"
+"The Cypherock X1 has some of the most innovative security measures we've seen in hardware wallets. It not only combines several paired and provisioned chips, but also incorporates encrypted NFC based JavaCards with a Shamir's Split scheme to further protect user's wallet seed"
 
 Stay tuned for the full update!
 

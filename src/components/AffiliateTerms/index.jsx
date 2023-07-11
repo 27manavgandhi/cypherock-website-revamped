@@ -1,4 +1,4 @@
-import Planner from "@assets/icons/planner";
+import Planner from '@assets/icons/planner';
 
 export default function AffiliateTerms() {
   return (
@@ -9,7 +9,7 @@ export default function AffiliateTerms() {
             <div className="container-fluid">
               <div className="row privacy-content-root">
                 <div className="privacy-top">
-                  <h1 className="privacy-heading" style={{ wordWrap: "wrap" }}>
+                  <h1 className="privacy-heading" style={{ wordWrap: 'wrap' }}>
                     Affiliate Terms & Conditions
                   </h1>
                 </div>
@@ -29,7 +29,7 @@ export default function AffiliateTerms() {
           <div className="privacy-1__container-div">
             <div className="container-fluid privacy-frame__container-1">
               <div className="planner-div">
-                <Planner style={{ fontSize: "128px", fill: "none" }} />
+                <Planner style={{ fontSize: '128px', fill: 'none' }} />
               </div>
               <div className="privacy-row">
                 <div className="privacy-item">
@@ -45,7 +45,7 @@ export default function AffiliateTerms() {
                   <div className="privacy-info">
                     To enter the Program, the Affiliate acknowledges acceptance
                     of the Program's Terms and Conditions by signing up for an
-                    Affiliate account at{" "}
+                    Affiliate account at{' '}
                     <a href="https://store.cypherock.com/affiliate/">
                       https://store.cypherock.com/affiliate/
                     </a>
@@ -56,10 +56,10 @@ export default function AffiliateTerms() {
                   <div className="privacy-info">
                     The Company will provide you with specific Referral Codes
                     and Links to link products, pages, and other marketing
-                    content. The management of Links and Codes will be through{" "}
+                    content. The management of Links and Codes will be through{' '}
                     <a href="https://socialsnowball.io/" target="_blank">
                       Social Snowball
-                    </a>{" "}
+                    </a>{' '}
                     - an affiliate management software. Social Snowball will
                     provide you with login details so you can monitor and track
                     purchases via your Links and Codes, and also manage your
@@ -71,11 +71,11 @@ export default function AffiliateTerms() {
                     compensation.
                   </div>
                   <div className="privacy-info">
-                    The Company offers this affiliate program (the{" "}
+                    The Company offers this affiliate program (the{' '}
                     <strong>"Affiliate Program"</strong>) through which an
                     approved third party (the <strong>"Affiliate"</strong>) may
                     provide marketing services via the codes and links as
-                    provided by Company (<strong>"Codes"</strong> and{" "}
+                    provided by Company (<strong>"Codes"</strong> and{' '}
                     <strong>"Links"</strong>), which will be placed by the
                     Affiliate on their website, that can redirect towards the
                     Company's website or such other website as designated by the

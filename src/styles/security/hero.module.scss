@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 /**
   * For use in Security/Hero component.
@@ -7,7 +7,7 @@
   .security-hero__wrapper {
     @apply hero-gradient;
     @apply w-full;
-    background-image: url("/assets/images/security/hero-bg.png");
+    background-image: url('/assets/images/security/hero-bg.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -85,13 +85,13 @@
   }
   @media (max-width: 1024px) {
     .security-hero__wrapper {
-      background-image: url("/assets/images/security/Security-Hero-Tab.png");
+      background-image: url('/assets/images/security/Security-Hero-Tab.png');
     }
   }
 
   @media (max-width: 640px) {
     .security-hero__wrapper {
-      background-image: url("/assets/images/security/Security-Hero-Mobile.png");
+      background-image: url('/assets/images/security/Security-Hero-Mobile.png');
     }
   }
 }

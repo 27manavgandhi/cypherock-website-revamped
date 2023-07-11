@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Exchange hacks, Metaverse craze, and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Exchange hacks, Metaverse craze, and more!'
 date: February 13, 2022
 heroImage: /assets/images/newsletters/stolen_btc_found.jpg
-seoTitle: "Exchange hacks, Metaverse craze, and more | Cypherock"
-seoDescription: "Discussions for this week revolve around $3.6 Billion stolen Bitcoin found, Metaverse Marketing Race - Samsung unveils their latest phone in Decentraland"
+seoTitle: 'Exchange hacks, Metaverse craze, and more | Cypherock'
+seoDescription: 'Discussions for this week revolve around $3.6 Billion stolen Bitcoin found, Metaverse Marketing Race - Samsung unveils their latest phone in Decentraland'
 ---
 
 gm 👋

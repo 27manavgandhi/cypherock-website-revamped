@@ -1,38 +1,38 @@
-import fs from "fs";
-import { globby } from "globby";
-import format from "xml-formatter";
+import fs from 'fs';
+import { globby } from 'globby';
+import format from 'xml-formatter';
 
 async function generateSiteMap() {
   const pages = await globby([
-    "src/pages/**/*.astro",
-    "src/pages/**/*.js",
-    "src/pages/**/*.mdx",
-    "src/pages/**/*.md",
-    "!src/pages/_*.js",
-    "!src/pages/404.astro",
-    "!src/pages/coin/[slug].astro",
-    "!src/pages/api",
+    'src/pages/**/*.astro',
+    'src/pages/**/*.js',
+    'src/pages/**/*.mdx',
+    'src/pages/**/*.md',
+    '!src/pages/_*.js',
+    '!src/pages/404.astro',
+    '!src/pages/coin/[slug].astro',
+    '!src/pages/api'
   ]);
 
   const sitemap = `
       <?xml version="1.0" encoding="UTF-8"?>
       <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
           ${pages
-            .map((page) => {
+            .map(page => {
               const path = page
-                .replace("src/", "")
-                .replace("pages/", "")
-                .replace("index.astro", "")
-                .replace("index.mdx", "")
-                .replace(".js", "")
-                .replace(".astro", "")
-                .replace(".mdx", "")
-                .replace(".md", "");
+                .replace('src/', '')
+                .replace('pages/', '')
+                .replace('index.astro', '')
+                .replace('index.mdx', '')
+                .replace('.js', '')
+                .replace('.astro', '')
+                .replace('.mdx', '')
+                .replace('.md', '');
 
-              const route = path === "/index" ? "" : path;
+              const route = path === '/index' ? '' : path;
               let link = `https://www.cypherock.com/${route}`;
 
-              if (link.endsWith("/")) {
+              if (link.endsWith('/')) {
                 link = link.slice(0, link.length - 1);
               }
 
@@ -43,10 +43,10 @@ async function generateSiteMap() {
                       </url>
                   `;
             })
-            .join("")}
+            .join('')}
       </urlset>
   `;
-  fs.writeFileSync("public/sitemap.xml", format(sitemap));
+  fs.writeFileSync('public/sitemap.xml', format(sitemap));
 }
 
 generateSiteMap();

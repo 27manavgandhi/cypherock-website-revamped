@@ -1,8 +1,8 @@
 ---
-import "@styles/oldDesign/app.css";
-import allSeo from "@utils/seo";
-import DefaultLayout from "@layouts/DefaultLayout.astro";
-import NewsletterSubscriptionBox from "@components/Common/NewsletterSubscriptionBox";
+import '@styles/oldDesign/app.css';
+import allSeo from '@utils/seo';
+import DefaultLayout from '@layouts/DefaultLayout.astro';
+import NewsletterSubscriptionBox from '@components/Common/NewsletterSubscriptionBox';
 
 export interface Props {
   meta: {
@@ -24,10 +24,10 @@ const { frontmatter: meta, url } = Astro.props;
   withMargins={true}
 >
   <div class="blog-main">
-    <div class={"blog-heading-root"}></div>
+    <div class={'blog-heading-root'}></div>
     <div class="container-fluid blog__container-div">
       <div class="blog--created__at">{meta.date}</div>
-      <div class="blog-heading" style={{ marginTop: "17px" }}>
+      <div class="blog-heading" style={{ marginTop: '17px' }}>
         <h1 class="blog-heading__text">{meta.title}</h1>
         {
           meta.subTitle && (
@@ -40,10 +40,10 @@ const { frontmatter: meta, url } = Astro.props;
         <img
           alt={meta.title}
           src={meta.heroImage}
-          style={{ maxHeight: "680px" }}
+          style={{ maxHeight: '680px' }}
         />
       </div>
-      <div class={"blog-content"}>
+      <div class={'blog-content'}>
         <div class="user_profile-div">
           {
             meta.creatorImg && (
@@ -70,7 +70,7 @@ const { frontmatter: meta, url } = Astro.props;
             )
           }
         </div>
-        <div class="row blog__frame" style={{ overflowX: "hidden" }}>
+        <div class="row blog__frame" style={{ overflowX: 'hidden' }}>
           <div class="blog__container">
             <div class="md-blog"><slot /></div>
           </div>

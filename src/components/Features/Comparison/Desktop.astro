@@ -16,16 +16,16 @@ const { comparison } = Astro.props;
     <tr class="features-comparison__desktop-table-heading-row">
       <th
         class:list={[
-          "features-comparison__desktop-table-heading-row-item",
-          "features-comparison__desktop-table-row-item-1",
+          'features-comparison__desktop-table-heading-row-item',
+          'features-comparison__desktop-table-row-item-1'
         ]}
       >
         <p class="features-comparison__desktop-table-row-item-content"></p>
       </th>
       <th
         class:list={[
-          "features-comparison__desktop-table-heading-row-item",
-          "features-comparison__desktop-table-row-item-2",
+          'features-comparison__desktop-table-heading-row-item',
+          'features-comparison__desktop-table-row-item-2'
         ]}
       >
         <p class="features-comparison__desktop-table-row-item-content">
@@ -37,8 +37,8 @@ const { comparison } = Astro.props;
       </th>
       <th
         class:list={[
-          "features-comparison__desktop-table-heading-row-item",
-          "features-comparison__desktop-table-row-item-3",
+          'features-comparison__desktop-table-heading-row-item',
+          'features-comparison__desktop-table-row-item-3'
         ]}
       >
         <p class="features-comparison__desktop-table-row-item-content">
@@ -47,8 +47,8 @@ const { comparison } = Astro.props;
       </th>
       <th
         class:list={[
-          "features-comparison__desktop-table-heading-row-item",
-          "features-comparison__desktop-table-row-item-4",
+          'features-comparison__desktop-table-heading-row-item',
+          'features-comparison__desktop-table-row-item-4'
         ]}
       >
         <p class="features-comparison__desktop-table-row-item-content">
@@ -65,22 +65,22 @@ const { comparison } = Astro.props;
               {elem.parameter}
             </td>
 
-            {["cypherock", "ledger", "trezor"].map((key, index) => {
+            {['cypherock', 'ledger', 'trezor'].map((key, index) => {
               return (
                 <td
                   class:list={[
-                    "features-comparison__desktop-table-row-item",
-                    `features-comparison__desktop-table-row-item-${index + 2}`,
+                    'features-comparison__desktop-table-row-item',
+                    `features-comparison__desktop-table-row-item-${index + 2}`
                   ]}
                 >
                   <p class="features-comparison__desktop-table-row-item-content">
                     <img
                       src={
                         elem[key]
-                          ? "/assets/icons/check.svg"
-                          : "/assets/icons/cross.svg"
+                          ? '/assets/icons/check.svg'
+                          : '/assets/icons/cross.svg'
                       }
-                      alt={elem[key] ? "Checkmark" : "Cross"}
+                      alt={elem[key] ? 'Checkmark' : 'Cross'}
                     />
                   </p>
                 </td>

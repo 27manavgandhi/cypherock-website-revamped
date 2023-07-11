@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Controversial hardware wallet update sparks backlash - Cypherock X1 emerges as secure alternative"
-description: "While the recent update from a leading hardware wallet manufacturer has sparked backlash from community, it gives a chance to focus on an emerging security focused hardware wallet - Cypherock X1..."
-date: "May 20, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Controversial hardware wallet update sparks backlash - Cypherock X1 emerges as secure alternative'
+description: 'While the recent update from a leading hardware wallet manufacturer has sparked backlash from community, it gives a chance to focus on an emerging security focused hardware wallet - Cypherock X1...'
+date: 'May 20, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/controversial-hardware-wallet-update-sparks-backlash/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/controversial-hardware-wallet-update-sparks-backlash/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Controversial hardware wallet update sparks backlash - Cypherock X1 emerges as secure alternative"
-seoDescription: "While the recent update from a leading hardware wallet manufacturer has sparked backlash from community, it gives a chance to focus on an emerging security focused hardware wallet - Cypherock X1."
+seoTitle: 'Controversial hardware wallet update sparks backlash - Cypherock X1 emerges as secure alternative'
+seoDescription: 'While the recent update from a leading hardware wallet manufacturer has sparked backlash from community, it gives a chance to focus on an emerging security focused hardware wallet - Cypherock X1.'
 ---
 
 In recent discussions across online communities, concerns have been
@@ -133,7 +133,7 @@ digital assets without compromising on trust or convenience. It
 represents a significant step towards a future where self-custody and
 security go hand in hand.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

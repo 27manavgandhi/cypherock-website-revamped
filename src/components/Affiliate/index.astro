@@ -6,7 +6,7 @@
     <div class="affiliate-frame__container-div">
       <h1 class="affiliate-header">Cypherock's Affiliate Program</h1>
       <div class="container-field affiliate-frame__container">
-        <iframe id="affiliate-sign-up-form" style={{ border: 0, width: "100%" }}
+        <iframe id="affiliate-sign-up-form" style={{ border: 0, width: '100%' }}
         ></iframe>
       </div>
     </div>
@@ -15,21 +15,21 @@
 
 <script>
   !(async function () {
-    let e = document.querySelector("#affiliate-sign-up-form"),
+    let e = document.querySelector('#affiliate-sign-up-form'),
       t = e.contentWindow.document;
     t.open(),
       t.write(
         '<h1 style="text-align: center; font-family: sans-serif; font-size: 24px; font-weight: 700;">Register</h1>'
       ),
       t.close();
-    let n = await fetch("https://socialsnowball.io/register-form/6801").then(
-      (e) => e.text()
+    let n = await fetch('https://socialsnowball.io/register-form/6801').then(
+      e => e.text()
     );
     t.open(), t.write(n), t.close();
     const o = () => {
-      (e.style.height = t.body.scrollHeight + "px"),
-        e.removeEventListener("load", o);
+      (e.style.height = t.body.scrollHeight + 'px'),
+        e.removeEventListener('load', o);
     };
-    e.addEventListener("load", o);
+    e.addEventListener('load', o);
   })();
 </script>

@@ -1,5 +1,5 @@
 ---
-import Content from "./Content.astro";
+import Content from './Content.astro';
 ---
 
 <div class="seed-phrase-not-with-us-keyframes__wrapper">
@@ -19,8 +19,10 @@ import Content from "./Content.astro";
     >
       <!-- <Fragment slot="title">Splitting the Key</Fragment> -->
       <Fragment slot="description">
-        <span class="text-gradient-gold">We don't store</span> your seed phrase online
-        like cloud providers
+        <span class="text-gradient-gold">We don't store</span>{' '}<span
+          class="text-gradient-silver"
+          >your seed phrase online like cloud providers</span
+        >
       </Fragment>
     </Content>
 
@@ -32,8 +34,10 @@ import Content from "./Content.astro";
     >
       <!-- <Fragment slot="title">Storing it</Fragment> -->
       <Fragment slot="description">
-        <span class="text-gradient-gold">We don't expose</span> your seed phrase
-        like paper and metal backups
+        <span class="text-gradient-gold">We don't expose</span>{' '}<span
+          class="text-gradient-silver"
+          >your seed phrase like paper and metal backups</span
+        >
       </Fragment>
     </Content>
 
@@ -44,9 +48,11 @@ import Content from "./Content.astro";
     >
       <!-- <Fragment slot="title">Distributing it</Fragment> -->
       <Fragment slot="description">
-        Most importantly, <span class="text-gradient-gold"
+        <span>Most importantly,</span>{' '}<span class="text-gradient-gold"
           >we don't centralize</span
-        > your seed phrases like other backup solutions
+        >{' '}<span class="text-gradient-silver"
+          >your seed phrases like other backup solutions</span
+        >
       </Fragment>
     </Content>
   </div>

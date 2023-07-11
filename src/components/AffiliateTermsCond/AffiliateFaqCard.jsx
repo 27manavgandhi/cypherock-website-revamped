@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState } from 'react';
 
 export const AffiliateCard = ({ question }) => {
   const [faq, setFaq] = useState(false);
@@ -7,7 +7,7 @@ export const AffiliateCard = ({ question }) => {
     <div>
       <div
         className="affiliate-main__card-heading"
-        onClick={() => setFaq((wasOpen) => !wasOpen)}
+        onClick={() => setFaq(wasOpen => !wasOpen)}
       >
         {question.ques}
         {faq ? <span>-</span> : <span>+</span>}
@@ -18,7 +18,7 @@ export const AffiliateCard = ({ question }) => {
               {ans.paragraph}
             </div>
           ))
-        : ""}
+        : ''}
     </div>
   );
 };

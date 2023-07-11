@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Why Do You Need a Hardware Wallet? Protecting Your Crypto Assets with Cypherock X1"
-description: "Discover the importance of using a hardware wallet like Cypherock X1 to safeguard your valuable cryptocurrency assets. Learn about the risks associated with online storage and the benefits of offline, secure storage with this advanced hardware wallet. Start protecting your crypto investments today!.."
-date: "Jun 03, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Why Do You Need a Hardware Wallet? Protecting Your Crypto Assets with Cypherock X1'
+description: 'Discover the importance of using a hardware wallet like Cypherock X1 to safeguard your valuable cryptocurrency assets. Learn about the risks associated with online storage and the benefits of offline, secure storage with this advanced hardware wallet. Start protecting your crypto investments today!..'
+date: 'Jun 03, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/why-do-you-need-a-hardware-wallet-protecting-your-crypto-assets-with-cypherock-x1/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/why-do-you-need-a-hardware-wallet-protecting-your-crypto-assets-with-cypherock-x1/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Why Do You Need a Hardware Wallet? Protecting Your Crypto Assets with Cypherock X1"
-seoDescription: "Discover the importance of using a hardware wallet like Cypherock X1 to safeguard your valuable cryptocurrency assets. Learn about the risks associated with online storage and the benefits of offline, secure storage with this advanced hardware wallet. Start protecting your crypto investments today!"
+seoTitle: 'Why Do You Need a Hardware Wallet? Protecting Your Crypto Assets with Cypherock X1'
+seoDescription: 'Discover the importance of using a hardware wallet like Cypherock X1 to safeguard your valuable cryptocurrency assets. Learn about the risks associated with online storage and the benefits of offline, secure storage with this advanced hardware wallet. Start protecting your crypto investments today!'
 ---
 
 ## Introduction
@@ -136,7 +136,7 @@ other cryptocurrencies with confidence, knowing that your assets are
 protected by the cutting-edge technology and uncompromising security
 standards of Cypherock X1.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

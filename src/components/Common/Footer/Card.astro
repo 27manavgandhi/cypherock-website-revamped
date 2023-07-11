@@ -1,5 +1,5 @@
 ---
-import SocialIcons from "./SocialIcons.astro";
+import SocialIcons from './SocialIcons.astro';
 ---
 
 <div class="footer-card__container">
@@ -32,22 +32,22 @@ import SocialIcons from "./SocialIcons.astro";
 </div>
 
 <script>
-  const form = document.getElementById("footer-card-form");
-  const btn = document.getElementById("footer-card-submit");
-  const input = document.getElementById("footer-card-email");
-  const loader = document.getElementById("footer-card-submit-loader");
-  const img = document.getElementById("footer-card-submit-img");
+  const form = document.getElementById('footer-card-form');
+  const btn = document.getElementById('footer-card-submit');
+  const input = document.getElementById('footer-card-email');
+  const loader = document.getElementById('footer-card-submit-loader');
+  const img = document.getElementById('footer-card-submit-img');
 
   let isLoading = false;
 
   function showLoading() {
     if (isLoading) {
-      img.className = img.className + " hidden";
-      loader.className = loader.className.replaceAll("hidden", "");
+      img.className = img.className + ' hidden';
+      loader.className = loader.className.replaceAll('hidden', '');
       btn.disabled = true;
     } else {
-      loader.className = loader.className + " hidden";
-      img.className = img.className.replaceAll("hidden", "");
+      loader.className = loader.className + ' hidden';
+      img.className = img.className.replaceAll('hidden', '');
       btn.disabled = false;
     }
   }
@@ -63,31 +63,31 @@ import SocialIcons from "./SocialIcons.astro";
       const email = input.value;
       const data = { email: email };
 
-      let response = await fetch("https://quiz.cypherock.com/contact-list", {
-        method: "POST",
+      let response = await fetch('https://quiz.cypherock.com/contact-list', {
+        method: 'POST',
         headers: {
-          "Content-Type": "application/json;charset=utf-8",
+          'Content-Type': 'application/json;charset=utf-8'
         },
-        body: JSON.stringify(data),
+        body: JSON.stringify(data)
       });
 
       if (response.ok) {
-        input.value = "";
+        input.value = '';
         window.showSnackbar(
-          "Successfully Subscribed. Thanks for Subscribing :)",
-          "success"
+          'Successfully Subscribed. Thanks for Subscribing :)',
+          'success'
         );
       } else {
         window.showSnackbar(
-          "Some Error Occured. Please Try Again Later :(",
-          "error"
+          'Some Error Occured. Please Try Again Later :(',
+          'error'
         );
       }
     } catch (error) {
       console.error(error);
       window.showSnackbar(
-        "Some Error Occured. Please Try Again Later :(",
-        "error"
+        'Some Error Occured. Please Try Again Later :(',
+        'error'
       );
     } finally {
       isLoading = false;
@@ -95,5 +95,5 @@ import SocialIcons from "./SocialIcons.astro";
     }
   }
 
-  form.addEventListener("submit", onSubmit);
+  form.addEventListener('submit', onSubmit);
 </script>

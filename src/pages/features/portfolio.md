@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Use Cypherock as your all-in-one crypto portfolio manager"
-description: "Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync."
-date: "November 07, 2022"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Use Cypherock as your all-in-one crypto portfolio manager'
+description: 'Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync.'
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/features/blogs/portfolio.jpeg"
+heroImage: '/assets/images/features/blogs/portfolio.jpeg'
 seoTitle: "Cypherock's All-in-one crypto portfolio manager"
-seoDescription: "Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync."
+seoDescription: 'Learn how you can manage your crypto portfolio across various existing wallets using Cypherock X1 and cySync.'
 noSubscriptionBox: true
 ---
 
@@ -34,7 +34,7 @@ Now, users currently use multiple hardware wallets to manage their portfolios li
 
 #### _Generate new wallet_
 
-Users can generate a new wallet within their X1 Wallet without the need to create and store recovery phrases. As the wallet is automatically backed up in five shards while you generate the wallet.
+Users can generate a new wallet within their X1 Vault without the need to create and store recovery phrases. As the wallet is automatically backed up in five shards while you generate the wallet.
 Tutorial: https://youtu.be/dpIve2_i99o
 
 #### _Import seed phrase_
@@ -42,7 +42,7 @@ Tutorial: https://youtu.be/dpIve2_i99o
 Users can import seedphrases of their existing BIP-39-based software and hardware wallets like Metamask, Ledger, Phantom, Trezor, etc
 Tutorial: https://youtu.be/Jx5j2G469MI
 
-By backing up your existing seedphrases you will be able to manage your funds from both your existing wallet and Cypherock X1. Also, you won't be needed to secure the recovery phrases of your existing wallets anymore. This is possible because the recovery phrases are backed up in X1 Wallet and X1 Cards, making the existing physical backup redundant. Moreover, all seedphrases are stored in the Cypherock X1 architecture and are distributed to prevent single-point-of-failure attacks.
+By backing up your existing seedphrases you will be able to manage your funds from both your existing wallet and Cypherock X1. Also, you won't be needed to secure the recovery phrases of your existing wallets anymore. This is possible because the recovery phrases are backed up in X1 Vault and X1 Cards, making the existing physical backup redundant. Moreover, all seedphrases are stored in the Cypherock X1 architecture and are distributed to prevent single-point-of-failure attacks.
 
 ### Using X1 to manage your Portfolio
 

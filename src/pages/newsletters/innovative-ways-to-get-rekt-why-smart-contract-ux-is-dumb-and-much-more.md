@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Innovative ways to get rekt, why smart contract UX is dumb and much more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Innovative ways to get rekt, why smart contract UX is dumb and much more!'
 date: July 03, 2022
 heroImage: /assets/images/newsletters/Masked_hacker.png
-seoTitle: "Innovative ways to get rekt, smart contract UX is dumb & more"
-seoDescription: "Discussions for this week revolve around Hacks in the news - Clipper Attacks, DNS vulnerabilities and Harmony Protocol, Making Smart contracts readable"
+seoTitle: 'Innovative ways to get rekt, smart contract UX is dumb & more'
+seoDescription: 'Discussions for this week revolve around Hacks in the news - Clipper Attacks, DNS vulnerabilities and Harmony Protocol, Making Smart contracts readable'
 ---
 
 gm 👋

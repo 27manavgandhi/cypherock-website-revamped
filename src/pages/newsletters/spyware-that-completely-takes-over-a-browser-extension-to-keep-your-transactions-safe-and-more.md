@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
-title: "Spyware that completely takes over, a browser extension to keep your transactions safe and more!"
+layout: '@layouts/NewsletterLayout.astro'
+title: 'Spyware that completely takes over, a browser extension to keep your transactions safe and more!'
 date: Sept 11, 2022
 heroImage: /assets/images/newsletters/Ghost.png
-seoTitle: "Spyware completely takes over, an extension to keep you safe"
-seoDescription: "Discussions for this week revolve around Pegasus: Spyware that turns people into targets, Monitor your transactions to avoid getting rekt, Intro to Algorand"
+seoTitle: 'Spyware completely takes over, an extension to keep you safe'
+seoDescription: 'Discussions for this week revolve around Pegasus: Spyware that turns people into targets, Monitor your transactions to avoid getting rekt, Intro to Algorand'
 ---
 
 gm 👋

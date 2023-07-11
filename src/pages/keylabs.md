@@ -1,10 +1,10 @@
 ---
-layout: "@layouts/NewsletterLayout.astro"
+layout: '@layouts/NewsletterLayout.astro'
 title: "Cypherock's security audit by the team that discovered vulnerabilities in Ledger & Trezor"
 description: "Cypherock was recently audited by security firm Keylabs. Find out more about what was covered in the security audit, and how Cypherock is building the world's safest wallet."
-date: "November 07, 2022"
+date: 'November 07, 2022'
 readTime: 7
-heroImage: "/assets/images/blogs/keylabs-cypherock.jpeg"
+heroImage: '/assets/images/blogs/keylabs-cypherock.jpeg'
 seoTitle: "Cypherock's security audit by the team that discovered vulnerabilities in Ledger & Trezor"
 seoDescription: "Cypherock was recently audited by security firm Keylabs. Find out more about what was covered in the security audit, and how Cypherock is building the world's safest wallet."
 noSubscriptionBox: true

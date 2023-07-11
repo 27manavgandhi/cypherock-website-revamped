@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Choosing the Right Hardware Wallet: Factors to Consider for Maximum Crypto Protection"
-description: "Secure your crypto assets with confidence by choosing the perfect hardware wallet. Explore essential factors to consider for maximum protection in our comprehensive guide. Find the ideal solution for your needs and safeguard your investments today..."
-date: "Jun 02, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Choosing the Right Hardware Wallet: Factors to Consider for Maximum Crypto Protection'
+description: 'Secure your crypto assets with confidence by choosing the perfect hardware wallet. Explore essential factors to consider for maximum protection in our comprehensive guide. Find the ideal solution for your needs and safeguard your investments today...'
+date: 'Jun 02, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/choosing-the-right-hardware-wallet-factors-to-consider-for-maximum-crypto-protection/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/choosing-the-right-hardware-wallet-factors-to-consider-for-maximum-crypto-protection/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Choosing the Right Hardware Wallet: Factors to Consider for Maximum Crypto Protection"
-seoDescription: "Secure your crypto assets with confidence by choosing the perfect hardware wallet. Explore essential factors to consider for maximum protection in our comprehensive guide. Find the ideal solution for your needs and safeguard your investments today."
+seoTitle: 'Choosing the Right Hardware Wallet: Factors to Consider for Maximum Crypto Protection'
+seoDescription: 'Secure your crypto assets with confidence by choosing the perfect hardware wallet. Explore essential factors to consider for maximum protection in our comprehensive guide. Find the ideal solution for your needs and safeguard your investments today.'
 ---
 
 ## Introduction
@@ -273,7 +273,7 @@ select a hardware wallet that provides maximum protection for your
 cryptocurrencies and gives you peace of mind in the ever-evolving
 landscape of digital finance.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

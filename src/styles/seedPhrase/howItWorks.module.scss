@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .seed-phrase-how-it-works-heading__wrapper {
@@ -148,10 +148,10 @@
               flex-shrink: 0;
               margin-right: 24px;
               vertical-align: middle;
-              background: url("/assets/icons/check-list.png") no-repeat left
+              background: url('/assets/icons/check-list.png') no-repeat left
                 center;
               background-size: contain;
-              content: "";
+              content: '';
 
               @apply w-[24px] h-[24px];
               @apply sm:w-[32px] sm:h-[32px];

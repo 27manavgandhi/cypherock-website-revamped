@@ -1,6 +1,6 @@
 ---
-import "@styles/common/testimonial.scss";
-import TestimonialItem from "./item.astro";
+import '@styles/common/testimonial.scss';
+import TestimonialItem from './item.astro';
 
 export interface Props {
   id: string;
@@ -15,7 +15,7 @@ export interface Props {
 }
 const { id, testimonials } = Astro.props;
 if (!id) {
-  throw new Error("id is required in testimonials");
+  throw new Error('id is required in testimonials');
 }
 ---
 
@@ -26,16 +26,16 @@ if (!id) {
         {
           testimonials.map((elem, index) => {
             const len = testimonials.length;
-            let className = "carousel__item ";
+            let className = 'carousel__item ';
 
             if (index === 0) {
-              className += "carousel__item--center";
+              className += 'carousel__item--center';
             } else if (index === 1) {
-              className += "carousel__item--right";
+              className += 'carousel__item--right';
             } else if (index === len - 1) {
-              className += "carousel__item--left";
+              className += 'carousel__item--left';
             } else {
-              className += "carousel__item--out";
+              className += 'carousel__item--out';
             }
 
             return (
@@ -55,10 +55,10 @@ if (!id) {
     {
       testimonials.map((elem, index) => {
         const len = testimonials.length;
-        let className = "carousel__bubble ";
+        let className = 'carousel__bubble ';
 
         if (index === 0) {
-          className += "carousel__bubble-active";
+          className += 'carousel__bubble-active';
         }
 
         return <div data-index={index} class={className} />;
@@ -68,7 +68,7 @@ if (!id) {
 </section>
 
 <script>
-  import Carousel from "@scripts/carousel.js";
+  import Carousel from '@scripts/carousel.js';
   window.Carousel = Carousel;
 </script>
 
@@ -78,7 +78,7 @@ if (!id) {
   function checkImported() {
     if (window.Carousel) {
       new Carousel({
-        target: document.querySelector("#" + id),
+        target: document.querySelector('#' + id)
       });
       return;
     }

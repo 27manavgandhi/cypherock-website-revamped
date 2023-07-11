@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .seed-phrase-hiw-security__wrapper {
@@ -25,7 +25,7 @@
 
         .seed-phrase-hiw-security-card__container {
           @apply bg-[#201F1B] text-cyTextLight rounded-lg;
-          @apply mb-4 w-full max-w-[500px];
+          @apply mb-4 w-full lg:max-w-[500px];
           @apply lg:flex lg:items-stretch lg:justify-between lg:flex-col lg:mr-4 lg:mb-0;
 
           &:last-child {

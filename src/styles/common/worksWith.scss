@@ -1,14 +1,15 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .works-with__wrapper {
-    background: #27221D;
+    background: #27221d;
     @apply text-cyTextLight;
     @apply py-[104px] px-[32px];
     @apply sm:py-[66px] sm:px-[40px];
     @apply lg:py-[66px] lg:px-[156px];
 
     .works-with__container {
+      @apply cy-section-container;
       @apply flex flex-col gap-[56px];
       .works-with__title {
         @apply text-center;
@@ -19,16 +20,21 @@
 
       .works-with__icons-container {
         @apply flex-between;
-        @apply mb-0 flex-col;
-        @apply md:mb-20;
-        @apply lg:mb-[0] lg:flex-row;
+        @apply mb-0;
+        @apply flex-row;
 
         .works-with__icons-item {
-          @apply mr-0 mb-10 h-[42px] w-auto;
+          @apply mr-0 h-[34px] w-auto;
+          @apply lg:h-[42px];
           @apply lg:mr-4 lg:mb-0;
 
           &:last-child {
             @apply mr-0 mb-0;
+            @apply hidden md:inline-block;
+          }
+
+          &:nth-last-child(2) {
+            @apply hidden sm:inline-block;
           }
         }
       }

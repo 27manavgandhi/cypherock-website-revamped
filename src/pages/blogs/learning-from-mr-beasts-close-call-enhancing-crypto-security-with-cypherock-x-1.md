@@ -1,12 +1,12 @@
 ---
-layout: "@layouts/BlogLayout.astro"
+layout: '@layouts/BlogLayout.astro'
 title: "Learning from MrBeast's Close Call: Enhancing Crypto Security with Cypherock X1"
 description: "Discover the fascinating story of MrBeast's close call and learn how Cypherock X1 is revolutionizing crypto security. Enhance your knowledge and protect your assets with this groundbreaking technology. Explore the power of Cypherock X1 and safeguard your crypto investments like never before.."
-date: "Jun 21, 2023"
+date: 'Jun 21, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/learning-from-mr-beasts-close-call-enhancing-crypto-security-with-cypherock-x-1/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/learning-from-mr-beasts-close-call-enhancing-crypto-security-with-cypherock-x-1/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
 seoTitle: "Learning from MrBeast's Close Call: Enhancing Crypto Security with Cypherock X1"
 seoDescription: "Discover the fascinating story of MrBeast's close call and learn how Cypherock X1 is revolutionizing crypto security. Enhance your knowledge and protect your assets with this groundbreaking technology. Explore the power of Cypherock X1 and safeguard your crypto investments like never before"
@@ -90,7 +90,7 @@ holdings, effectively safeguarding against potential losses and
 providing peace of mind in an increasingly digital and interconnected
 world.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

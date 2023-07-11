@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Defend Your Crypto Fortress: How the Recent Breach of a Popular Wallet Highlights the Need for Cypherock X1"
-description: "Discover the importance of protecting your digital assets in the wake of a high-profile wallet breach. Explore how the recent security incident emphasizes the need for enhanced security measures like Cypherock X1, the ultimate solution for safeguarding your cryptocurrency. Defend your crypto fortress and regain peace of mind with Cypherock X1.."
-date: "Jun 22, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Defend Your Crypto Fortress: How the Recent Breach of a Popular Wallet Highlights the Need for Cypherock X1'
+description: 'Discover the importance of protecting your digital assets in the wake of a high-profile wallet breach. Explore how the recent security incident emphasizes the need for enhanced security measures like Cypherock X1, the ultimate solution for safeguarding your cryptocurrency. Defend your crypto fortress and regain peace of mind with Cypherock X1..'
+date: 'Jun 22, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/defend-your-crypto-fortress-how-the-recent-breach-of-a-popular-wallet-highlights-the-need-for-cypherock-x-1/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/defend-your-crypto-fortress-how-the-recent-breach-of-a-popular-wallet-highlights-the-need-for-cypherock-x-1/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Defend Your Crypto Fortress: How the Recent Breach of a Popular Wallet Highlights the Need for Cypherock X1"
-seoDescription: "Discover the importance of protecting your digital assets in the wake of a high-profile wallet breach. Explore how the recent security incident emphasizes the need for enhanced security measures like Cypherock X1, the ultimate solution for safeguarding your cryptocurrency. Defend your crypto fortress and regain peace of mind with Cypherock X1"
+seoTitle: 'Defend Your Crypto Fortress: How the Recent Breach of a Popular Wallet Highlights the Need for Cypherock X1'
+seoDescription: 'Discover the importance of protecting your digital assets in the wake of a high-profile wallet breach. Explore how the recent security incident emphasizes the need for enhanced security measures like Cypherock X1, the ultimate solution for safeguarding your cryptocurrency. Defend your crypto fortress and regain peace of mind with Cypherock X1'
 ---
 
 The cryptocurrency industry has witnessed yet another high-profile
@@ -111,7 +111,7 @@ security features and peace of mind, users can take control of their
 crypto holdings and protect themselves from potential threats, ensuring
 a safer and more secure future for the crypto community.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

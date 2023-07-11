@@ -1,4 +1,4 @@
-@use "../global.scss";
+@use '../global.scss';
 
 @layer components {
   .seed-phrase-hero__section-wrapper {
@@ -40,7 +40,7 @@
 
     @apply text-[40px] mb-4;
     @apply md:text-[48px];
-    
+
     .seed-phrase-hero__text_hlt {
       @apply text-gradient-gold;
     }
@@ -73,7 +73,7 @@
 
   .seed-phrase-hero__btn_2 {
     @apply text-center;
-
+    background-color: #211b17 !important;
     @apply w-full;
     @apply sm:w-fit;
   }

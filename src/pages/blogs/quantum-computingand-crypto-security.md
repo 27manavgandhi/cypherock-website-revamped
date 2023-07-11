@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "Quantum Computing and Crypto Security: Safeguarding with Quantum-Resistant Hardware Wallets"
-description: "Keep your digital currencies safe with quantum-resistant hardware wallets. With advanced encryption, secure storage, and reliable data protection, these wallets offer the ultimate in security for cryptocurrency investors. Get the peace of mind you need to confidently store your digital assets..."
-date: "May 17, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'Quantum Computing and Crypto Security: Safeguarding with Quantum-Resistant Hardware Wallets'
+description: 'Keep your digital currencies safe with quantum-resistant hardware wallets. With advanced encryption, secure storage, and reliable data protection, these wallets offer the ultimate in security for cryptocurrency investors. Get the peace of mind you need to confidently store your digital assets...'
+date: 'May 17, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/quantum-computingand-crypto-security/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/quantum-computingand-crypto-security/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "Quantum Computing and Crypto Security: Safeguarding with Quantum-Resistant Hardware Wallets"
-seoDescription: "Keep your digital currencies safe with quantum-resistant hardware wallets. With advanced encryption, secure storage, and reliable data protection, these wallets offer the ultimate in security for cryptocurrency investors. Get the peace of mind you need to confidently store your digital assets."
+seoTitle: 'Quantum Computing and Crypto Security: Safeguarding with Quantum-Resistant Hardware Wallets'
+seoDescription: 'Keep your digital currencies safe with quantum-resistant hardware wallets. With advanced encryption, secure storage, and reliable data protection, these wallets offer the ultimate in security for cryptocurrency investors. Get the peace of mind you need to confidently store your digital assets.'
 ---
 
 ## Introduction
@@ -255,7 +255,7 @@ considerations, quantum-resistant hardware wallets can pave the way for
 a secure and resilient future for digital assets in the era of quantum
 computing.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />

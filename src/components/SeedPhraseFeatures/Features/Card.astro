@@ -15,8 +15,8 @@ const { image, alt, title, description, link, alternate, actionText } =
 
 <div
   class:list={[
-    "seed-phrase-features-card__wrapper",
-    { "seed-phrase-features-card__alternate": alternate },
+    'seed-phrase-features-card__wrapper',
+    { 'seed-phrase-features-card__alternate': alternate }
   ]}
 >
   <div class="seed-phrase-features-card__container">
@@ -31,7 +31,7 @@ const { image, alt, title, description, link, alternate, actionText } =
       <div class="seed-phrase-features-card__action-container">
         {
           link ? (
-            <a href={link}>{actionText || "Learn More..."}</a>
+            <a href={link}>{actionText || 'Learn More...'}</a>
           ) : actionText ? (
             <span>{actionText}</span>
           ) : undefined

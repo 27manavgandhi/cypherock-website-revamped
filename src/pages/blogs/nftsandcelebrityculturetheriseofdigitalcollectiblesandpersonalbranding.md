@@ -1,15 +1,15 @@
 ---
-layout: "@layouts/BlogLayout.astro"
-title: "NFTs and Celebrity Culture: The Rise of Digital Collectibles and Personal Branding"
-description: "Unlock the world of NFTs and celebrity culture with our in-depth exploration of the rise of digital collectibles and personal branding. Discover the intersection of art, technology, and fame in the digital age. Explore how NFTs are transforming the way we perceive and collect unique assets while empowering celebrities to redefine their personal brands. Dive into the fascinating world of NFTs and celebrity culture today.."
-date: "Jun 14, 2023"
+layout: '@layouts/BlogLayout.astro'
+title: 'NFTs and Celebrity Culture: The Rise of Digital Collectibles and Personal Branding'
+description: 'Unlock the world of NFTs and celebrity culture with our in-depth exploration of the rise of digital collectibles and personal branding. Discover the intersection of art, technology, and fame in the digital age. Explore how NFTs are transforming the way we perceive and collect unique assets while empowering celebrities to redefine their personal brands. Dive into the fascinating world of NFTs and celebrity culture today..'
+date: 'Jun 14, 2023'
 readTime: 7
-heroImage: "/assets/images/blogs/nftsandcelebrityculturetheriseofdigitalcollectiblesandpersonalbranding/hero.jpg"
-creator: "Team Cypherock"
-creatorImg: "/assets/images/personalities/cypherock.png"
+heroImage: '/assets/images/blogs/nftsandcelebrityculturetheriseofdigitalcollectiblesandpersonalbranding/hero.jpg'
+creator: 'Team Cypherock'
+creatorImg: '/assets/images/personalities/cypherock.png'
 
-seoTitle: "NFTs and Celebrity Culture: The Rise of Digital Collectibles and Personal Branding"
-seoDescription: "Unlock the world of NFTs and celebrity culture with our in-depth exploration of the rise of digital collectibles and personal branding. Discover the intersection of art, technology, and fame in the digital age. Explore how NFTs are transforming the way we perceive and collect unique assets while empowering celebrities to redefine their personal brands. Dive into the fascinating world of NFTs and celebrity culture today"
+seoTitle: 'NFTs and Celebrity Culture: The Rise of Digital Collectibles and Personal Branding'
+seoDescription: 'Unlock the world of NFTs and celebrity culture with our in-depth exploration of the rise of digital collectibles and personal branding. Discover the intersection of art, technology, and fame in the digital age. Explore how NFTs are transforming the way we perceive and collect unique assets while empowering celebrities to redefine their personal brands. Dive into the fascinating world of NFTs and celebrity culture today'
 ---
 
 ## Introduction
@@ -199,7 +199,7 @@ potential for revolutionizing personal branding, engaging fans on a
 deeper level, and shaping the way we perceive and interact with digital
 assets.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png "Cypherock X1")](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
 
 <strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
 <br />
