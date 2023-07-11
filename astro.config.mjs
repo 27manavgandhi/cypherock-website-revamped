@@ -5,14 +5,14 @@ import mdx from '@astrojs/mdx';
 import node from '@astrojs/node';
 
 // https://astro.build/config
-import vercel from '@astrojs/vercel/serverless';
+// import vercel from '@astrojs/vercel/serverless';
 
 // https://astro.build/config
 export default defineConfig({
   integrations: [react(), tailwind(), mdx()],
   output: 'server',
-  adapter: vercel()
-  //adapter : node({
-  // mode: 'middleware'
-  // })
+  // adapter: vercel()
+  adapter: node({
+    mode: 'middleware'
+  })
 });
