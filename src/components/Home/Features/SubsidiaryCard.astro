@@ -18,7 +18,11 @@ const { title, image, alt, color, link } = Astro.props;
 >
   {
     link && (
-      <a href={link} class="hero-features-subsidiary-card__container">
+      <a
+        href={link}
+        class="hero-features-subsidiary-card__container"
+        target="_blank"
+      >
         <img class="hero-features-subsidiary-card__img" src={image} alt={alt} />
         <h5 class="hero-features-subsidiary-card__title">{title}</h5>
       </a>
