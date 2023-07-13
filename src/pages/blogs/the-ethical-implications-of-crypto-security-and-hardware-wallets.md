@@ -186,7 +186,7 @@ unique architecture for managing private keys, eliminating single points
 of failure. The private key is split into 5 shards using Shamir Secret
 Sharing, stored independently on the X1 wallet and 4 X1 cards. Each
 component has a secure element, with the X1 wallet using ATECC608A (no
-NDAs required) and the X1 cards having EAL5+ secure elements (NDAs
+NDAs required) and the X1 cards having EAL6+ secure elements (NDAs
 required but more secure).
 
 The advantage of this architecture is that Cypherock can make the X1
