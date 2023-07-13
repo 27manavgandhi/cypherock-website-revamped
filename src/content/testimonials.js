@@ -8,12 +8,11 @@ const testimonials = [
     customerImage: '/assets/images/personalities/varundeshpande.png'
   },
   {
-    tweetLink: 'https://twitter.com/TonyCrusoe/status/1221773031816814592',
-    tweet: `They are working on a really cool @CypherockWallet project, which dramatically increases security of the coins held and have some truly 🔥 ideas!`,
-    tweet2: `Something I will definitely be following!`,
-    customer: 'Tony Crusoe',
-    customerProfile: 'English-Russian Bitcoin Translator',
-    customerImage: '/assets/images/personalities/tonycrusoe.jpg'
+    tweetLink: 'https://twitter.com/_kevin_io/status/1659656463009062930',
+    tweet: `One of the reasons I decided to go with @CypherockWallet is because of their security. I thought about trezor but Keylabs found flaws in their security.`,
+    customer: 'Kevin',
+    customerProfile: 'Bitcoin Investor',
+    customerImage: '/assets/images/personalities/kevin.jpg'
   },
   {
     tweetLink: 'https://twitter.com/0xBarboza/status/1587035249221177344',
@@ -39,13 +38,13 @@ const testimonials = [
     customerImage: '/assets/images/personalities/krishna_yogi.jpeg'
   },
   {
-    tweetLink: 'https://twitter.com/Arnav_ct/status/1570383337797324807',
-    tweet: `Thanks a ton to the team @CypherockWallet for sending this across`,
+    tweetLink: 'https://twitter.com/Bigdaddybit78/status/1661375394233106432',
+    tweet: `I just got my @CypherockWallet in the mail. To hell with ledger. Seed phrase secure!`,
     tweet2:
-      'Love supporting innovation whenever I can Hell of a day to get your first hardware wallet',
-    customer: 'Arnav Bhardwaj',
-    customerProfile: 'Senior Growth Marketing Manager @cointelegraph',
-    customerImage: '/assets/images/personalities/arnav.jpg'
+      'Thank you to the Cypherock team. I see big things in the future for them',
+    customer: 'Bitcoin Moses',
+    customerProfile: 'Crypto Investor',
+    customerImage: '/assets/images/personalities/moses.jpg'
   },
   {
     tweetLink: 'https://twitter.com/MalviyaOp/status/1569990337845919745',

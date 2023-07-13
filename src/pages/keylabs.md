@@ -65,10 +65,10 @@ Cypherock has a strict device provisioning methodology that allows the company t
 
 ## Bank-grade hardware component implementation
 
-"The JavaCards are EAL5+ certified and the ATECC608A, as well as the STM32L4 do not currently have any known and publicly documented hardware vulnerabilities, which means they can also be considered reasonably secure."
+"The JavaCards are EAL6+ certified and the ATECC608A, as well as the STM32L4 do not currently have any known and publicly documented hardware vulnerabilities, which means they can also be considered reasonably secure."
 
 "Moreover there are currently no known publicly documented attacks against the STM32L4 or the ATECC608A."
 
-Utilizing best-in-class hardware components is one of the ways that Cypherock helps reduce the physical attack surface. The X1 cards for example are EAL5+ certified, which are similar to the credit cards that are used by individuals today.
+Utilizing best-in-class hardware components is one of the ways that Cypherock helps reduce the physical attack surface. The X1 cards for example are EAL6+ certified, which are similar to the credit cards that are used by individuals today.
 
 In conclusion, Cypherock has taken all the necessary steps to ensure that the X1 hardware wallet is truly the safest option for cryptocurrency holders to secure their funds. Cypherock also ensures that all relevant security details that have been shared within the Keylabs report have been documented on the Cypherock website for public viewing and verification.

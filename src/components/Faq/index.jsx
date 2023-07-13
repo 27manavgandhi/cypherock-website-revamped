@@ -448,6 +448,30 @@ const originalFaqs = [
     )
   },
   {
+    question:
+      'How do I transfer my coins and tokens from another wallet to Cypherock X1?',
+    answer: (
+      <p>
+        The easiest way to transfer the assets from another wallet to Cypherock
+        X1 is by importing the seed phrase from your other wallet into Cypherock
+        X1. Here is the{' '}
+        <a
+          href="https://youtu.be/Jx5j2G469MI?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          video tutorial
+        </a>{' '}
+        to do the same. Once the seed phrase is imported, you can then add coins
+        on cySync app to view them. The other way is to create a new wallet on
+        the Cypherock X1, adding coins on the cySync app to generate the receive
+        address of each of those coins & tokens and then transferring each one
+        of the coins from your existing wallet into your new Cypherock X1. This
+        method is more expensive but it is the most secure.
+      </p>
+    )
+  },
+  {
     question: 'Does Cypherock have an affiliate program?',
     answer: (
       <p>
