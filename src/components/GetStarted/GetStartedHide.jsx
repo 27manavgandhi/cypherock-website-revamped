@@ -14,7 +14,7 @@ export default function GetStartedHide() {
         <img
           className="gs-hide__device-image"
           src="/assets/images/get-started/card-wallet.png"
-          alt="Cypherock X1 wallet and X1 cards"
+          alt="Cypherock X1 vault and X1 cards"
         />
       </section>
     </div>
