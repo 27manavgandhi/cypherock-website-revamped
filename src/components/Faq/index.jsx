@@ -533,24 +533,6 @@ const originalFaqs = [
     )
   },
   {
-    question:
-      'How to move my assets from another hardware wallet to Cypherock X1?',
-    answer: (
-      <p>
-        For transferring the assets from another hardware wallet to Cypherock
-        X1, just import the seed phrase of that wallet into Cypherock. Here is a{' '}
-        <a
-          href="https://youtu.be/Jx5j2G469MI"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          video tutorial
-        </a>{' '}
-        on how to import a seed phrase into Cypherock X1.
-      </p>
-    )
-  },
-  {
     question: 'Can Cypherock somehow steal the digital assets of the users?',
     answer: (
       <p>

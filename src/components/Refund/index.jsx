@@ -48,7 +48,7 @@ export default function Refund() {
                     provided such return request is initiated within seven (7)
                     days upon the delivery of the product to you. The product
                     should be returned with the complete package including the
-                    X1 wallet, 4 cycads, along with all the accompanying
+                    X1 vault, 4 cards, along with all the accompanying
                     accessories and manuals.
                   </div>
                   <div className="refund-condition">

@@ -11,7 +11,7 @@ const testimonials = [
     tweetLink: 'https://twitter.com/_kevin_io/status/1659656463009062930',
     tweet: `One of the reasons I decided to go with @CypherockWallet is because of their security. I thought about trezor but Keylabs found flaws in their security.`,
     customer: 'Kevin',
-    customerProfile: 'Bitcoin Investor',
+    customerProfile: 'Crypto Investor',
     customerImage: '/assets/images/personalities/kevin.jpg'
   },
   {

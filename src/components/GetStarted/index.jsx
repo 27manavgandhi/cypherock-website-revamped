@@ -305,7 +305,7 @@ export default function Tutorial() {
                     </div>
                     <div className="step-info__div">
                       <div className="step-info__text">
-                        Connect the X1 wallet with your PC and follow the
+                        Connect the X1 vault with your PC and follow the
                         instructions as on the X1 wallet.
                       </div>
                     </div>
@@ -330,7 +330,7 @@ export default function Tutorial() {
                   <div className="col-md-5">
                     <div className="step-heading__div">
                       <div className="step-heading">
-                        <b>Authenticate the Cypherock X1 Vault</b>
+                        <b>Authenticate the Cypherock X1 Wallet</b>
                       </div>
                     </div>
                     <div className="step-info__div">
@@ -395,7 +395,7 @@ export default function Tutorial() {
                     <div className="step-info__div">
                       <div className="step-info__text">
                         Wait till the CySync app uploads the latest firmware to
-                        the X1 wallet. Do not remove the device while the
+                        the X1 vault. Do not remove the device while the
                         firmware is uploaded.
                       </div>
                     </div>
