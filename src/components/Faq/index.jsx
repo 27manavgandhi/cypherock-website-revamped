@@ -626,6 +626,23 @@ const originalFaqs = [
         the secret. In our case, the secret is the private keys to your wallet.
       </p>
     )
+  },
+  {
+    question: 'How long does it take to ship Cypherock X1?',
+    answer: (
+      <p>
+        It usually takes 2-3 days to process the shipment. You can find more
+        details about our shipping policy{' '}
+        <a
+          href="https://www.cypherock.com/shipping"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
+      </p>
+    )
   }
 ];
 
