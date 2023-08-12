@@ -387,7 +387,7 @@ const originalFaqs = [
           wallet. Therefore, it is highly recommended to set up a Wallet PIN.
           You can read more about PIN protection{' '}
           <a
-            href="https://cypherock.gitbook.io/cypherock/design-decisions/pin-protection-on-cypherock-x1"
+            href="https://docs.cypherock.com/design-decisions/pin-protection-on-cypherock-x1"
             target="_blank"
             rel="noopener noreferrer"
           >
