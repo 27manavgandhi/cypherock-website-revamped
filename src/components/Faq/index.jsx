@@ -387,7 +387,7 @@ const originalFaqs = [
           wallet. Therefore, it is highly recommended to set up a Wallet PIN.
           You can read more about PIN protection{' '}
           <a
-            href="https://cypherock.gitbook.io/cypherock/design-decisions/pin-protection-on-cypherock-x1"
+            href="https://docs.cypherock.com/design-decisions/pin-protection-on-cypherock-x1"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -624,6 +624,23 @@ const originalFaqs = [
         distributed way. The secret is split into multiple parts, called
         shares/shards, which individually should not give any information about
         the secret. In our case, the secret is the private keys to your wallet.
+      </p>
+    )
+  },
+  {
+    question: 'How long does it take to ship Cypherock X1?',
+    answer: (
+      <p>
+        It usually takes 2-3 days to process the shipment. You can find more
+        details about our shipping policy{' '}
+        <a
+          href="https://www.cypherock.com/shipping"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          here
+        </a>
+        .
       </p>
     )
   }
