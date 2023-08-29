@@ -39,6 +39,10 @@ export default {
     destination: 'https://store.cypherock.com/products/cypherock-x1',
     permanent: false
   },
+  '/banshee': {
+    destination: 'https://store.cypherock.com/product/cypherock-x1-banshee-edition',
+    permanent: false
+  },
   ...tempRedirects,
   ...underscoreRedirects
 };
