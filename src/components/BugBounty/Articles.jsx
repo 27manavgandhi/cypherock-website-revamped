@@ -9,55 +9,33 @@ export const Articles = () => {
             </div>
             <ol className="bug-bounty-article__ordered-list">
               <li className="bug-bounty-article__ordered-list-item">
-                Bypass of wallet PIN
+                Bypass of PIN leading to extraction of wallet secret share from
+                X1 card
               </li>
               <li className="bug-bounty-article__ordered-list-item">
-                Arbitrary code execution on X1 wallet
+                Arbitrary code execution on X1 wallet (without hardware access)
               </li>
               <li className="bug-bounty-article__ordered-list-item">
-                Missing transaction info check leading to loss of funds
+                Tricking our hardware into signing a transaction the user has
+                not authorized
               </li>
               <li className="bug-bounty-article__ordered-list-item">
-                Bypass bootloader security check
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Bypass on user confirmation to issue a transaction
+                Bypass bootloader security check (without hardware access)
               </li>
               <li className="bug-bounty-article__ordered-list-item">
                 Arbitrary code execution on X1 cards
               </li>
               <li className="bug-bounty-article__ordered-list-item">
-                Sensitive data leaks leading to funds lossage
+                Sensitive data leaks leading to funds loss
               </li>
             </ol>
 
-            <div className="bug-bounty-article__heading">
-              Out-of-scope vulnerabilities
-            </div>
-            <ol className="bug-bounty-article__ordered-list">
-              <li className="bug-bounty-article__ordered-list-item">
-                Clickjacking and tab nagging issues
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Reports from automated tools or scans
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Absence of rate limiters
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Outdated software without any noteworthy vulnerability
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Lack of CSRF token
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Missing security headers
-              </li>
-              <li className="bug-bounty-article__ordered-list-item">
-                Missing security best practices that do not directly lead to a
-                security vulnerability
-              </li>
-            </ol>
+            <br />
+            <strong className="bug-bounty-article__paragraph">
+              Note: Any other Vulnerabilities except X1 Wallet and X1 Card
+              (mentioned above) are welcome disclosures, but will not be awarded
+              bounties for this bug bounty program.
+            </strong>
 
             <div className="bug-bounty-article__heading">
               Remediation and Disclosure

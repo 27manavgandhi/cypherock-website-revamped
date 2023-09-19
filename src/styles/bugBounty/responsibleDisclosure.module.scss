@@ -16,18 +16,18 @@
 
         .bug-bounty-resp-disclosure__abt {
           @apply text-[#9E9792] text-[20px] font-normal;
-          @apply mb-[32px] sm:text-[28px];
+          @apply mb-[32px] sm:text-[24px];
         }
 
         .bug-bounty-resp-disclosure__silver-text {
           @apply text-[#fff] font-normal text-[20px] mb-[32px];
-          @apply sm:text-[28px];
+          @apply sm:text-[24px];
         }
 
         .bug-bounty-resp-disclosure__list {
           @apply text-[#9E9792] text-[20px];
           @apply ml-[30px];
-          @apply list-disc sm:text-[28px] sm:ml-[30px];
+          @apply list-disc sm:text-[24px] sm:ml-[30px];
 
           .bug-bounty-resp-disclosure__list-item {
           }
