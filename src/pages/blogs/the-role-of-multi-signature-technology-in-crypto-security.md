@@ -242,9 +242,9 @@ protect against potential risks and provides peace of mind for
 individuals and institutions alike in the rapidly evolving crypto
 landscape.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/#wallet)
 
-<strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
+<strong>We are live for orders @ <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a> </strong>
 <br />
 <br />
 <strong> Connect with us: </strong>

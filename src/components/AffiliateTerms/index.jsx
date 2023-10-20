@@ -46,8 +46,8 @@ export default function AffiliateTerms() {
                     To enter the Program, the Affiliate acknowledges acceptance
                     of the Program's Terms and Conditions by signing up for an
                     Affiliate account at{' '}
-                    <a href="https://store.cypherock.com/affiliate/">
-                      https://store.cypherock.com/affiliate/
+                    <a href="https://www.cypherock.com/affiliate/">
+                      https://www.cypherock.com/affiliate/
                     </a>
                     . After the signup, the Affiliate will receive a unique code
                     alongside an email that contains a link that they can share

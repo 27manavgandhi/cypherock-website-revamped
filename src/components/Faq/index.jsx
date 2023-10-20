@@ -289,7 +289,7 @@ const originalFaqs = [
       <p>
         Yes, you can buy an extra set of X1 cards from{' '}
         <a
-          href="https://store.cypherock.com/product/x1-cards"
+          href="https://www.cypherock.com/product/x1-cards"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -305,7 +305,7 @@ const originalFaqs = [
       <p>
         Yes, you can buy an extra X1 Vault from{' '}
         <a
-          href="https://store.cypherock.com/product/x1-vault"
+          href="https://www.cypherock.com/product/x1-vault"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -480,7 +480,7 @@ const originalFaqs = [
         you have an option to automatically become a Cypherock affiliate.
         Alternatively, you can sign up to become an affiliate{' '}
         <a
-          href="https://store.cypherock.com/affiliate"
+          href="https://www.cypherock.com/affiliate"
           target="_blank"
           rel="noopener noreferrer"
         >

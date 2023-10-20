@@ -31,16 +31,8 @@ export default {
     destination: 'https://trello.com/b/M4hu4Kcb/cypherock-roadmap',
     permanent: false
   },
-  '/affiliate': {
-    destination: 'https://store.cypherock.com/affiliate',
-    permanent: false
-  },
-  '/ref': {
-    destination: 'https://store.cypherock.com/products/cypherock-x1',
-    permanent: false
-  },
   '/banshee': {
-    destination: 'https://store.cypherock.com/product/cypherock-x1-banshee-edition',
+    destination: 'https://www.cypherock.com/product/cypherock-x1-banshee-edition',
     permanent: false
   },
   ...tempRedirects,

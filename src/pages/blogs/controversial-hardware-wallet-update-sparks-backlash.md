@@ -24,7 +24,7 @@ eliminates the need for traditional seed phrases. In this article, we
 will delve into the details of this update without explicitly naming the
 company involved. We will also introduce Cypherock and their
 revolutionary hardware wallet, the [Cypherock
-X1](https://store.cypherock.com/product/cypherock-x1/#wallet),
+X1](https://www.cypherock.com/product/cypherock-x1/#wallet),
 which aims to address these concerns and provide enhanced security for
 crypto holders.
 
@@ -133,9 +133,9 @@ digital assets without compromising on trust or convenience. It
 represents a significant step towards a future where self-custody and
 security go hand in hand.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/#wallet)
 
-<strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
+<strong>We are live for orders @ <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a> </strong>
 <br />
 <br />
 <strong> Connect with us: </strong>

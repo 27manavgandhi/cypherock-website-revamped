@@ -127,7 +127,7 @@ export default function Privacy() {
                     ,
                     <span style={{ color: '#E0B36A' }}>
                       {' '}
-                      store.cypherock.com
+                      www.cypherock.com/product/cypherock-x1
                     </span>
                     , and all subdomains of these Websites, unless they are
                     expressly excluded from the scope of this Policy by their
