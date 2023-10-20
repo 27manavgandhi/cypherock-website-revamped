@@ -336,7 +336,7 @@ hacking attacks, the lessons learned from previous incidents and recent
 developments in security are paving the way for a safer and more secure
 cryptocurrency ecosystem.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/product/cypherock-x1#wallet)
 
 <strong>We are live for orders @ <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a> </strong>
 <br />

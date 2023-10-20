@@ -305,7 +305,7 @@ digital landscape. It is an exciting time to be part of this
 transformative journey as we witness the evolution of Web3 and the
 continued growth of decentralized applications.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/product/cypherock-x1#wallet)
 
 <strong>We are live for orders @ <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a> </strong>
 <br />
