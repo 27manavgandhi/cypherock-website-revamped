@@ -15,7 +15,7 @@
 
         .bug-bounty-article__ordered-list {
           @apply text-[20px] mt-[40px] list-decimal;
-          @apply ml-[32px] sm:text-[28px];
+          @apply ml-[32px] sm:text-[24px];
 
           .bug-bounty-article__ordered-list-item {
           }
@@ -23,14 +23,14 @@
         .bug-bounty-article__unordered-list {
           @apply text-[20px] mt-[40px] list-disc;
           @apply ml-[32px];
-          @apply sm:text-[28px];
+          @apply sm:text-[24px];
 
           .bug-bounty-article__unordered-list-item {
           }
         }
         .bug-bounty-article__paragraph {
           @apply text-[20px] mt-[40px];
-          @apply sm:text-[28px];
+          @apply sm:text-[24px];
         }
       }
     }

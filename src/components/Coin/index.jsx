@@ -96,7 +96,7 @@ const Coin = ({ slug }) => {
             <Button
               className={classes.button}
               variant={'contained'}
-              href="https://store.cypherock.com/"
+              href="https://www.cypherock.com/product/cypherock-x1"
               target="_blank"
             >
               Buy X1 Vault
@@ -262,7 +262,7 @@ const Coin = ({ slug }) => {
         </Grid>
         <Grid container className={classes.contentWrapper2}>
           <a
-            href="https://store.cypherock.com/"
+            href="https://www.cypherock.com/product/cypherock-x1"
             target="_blank"
             className={classes.anchorReset}
           >

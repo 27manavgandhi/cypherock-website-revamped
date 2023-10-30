@@ -17,16 +17,16 @@
 
         .bug-bounty-submission__abt {
           @apply text-[#9E9792] text-[20px] mt-[48px];
-          @apply sm:text-[28px];
+          @apply sm:text-[24px];
         }
 
         .bug-bounty-submission__silver-text {
           @apply text-[#fff] text-[20px] mt-[24px];
-          @apply sm:text-[28px];
+          @apply sm:text-[24px];
         }
         .bug-bounty-submission__list {
           @apply mt-[24px] list-disc text-[20px] text-[#9E9792];
-          @apply ml-[20px] sm:text-[28px];
+          @apply ml-[20px] sm:text-[24px];
           @apply sm:ml-[40px];
 
           .bug-bounty-submission__list-item {
