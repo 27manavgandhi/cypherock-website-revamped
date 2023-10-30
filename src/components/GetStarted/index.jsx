@@ -8,7 +8,7 @@ import Grid from '@mui/material/Grid';
 import GetStartedHide from './GetStartedHide.jsx';
 
 const releaseUrl =
-  'https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.260';
+  'https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.259';
 
 const getPlatformName = platform => {
   const macosPlatforms = ['Macintosh', 'MacIntel', 'MacPPC', 'Mac68K', 'macOS'];
@@ -55,16 +55,16 @@ export default function Tutorial() {
   const getDownloadLink = _platform => {
     switch (_platform) {
       case 'mac-m1':
-        return `${releaseUrl}/cypherock-cysync-1.2.260-arm64.dmg`;
+        return `${releaseUrl}/cypherock-cysync-1.2.259-arm64.dmg`;
       case 'mac-intel':
-        return `${releaseUrl}/cypherock-cysync-1.2.260-x64.dmg`;
+        return `${releaseUrl}/cypherock-cysync-1.2.259-x64.dmg`;
       case 'linux-deb':
-        return `${releaseUrl}/cypherock-cysync_1.2.260_amd64.deb`;
+        return `${releaseUrl}/cypherock-cysync_1.2.259_amd64.deb`;
       case 'linux-rpm':
-        return `${releaseUrl}/cypherock-cysync-1.2.260-1.x86_64.rpm`;
+        return `${releaseUrl}/cypherock-cysync-1.2.259-1.x86_64.rpm`;
       case 'win':
       default:
-        return `${releaseUrl}/Cypherock.CySync-1.2.260.Setup.exe`;
+        return `${releaseUrl}/Cypherock.CySync-1.2.259.Setup.exe`;
     }
   };
 
