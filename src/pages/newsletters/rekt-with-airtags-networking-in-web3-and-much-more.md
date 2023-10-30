@@ -79,7 +79,7 @@ Why is this bear market different? Because previous market downturns had crypto 
 
 ### Updates from Cypherock
 
-We've been getting <a href="https://twitter.com/CypherockWallet">a lot of love</a> from our customers that have purchased their Cypherock X1. So, what are you waiting for? Get yours today from our <a href="https://store.cypherock.com/">website</a>!
+We've been getting <a href="https://twitter.com/CypherockWallet">a lot of love</a> from our customers that have purchased their Cypherock X1. So, what are you waiting for? Get yours today from our <a <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a>{' '}>website</a>!
 
 ### Is Your Crypto Safe? Take the Cypherock Quiz and find out!
 
@@ -95,6 +95,6 @@ Security is our utmost concern. We want to keep your crypto safe and give you th
 
 Cypherock recently launched an affiliate program. You receive a unique code by either signing up on our website, or by purchasing a Cypherock X1. Through your code, your referrals receive 10% off on their purchase and you make $25 per sale!
 
-[Sign up to become a Cypherock Affiliate!](https://store.cypherock.com/affiliate)
+[Sign up to become a Cypherock Affiliate!](https://www.cypherock.com/affiliate)
 
 Have questions regarding our product, or the affiliate program? Our Growth Lead loves chatting with people, hit him up [here.](https://calendly.com/rishi_thomas/15-min?month=2022-07)

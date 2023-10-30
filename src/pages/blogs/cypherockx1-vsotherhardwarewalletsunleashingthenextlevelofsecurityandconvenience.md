@@ -270,9 +270,9 @@ your crypto holdings remain safe, secure, and easily accessible.
 Invest in the future of crypto security with Cypherock X1 and take
 control of your digital assets like never before.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/product/cypherock-x1#wallet)
 
-<strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
+<strong>We are live for orders @ <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a> </strong>
 <br />
 <br />
 <strong> Connect with us: </strong>

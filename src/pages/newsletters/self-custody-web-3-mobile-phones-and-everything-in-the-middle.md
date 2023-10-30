@@ -49,7 +49,7 @@ Now that we've gone through understanding the basics of what is happening in the
 
 - Follow regulatory information closely - the links mentioned in the write-up are a great place to start diving into various topics.
 
-- Uncertain regulatory environment often times create knee jerk reactions - take custody of your crypto and remove them from centralised locations - exchanges, CeFi etc. Luckily, we've worked on a <a href="https://store.cypherock.com/">pretty neat solution</a>.
+- Uncertain regulatory environment often times create knee jerk reactions - take custody of your crypto and remove them from centralised locations - exchanges, CeFi etc. Luckily, we've worked on a <a href="https://www.cypherock.com/product/cypherock-x1">pretty neat solution</a>.
 
 - If you are knowledgable in the space, find a way to contribute. It can be as simple as writing a Twitter Thread. There will never come a time where we have too much information. Find a way to educate your peers.
 
@@ -109,7 +109,7 @@ code by either signing up on our website, or by purchasing a Cypherock
 X1. **Through your code, your referrals receive 25% off on their
 purchase and you make \$50 per sale!**
 
-<a href="https://store.cypherock.com/affiliate">Sign up to
+<a href="https://www.cypherock.com/affiliate">Sign up to
 become a Cypherock Affiliate!</a>
 
 Have questions regarding our product, or the affiliate program? Our

@@ -69,7 +69,7 @@ This 15th August, India celebrated 75 years of Independence. As a product made i
 
 As a token of appreciation for the Cypherock community, and to commemorate such a momentous occasion in history, for the month of August, Cypherock X1 will be 15% off.
 
-If you don't have a Cypherock X1, now is [your chance to get one!](https://store.cypherock.com/products/cypherock-x1)
+If you don't have a Cypherock X1, now is [your chance to get one!](https://www.cypherock.com/products/cypherock-x1)
 
 ### Is Your Crypto Safe? Take the Cypherock Quiz and find out!
 
@@ -85,6 +85,6 @@ Security is our utmost concern. We want to keep your crypto safe and give you th
 
 Cypherock recently launched an affiliate program. You receive a unique code by either signing up on our website, or by purchasing a Cypherock X1. Through your code, your referrals receive 25% off on their purchase and you make $50 per sale!
 
-[Sign up to become a Cypherock Affiliate!](https://store.cypherock.com/affiliate)
+[Sign up to become a Cypherock Affiliate!](https://www.cypherock.com/affiliate)
 
 Have questions regarding our product, or the affiliate program? Our Growth Lead loves chatting with people, hit him up [here.](https://calendly.com/rishi_thomas/15-min?month=2022-07)

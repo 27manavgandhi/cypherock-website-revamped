@@ -116,15 +116,22 @@ export default function Privacy() {
                   </div>
                   <div className="definition-sub__heading">WEBSITE</div>
                   <div className="privacy-info">
-                    The following websites: www.cypherock.com,
+                    The following websites:
+                    <span style={{ color: '#E0B36A' }}> www.cypherock.com</span>
+                    ,
                     <span style={{ color: '#E0B36A' }}>
                       {' '}
-                      store.cypherock.com
+                      shop.cypherock.com
                     </span>
-                    , www.preorder.cypherock.com, www.cypherock.io and all
-                    subdomains of these Websites, unless they are expressly
-                    excluded from the scope of this Policy by their own terms
-                    and conditions.
+                    ,<span style={{ color: '#E0B36A' }}> www.cypherock.io</span>
+                    ,
+                    <span style={{ color: '#E0B36A' }}>
+                      {' '}
+                      www.cypherock.com/product/cypherock-x1
+                    </span>
+                    , and all subdomains of these Websites, unless they are
+                    expressly excluded from the scope of this Policy by their
+                    own terms and conditions.
                   </div>
                   <div className="privacy-info">
                     2. In this Privacy Policy, unless the context requires a
@@ -134,8 +141,9 @@ export default function Privacy() {
                     A. The singular includes the plural and vice versa;
                   </div>
                   <div className="privacy-info">
-                    B. References to sections, clauses, appendices refer to the
-                    sections, clauses, appendices of this Privacy Policy;
+                    B. References to sections, clauses, and appendices refer to
+                    the sections, clauses, and appendices of this Privacy
+                    Policy;
                   </div>
                   <div className="privacy-info">
                     C. A reference to a person includes firms, companies,
@@ -207,22 +215,11 @@ export default function Privacy() {
                     viewed.
                   </div>
                   <div className="privacy-info">
-                    6. We may use your Personal Information to:
-                  </div>
-                  <div className="privacy-info__flex">
-                    <div className="bullet" />
-                    <span style={{ marginLeft: '11px' }}>
-                      Personalize our services, such as remembering your
-                      information so that you will not have to re-enter it
-                      during your visit the next time you visit the Service.
-                    </span>
-                  </div>
-                  <div className="privacy-info__flex">
-                    <div className="bullet" />
-                    <span style={{ marginLeft: '11px' }}>
-                      Provide customized advertisements, content, and
-                      information.
-                    </span>
+                    6. We may use your Personal Information to: (i) personalize
+                    our services, such as remembering your information so that
+                    you will not have to re-enter it during your visit the next
+                    time you visit the Service; (ii) provide customized
+                    advertisements, content, and information.
                   </div>
                   <div className="privacy-info">
                     7. We use your Personal Information to understand and
@@ -244,8 +241,8 @@ export default function Privacy() {
                   <div className="privacy-info__flex">
                     <div className="bullet" />
                     <span style={{ marginLeft: '11px' }}>
-                      Communicating with you about our products, services and
-                      send you promotional offers;{' '}
+                      Communicating with you about our products, and services
+                      and sending you promotional offers;{' '}
                     </span>
                   </div>
                   <div className="privacy-info__flex">
@@ -257,8 +254,8 @@ export default function Privacy() {
                   <div className="privacy-info__flex">
                     <div className="bullet" />
                     <span style={{ marginLeft: '11px' }}>
-                      Continuously improving our Websites and offer you more
-                      enjoyable shopping experience.{' '}
+                      Continuously improving our Websites and offering you a
+                      more enjoyable shopping experience.{' '}
                     </span>
                   </div>
                   <div className="privacy-info">
@@ -279,14 +276,14 @@ export default function Privacy() {
                   <div className="privacy-info__flex">
                     <div className="bullet" />
                     <span style={{ marginLeft: '11px' }}>
-                      Your surname and first name;
+                      Your last name and first name;
                     </span>
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
                     <span style={{ marginLeft: '11px' }}>
                       Your contact information such as your address, email and
-                      telephone numbers;
+                      phone numbers;
                     </span>
                   </div>
                   <div className="privacy-info__flex">
@@ -371,9 +368,9 @@ export default function Privacy() {
                     respect to the GDPR.
                   </div>
                   <div className="privacy-info">
-                    14. To allow access to certain payment methods, we use third
-                    party providers that may also collect Personal Data. In this
-                    case, such service providers are responsible for the
+                    14. To allow access to certain payment methods, we use
+                    third-party providers that may also collect Personal Data.
+                    In this case, such service providers are responsible for the
                     collection and processing of Data for the provision of the
                     service. Please refer, if necessary, to their own privacy
                     policy.
@@ -384,7 +381,7 @@ export default function Privacy() {
                     request. Any use for other purposes is strictly prohibited.
                     In addition, any Personal Data processed by third parties
                     will be in accordance with the terms of this Privacy Policy
-                    and in compliance with the GDPR. The third party providers
+                    and in compliance with the GDPR. The third-party providers
                     we use will only collect, use and disclose your information
                     to the extent necessary to enable them to perform the
                     services they provide to us.
@@ -603,7 +600,8 @@ export default function Privacy() {
                     <span style={{ color: '#E0B36A' }}>
                       support@cypherock.com
                     </span>{' '}
-                    and request that we delete that child's Personal Information
+                    and request that we delete that child's Personal
+                    Information.
                   </div>
                   <div className="privacy-info">
                     35. In the above cases, we will take steps to protect your

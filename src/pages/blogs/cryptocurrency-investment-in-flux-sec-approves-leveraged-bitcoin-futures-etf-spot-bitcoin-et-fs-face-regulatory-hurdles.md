@@ -78,7 +78,7 @@ regular people to have the same investment opportunities. The important
 thing is that regulators and the Bitcoin industry need to work together
 to make sure everyone can invest safely.
 
-[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://store.cypherock.com/#wallet)
+[![Cypherock X1](/assets/images/blogs/post_crypto_security_a_beginners_guide/cypherock_x1.png 'Cypherock X1')](https://www.cypherock.com/product/cypherock-x1#wallet)
 **Cypherock for Bitcoin Holdings**
 
 ## Conclusion:
@@ -92,7 +92,7 @@ to make sure that investing in Bitcoin is safe and fair for everyone. As
 the Bitcoin world continues to grow, it\'s important for everyone to
 work together to create a safe and fun investing environment.
 
-<strong>We are live for orders @ <a href="https://store.cypherock.com"> store.cypherock.com </a> </strong>
+<strong>We are live for orders @ <a href="https://www.cypherock.com/product/cypherock-x1"> www.cypherock.com/product/cypherock-x1 </a> </strong>
 <br />
 <br />
 <strong> Connect with us: </strong>
