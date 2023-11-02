@@ -20,13 +20,42 @@ import CySync from '@components/Home/CySync/index.astro';
 import Coins from '@components/Home/Coins/index.astro';
 import BackedBy from '@components/Common/BackedBy/index.astro';
 import BuyNow from '@components/Common/BuyNow/index.astro';
+import InNews from '@components/Common/InNews/index.astro';
+import Stripe from '@components/Common/Stripe/index.astro';
+import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
+
+const icons = [
+  {
+    image: '/assets/icons/logos/coindesk.svg',
+    name: 'CoinDesk',
+    link: 'https://www.coindesk.com/markets/2019/04/01/consensys-picks-latest-blockchain-startups-for-accelerator-program/'
+  },
+  {
+    image: '/assets/icons/logos/entrepreneur.svg',
+    name: 'Entrepreneur',
+    link: 'https://www.entrepreneur.com/en-in/news-and-trends/cypherock-raises-1million-to-build-mpc-based-hardware/440209'
+  },
+  {
+    image: '/assets/icons/logos/decrypt.svg',
+    name: 'Decrypt',
+    link: 'https://decrypt.co/117692/hardware-wallet-startup-cypherock-raises-1m-to-help-users-skip-seed-phrases'
+  },
+  {
+    image: '/assets/icons/logos/yahoo-news.svg',
+    name: 'Yahoo News',
+    link: 'https://www.yahoo.com/now/hardware-wallet-startup-cypherock-raises-195132046.html'
+  }
+];
 ---
 
 <Layout>
   <Hero />
+  <InNews />
+  <SecurityAudit />
   <Banner />
   <Testimonial id="first-carousel" testimonials={testimonials1} />
   <Video />
+  <Stripe title="USED BY HODLERS AT" items={icons} />
   <Hackable />
   <HowItWorks />
   <Testimonial id="second-carousel" testimonials={testimonials2} />

@@ -1,0 +1,33 @@
+---
+import '@styles/common/Stripe.scss';
+
+export interface Props {
+  title: string;
+  items: {
+    image: string;
+    name: string;
+    link?: string;
+  }[];
+}
+const { title, items } = Astro.props;
+---
+
+<section class="stripe__wrapper">
+  <div class="stripe__container">
+    <h4 class="stripe__title">{title}</h4>
+    <div class="stripe__icons-container">
+      {
+        items.map(elem => (
+          <a
+            class="stripe__icons-item"
+            href={elem.link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src={elem.image} alt={elem.name} />
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

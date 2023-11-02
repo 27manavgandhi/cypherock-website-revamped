@@ -2,13 +2,7 @@
 
 @layer components {
   .hero-aum__wrapper {
-    background: linear-gradient(
-      102.78deg,
-      #211c18 0%,
-      #211a16 59.38%,
-      #252219 100%
-    );
-    @apply px-8 py-16;
+    @apply bg-cyBackground-dark2 px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px];
   }
@@ -20,18 +14,17 @@
     @apply lg:flex-row lg:text-left;
 
     .hero-aum__icon {
-      @apply h-[104px] w-auto mb-8;
-      @apply sm:h-[125px] sm:mb-[88px];
-      @apply lg:mb-0 lg:mr-[88px];
+      @apply h-[300px] w-[300px] w-auto mb-[48px];
+      @apply sm:mb-[64px];
+      @apply lg:mb-0 lg:mr-[104px];
     }
     .hero-aum__title {
-      @apply text-gradient-gold text-[40px] font-bold;
-      @apply sm:text-[54px];
+      @apply text-white text-[40px];
     }
 
-    .hero-aum__subtitle {
-      @apply text-[32px] text-cyTextLight;
-      @apply sm:text-[54px];
+    .hero-aum__link {
+      @apply text-gradient-gold text-[30px] font-bold mb-[40px] underline;
+      @apply sm:text-[48px] sm:mb-[48px];
     }
   }
 }

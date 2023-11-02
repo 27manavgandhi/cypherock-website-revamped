@@ -24,9 +24,19 @@
     @apply lg:flex-row;
   }
 
-  .hero-how-it-works-heading__end-heading {
-    @apply text-cyTextLight text-[33px] text-center pt-4 font-bold;
-    @apply md:text-6xl md:pt-28;
+  .hero-how-it-works-heading__end-heading-container {
+    @apply text-cyTextLight text-center pt-4;
+    @apply md:pt-28;
+
+    .hero-how-it-works-heading__end-heading {
+      @apply text-[22px];
+      @apply sm:text-[40px];
+    }
+
+    .hero-how-it-works-heading__end-sub-heading {
+      @apply text-[32px] font-bold;
+      @apply sm:text-[60px];
+    }
   }
 }
 
@@ -100,7 +110,7 @@
       .hero-how-it-works-keyframes-first-item__img {
         @apply mb-8 w-full h-auto;
         @apply sm:mb-20;
-        @apply lg:w-[272px] lg:h-auto;
+        @apply lg:w-[548px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-first-item__title {
@@ -117,7 +127,7 @@
       .hero-how-it-works-keyframes-item__img {
         @apply mb-8 w-full h-auto;
         @apply sm:mb-20;
-        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-auto;
+        @apply lg:mb-0 lg:mr-10 lg:w-[548px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-item__content {

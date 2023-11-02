@@ -12,7 +12,7 @@
       #27241c 100%
     );
 
-    @apply px-8 py-[104px] flex-center;
+    @apply px-8 py-[104px] flex-center gap-[72px];
     @apply sm:px-10;
     @apply lg:px-[156px] lg:py-[232px] lg:pr-0;
   }
@@ -24,6 +24,7 @@
 
   .hero-cysync__container {
     @apply cy-section-container relative overflow-hidden block;
+    @apply mr-0 ml-0;
     @apply lg:flex-between;
 
     .hero-cysync__mobile-image {

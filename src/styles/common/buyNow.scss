@@ -22,12 +22,14 @@
         @apply mb-[30px] relative z-10;
 
         .buy-now__text-title {
-          @apply text-[33px] font-medium mb-[11px];
-          @apply sm:text-5xl;
+          @apply font-medium mb-[11px] text-[33px] text-center;
+          @apply sm:text-[40px];
+          @apply lg:text-[39px] lg:text-left;
         }
         .buy-now__text-subtitle {
-          @apply text-xl;
+          @apply text-[20px] text-[#8b8682] text-center;
           @apply sm:text-[28px];
+          @apply lg:text-left;
         }
       }
 

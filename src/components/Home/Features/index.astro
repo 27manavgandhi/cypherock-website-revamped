@@ -1,71 +1,83 @@
 ---
 import CoreCard from './CoreCard.astro';
-import SubsidiaryCard from './SubsidiaryCard.astro';
 ---
 
 <section class="hero-features__wrapper">
   <div class="hero-features__container">
     <div class="hero-features__text-container">
-      <h2 class="hero-features__title">And that's not all</h2>
-      <h3 class="hero-features__subtitle">
-        Cypherock gives you features that others thought was not possible.
-        Without compromising security.
-      </h3>
-    </div>
-
-    <div class="hero-features__core-cards-container">
-      <div class="hero-features__core-cards-left-container">
-        <CoreCard
-          image="/assets/images/home/4-wallets-in-1.png"
-          title="All-in-one Portfolio Manager"
-          link="/features/portfolio"
-        />
+      <h3 class="hero-features__subtitle">And that's not all</h3>
+      <div class="hero-features__silver-title-container">
+        <h2>Cypherock X1 hardware wallet gives you features that</h2>
+        <h2 class="hero-features__title-bold-silver">
+          others thought was not possible.
+        </h2>
       </div>
+      <h2 class="hero-features__title">Without compromising security.</h2>
+    </div>
 
-      <div class="hero-features__core-cards-right-container">
-        <CoreCard
-          link="/features/no-backup"
-          image="/assets/images/home/seedless.png"
-          title="No seed phrase backup"
-        />
-        <CoreCard
-          image="/assets/images/home/inheritance.png"
-          title="Inheritance Solution"
-        />
+    <div class="hero-features__cards-container">
+      <div class="hero-features__cards-row">
+        <div
+          class="hero-features__card hero-features__card-dir-col hero-features__card-smaller"
+        >
+          <img
+            class="hero-features__card-img"
+            src="/assets/images/home/feat-1.png"
+          />
+          <h4 class="hero-features__card-title">
+            4 Hardware wallets in one wallet
+          </h4>
+        </div>
+
+        <div
+          class="hero-features__card hero-features__card-dir-row hero-features__card-larger"
+        >
+          <h4 class="hero-features__card-title">
+            BIP39 Compatible with distributed entropy generation
+          </h4>
+          <img
+            class="hero-features__card-img"
+            src="/assets/images/home/feat-2.png"
+          />
+        </div>
       </div>
-    </div>
-
-    <div class="hero-features__subsidiary-cards-container">
-      <SubsidiaryCard
-        image="/assets/icons/vault.svg"
-        title="Use It as Vault to Secure Other Seed Phrases."
-        color="green1"
-        link="/features/vault"
-      />
-      <SubsidiaryCard
-        image="/assets/icons/stress-free.svg"
-        title="Other Wallets can steal your funds. We can't."
-        color="green2"
-        link="/features/stress-free"
-      />
-      <SubsidiaryCard
-        image="/assets/icons/multisig.svg"
-        title="Similar security to Multi-sig wallets without the complexity"
-        color="purple1"
-        link="/blogs/post-multi-sig-shamir"
-      />
-      <SubsidiaryCard
-        image="/assets/icons/environment.svg"
-        title="New Standard of Environment Damage Proof"
-        color="purple2"
-        link="/features/best-practices"
-      />
-    </div>
-
-    <div class="hero-features__action">
-      <a class="cy-btn cy-btn-secondary" href="/features" target="_blank">
-        <span>See full list of features</span>
-      </a>
+      <div class="hero-features__cards-row">
+        <div
+          class="hero-features__card hero-features__card-dir-col hero-features__card-larger"
+        >
+          <img
+            class="hero-features__card-img"
+            src="/assets/images/home/feat-3.png"
+          />
+          <h4 class="hero-features__card-title">
+            Open source with secure element
+          </h4>
+        </div>
+        <div
+          class="hero-features__card hero-features__card-dir-col hero-features__card-smaller"
+        >
+          <h4 class="hero-features__card-title">
+            Other Wallets can steal your assets. We can’t
+          </h4>
+          <img
+            class="hero-features__card-img"
+            src="/assets/images/home/feat-4.png"
+          />
+        </div>
+      </div>
+      <div class="hero-features__cards-row">
+        <div
+          class="hero-features__card hero-features__card-dir-row hero-features__card-full"
+        >
+          <h4 class="hero-features__card-title">
+            Use it for managing seed phrases of your other wallets
+          </h4>
+          <img
+            class="hero-features__card-img"
+            src="/assets/images/home/feat-5.png"
+          />
+        </div>
+      </div>
     </div>
   </div>
 </section>
