@@ -8,7 +8,7 @@ class Carousel {
   constructor(config) {
     this.target = config.target;
     this.active = 0;
-    this.autoScrollTime = 3000;
+    this.autoScrollTime = 5000;
     this.animating = false;
 
     this.bindedMoveRight = this.moveRight.bind(this);

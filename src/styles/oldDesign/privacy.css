@@ -224,3 +224,9 @@
     margin-top: 35px;
   }
 }
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid black;
+}

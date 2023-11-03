@@ -4,7 +4,7 @@ import underscoreRedirects from './underscoreRedirects.js';
 export default {
   '/security': {
     destination:
-      'https://cypherock.gitbook.io/cypherock/security-overview/keylabs-third-party-security-audit',
+      'https://docs.cypherock.com/security-overview/keylabs-third-party-security-audit',
     permanent: true
   },
   '/getstarted': {
@@ -24,7 +24,7 @@ export default {
     permanent: true
   },
   '/docs': {
-    destination: 'https://cypherock.gitbook.io/cypherock/',
+    destination: 'https://docs.cypherock.com',
     permanent: true
   },
   '/roadmap': {
@@ -32,7 +32,8 @@ export default {
     permanent: false
   },
   '/banshee': {
-    destination: 'https://www.cypherock.com/product/cypherock-x1-banshee-edition',
+    destination:
+      'https://www.cypherock.com/product/cypherock-x1-banshee-edition',
     permanent: false
   },
   ...tempRedirects,

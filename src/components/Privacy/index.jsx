@@ -112,7 +112,7 @@ export default function Privacy() {
                     neither (i) employed by Cypherock and acting in the course
                     of his/her employment; nor (ii) engaged as a consultant or
                     otherwise providing services to Cypherock and accessing the
-                    Website in connection with the provision of such services;
+                    Website in connection with the provision of such services.
                   </div>
                   <div className="definition-sub__heading">WEBSITE</div>
                   <div className="privacy-info">
