@@ -40,6 +40,10 @@
       .hero-cysync__title {
         @apply text-gradient-gold font-[500];
         @apply text-4xl mb-10;
+
+        .hero-cysync__title__desktop-text {
+          @apply lg:hidden;
+        }
       }
 
       .hero-cysync__description {

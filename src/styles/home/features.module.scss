@@ -49,18 +49,19 @@
           .hero-features__card {
             border: 1px solid #443830;
             @apply p-4 bg-[#211B17] rounded-[16px] h-[unset] max-h-[unset] flex gap-[32px];
-            @apply sm:h-[200px] sm:max-h-[200px];
-            @apply md:grid md:grid-cols-2;
+            @apply md:grid md:grid-cols-2 md:h-[200px] md:max-h-[200px];
             @apply lg:flex lg:h-[unset] lg:max-h-[unset];
 
             .hero-features__card-title {
-              @apply font-bold text-[28px] text-cyTextLight p-4 text-center;
-              @apply md:text-[30px] md:text-left;
+              @apply font-bold text-[28px] text-cyTextLight p-4 text-center max-h-[unset];
+              @apply md:text-[30px] md:text-left md:max-h-[calc(200px-32px)];
+              @apply lg:h-[unset] lg:max-h-[unset];
             }
 
             .hero-features__card-img {
-              @apply object-contain order-first h-[200px];
-              @apply md:order-[unset] md:h-[unset];
+              @apply object-contain order-first h-[200px] justify-self-auto max-h-[unset];
+              @apply md:order-[unset] md:max-h-[calc(200px-32px)] md:justify-self-end;
+              @apply lg:h-[unset] lg:max-h-[unset];
             }
           }
 

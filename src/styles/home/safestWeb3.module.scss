@@ -47,6 +47,10 @@
 
       .hero-safest-web3-card__description {
       }
+
+      .hero-safest-web3-card__image {
+        @apply absolute left-1/2 w-[130%] max-w-[500px] translate-x-[-40%] translate-y-[30%];
+      }
     }
 
     &.hero-safest-web3-card__x1-cards {
@@ -61,8 +65,8 @@
       }
 
       .hero-safest-web3-card__text-container {
-        @apply mb-[220px];
-        @apply sm:w-[50%] sm:mb-0;
+        @apply mb-auto;
+        @apply lg:mb-0 lg:mt-auto;
       }
 
       .hero-safest-web3-card__image {
@@ -71,10 +75,11 @@
         // @apply sm:scale-[1.5] sm:translate-y-[-50%] sm:translate-x-[30%];
         // @apply md:scale-[1.75] md:translate-x-[20%] md:translate-y-[-40%];
         @apply absolute;
-        @apply mb-0;
-        @apply bottom-0 left-[50%] translate-y-[50%] translate-x-[-50%] w-full top-[inherit] right-[inherit];
-        @apply sm:w-[350px] sm:top-[50%] sm:right-0 sm:translate-x-[45%] sm:translate-y-[-50%] scale-[1.75] sm:bottom-[inherit] sm:left-[inherit];
-        @apply xl:w-[600px];
+        // @apply mb-0;
+        // @apply bottom-0 left-[50%] translate-y-[50%] translate-x-[-50%] w-full top-[inherit] right-[inherit];
+        // @apply sm:w-[350px] sm:top-[50%] sm:right-0 sm:translate-x-[45%] sm:translate-y-[-50%] scale-[1.75] sm:bottom-[inherit] sm:left-[inherit];
+        // @apply xl:w-[600px];
+        @apply top-0 right-0 min-w-[unset] max-w-[880px] w-[90%] translate-x-[25%] translate-y-[-25%];
       }
     }
 
