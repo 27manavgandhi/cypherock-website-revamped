@@ -26,11 +26,12 @@
       .backed-by__icons-container {
         @apply flex-between;
         @apply mb-10 flex-col;
-        @apply md:mb-20;
-        @apply lg:mb-[104px] lg:flex-row;
+        @apply md:mb-20 md:flex-row;
+        @apply lg:mb-[104px];
 
         .backed-by__icons-item {
           @apply mr-0 mb-10 h-[42px] w-auto;
+          @apply md:mb-0;
           @apply lg:mr-4 lg:mb-0;
 
           &:last-child {

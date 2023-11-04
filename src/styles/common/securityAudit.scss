@@ -35,9 +35,8 @@
     }
 
     .security-audit__image {
-      @apply w-full h-auto scale-[1.5] translate-y-[20%];
+      @apply w-full h-auto;
       @apply max-w-[500px];
-      @apply lg:translate-y-[0] lg:scale-[1.3];
     }
   }
 }

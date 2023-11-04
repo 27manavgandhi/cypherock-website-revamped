@@ -19,7 +19,8 @@
 
   .home-hero__container {
     @apply flex-between cy-section-container;
-    @apply lg:w-full;
+    @apply sm:mb-auto sm:mt-[51px];
+    @apply lg:mb-[unset] lg:mt-[unset] lg:w-full;
   }
 
   .home-hero__text-wrapper {

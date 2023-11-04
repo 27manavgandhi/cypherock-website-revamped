@@ -34,7 +34,7 @@
 
     .hero-cysync__text-container {
       @apply relative z-10;
-      @apply sm:text-center;
+      @apply text-center;
       @apply lg:text-left lg:max-w-[600px];
 
       .hero-cysync__title {
@@ -51,7 +51,8 @@
         @apply text-xl mb-10;
 
         .hero-cysync__description-highlight {
-          @apply text-gradient-gold decoration-[#F4D286];
+          @apply text-gradient-gold decoration-[#F4D286] underline;
+          @apply lg:no-underline;
         }
       }
       .hero-cysync__action-container {
