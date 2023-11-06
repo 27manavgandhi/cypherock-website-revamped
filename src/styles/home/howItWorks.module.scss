@@ -104,9 +104,8 @@
       @apply sm:mb-[160px];
 
       .hero-how-it-works-keyframes-first-item__img {
-        @apply mb-8 w-full h-auto;
+        @apply mb-8 w-[276px] h-auto;
         @apply sm:mb-20;
-        @apply lg:w-[548px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-first-item__title {
@@ -142,7 +141,7 @@
         }
 
         .hero-how-it-works-keyframes-item__list {
-          @apply text-gradient-silver text-xl;
+          @apply text-gradient-silver text-xl font-bold;
           @apply sm:text-4xl;
           @apply lg:text-left;
 
@@ -155,7 +154,7 @@
             &:before {
               display: block;
               flex-shrink: 0;
-              margin-right: 10px;
+              margin-right: 24px;
               vertical-align: middle;
               background: url('/assets/icons/check-list.png') no-repeat left
                 center;
