@@ -10,7 +10,7 @@
   }
 
   .social-banner__container {
-    @apply flex flex-col gap-[32px] text-center py-[32px];
+    @apply flex flex-col gap-[32px] text-center py-[32px] justify-center;
     @apply md:flex-row md:gap-[64px] md:text-left md:py-[80px] md:items-center;
     @apply lg:gap-[104px];
 
