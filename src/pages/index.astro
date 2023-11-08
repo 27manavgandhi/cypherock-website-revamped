@@ -20,13 +20,39 @@ import CySync from '@components/Home/CySync/index.astro';
 import Coins from '@components/Home/Coins/index.astro';
 import BackedBy from '@components/Common/BackedBy/index.astro';
 import BuyNow from '@components/Common/BuyNow/index.astro';
+import InNews from '@components/Common/InNews/index.astro';
+import Stripe from '@components/Common/Stripe/index.astro';
+import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
+import SocialBanner from '@components/Common/SocialBanner/index.astro';
+
+const icons = [
+  {
+    image: '/assets/icons/hodler/coinbase-logo.svg',
+    name: 'Coinbase'
+  },
+  {
+    image: '/assets/icons/hodler/binance-logo.svg',
+    name: 'Binance'
+  },
+  {
+    image: '/assets/icons/hodler/google-logo.svg',
+    name: 'Google'
+  },
+  {
+    image: '/assets/icons/hodler/thirdweb-logo.svg',
+    name: 'Thirdweb'
+  }
+];
 ---
 
 <Layout>
   <Hero />
+  <InNews />
+  <SecurityAudit />
   <Banner />
   <Testimonial id="first-carousel" testimonials={testimonials1} />
   <Video />
+  <Stripe title="USED BY HODLERS AT" items={icons} />
   <Hackable />
   <HowItWorks />
   <Testimonial id="second-carousel" testimonials={testimonials2} />
@@ -37,5 +63,6 @@ import BuyNow from '@components/Common/BuyNow/index.astro';
   <Testimonial id="third-carousel" testimonials={testimonials3} />
   <Coins />
   <BackedBy />
+  <SocialBanner />
   <BuyNow />
 </Layout>
