@@ -30,12 +30,13 @@
 
     .features-card__container {
       @apply cy-section-container;
+      @apply lg:flex lg:gap-[104px];
       @apply xl:flex-between;
 
       .features-card__image {
-        @apply w-full h-auto mb-20 max-w-[320px] mx-auto;
-        @apply sm:mb-[104px];
-        @apply xl:mb-0 xl:mr-10 xl:ml-0;
+        @apply w-full h-auto mb-20 mx-auto;
+        @apply sm:mb-[104px] sm:w-[80%];
+        @apply lg:max-w-[548px] lg:mb-0 lg:mr-0 lg:ml-0;
       }
 
       .features-card__text-container {
