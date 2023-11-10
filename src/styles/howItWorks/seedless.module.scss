@@ -16,10 +16,17 @@
       .hiw-seedless__heading-container {
         @apply mb-[104px];
 
-        .hiw-seedless__heading-title {
+        .hiw-seedless__heading-title--lg-scr {
+          @apply hidden;
           @apply text-gradient-silver font-bold text-center;
           @apply text-[48px] mb-6;
-          @apply sm:text-6xl;
+          @apply sm:block;
+        }
+
+        .hiw-seedless__heading-title--sm-scr {
+          @apply sm:hidden;
+          @apply text-gradient-silver font-bold text-center;
+          @apply text-[48px] mb-6;
         }
 
         .hiw-seedless__heading-subtitle {
@@ -59,12 +66,16 @@
             .hiw-seedless-card__title {
               @apply text-gradient-silver font-bold;
               @apply text-[36px] mb-6;
-              @apply sm:text-[48px];
+              @apply sm:text-[40px];
             }
 
             .hiw-seedless-card__description {
               @apply text-[#EEE8DB] text-[20px];
               @apply sm:text-[28px];
+
+              .hiw-seedless-card__description-link {
+                @apply underline text-gradient-gold;
+              }
             }
 
             .hiw-seedless-card__action-link {
@@ -78,7 +89,14 @@
             @apply sm:mb-16;
             @apply lg:order-2 lg:w-[40%] lg:mb-0 lg:max-w-[500px];
 
-            .hiw-seedless-card__image {
+            .hiw-seedless-card__image--lg-scr {
+              @apply hidden;
+              @apply sm:block;
+              @apply w-full h-auto;
+            }
+
+            .hiw-seedless-card__image--sm-scr {
+              @apply sm:hidden;
               @apply w-full h-auto;
             }
           }
