@@ -5,48 +5,50 @@
   */
 @layer components {
   .about-hero__wrapper {
-    @apply hero-gradient;
+    @apply bg-[#1C1A19];
     @apply px-8 pt-[94px];
     @apply sm:px-10;
     @apply lg:px-[156px] lg:py-[100px];
     .about-hero__container {
-      @apply cy-section-container;
+      @apply cy-section-container overflow-hidden;
       @apply flex justify-end items-start flex-col text-cyTextLight;
 
       .about-hero__title {
-        @apply text-gradient-silver;
-        @apply text-[40px] mb-8 font-bold pt-12;
+        @apply text-gradient-silver text-center w-full;
+        @apply text-[30px] mb-4 font-bold pt-12;
         @apply sm:text-[56px];
-        @apply lg:text-[60px] lg:pt-20 lg:mb-[100px];
+        @apply lg:text-[60px] lg:pt-20;
+      }
+
+      .about-hero__subtitle {
+        @apply text-[28px] text-center w-full text-cyTextPara mb-[32px];
+        @apply sm:text-[40px];
+        @apply lg:mb-8;
+      }
+
+      .about-hero__seperator {
+        @apply h-[1px] w-full max-w-[400px] bg-[#39322C] mx-auto;
       }
 
       .about-hero__content {
-        @apply lg:flex-between;
+        @apply mt-[32px] flex flex-col;
+        @apply lg:flex-row lg:items-center lg:gap-[67px];
 
         .about-hero__content-text-container {
           @apply mb-12;
-          @apply lg:mb-0 lg:mr-12 lg:flex-1;
+          @apply lg:mb-0 lg:flex-1;
 
-          .about-hero__content-title {
-            @apply text-[28px] mb-6 font-bold;
-            @apply sm:text-[40px];
-            @apply lg:mb-8;
-          }
           .about-hero__content-description {
-            @apply text-[#B9B2B0];
+            @apply text-cyTextPara;
             @apply text-[20px];
             @apply sm:text-[28px];
           }
         }
 
-        .about-hero__content-img-mobile {
-          @apply w-full h-auto m-auto max-w-[300px];
-          @apply lg:hidden;
-        }
-
-        .about-hero__content-img-desktop {
-          @apply hidden;
-          @apply lg:block lg:w-[400px] lg:h-[auto];
+        .about-hero__content-img {
+          @apply scale-[1.5] mt-[12%] max-w-[300px] w-full m-auto;
+          @apply sm:scale-[1.75] sm:mt-[10%];
+          @apply lg:block lg:w-[485px] lg:h-[auto] lg:scale-[1.5] lg:mt-[5%] lg:mb-[5%] lg:ml-[5%];
         }
       }
     }
