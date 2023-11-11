@@ -90,15 +90,6 @@
     "market_cap": 8272124599
   },
   {
-    "id": "solana",
-    "coinIcon": "/assets/icons/solana.png",
-    "symbol": "sol",
-    "name": "Solana",
-    "chain": "Solana",
-    "chainDesktop": "Solana",
-    "market_cap": 7648355461
-  },
-  {
     "id": "litecoin",
     "coinIcon": "/assets/icons/litecoin.png",
     "symbol": "Ltc",
@@ -204,15 +195,6 @@
     "address": "0x0000000000085d4780b73119b644ae5ecd22b376",
     "decimal": 18,
     "market_cap": 2033972750
-  },
-  {
-    "id": "near",
-    "coinIcon": "/assets/icons/near.png",
-    "symbol": "Near",
-    "name": "Near",
-    "chain": "Near",
-    "chainDesktop": "Near",
-    "market_cap": 1908183226
   },
   {
     "id": "quant-network",
