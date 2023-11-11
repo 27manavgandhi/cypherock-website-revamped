@@ -37,7 +37,9 @@
       }
 
       .seed-phrase-features-card__text-container {
-        @apply xl:w-[60%];
+        @apply xl:w-[60%] text-center;
+        @apply sm:text-left;
+
         .seed-phrase-features-card__title {
           @apply text-gradient-silver font-bold;
           @apply text-[36px] mb-6;
