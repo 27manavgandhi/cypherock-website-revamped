@@ -37,7 +37,7 @@
   .portfolio-mng-hero__text-1 {
     @apply font-bold;
 
-    @apply text-[40px] mb-4;
+    @apply text-[26px] mb-[32px];
     @apply md:text-[48px];
 
     .portfolio-mng-hero__text_hlt {
@@ -50,8 +50,7 @@
 
   .portfolio-mng-hero__text-2 {
     @apply font-normal text-[#CCC4BE];
-    @apply text-[16px];
-    @apply sm:text-[20px];
+    @apply text-[20px];
     @apply md:text-[22px];
   }
 

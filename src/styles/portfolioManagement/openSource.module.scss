@@ -24,14 +24,14 @@
         .portfolio-mng-open-source__opener_title {
           @apply text-gradient-silver text-[40px] font-bold text-center;
           @apply sm:text-left;
-          @apply xl:text-[60px];
+          @apply md:text-[60px];
         }
 
         .portfolio-mng-open-source__opener_desc {
           @apply relative;
           @apply text-[20px] font-normal text-[#8B8682];
           @apply py-[8px] pl-[24px];
-          @apply xl:text-[28px];
+          @apply md:text-[28px];
 
           &::before {
             content: '';
@@ -60,6 +60,9 @@
 
         @apply sm:flex-row sm:gap-[120px];
         @apply xl:flex-col xl:flex-initial;
+
+        @apply md:justify-between;
+        @apply xl:justify-start;
 
         .portfolio-mng-open-source__asset {
           @apply flex flex-col gap-[8px];

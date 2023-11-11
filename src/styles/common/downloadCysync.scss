@@ -5,6 +5,8 @@
   */
 @layer components {
   .download-cysync__wrapper {
+    background: linear-gradient(103deg, #211C18 0%, #211A16 59.37%, #252219 100%);
+
     .download-cysync__container {
       @apply flex flex-col flex-center;
       @apply px-[32px] py-[64px] gap-[16px];
@@ -19,6 +21,8 @@
         @apply flex flex-col flex-center gap-[64px];
 
         .download-cysync__image {
+          box-shadow: 0px 0px 15px #0005;
+          @apply rounded-md overflow-hidden;
           @apply max-w-[800px];
         }
       }
