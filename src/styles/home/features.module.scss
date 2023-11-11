@@ -5,7 +5,7 @@
   */
 @layer components {
   .hero-features__wrapper {
-    @apply bg-[#222222];
+    background: linear-gradient(90deg, #16120F 0.23%, #1F1915 99.82%);
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px] lg:py-[104px];
