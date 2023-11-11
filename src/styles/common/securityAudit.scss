@@ -19,6 +19,10 @@
       @apply flex flex-col flex-center;
       @apply gap-[48px] lg:items-start;
 
+      .cy-btn-silver {
+        @apply flex items-center gap-4;
+      }
+
       .security-audit__text {
         @apply flex flex-col flex-center;
         @apply gap-[16px] p-[8px] sm:p-[16px];
