@@ -1,10 +1,19 @@
 ---
+localStorage.setItem(
+  'coupon_code',
+  Astro.url?.searchParams.get('wt_coupon') ||
+    localStorage.getItem('coupon_code') ||
+    ''
+);
+const couponCode = localStorage.getItem('coupon_code');
+const referralParams = `${couponCode ? '?wt_coupon=' + couponCode : ''}`;
+
 const links = [
   {
     title: 'Product',
     links: [
       {
-        link: 'https://www.cypherock.com/product/cypherock-x1#wallet',
+        link: `https://www.cypherock.com/product/cypherock-x1#wallet${referralParams}`,
         name: 'Product'
       },
       {

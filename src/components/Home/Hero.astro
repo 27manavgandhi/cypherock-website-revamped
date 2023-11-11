@@ -1,4 +1,12 @@
 ---
+localStorage.setItem(
+  'coupon_code',
+  Astro.url?.searchParams.get('wt_coupon') ||
+    localStorage.getItem('coupon_code') ||
+    ''
+);
+const couponCode = localStorage.getItem('coupon_code');
+const referralParams = `${couponCode ? '?wt_coupon=' + couponCode : ''}`;
 ---
 
 <div class="home-hero__section-wrapper">
@@ -12,7 +20,7 @@
         <div class="home-hero__btn_container">
           <a
             class="cy-btn cy-btn-primary home-hero__btn_1"
-            href="https://www.cypherock.com/product/cypherock-x1"
+            href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
             target="_blank"
           >
             <span>Get Your Cypherock X1</span>

@@ -1,6 +1,15 @@
 ---
 import '@styles/common/navbar.scss';
 
+localStorage.setItem(
+  'coupon_code',
+  Astro.url?.searchParams.get('wt_coupon') ||
+    localStorage.getItem('coupon_code') ||
+    ''
+);
+const couponCode = localStorage.getItem('coupon_code');
+const referralParams = `${couponCode ? '?wt_coupon=' + couponCode : ''}`;
+
 const links = [
   {
     name: 'Product',
@@ -122,14 +131,14 @@ const {
       <a
         tabindex="0"
         class="cy-btn cy-btn-primary cy-btn-small xl:block hidden"
-        href="https://www.cypherock.com/product/cypherock-x1"
+        href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
       >
         <span>Buy Now</span>
       </a>
 
       <a
         class="cy-btn cy-btn-primary cy-btn-small xl:hidden md:block hidden mr-4"
-        href="https://www.cypherock.com/product/cypherock-x1"
+        href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
       >
         <span>Buy Now</span>
       </a>
@@ -207,7 +216,7 @@ const {
 
         <a
           class="cy-btn cy-btn-primary cy-btn-small navbar-overlay-btn"
-          href="https://www.cypherock.com/product/cypherock-x1"
+          href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
         >
           <span>Buy Now</span>
         </a>
