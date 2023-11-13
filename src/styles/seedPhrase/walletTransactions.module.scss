@@ -3,17 +3,17 @@
 @layer components {
   .seed-phrase-hiw-hero__wrapper {
     background: linear-gradient(180deg, #111111 0%, #282424 100%);
-    background-image: url('/assets/images/seed-phrase/wallet-transactions.jpg');
     background-size: cover;
 
-    @apply bg-right md:bg-center;
-    @apply px-8;
+    @apply bg-center bg-[url(/assets/images/seed-phrase/wallet-transactions-mobile.png)] md:bg-center;
+    @apply px-8 py-[104px];
+    @apply sm:bg-[url(/assets/images/seed-phrase/wallet-transactions-tab.png)];
     @apply sm:px-10;
-    @apply lg:px-[156px];
-    @apply h-screen flex flex-center flex-col;
+    @apply lg:px-[156px] lg:bg-[url(/assets/images/seed-phrase/wallet-transactions-desktop.png)];
+    @apply flex flex-center flex-col;
 
     .seed-phrase-hiw-hero__container {
-      @apply cy-section-container flex-center flex-col h-[70vh] relative overflow-hidden;
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
       @apply lg:max-w-[700px] lg:mr-auto lg:ml-0;
 
       .seed-phrase-hiw-hero__title-mobile {

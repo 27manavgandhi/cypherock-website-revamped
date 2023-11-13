@@ -75,10 +75,6 @@ const backups = [
     <div class="hero-hackable__heading-wrapper">
       <div class="hero-hackable__heading-container">
         <h2 class="hero-hackable__heading-title">Everything is hackable</h2>
-        <img
-          class="hero-hackable__heading-title-image"
-          src="/assets/icons/btc-lock.svg"
-        />
       </div>
       <h2 class="hero-hackable__subheading">
         <span>Even your favorite</span>
@@ -105,28 +101,42 @@ const backups = [
     </div>
   </div>
 
-  <div class="hero-hackable__cards-scroll-wrapper">
-    <div
-      class="hero-hackable__cards-scroll-container"
-      id="hackable-cards-container"
-    >
-      <div class="hero-hackable__cards-wrapper">
-        <div
-          class="hero-hackable__cards-container hero-hackable__cards-container-active"
-        >
-          {wallets.map(elem => <Card {...elem} />)}
-        </div>
-        <div
-          class="hero-hackable__cards-container hero-hackable__cards-container-next"
-        >
-          {backups.map(elem => <Card {...elem} />)}
-        </div>
-        <div
-          class="hero-hackable__cards-container hero-hackable__cards-container-out"
-        >
-          {exchanges.map(elem => <Card {...elem} />)}
+  <div class="hero-hackable__cards-scroll-and-btns-wrapper">
+    <div class="hero-hackable__cards-back-btn">
+      <img
+        src="/assets/icons/left-chevron-gradient-gold.svg"
+        alt="left arrow"
+      />
+    </div>
+    <div class="hero-hackable__cards-scroll-wrapper">
+      <div
+        class="hero-hackable__cards-scroll-container"
+        id="hackable-cards-container"
+      >
+        <div class="hero-hackable__cards-wrapper">
+          <div
+            class="hero-hackable__cards-container hero-hackable__cards-container-active"
+          >
+            {wallets.map(elem => <Card {...elem} />)}
+          </div>
+          <div
+            class="hero-hackable__cards-container hero-hackable__cards-container-next"
+          >
+            {backups.map(elem => <Card {...elem} />)}
+          </div>
+          <div
+            class="hero-hackable__cards-container hero-hackable__cards-container-out"
+          >
+            {exchanges.map(elem => <Card {...elem} />)}
+          </div>
         </div>
       </div>
+    </div>
+    <div class="hero-hackable__cards-next-btn">
+      <img
+        src="/assets/icons/right-chevron-gradient-gold.svg"
+        alt="right arrow"
+      />
     </div>
   </div>
 

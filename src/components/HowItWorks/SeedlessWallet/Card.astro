@@ -3,14 +3,24 @@ export interface Props {
   index: number;
   title: string;
   image: string;
+  mobileImage?: string;
   alt: string;
   description: string;
   actionText: string;
   actionLink: string;
 }
 
-const { index, title, image, description, link, alt, actionText, actionLink } =
-  Astro.props;
+const {
+  index,
+  title,
+  image,
+  description,
+  link,
+  alt,
+  actionText,
+  actionLink,
+  mobileImage
+} = Astro.props;
 ---
 
 <div class="hiw-seedless-card__container">
@@ -25,9 +35,7 @@ const { index, title, image, description, link, alt, actionText, actionLink } =
     <h4 class="hiw-seedless-card__title">
       {title}
     </h4>
-    <p class="hiw-seedless-card__description">
-      {description}
-    </p>
+    <p class="hiw-seedless-card__description" set:html={description}></p>
 
     {
       actionText && (
@@ -39,6 +47,11 @@ const { index, title, image, description, link, alt, actionText, actionLink } =
   </div>
 
   <div class="hiw-seedless-card__image-container">
-    <img class="hiw-seedless-card__image" src={image} alt={alt} />
+    <img class="hiw-seedless-card__image--lg-scr" src={image} alt={alt} />
+    <img
+      class="hiw-seedless-card__image--sm-scr"
+      src={mobileImage || image}
+      alt={alt}
+    />
   </div>
 </div>

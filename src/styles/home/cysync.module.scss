@@ -12,9 +12,9 @@
       #27241c 100%
     );
 
-    @apply px-8 py-[104px] flex-center;
+    @apply px-8 py-[104px] flex-center gap-[72px];
     @apply sm:px-10;
-    @apply lg:px-[156px] lg:py-[232px] lg:pr-0;
+    @apply lg:px-[156px] lg:py-[164px] lg:pr-0;
   }
 
   .hero-cysync__desktop-image {
@@ -24,6 +24,7 @@
 
   .hero-cysync__container {
     @apply cy-section-container relative overflow-hidden block;
+    @apply mr-0 ml-0;
     @apply lg:flex-between;
 
     .hero-cysync__mobile-image {
@@ -33,12 +34,16 @@
 
     .hero-cysync__text-container {
       @apply relative z-10;
-      @apply sm:text-center;
+      @apply text-center;
       @apply lg:text-left lg:max-w-[600px];
 
       .hero-cysync__title {
         @apply text-gradient-gold font-[500];
         @apply text-4xl mb-10;
+
+        .hero-cysync__title__desktop-text {
+          @apply lg:hidden;
+        }
       }
 
       .hero-cysync__description {
@@ -46,7 +51,8 @@
         @apply text-xl mb-10;
 
         .hero-cysync__description-highlight {
-          @apply text-gradient-gold decoration-[#F4D286];
+          @apply text-gradient-gold decoration-[#F4D286] underline;
+          @apply lg:no-underline;
         }
       }
       .hero-cysync__action-container {

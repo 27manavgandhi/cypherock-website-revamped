@@ -3,7 +3,6 @@
 @layer components {
   .portfolio-mng-hero__section-wrapper {
     @apply flex flex-col h-[inherit];
-    @apply sm:h-screen;
   }
 
   .portfolio-mng-hero__wrapper {
@@ -23,12 +22,13 @@
     @apply lg:justify-start lg:items-start;
 
     @apply md:px-0;
-    @apply max-w-lg;
+    @apply lg:max-w-lg;
   }
 
   .portfolio-mng-hero__text-container {
-    @apply text-cyTextLight text-center z-[1];
-    @apply lg:text-left;
+    @apply text-cyTextLight text-center z-[1] px-[32px];
+    @apply md:px-[40px];
+    @apply lg:text-left lg:px-0;
 
     @apply mb-9;
     @apply md:mb-[72px];
@@ -37,7 +37,7 @@
   .portfolio-mng-hero__text-1 {
     @apply font-bold;
 
-    @apply text-[40px] mb-4;
+    @apply text-[26px] mb-[32px];
     @apply md:text-[48px];
 
     .portfolio-mng-hero__text_hlt {
@@ -50,15 +50,15 @@
 
   .portfolio-mng-hero__text-2 {
     @apply font-normal text-[#CCC4BE];
-    @apply text-[16px];
-    @apply sm:text-[20px];
+    @apply text-[20px];
     @apply md:text-[22px];
   }
 
   .portfolio-mng-hero__btn_container {
-    @apply flex-center flex-col z-[1];
+    @apply flex-center flex-col z-[1] px-[32px];
     @apply w-full;
     @apply sm:flex-row sm:w-fit;
+    @apply md:px-0;
   }
 
   .portfolio-mng-hero__btn_1 {
@@ -75,10 +75,16 @@
     @apply sm:w-fit;
   }
 
-  .portfolio-mng-hero__device-image {
-    @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%];
+  .portfolio-mng-hero__device-image--sm-scr {
+    @apply w-screen max-w-[unset];
+    @apply md:mt-[-10%];
+    @apply lg:hidden;
+  }
+
+  .portfolio-mng-hero__device-image--lg-scr {
+    @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%] hidden;
     @apply w-full scale-[1.2] max-w-[500px];
-    @apply lg:left-[inherit] lg:bottom-[inherit] lg:top-[50%] lg:right-[2%] lg:translate-y-[-50%] lg:translate-x-[0%] lg:max-w-[600px];
+    @apply lg:block lg:left-[inherit] lg:bottom-[inherit] lg:top-[50%] lg:right-[2%] lg:translate-y-[-50%] lg:translate-x-[0%] lg:max-w-[600px];
     @apply xl:right-[2vw];
     @apply 2xl:right-[10vw];
   }

@@ -20,24 +20,30 @@
   }
 
   .hero-how-it-works-heading__cards-wrapper {
-    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px];
-    @apply lg:flex-row;
+    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] gap-[8px];
+    @apply md:flex-row;
   }
 
-  .hero-how-it-works-heading__end-heading {
-    @apply text-cyTextLight text-[33px] text-center pt-4 font-bold;
-    @apply md:text-6xl md:pt-28;
+  .hero-how-it-works-heading__end-heading-container {
+    @apply text-cyTextLight text-center pt-4;
+    @apply md:pt-28;
+
+    .hero-how-it-works-heading__end-heading {
+      @apply text-[22px];
+      @apply sm:text-[40px];
+    }
+
+    .hero-how-it-works-heading__end-sub-heading {
+      @apply text-[32px] font-bold;
+      @apply sm:text-[60px];
+    }
   }
 }
 
 @layer components {
   .hero-how-it-works-heading-card__container {
-    @apply bg-[#21201C] flex-1 px-6 py-8 rounded-sm mb-2;
+    @apply bg-[#21201C] flex-1 px-6 py-8 rounded-sm;
     @apply md:px-8 md:py-8;
-    @apply lg:mr-2;
-    &:last-child {
-      @apply mr-0;
-    }
   }
 
   .hero-how-it-works-heading-card__image {
@@ -98,9 +104,8 @@
       @apply sm:mb-[160px];
 
       .hero-how-it-works-keyframes-first-item__img {
-        @apply mb-8 w-full h-auto;
+        @apply mb-8 w-[276px] h-auto;
         @apply sm:mb-20;
-        @apply lg:w-[272px] lg:h-auto;
       }
 
       .hero-how-it-works-keyframes-first-item__title {
@@ -136,7 +141,7 @@
         }
 
         .hero-how-it-works-keyframes-item__list {
-          @apply text-gradient-silver text-xl;
+          @apply text-gradient-silver text-xl font-bold;
           @apply sm:text-4xl;
           @apply lg:text-left;
 
@@ -149,7 +154,7 @@
             &:before {
               display: block;
               flex-shrink: 0;
-              margin-right: 10px;
+              margin-right: 24px;
               vertical-align: middle;
               background: url('/assets/icons/check-list.png') no-repeat left
                 center;
