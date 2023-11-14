@@ -10,6 +10,9 @@ import GetStartedHide from './GetStartedHide.jsx';
 const releaseUrl =
   'https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.260';
 
+const macDownloadLink =
+  'https://updater.cypherock.com/cysync-desktop/cypherock-cysync-2.0.0-beta.1-darwin-universal.dmg';
+
 const getPlatformName = platform => {
   const macosPlatforms = ['Macintosh', 'MacIntel', 'MacPPC', 'Mac68K', 'macOS'];
   const windowsPlatforms = ['Win32', 'Win64', 'Windows', 'WinCE'];
@@ -55,9 +58,8 @@ export default function Tutorial() {
   const getDownloadLink = _platform => {
     switch (_platform) {
       case 'mac-m1':
-        return `${releaseUrl}/cypherock-cysync-1.2.260-arm64.dmg`;
       case 'mac-intel':
-        return `${releaseUrl}/cypherock-cysync-1.2.260-x64.dmg`;
+        return macDownloadLink;
       case 'linux-deb':
         return `${releaseUrl}/cypherock-cysync_1.2.260_amd64.deb`;
       case 'linux-rpm':
