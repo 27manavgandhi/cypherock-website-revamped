@@ -1,0 +1,54 @@
+@use '../global.scss';
+
+@layer components {
+  .portfolio-wallet-transactions__wrapper {
+    background: linear-gradient(180deg, #111111 0%, #282424 100%);
+    background-size: cover;
+
+    @apply bg-center bg-[url(/assets/images/portfolio-management/wallet-transactions-mobile.png)] md:bg-center;
+    @apply px-8 py-[104px];
+    @apply sm:bg-[url(/assets/images/portfolio-management/wallet-transactions-tab.png)];
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:bg-[url(/assets/images/portfolio-management/wallet-transactions-desktop.png)];
+    @apply flex flex-center flex-col;
+
+    .portfolio-wallet-transactions__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0;
+
+      .portfolio-wallet-transactions__title-mobile {
+        @apply text-gradient-silver text-center pb-4;
+        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply sm:hidden;
+      }
+
+      .portfolio-wallet-transactions__title {
+        line-height: 73px !important;
+        @apply hidden;
+        @apply text-center pb-4;
+        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply sm:text-[56px] sm:flex sm:flex-col;
+        @apply lg:text-6xl lg:pt-20 lg:text-left;
+      }
+
+      .portfolio-wallet-transactions__title-highlight {
+        @apply text-gradient-silver;
+      }
+
+      .portfolio-wallet-transactions__title-nohighlight {
+        @apply text-cyTextLight font-normal;
+      }
+
+      .portfolio-wallet-transactions__btn-container {
+        @apply w-full flex-center;
+        @apply lg:justify-start;
+
+        a,
+        button {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
+      }
+    }
+  }
+}
