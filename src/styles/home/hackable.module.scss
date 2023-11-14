@@ -81,11 +81,19 @@
     .hero-hackable__cards-back-btn {
       @apply hidden bg-[#ffffff26] w-12 h-12 rounded-full z-50;
       @apply lg:flex-center;
+
+      img {
+        @apply pointer-events-none;
+      }
     }
 
     .hero-hackable__cards-next-btn {
       @apply hidden bg-[#ffffff26] w-12 h-12 rounded-full z-50;
       @apply lg:flex-center;
+
+      img {
+        @apply pointer-events-none;
+      }
     }
   
     .hero-hackable__cards-scroll-wrapper {
