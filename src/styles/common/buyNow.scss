@@ -21,7 +21,7 @@
           @apply mb-[30px] relative z-10;
   
           .buy-now__text-title {
-            @apply font-medium mb-[11px] text-[33px] text-center;
+            @apply font-medium mb-[4px] text-[33px] text-center;
             @apply sm:text-[40px];
             @apply lg:text-[39px] lg:text-left;
           }
@@ -52,7 +52,7 @@
 
       .buy-now__desktop-img {
         @apply hidden absolute aspect-square max-w-[436px] object-contain right-0;
-        @apply lg:block lg:top-0;
+        @apply lg:block lg:top-0 translate-y-[-3%];
         @apply xl:scale-110;
       }
 

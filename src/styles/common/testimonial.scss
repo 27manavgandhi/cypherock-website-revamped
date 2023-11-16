@@ -48,7 +48,6 @@
     opacity: 0;
   }
 
-  .carousel__item--left,
   .carousel__item--right {
     opacity: 0.7;
   }
@@ -65,6 +64,10 @@
 
   .carousel__item--right {
     transform: translateX(60%);
+  }
+
+  .carousel__item--left {
+    opacity: 0;
   }
 
   .carousel__item--out {

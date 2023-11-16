@@ -30,6 +30,7 @@
     a {
       @apply text-cyTextLight no-underline;
     }
+    @apply xl:mr-[56px];
   }
 
   .nav-item:last-child {
