@@ -19,7 +19,8 @@ import WalletTransactions from '@components/SeedPhrase/WalletTransactions/index.
 import AirGapped from '@components/SeedPhrase/AirGapped/index.astro';
 import BackedBy from '@components/Common/BackedBy/index.astro';
 import WorksWith from '@components/Common/WorksWith/index.astro';
-import BuyNow from '@components/Common/BuyNow/index.astro';
+import BuyNow from '@components/SeedPhrase/BuyNow/index.astro';
+import InNews from '@components/Common/InNews/index.astro';
 import Banner from '@components/Home/Banner.astro';
 
 const usecases = [
@@ -59,14 +60,13 @@ const inNewsIcons = [
 
 <Layout usecases={usecases} hideOtherLinks={true}>
   <Hero />
-  <Banner title="Cypherock in the news" items={[inNewsIcons]} />
+  <InNews />
   <SecurityAudit />
   <Testimonial id="first-carousel" testimonials={testimonials1} />
   <Security />
   <NotWithUs />
   <HowItWorks />
   <Testimonial id="second-carousel" testimonials={testimonials2} />
-  <WorksWith />
   <AirGapped />
   <Features />
   <Testimonial id="third-carousel" testimonials={testimonials3} />

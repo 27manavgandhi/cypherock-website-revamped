@@ -23,12 +23,8 @@
     }
 
     .hero-aum__link {
-      @apply underline decoration-[#e9b873];
-
-      h3 {
-        @apply text-gradient-gold text-[30px] font-bold mb-[40px] underline;
-        @apply sm:text-[48px] sm:mb-[48px];
-      }
+      @apply text-gradient-gold text-[30px] font-bold mb-[40px];
+      @apply sm:text-[48px] sm:mb-[48px];
     }
   }
 }

@@ -20,13 +20,13 @@
   }
 
   .hero-how-it-works-heading__cards-wrapper {
-    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] gap-[8px];
+    @apply flex flex-col justify-between items-stretch text-cyTextLight gap-[8px];
     @apply md:flex-row;
   }
 
   .hero-how-it-works-heading__end-heading-container {
-    @apply text-cyTextLight text-center pt-4;
-    @apply md:pt-28;
+    @apply text-cyTextLight text-center pt-[88px];
+    @apply md:pt-[104px];
 
     .hero-how-it-works-heading__end-heading {
       @apply text-[22px];
@@ -141,7 +141,7 @@
         }
 
         .hero-how-it-works-keyframes-item__list {
-          @apply text-gradient-silver text-xl font-bold;
+          @apply text-gradient-silver text-xl;
           @apply sm:text-4xl;
           @apply lg:text-left;
 

@@ -22,7 +22,7 @@
   }
 
   .seed-phrase-how-it-works-heading__end-heading {
-    @apply text-cyTextLight text-[32px] text-center pt-4 font-bold;
+    @apply text-cyTextLight text-[32px] text-center pt-4 font-bold leading-[1.1];
     @apply md:text-[60px] md:pt-28;
   }
 }
@@ -110,7 +110,7 @@
     .seed-phrase-how-it-works-keyframes-item__container {
       @apply flex-center flex-col mb-[104px];
       @apply sm:mb-[160px];
-      @apply lg:mb-[200px] lg:flex-row;
+      @apply lg:flex-row;
 
       .seed-phrase-how-it-works-keyframes-item__img {
         @apply mb-8 w-full h-auto;

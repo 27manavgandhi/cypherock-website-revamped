@@ -13,7 +13,7 @@
       @apply cy-section-container;
 
       .hero-features__text-container {
-        @apply mb-20 text-center;
+        @apply mb-20 text-center leading-[1.2];
 
         .hero-features__silver-title-container {
           @apply text-gradient-silver text-[32px];

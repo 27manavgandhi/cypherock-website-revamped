@@ -20,9 +20,9 @@ import Card from './Card.astro';
       <Card
         index={1}
         image="/assets/images/seed-phrase/working-1.png"
-        title="Lose a Cryptographic part? Not a problem."
+        title="Lose a part? Not a problem."
         alt="Single point of failure"
-        description="Five Cryptographic parts protect your Crypto seed phrases, but you only need two to recover it. A lost part doesn't mean lost Crypto, since you still have 4 parts left."
+        description="Five parts protect your Crypto seed phrases, but you only need two to recover it. You can lose upto three parts and still have access to your Crypto from your remaining two parts."
       />
       <Card
         index={2}
@@ -36,26 +36,27 @@ import Card from './Card.astro';
         image="/assets/images/seed-phrase/working-3.png"
         alt="Shard"
         title="Designed to be durable."
-        description="If you do lose a Cryptographic part or have one stolen, you can replace it easily. Just buy a replacement for the lost X1 Vault or the X1 Cards and follow the step-by-step guide."
+        description="If you do lose a part or have one stolen, you can replace it easily. Just buy a replacement for the lost X1 Vault or the X1 Cards and follow the step-by-step guide."
       />
       <Card
         index={4}
         image="/assets/images/seed-phrase/working-4.png"
         alt="That's not all"
         title="But that's not all."
-        description="Cypherock gives you trustless inheritance, multi seed phrase storage and more!"
+        description="Cypherock gives you trustless inheritance, multi seed phrase storage and more! Learn More"
         actionText="Learn More"
         actionLink="/wallet-backup/features"
       />
     </div>
 
     <div class="seed-phrase-hiw-seedless__action-container">
-      <button
+      <a
+        href="/wallet-backup/features"
+        target="_blank"
         class="cy-btn cy-btn-secondary seed-phrase-hiw-seedless__action-btn"
-        onclick="openVideoPopup('https:\/\/www.youtube.com/embed/AjlXwgBC-_4');"
       >
-        <span>Learn about other Features</span>
-      </button>
+        Learn about other Features
+      </a>
     </div>
   </div>
 </section>
