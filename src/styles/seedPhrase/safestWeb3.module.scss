@@ -1,7 +1,7 @@
 @use '../global.scss';
 
 /**
-  * For use in Home/SafestWeb3/index.astro component.
+  * For use in SeedPhrase/SafestWeb3/index.astro component.
   */
 @layer components {
   .seed-phrase-safest-web3__wrapper {
@@ -49,8 +49,11 @@
       }
 
       .seed-phrase-safest-web3-card__image {
-        @apply absolute max-w-[min(500px,100%)] w-[90%] left-0 translate-y-[-20%];
-        @apply sm:left-1/2 sm:bottom-0 sm:-translate-x-1/2 sm:w-[unset] sm:translate-y-0;
+        @apply absolute left-1/2 w-[130%] max-w-[500px] translate-x-[-50%];
+        @apply sm:max-w-[700px] sm:translate-x-[-35%] sm:translate-y-[5%];
+        @apply md:translate-x-[-30%];
+        @apply lg:w-[unset] lg:max-w-[600px] lg:translate-x-[-45%] lg:translate-y-[-5%];
+        @apply xl:max-w-[700px] xl:translate-x-[-50%] xl:translate-y-[-10%];
       }
     }
 
@@ -73,7 +76,7 @@
       .seed-phrase-safest-web3-card__image {
         @apply min-w-[unset] max-w-[880px] w-[90%];
         @apply translate-y-[25%] scale-[1.5] mt-[-15%];
-        @apply lg:absolute lg:top-0 lg:right-0 lg:translate-x-[15%] lg:translate-y-[-25%] lg:scale-[1] lg:mt-[0];
+        @apply lg:absolute lg:top-0 lg:right-0 lg:w-[100%] lg:translate-x-[15%] lg:translate-y-[-30%] lg:scale-[1] lg:mt-[0];
       }
     }
 

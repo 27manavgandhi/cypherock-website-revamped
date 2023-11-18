@@ -65,6 +65,11 @@
               @apply text-[#EEE8DB] text-[20px] mb-[64px];
               @apply sm:text-[28px];
               @apply lg:mb-0;
+              
+
+              .seed-phrase-hiw-seedless-card__description-link {
+                @apply underline text-gradient-gold decoration-[#FEDD8F];
+              }
             }
 
             .seed-phrase-hiw-seedless-card__action-link {

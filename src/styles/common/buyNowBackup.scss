@@ -1,39 +1,39 @@
 @use '../global.scss';
 
 /**
-  * For use in SeedPhrase/BuyNow/index.astro component.
+  * For use in Common/BuyNowBackup/index.astro component.
   */
 @layer components {
-  .buy-now__wrapper {
+  .buy-now-backup__wrapper {
     @apply bg-[#000000] flex-center text-cyTextLight;
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px];
 
-    .buy-now__container {
+    .buy-now-backup__container {
       @apply cy-section-container bg-[#1D1915] py-[60px] px-6 rounded-lg w-full relative overflow-hidden flex justify-center;
       @apply sm:text-center sm:py-[106px] sm:px-8;
       @apply lg:text-left lg:px-[0] lg:pl-[72px] lg:justify-start;
 
-      .buy-now__content-container {
+      .buy-now-backup__content-container {
         @apply xl:max-w-[60%];
 
-        .buy-now__text-container {
+        .buy-now-backup__text-container {
           @apply mb-[30px] relative z-10;
   
-          .buy-now__text-title {
+          .buy-now-backup__text-title {
             @apply font-medium mb-[4px] text-[33px] text-center;
             @apply sm:text-[40px];
             @apply lg:text-[39px] lg:text-left;
           }
-          .buy-now__text-subtitle {
+          .buy-now-backup__text-subtitle {
             @apply text-[20px] text-[#8b8682] text-center;
             @apply sm:text-[28px];
             @apply lg:text-left;
           }
         }
   
-        .buy-now__action-container {
+        .buy-now-backup__action-container {
           @apply flex-center relative z-10;
           @apply flex-col;
           @apply sm:flex-row;
@@ -51,13 +51,13 @@
         }
       }
 
-      .buy-now__desktop-img {
+      .buy-now-backup__desktop-img {
         @apply hidden absolute aspect-square max-w-[436px] object-contain right-0;
         @apply lg:block lg:top-0 lg:translate-y-[-2%];
         @apply xl:scale-[1.2] xl:translate-y-[3%];
       }
 
-      // .buy-now__desktop-image {
+      // .buy-now-backup__desktop-image {
       //   background-image: url("/assets/images/home/wallet-cards.png");
       //   background-position: center;
       //   background-size: cover;
@@ -71,8 +71,8 @@
   }
 
   @media (max-width: 1024px) {
-    .buy-now__wrapper {
-      .buy-now__container {
+    .buy-now-backup__wrapper {
+      .buy-now-backup__container {
         @apply hero-gradient;
       }
     }

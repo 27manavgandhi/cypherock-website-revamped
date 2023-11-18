@@ -16,8 +16,8 @@
       .about-hero__title {
         @apply text-gradient-silver text-center w-full;
         @apply text-[30px] mb-4 font-bold pt-12;
-        @apply sm:text-[56px];
-        @apply lg:text-[60px] lg:pt-20;
+        @apply sm:text-[52px];
+        @apply lg:pt-20;
       }
 
       .about-hero__subtitle {
@@ -48,7 +48,7 @@
         .about-hero__content-img {
           @apply scale-[1.5] mt-[12%] max-w-[300px] w-full m-auto;
           @apply sm:scale-[1.75] sm:mt-[10%];
-          @apply lg:block lg:w-[485px] lg:h-[auto] lg:scale-[1.5] lg:mt-[5%] lg:mb-[5%] lg:ml-[5%];
+          @apply lg:block lg:w-[485px] lg:h-[auto] lg:scale-[1.5] lg:mt-[5%] lg:mb-[5%] lg:ml-[5%] lg:translate-x-[-5%];
         }
       }
     }

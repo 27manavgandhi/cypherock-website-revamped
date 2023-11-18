@@ -40,7 +40,8 @@
       }
 
       .hero-features__cards-container {
-        @apply flex flex-col gap-4 mb-20;
+        @apply flex flex-col gap-4 mb-[104px];
+        @apply sm:mb-[160px];
 
         .hero-features__cards-row {
           @apply flex flex-col gap-4;
