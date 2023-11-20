@@ -50,8 +50,7 @@
 
       .hero-safest-web3-card__image {
         @apply absolute left-1/2 w-[130%] max-w-[500px] translate-x-[-50%];
-        @apply sm:max-w-[700px] sm:translate-x-[-35%] sm:translate-y-[5%];
-        @apply md:translate-x-[-30%];
+        @apply sm:max-w-[700px] sm:translate-y-[5%];
         @apply lg:w-[unset] lg:max-w-[600px] lg:translate-x-[-45%] lg:translate-y-[-5%];
         @apply xl:max-w-[700px] xl:translate-x-[-50%] xl:translate-y-[-10%];
       }
