@@ -7,10 +7,15 @@
   .features-hero__wrapper {
     @apply bg-[#111111] px-8 py-[94px] pt-[130px] relative overflow-hidden min-h-[600px];
     @apply sm:px-10 sm:pt-[210px];
-    @apply lg:flex lg:gap-[18px] lg:px-[156px] lg:pb-[104px] lg:pt-[192px];
+    @apply lg:px-[156px] lg:pb-[104px] lg:pt-[192px];
 
     .features-hero__container {
-      @apply cy-section-container flex-center flex-col relative z-[1];
+      @apply cy-section-container relative z-[1] max-w-[1200px];
+      @apply lg:flex lg:gap-[18px];
+
+      .features-hero__text-container {
+        @apply flex-center flex-col;
+      }
 
       .features-hero__title {
         @apply text-cyTextLight text-center font-bold text-[26px];
