@@ -63,8 +63,13 @@
               @apply md:flex md:justify-start;
   
               .seed-phrase-hiw-security-card__link-icon {
-                @apply w-[72px] mx-auto mb-[32px];
+                @apply hidden w-[72px] mx-auto mb-[32px];
                 @apply md:mx-[unset] md:mr-6 md:mb-0;
+                @apply md:block;
+              }
+
+              .seed-phrase-hiw-security-card__link-icon--mobile {
+                @apply md:hidden;
               }
 
               .seed-phrase-hiw-security-card__link-title-icon-container {

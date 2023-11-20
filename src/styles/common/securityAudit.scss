@@ -38,6 +38,7 @@
 
         .security-audit__text_description {
           @apply text-[#8B8682] text-[28px] text-center lg:text-left;
+          @apply leading-[36px];
         }
       }
     }
