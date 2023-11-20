@@ -52,6 +52,7 @@
             @apply p-4 bg-[#211B17] rounded-[16px] h-[unset] max-h-[unset] flex gap-[32px];
             @apply md:grid md:grid-cols-2 md:h-[200px] md:max-h-[200px];
             @apply xl:flex xl:h-[unset] xl:max-h-[unset];
+            @apply transition-all duration-500 hover:border-[#8c7a56] hover:scale-[1.025] hover:shadow-[0px_5px_8px_#0008];
 
             .hero-features__card-title {
               @apply font-bold text-[28px] text-cyTextLight text-center max-h-[unset];
