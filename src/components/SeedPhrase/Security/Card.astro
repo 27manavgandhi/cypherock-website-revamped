@@ -2,6 +2,7 @@
 export interface Props {
   title: string;
   icon: string;
+  mobileIcon?: string;
   alt: string;
   description: string;
   link: {
@@ -12,7 +13,7 @@ export interface Props {
   };
 }
 
-const { title, icon, description, link, alt } = Astro.props;
+const { title, icon, description, link, alt, mobileIcon } = Astro.props;
 ---
 
 <div class="seed-phrase-hiw-security-card__container">
@@ -33,6 +34,11 @@ const { title, icon, description, link, alt } = Astro.props;
       <img
         class="seed-phrase-hiw-security-card__link-icon"
         src={link.icon}
+        alt={link.alt}
+      />
+      <img
+        class="seed-phrase-hiw-security-card__link-icon seed-phrase-hiw-security-card__link-icon--mobile"
+        src={link.mobileIcon || link.icon}
         alt={link.alt}
       />
       <div class="seed-phrase-hiw-security-card__link-title-icon-container">

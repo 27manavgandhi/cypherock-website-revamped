@@ -31,8 +31,9 @@
 
         .backed-by__icons-item {
           @apply mr-0 mb-10 h-[42px] w-auto;
-          @apply md:mb-0;
+          @apply md:h-[35px] md:mb-0;
           @apply lg:mr-4 lg:mb-0;
+          @apply xl:h-[42px];
 
           &:last-child {
             @apply mr-0 mb-0;
