@@ -101,7 +101,7 @@
 
   .footer-links__container {
     @apply flex flex-wrap items-start justify-between order-2;
-    @apply lg:order-1 lg:flex-grow lg:mr-24 lg:max-w-[600px];
+    @apply lg:order-1 lg:flex-grow lg:justify-between;
 
     .footer-links__item {
       @apply basis-[inherit] mb-8;
@@ -112,8 +112,9 @@
         @apply sm:basis-[inherit];
 
         .footer-links__item-content {
-          @apply flex-row justify-between;
+          @apply flex-row justify-between flex-wrap gap-[8px];
           @apply sm:flex-col sm:items-start;
+          @apply md:flex-nowrap md:gap-0;
         }
       }
 

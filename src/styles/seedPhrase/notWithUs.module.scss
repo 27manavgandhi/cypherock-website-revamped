@@ -81,7 +81,7 @@
   .seed-phrase-not-with-us-keyframes__wrapper {
     @apply bg-[#231E1A] text-cyTextLight;
     @apply px-[32px] py-[64px];
-    @apply px-[40px] py-[104px];
+    @apply md:px-[40px] md:py-[104px];
     @apply lg:px-[156px];
   }
 
@@ -105,8 +105,8 @@
     }
 
     .seed-phrase-not-with-us-keyframes-item__container {
-      @apply flex-center flex-col lg:flex-row mb-[104px];
-      @apply sm:mb-[64px];
+      @apply flex-center flex-col lg:flex-row mb-[104px] last:mb-0;
+      @apply sm:mb-[64px] sm:last:mb-0;
       @apply lg:flex-row;
       // @apply outline outline-offset-2 outline-1;
 

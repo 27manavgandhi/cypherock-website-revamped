@@ -31,9 +31,9 @@
         @apply mb-[104px];
 
         .seed-phrase-hiw-seedless-card__container {
-          @apply flex flex-col max-w-[500px] mr-auto;
+          @apply flex flex-col mr-auto;
           @apply mb-[96px];
-          @apply lg:w-full lg:flex-row lg:justify-between lg:items-center lg:max-w-[inherit] lg:mr-0 lg:mb-[88px];
+          @apply lg:w-full lg:flex-row lg:justify-between lg:items-center lg:mr-0 lg:mb-[88px];
 
           &:last-child {
             @apply mb-0;
@@ -79,9 +79,9 @@
           }
 
           .seed-phrase-hiw-seedless-card__image-container {
-            @apply w-full h-auto mb-10;
+            @apply w-full h-auto mb-10 max-w-[500px];
             @apply sm:mb-16;
-            @apply lg:w-[40%] lg:mb-0 lg:max-w-[500px];
+            @apply lg:w-[40%] lg:mb-0;
 
             .seed-phrase-hiw-seedless-card__image {
               @apply w-full h-auto;
@@ -98,7 +98,7 @@
         }
 
         .seed-phrase-hiw-seedless__action-btn {
-          @apply w-full;
+          @apply w-full text-gradient-gold;
           @apply sm:w-[inherit];
         }
       }

@@ -3,7 +3,7 @@
 @layer components {
   .seed-phrase-hiw-security__wrapper {
     @apply bg-cyBackground-dark;
-    @apply px-8 py-[104px];
+    @apply px-8 py-[48px];
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px] lg:py-[104px];
 
@@ -23,7 +23,7 @@
       }
 
       .seed-phrase-hiw-security__cards-container {
-        @apply flex flex-col mb-20;
+        @apply flex flex-col;
         @apply lg:flex-row lg:items-stretch;
 
         .seed-phrase-hiw-security-card__container {
@@ -59,7 +59,7 @@
   
             .seed-phrase-hiw-security-card__link-container {
               border: 1px solid #48453d;
-              @apply bg-[#32302B] rounded-lg p-4;
+              @apply bg-[#32302B] block rounded-lg p-4;
               @apply md:flex md:justify-start;
   
               .seed-phrase-hiw-security-card__link-icon {

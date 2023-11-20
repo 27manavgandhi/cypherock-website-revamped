@@ -54,9 +54,9 @@
             @apply xl:flex xl:h-[unset] xl:max-h-[unset];
 
             .hero-features__card-title {
-              @apply font-bold text-[28px] text-cyTextLight p-4 text-center max-h-[unset];
+              @apply font-bold text-[28px] text-cyTextLight text-center max-h-[unset];
               @apply md:text-[30px] md:text-left md:max-h-[calc(200px-32px)];
-              @apply xl:h-[unset] xl:max-h-[unset];
+              @apply xl:h-[unset] xl:max-h-[unset] xl:p-4;
             }
 
             .hero-features__card-img {
@@ -90,8 +90,16 @@
           .hero-features__card-full {
             @apply flex-1;
 
+            .hero-features__card-img {
+              @apply order-first;
+              @apply md:mr-auto;
+              @apply xl:mr-[unset] xl:order-[unset];
+            }
+
             .hero-features__card-title {
               @apply flex items-end;
+              @apply md:items-start;
+              @apply xl:items-end;
             }
           }
         }

@@ -31,6 +31,10 @@
     .hero-how-it-works-heading__end-heading {
       @apply text-[22px];
       @apply sm:text-[40px];
+
+      .text-gradient-gold:last-child {
+        @apply font-bold;
+      }
     }
 
     .hero-how-it-works-heading__end-sub-heading {
@@ -91,9 +95,9 @@
 @layer components {
   .hero-how-it-works-keyframes__wrapper {
     @apply bg-cyBackground-dark2 text-cyTextLight;
-    @apply px-8 py-[104px];
-    @apply sm:px-10;
-    @apply md:px-[156px];
+    @apply px-[32px] py-[104px];
+    @apply sm:px-[40px];
+    @apply lg:px-[156px];
   }
 
   .hero-how-it-works-keyframes__container {

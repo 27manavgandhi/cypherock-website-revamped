@@ -26,7 +26,7 @@
       .backed-by__icons-container {
         @apply flex-between;
         @apply mb-10 flex-col;
-        @apply md:mb-20 md:flex-row;
+        @apply md:mb-20 md:flex-row md:gap-[16px] md:flex-wrap;
         @apply lg:mb-[104px];
 
         .backed-by__icons-item {
@@ -50,7 +50,7 @@
       .backed-by__images-container {
         @apply flex items-center flex-wrap;
         @apply mb-10 justify-around;
-        @apply md:mb-20;
+        @apply md:mb-20 md:gap-[40px];
 
         .backed-by__image-item {
           @apply flex flex-col justify-center items-center;

@@ -2,8 +2,7 @@
 
 @layer components {
   .seed-phrase-hero__section-wrapper {
-    @apply flex flex-col h-[inherit];
-    @apply sm:h-screen;
+    @apply flex flex-col;
   }
 
   .seed-phrase-hero__wrapper {
@@ -11,9 +10,9 @@
     @apply md:bg-[url('/assets/images/seed-phrase/hero-bg-tab.png')];
     @apply lg:bg-[url('/assets/images/seed-phrase/hero-bg-desktop.png')];
 
-    @apply relative overflow-hidden flex-grow flex items-start justify-center h-screen;
-    @apply px-4 py-16 pt-[203px];
-    @apply sm:px-20 sm:py-[204px] sm:h-[inherit] sm:flex-center;
+    @apply relative overflow-hidden flex-grow flex items-start justify-center;
+    @apply px-[32px] pt-[130px] pb-[390px];
+    @apply sm:px-[49px] sm:pt-[210px] sm:pb-[570px] sm:h-[inherit] sm:flex-center;
     @apply xl:px-[156px] xl:py-[204px];
   }
 

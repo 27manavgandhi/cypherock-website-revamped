@@ -98,9 +98,9 @@
   
     .hero-hackable__cards-scroll-wrapper {
       @apply cy-section-container flex-center relative overflow-hidden flex-1;
-      @apply h-[1500px];
-      @apply xs:h-[1300px];
-      @apply sm:h-[1000px];
+      @apply h-[1200px];
+      @apply xs:h-[1100px];
+      @apply sm:h-[900px];
       @apply lg:h-[580px];
       @apply 2xl:h-[460px];
 
@@ -136,9 +136,9 @@
         rgba(167, 154, 120, 0) 99.08%
       );
 
-    @apply flex-1 px-6 py-8 rounded-sm mb-2 flex justify-center flex-col;
+    @apply px-6 py-8 rounded-sm mb-2 flex justify-center flex-col;
     @apply md:px-8 md:py-16;
-    @apply lg:mr-2;
+    @apply lg:mr-2 lg:flex-1;
 
     &:last-child {
       @apply mr-0;

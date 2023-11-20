@@ -6,10 +6,10 @@
   }
 
   .portfolio-mng-hero__wrapper {
-    @apply hero-gradient relative overflow-hidden flex-grow flex items-start justify-center h-screen;
-    @apply px-4 py-16 pt-[203px];
-    @apply sm:px-20 sm:py-[104px] sm:h-[inherit] sm:flex-center;
-    @apply xl:px-[156px] xl:py-[104px] xl:pt-[204px];
+    @apply hero-gradient relative overflow-hidden flex-grow flex items-start justify-center;
+    @apply px-4 py-[104px] pt-[120px];
+    @apply sm:px-20 sm:h-[inherit] sm:flex-center;
+    @apply xl:px-[156px] xl:pt-[204px];
   }
 
   .portfolio-mng-hero__container {

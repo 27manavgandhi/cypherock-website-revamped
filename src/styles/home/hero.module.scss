@@ -5,16 +5,16 @@
   */
 @layer components {
   .home-hero__section-wrapper {
-    @apply flex flex-col h-[inherit];
-    @apply sm:h-screen;
+    @apply flex flex-col;
   }
 
   .home-hero__wrapper {
-    @apply relative overflow-hidden flex-grow flex items-start justify-center h-screen bg-cover bg-center bg-[url('/assets/images/home/hero-bg-mobile.png')];
-    @apply px-4 py-16 pt-[123px];
-    @apply sm:px-20 sm:py-[104px] sm:h-[inherit] sm:flex-center;
+    @apply relative overflow-hidden flex-grow flex items-start justify-center bg-cover bg-center bg-[url('/assets/images/home/hero-bg-mobile.png')];
+    @apply px-4 pt-[123px] pb-[390px];
     @apply sm:bg-[url('/assets/images/home/hero-bg-tab.png')];
-    @apply lg:bg-[url('/assets/images/home/hero-bg.png')] xl:px-[156px] xl:py-[104px];
+    @apply sm:px-20 sm:pt-[104px] sm:pb-[615px] sm:h-[inherit] sm:flex-center;
+    @apply lg:bg-[url('/assets/images/home/hero-bg.png')] lg:py-[280px];
+    @apply xl:px-[156px];
   }
 
   .home-hero__container {

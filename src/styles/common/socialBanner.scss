@@ -19,6 +19,10 @@
     }
 
     .social-banner__content-container {
+        .cy-btn-silver {
+          @apply px-[32px] py-[12px] font-[600];
+        }
+
         .social-banner__text_title {
             @apply text-[40px] font-bold text-cyTextLight;
             @apply md:text-[48px];

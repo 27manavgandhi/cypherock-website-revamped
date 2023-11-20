@@ -8,10 +8,8 @@
 }
 
 .brand-carousel__wrapper {
-  max-width: 900px;
   width: 100%;
   background-color: #2a2726;
-  padding: 64px;
   margin: auto;
   border-radius: 20px;
 
@@ -24,6 +22,9 @@
       }
     }
   }
+
+  @apply p-4;
+  @apply md:px-[24px] md:py-[64px];
 }
 
 .brand-carousel__container {

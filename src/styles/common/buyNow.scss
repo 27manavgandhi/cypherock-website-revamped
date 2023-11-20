@@ -12,7 +12,7 @@
 
     .buy-now__container {
       @apply cy-section-container bg-[#1D1915] py-[60px] px-6 rounded-lg w-full relative overflow-hidden flex justify-center;
-      @apply sm:text-center sm:py-[106px] sm:px-8;
+      @apply sm:text-center sm:py-[106px] sm:px-[60px];
       @apply lg:text-left lg:px-[0] lg:pl-[72px] lg:justify-start;
 
       .buy-now__content-container {
