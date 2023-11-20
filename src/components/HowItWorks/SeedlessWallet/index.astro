@@ -5,12 +5,15 @@ import Card from './Card.astro';
 <section class="hiw-seedless__wrapper">
   <div class="hiw-seedless__container">
     <div class="hiw-seedless__heading-container">
-      <h2 class="hiw-seedless__heading-title">
+      <h2 class="hiw-seedless__heading-title--sm-scr">
+        Cypherock X1 is the World's first seedless hardware wallet.
+      </h2>
+      <h2 class="hiw-seedless__heading-title--lg-scr">
         Cypherock X1 is also the World's first hardware wallet without the need
         for a seed phrase backup
       </h2>
       <h3 class="hiw-seedless__heading-subtitle">
-        It's a simple, secure way to hold your own keys with peace of mind that
+        It’s a simple, secure way to hold your own keys with peace of mind that
         your Crypto is safe. Without the need for insecure wallet backups.
       </h3>
     </div>
@@ -19,23 +22,24 @@ import Card from './Card.astro';
       <Card
         index={1}
         image="/assets/images/how-it-works/single-point-of-failure.png"
-        title="Most wallets are a single point of failure."
+        mobileImage="/assets/images/how-it-works/single-point-of-failure-mobile.png"
+        title="Most wallets have 2 single points of failure."
         alt="Single point of failure"
-        description="Most wallets store your private keys in a single place which doesn't adequately protect your Crypto from loss or theft. If you lose access to that, your Crypto is gone forever."
+        description="Most wallets store your private keys in a single place which doesn't adequately protect your Crypto from loss or theft. You then are forced to backup your wallet on a piece of paper which faces similar issues. If you lose access to them, your Crypto is gone forever."
       />
       <Card
         index={2}
         image="/assets/images/how-it-works/resilient.png"
         title="Cypherock X1 makes your Crypto resilient."
         alt="Crypto resilient"
-        description="Cypherock X1 protects your Crypto by decentralizing your keys into five cryptographic parts, each stored on a separate tamper-proof hardware for 10x protection. You and only you control these tamper-proof hardware."
+        description="Cypherock X1 protects your Crypto by decentralizing your keys into five cryptographic parts using Shamir's Secret Sharing, each stored on a separate tamper-proof hardware for 10x protection. You and only you control this tamper-proof hardware."
       />
       <Card
         index={3}
         image="/assets/images/how-it-works/shard.png"
         alt="Shard"
-        title="Lose a Cryptographic part? Not a problem."
-        description="Five Cryptographic parts protect your Crypto, but you only need two to spend it. A lost part doesn't mean lost Crypto, since you still have 4 parts left."
+        title="Lose a part? Not a problem."
+        description="Five parts protect your Crypto, but you only need two to spend it. You can lose upto three parts and still have access to your Crypto from your remaining two parts."
       />
       <Card
         index={4}
@@ -49,7 +53,7 @@ import Card from './Card.astro';
         image="/assets/images/how-it-works/durable.png"
         alt="Durable"
         title="Designed to be durable."
-        description="If you do lose a Cryptographic part or have one stolen, you can replace it easily. Just buy a replacement for the lost X1 vault or the X1 cards and follow the step-by-step guide."
+        description="If you do lose a parts or have one stolen, you can replace it easily. Just buy a replacement for the lost X1 Vault or the X1 Cards and follow the step-by-step <a href='https://docs.cypherock.com/getting-started/how-to-recover-your-crypto-assets-in-the-case-of-loss-or-theft' class='hiw-seedless-card__description-link'>guide</a> here."
       />
       <Card
         index={6}

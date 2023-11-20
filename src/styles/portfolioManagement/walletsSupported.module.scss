@@ -8,6 +8,7 @@
       @apply py-[64px] px-[32px] gap-[48px];
       @apply sm:py-[104px] sm:gap-[56px];
       @apply xl:px-[156px];
+      
       .portfolio-mng-wallets-supported__icons {
         @apply flex flex-row flex-center;
         @apply py-0 px-[24px] gap-[20px];
@@ -19,11 +20,12 @@
         }
       }
       .portfolio-mng-wallets-supported__title {
-        @apply text-gradient-gold text-[44px] font-bold;
+        @apply text-gradient-gold text-[40px] font-bold mb-[10px];
+        @apply md:text-[48px];
       }
       .portfolio-mng-wallets-supported__subtitle {
-        @apply text-cyTextLight font-normal;
-        @apply text-[28px];
+        @apply text-cyTextLight font-normal text-[20px];
+        @apply md:text-[28px];
       }
     }
   }

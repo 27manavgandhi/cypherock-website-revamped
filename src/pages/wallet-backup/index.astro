@@ -16,10 +16,12 @@ import HowItWorks from '@components/SeedPhrase/HowItWorks/index.astro';
 import Features from '@components/SeedPhrase/Features/index.astro';
 import SafestWeb3 from '@components/SeedPhrase/SafestWeb3/index.astro';
 import WalletTransactions from '@components/SeedPhrase/WalletTransactions/index.astro';
+import AirGapped from '@components/SeedPhrase/AirGapped/index.astro';
 import BackedBy from '@components/Common/BackedBy/index.astro';
-import InNews from '@components/Common/InNews/index.astro';
 import WorksWith from '@components/Common/WorksWith/index.astro';
-import BuyNow from '@components/Common/BuyNow/index.astro';
+import BuyNowBackup from '@components/Common/BuyNowBackup/index.astro';
+import InNews from '@components/Common/InNews/index.astro';
+import Banner from '@components/Home/Banner.astro';
 
 const usecases = [
   {
@@ -29,6 +31,29 @@ const usecases = [
   {
     name: 'Portfolio Management',
     link: '/portfolio-management'
+  }
+];
+
+const inNewsIcons = [
+  {
+    image: '/assets/icons/logos/coindesk.svg',
+    name: 'CoinDesk',
+    link: 'https://www.coindesk.com/markets/2019/04/01/consensys-picks-latest-blockchain-startups-for-accelerator-program/'
+  },
+  {
+    image: '/assets/icons/logos/entrepreneur.svg',
+    name: 'Entrepreneur',
+    link: 'https://www.entrepreneur.com/en-in/news-and-trends/cypherock-raises-1million-to-build-mpc-based-hardware/440209'
+  },
+  {
+    image: '/assets/icons/logos/decrypt.svg',
+    name: 'Decrypt',
+    link: 'https://decrypt.co/117692/hardware-wallet-startup-cypherock-raises-1m-to-help-users-skip-seed-phrases'
+  },
+  {
+    image: '/assets/icons/logos/yahoo-news.svg',
+    name: 'Yahoo News',
+    link: 'https://www.yahoo.com/now/hardware-wallet-startup-cypherock-raises-195132046.html'
   }
 ];
 ---
@@ -42,11 +67,11 @@ const usecases = [
   <NotWithUs />
   <HowItWorks />
   <Testimonial id="second-carousel" testimonials={testimonials2} />
-  <WorksWith />
+  <AirGapped />
   <Features />
   <Testimonial id="third-carousel" testimonials={testimonials3} />
   <SafestWeb3 />
   <WalletTransactions />
   <BackedBy />
-  <BuyNow />
+  <BuyNowBackup />
 </Layout>

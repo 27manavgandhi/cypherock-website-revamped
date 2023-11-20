@@ -15,12 +15,13 @@
     @apply lg:px-[156px];
 
     .hiw-hero__container {
-      @apply cy-section-container flex-center flex-col h-[70vh] relative overflow-hidden;
-      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0;
+      @apply cy-section-container flex-center flex-col relative overflow-hidden py-[120px];
+      @apply md:pt-[148px] md:pb-[218px];
+      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0 lg:pt-0 lg:pb-0 lg:min-h-screen;
 
       .hiw-hero__title-mobile {
         @apply text-gradient-gold text-center pb-4;
-        @apply text-[36px] mb-[86px] font-bold pt-10;
+        @apply text-[26px] mb-[86px] font-bold pt-10;
         @apply sm:hidden;
       }
 

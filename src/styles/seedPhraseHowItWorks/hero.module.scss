@@ -10,11 +10,11 @@
 
     @apply px-8;
     @apply sm:px-10;
-    @apply lg:px-[156px];
-    @apply h-screen flex flex-center flex-col;
+    @apply lg:px-[156px] lg:py-[210px];
+    @apply flex flex-center flex-col min-h-screen;
 
     .seed-phrase-hiw-hero__container {
-      @apply cy-section-container flex-center flex-col h-[70vh] relative overflow-hidden;
+      @apply cy-section-container flex-center flex-col relative;
       @apply lg:max-w-[700px] lg:mr-auto lg:ml-0;
 
       .seed-phrase-hiw-hero__title-mobile {
@@ -29,7 +29,7 @@
         @apply text-center pb-4;
         @apply text-[36px] mb-[86px] font-bold pt-10;
         @apply sm:text-[56px] sm:flex sm:flex-col;
-        @apply lg:text-6xl lg:pt-20 lg:text-left;
+        @apply lg:text-6xl lg:pt-0 lg:text-left;
       }
 
       .seed-phrase-hiw-hero__title-highlight {
@@ -62,7 +62,6 @@
 
   @media (max-width: 640px) {
     .seed-phrase-hiw-hero__wrapper {
-      background-position: 80% 145px;
       @apply justify-start pt-[70px];
       // background-image: url("/assets/images/how-it-works/bg-mobile.png");
     }

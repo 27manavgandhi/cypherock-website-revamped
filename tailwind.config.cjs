@@ -142,6 +142,9 @@ module.exports = {
           20: '#F6F6F6',
           30: '#FFFFFF'
         },
+        cyTextPara: {
+          DEFAULT: '#8B8682',
+        },
         cyBackground: {
           dark: '#000',
           dark2: '#181611',
