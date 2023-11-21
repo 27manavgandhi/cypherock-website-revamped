@@ -28,7 +28,7 @@
         @apply text-[#AAAAAA] w-full;
 
         @apply mb-8;
-        @apply md:hidden;
+        @apply sm:hidden;
 
         .features-comparison__mobile-card {
           @apply w-full;
@@ -78,14 +78,15 @@
 
       .features-comparison__desktop-wrapper {
         @apply hidden;
-        @apply md:block;
+        @apply sm:block;
 
         .features-comparison__desktop-table {
           @apply w-full text-[#AAAAAA];
 
           .features-comparison__desktop-table-heading-row {
             .features-comparison__desktop-table-heading-row-item {
-              @apply py-[66px] px-[10px] text-[24px] relative;
+              @apply py-[66px] px-[10px] text-[16px] relative;
+              @apply lg:text-[24px];
 
               &:after {
                 content: '';
@@ -105,15 +106,15 @@
             @apply bg-[#11100F];
           }
           .features-comparison__desktop-table-row-item-2 {
-            @apply bg-[#212121] w-[200px];
+            @apply bg-[#212121] w-[150px];
             @apply xl:w-[220px];
           }
           .features-comparison__desktop-table-row-item-3 {
-            @apply bg-[#171614] w-[200px];
+            @apply bg-[#171614] w-[150px];
             @apply xl:w-[220px];
           }
           .features-comparison__desktop-table-row-item-4 {
-            @apply bg-[#000000] w-[200px];
+            @apply bg-[#000000] w-[150px];
             @apply xl:w-[220px];
           }
 
@@ -139,10 +140,13 @@
             }
 
             .features-comparison__desktop-table-row-item-1 {
-              @apply px-[10px] py-[22px] text-[20px];
+              @apply px-[10px] py-[16px] text-[16px];
+              @apply lg:text-[20px];
 
               strong {
                 @apply text-[#FFFFFF] mr-2;
+                @apply sm:block;
+                @apply lg:inline;
               }
             }
 

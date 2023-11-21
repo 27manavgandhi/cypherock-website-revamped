@@ -11,9 +11,9 @@
       @apply cy-section-container flex-center flex-col relative overflow-hidden;
 
       .seed-phrase-hiw-three-wp__title {
-        @apply text-gradient-gold font-bold text-center;
-        @apply text-[48px] mb-20;
-        @apply sm:text-6xl;
+        @apply text-gradient-silver font-bold text-center;
+        @apply text-[48px] mb-[82px];
+        @apply md:text-[60px];
       }
 
       .seed-phrase-hiw-three-wp__cards-container {
@@ -42,7 +42,8 @@
           }
 
           .seed-phrase-hiw-three-wp-card__content {
-            @apply p-4;
+            @apply px-4 pb-4;
+            @apply md:px-0 md:pb-0;
 
             .seed-phrase-hiw-three-wp-card__title {
               @apply text-gradient-silver font-bold;

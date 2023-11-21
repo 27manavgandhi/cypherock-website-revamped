@@ -36,17 +36,16 @@
           .hiw-three-wp-card__image-container {
             @apply bg-[#2E2E2E] w-full h-auto mb-12 flex-center rounded-[22px];
             @apply px-4 py-4;
+            @apply md:h-[300px];
             @apply lg:h-[227px] lg:w-auto;
             @apply lg:px-6 lg:py-4;
 
             .hiw-three-wp-card__image {
-              @apply w-full h-auto max-w-[284px];
+              @apply w-full h-auto max-w-[350px];
             }
           }
 
           .hiw-three-wp-card__content {
-            @apply p-4;
-
             .hiw-three-wp-card__title {
               @apply text-gradient-silver font-bold;
               @apply text-[28px] mb-6;

@@ -30,14 +30,17 @@
       @apply xl:flex-between;
 
       .seed-phrase-features-card__image {
-        @apply w-full h-auto mb-20 max-w-[500px] max-h-[500px] mx-auto text-center;
-        @apply sm:mb-[104px];
+        @apply w-full h-auto mb-20 mx-auto text-center;
+        @apply sm:mb-[104px] sm:max-w-[80%];
+        @apply lg:max-w-[320px] lg:max-h-[320px];
         @apply xl:mb-0 xl:mr-10 xl:ml-0;
         object-fit: contain;
       }
 
       .seed-phrase-features-card__text-container {
-        @apply xl:w-[60%];
+        @apply xl:w-[60%] text-center;
+        @apply sm:text-left;
+
         .seed-phrase-features-card__title {
           @apply text-gradient-silver font-bold;
           @apply text-[36px] mb-6;

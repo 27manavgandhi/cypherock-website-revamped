@@ -34,6 +34,10 @@
             @apply text-[32px] font-bold text-center;
             @apply sm:text-[40px];
           }
+
+          video {
+            @apply xl:max-w-[unset] xl:w-[120%];
+          }
         }
       }
     }

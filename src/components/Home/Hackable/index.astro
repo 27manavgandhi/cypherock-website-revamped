@@ -75,10 +75,6 @@ const backups = [
     <div class="hero-hackable__heading-wrapper">
       <div class="hero-hackable__heading-container">
         <h2 class="hero-hackable__heading-title">Everything is hackable</h2>
-        <img
-          class="hero-hackable__heading-title-image"
-          src="/assets/icons/btc-lock.svg"
-        />
       </div>
       <h2 class="hero-hackable__subheading">
         <span>Even your favorite</span>
@@ -105,29 +101,43 @@ const backups = [
     </div>
   </div>
 
-  <div class="hero-hackable__cards-scroll-wrapper">
-    <div
-      class="hero-hackable__cards-scroll-container"
-      id="hackable-cards-container"
-    >
-      <div class="hero-hackable__cards-wrapper">
-        <div
-          class="hero-hackable__cards-container hero-hackable__cards-container-active"
-        >
-          {wallets.map(elem => <Card {...elem} />)}
-        </div>
-        <div
-          class="hero-hackable__cards-container hero-hackable__cards-container-next"
-        >
-          {backups.map(elem => <Card {...elem} />)}
-        </div>
-        <div
-          class="hero-hackable__cards-container hero-hackable__cards-container-out"
-        >
-          {exchanges.map(elem => <Card {...elem} />)}
+  <div class="hero-hackable__cards-scroll-and-btns-wrapper">
+    <button class="hero-hackable__cards-back-btn" data-direction="back">
+      <img
+        src="/assets/icons/left-chevron-gradient-gold.svg"
+        alt="left arrow"
+      />
+    </button>
+    <div class="hero-hackable__cards-scroll-wrapper">
+      <div
+        class="hero-hackable__cards-scroll-container"
+        id="hackable-cards-container"
+      >
+        <div class="hero-hackable__cards-wrapper">
+          <div
+            class="hero-hackable__cards-container hero-hackable__cards-container-active"
+          >
+            {wallets.map(elem => <Card {...elem} />)}
+          </div>
+          <div
+            class="hero-hackable__cards-container hero-hackable__cards-container-next"
+          >
+            {backups.map(elem => <Card {...elem} />)}
+          </div>
+          <div
+            class="hero-hackable__cards-container hero-hackable__cards-container-out"
+          >
+            {exchanges.map(elem => <Card {...elem} />)}
+          </div>
         </div>
       </div>
     </div>
+    <button class="hero-hackable__cards-next-btn" data-direction="next">
+      <img
+        src="/assets/icons/right-chevron-gradient-gold.svg"
+        alt="right arrow"
+      />
+    </button>
   </div>
 
   <div class="hero-hackable__bubble-container">
@@ -156,7 +166,9 @@ const backups = [
 
   const wordList = document.getElementById('hackable-word-list');
   const container = document.querySelector('.hero-hackable__cards-wrapper');
-  const bubbles = document.querySelectorAll('.hero-hackable__bubble');
+  const navButtons = document.querySelectorAll(
+    '.hero-hackable__cards-next-btn, .hero-hackable__cards-back-btn'
+  );
 
   const totalItems = 3;
   let index = 0;
@@ -187,43 +199,37 @@ const backups = [
 
     out[0].classList.remove('hero-hackable__cards-container-out');
     out[0].classList.add('hero-hackable__cards-container-next');
-
-    bubbles.forEach(elem =>
-      elem.classList.remove('hero-hackable__bubble-active')
-    );
-    bubbles[index].classList.add('hero-hackable__bubble-active');
     isAnimating = false;
   }
 
   let interval = setInterval(animateNext, 6000);
 
-  async function onBubbleClick(e) {
+  async function onNavButtonClick(e) {
     if (isAnimating) {
       return;
     }
     isAnimating = true;
 
-    if (!event?.target?.getAttribute) {
+    if (!e?.target?.getAttribute) {
       return;
     }
 
-    const indexStr = event.target.getAttribute('data-index');
-    if (indexStr === undefined || indexStr === null) {
-      return;
-    }
+    const direction = e.target.getAttribute('data-direction');
 
-    const newIndex = parseInt(indexStr);
-    if (Number.isNaN(newIndex)) {
-      return;
-    }
-
-    if (newIndex === index) {
+    if (!direction) {
       return;
     }
 
     clearInterval(interval);
 
     const currentActive = index;
+    const newIndex =
+      direction === 'next' ? currentActive + 1 : currentActive - 1;
+
+    if (newIndex === currentActive) {
+      return;
+    }
+
     const moveForward = newIndex > currentActive;
     const totalAnimations = moveForward
       ? newIndex - currentActive
@@ -236,5 +242,7 @@ const backups = [
     interval = setInterval(animateNext, 6000);
   }
 
-  bubbles.forEach(bubble => bubble.addEventListener('click', onBubbleClick));
+  navButtons.forEach(button =>
+    button.addEventListener('click', onNavButtonClick)
+  );
 </script>

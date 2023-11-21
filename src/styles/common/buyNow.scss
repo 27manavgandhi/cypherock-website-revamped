@@ -11,41 +11,49 @@
     @apply lg:px-[156px];
 
     .buy-now__container {
-      background: url('/assets/images/home/buy-now-bg.png');
-      background-size: cover;
-      background-position: center;
-      @apply cy-section-container py-[60px] px-6 rounded-lg w-full relative overflow-hidden;
-      @apply sm:text-center sm:py-[106px] sm:px-8;
-      @apply lg:text-left lg:px-[72px];
+      @apply cy-section-container bg-[#1D1915] py-[60px] px-6 rounded-lg w-full relative overflow-hidden flex justify-center;
+      @apply sm:text-center sm:py-[106px] sm:px-[60px];
+      @apply lg:text-left lg:px-[0] lg:pl-[72px] lg:justify-start;
 
-      .buy-now__text-container {
-        @apply mb-[30px] relative z-10;
+      .buy-now__content-container {
 
-        .buy-now__text-title {
-          @apply text-[33px] font-medium mb-[11px];
-          @apply sm:text-5xl;
+        .buy-now__text-container {
+          @apply mb-[30px] relative z-10;
+  
+          .buy-now__text-title {
+            @apply font-medium mb-[4px] text-[33px] text-center;
+            @apply sm:text-[40px];
+            @apply lg:text-[39px] lg:text-left;
+          }
+          .buy-now__text-subtitle {
+            @apply text-[20px] text-[#8b8682] text-center;
+            @apply sm:text-[28px];
+            @apply lg:text-left;
+          }
         }
-        .buy-now__text-subtitle {
-          @apply text-xl;
-          @apply sm:text-[28px];
+  
+        .buy-now__action-container {
+          @apply flex-center relative z-10;
+          @apply flex-col;
+          @apply sm:flex-row;
+          @apply lg:justify-start;
+  
+          a,
+          btn {
+            @apply w-full mb-6;
+            @apply sm:w-[inherit] sm:mb-0 sm:mr-6;
+  
+            &:last-child {
+              @apply mb-0 sm:mr-0;
+            }
+          }
         }
       }
 
-      .buy-now__action-container {
-        @apply flex-center relative z-10;
-        @apply flex-col;
-        @apply sm:flex-row;
-        @apply lg:justify-start;
-
-        a,
-        btn {
-          @apply w-full mb-6;
-          @apply sm:w-[inherit] sm:mb-0 sm:mr-6;
-
-          &:last-child {
-            @apply mb-0 sm:mr-0;
-          }
-        }
+      .buy-now__desktop-img {
+        @apply hidden absolute aspect-square max-w-[436px] object-contain right-0;
+        @apply lg:block lg:top-0 translate-y-[-3%];
+        @apply xl:scale-110;
       }
 
       // .buy-now__desktop-image {
