@@ -234,9 +234,10 @@ body {
 
     &:hover {
       border: 1px solid #f3f1f2;
+      @apply text-gradient-silver;
 
       span {
-        color: #fff;
+        @apply text-gradient-silver;
         background: inherit;
         -webkit-background-clip: inherit;
         -webkit-text-fill-color: inherit;
