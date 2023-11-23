@@ -1,15 +1,6 @@
 ---
 import '@styles/common/navbar.scss';
 
-localStorage.setItem(
-  'coupon_code',
-  Astro.url?.searchParams.get('wt_coupon') ||
-    localStorage.getItem('coupon_code') ||
-    ''
-);
-const couponCode = localStorage.getItem('coupon_code');
-const referralParams = `${couponCode ? '?wt_coupon=' + couponCode : ''}`;
-
 const links = [
   {
     name: 'Product',
@@ -53,6 +44,24 @@ const {
   ]
 } = Astro.props;
 ---
+
+<script>
+  const url = new URL(window.location.href);
+  const couponCode =
+    url.searchParams.get('wt_coupon') ||
+    localStorage.getItem('wt_coupon') ||
+    '';
+  if (couponCode) {
+    localStorage.setItem('wt_coupon', couponCode);
+    // const buyNowLinks =  document.getElementsByClassName('buy-now-url')
+    const buyNowLinks = document.querySelectorAll(
+      'a[href^="https://www.cypherock.com/product/cypherock-x1"]'
+    );
+    for (let x of buyNowLinks) {
+      x.href = `${x.href}?wt_coupon=${couponCode}`;
+    }
+  }
+</script>
 
 <nav class="nav-wrapper">
   <div class="nav-container">
@@ -130,15 +139,15 @@ const {
     <div class="flex-center flex-1 xl:flex-initial justify-end">
       <a
         tabindex="0"
-        class="cy-btn cy-btn-primary cy-btn-small xl:block hidden"
-        href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
+        class="cy-btn cy-btn-primary cy-btn-small xl:block hidden buy-now-url"
+        href={`https://www.cypherock.com/product/cypherock-x1`}
       >
         <span>Buy Now</span>
       </a>
 
       <a
-        class="cy-btn cy-btn-primary cy-btn-small xl:hidden md:block hidden mr-4"
-        href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
+        class="cy-btn cy-btn-primary cy-btn-small xl:hidden md:block hidden mr-4 buy-now-url"
+        href={`https://www.cypherock.com/product/cypherock-x1`}
       >
         <span>Buy Now</span>
       </a>
@@ -215,8 +224,8 @@ const {
         </ul>
 
         <a
-          class="cy-btn cy-btn-primary cy-btn-small navbar-overlay-btn"
-          href={`https://www.cypherock.com/product/cypherock-x1${referralParams}`}
+          class="cy-btn cy-btn-primary cy-btn-small navbar-overlay-btn buy-now-url"
+          href={`https://www.cypherock.com/product/cypherock-x1`}
         >
           <span>Buy Now</span>
         </a>
