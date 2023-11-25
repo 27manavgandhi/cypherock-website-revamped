@@ -1,17 +1,30 @@
 import React from 'react';
 
+import yaml from 'js-yaml';
 import Pointer from '@assets/icons/pointer';
 import Sheild from '@assets/icons/shield';
 import Network from '@assets/icons/network';
 import Cancel from '@assets/icons/cancel';
-import Grid from '@mui/material/Grid';
 import GetStartedHide from './GetStartedHide.jsx';
 
-const releaseUrl =
-  'https://github.com/Cypherock/cysync-desktop/releases/download/v1.2.260';
+const CHANNEL = 'beta';
+const CHANNEL_LINK = `https://updater.cypherock.com/cysync-desktop/${CHANNEL}.yml`;
 
-const macDownloadLink =
-  'https://updater.cypherock.com/cysync-desktop/cypherock-cysync-2.0.0-beta.1-darwin-universal.dmg';
+const platformPrefix = {
+  linux: 'linux-x86_64.AppImage',
+  win: 'win32-x64.exe',
+  mac: 'darwin-universal.dmg'
+};
+
+export const downloadFile = async url => {
+  const response = await fetch(url);
+
+  const buffer = await response.arrayBuffer();
+
+  const enc = new TextDecoder('utf-8');
+
+  return enc.decode(new Uint8Array(buffer));
+};
 
 const getPlatformName = platform => {
   const macosPlatforms = ['Macintosh', 'MacIntel', 'MacPPC', 'Mac68K', 'macOS'];
@@ -38,36 +51,44 @@ export default function Tutorial() {
    */
   const [platform, setPlatform] = React.useState('win');
   const [loading, setLoading] = React.useState(true);
+  const [version, setVersion] = React.useState('2.0.0-beta.1');
 
-  React.useEffect(() => {
+  const fetchDownloadLink = async () => {
     const platform =
       getPlatformName(navigator?.userAgentData?.platform) ??
       getPlatformName(navigator?.platform) ??
       'other';
 
     setPlatform(platform);
+    try {
+      const versionFile = await downloadFile(CHANNEL_LINK);
+      const decodedFile = yaml.load(versionFile);
+      if (decodedFile.version) {
+        setVersion(decodedFile.version);
+      } else {
+        console.error('No version found in channel link');
+        console.error(decodedFile);
+      }
+    } catch (error) {
+      console.error(error);
+      console.error('Failed to fetch latest version');
+    }
+
     setLoading(false);
+  };
+
+  React.useEffect(() => {
+    fetchDownloadLink();
   }, []);
 
   /**
    * Get the download link for platform
    *
-   * @param {('win'|'mac-m1'|'mac-intel'|'linux-deb'|'linux-rpm')} _platform - Platform
+   * @param {('win'|'mac'|'linux')} _platform - Platform
    * @returns {string|undefined} - Download link
    */
   const getDownloadLink = _platform => {
-    switch (_platform) {
-      case 'mac-m1':
-      case 'mac-intel':
-        return macDownloadLink;
-      case 'linux-deb':
-        return `${releaseUrl}/cypherock-cysync_1.2.260_amd64.deb`;
-      case 'linux-rpm':
-        return `${releaseUrl}/cypherock-cysync-1.2.260-1.x86_64.rpm`;
-      case 'win':
-      default:
-        return `${releaseUrl}/Cypherock.CySync-1.2.260.Setup.exe`;
-    }
+    return `https://updater.cypherock.com/cysync-desktop/cypherock-cysync-${version}-${platformPrefix[_platform]}`;
   };
 
   const getOtherDownloadText = currentPlatform => {
@@ -82,7 +103,7 @@ export default function Tutorial() {
           allSpans.push({
             component: (
               <span>
-                Windows (<a href={getDownloadLink('win')}>x64</a>)
+                <a href={getDownloadLink('win')}>Windows</a>
               </span>
             ),
             id: 'win'
@@ -92,8 +113,7 @@ export default function Tutorial() {
           allSpans.push({
             component: (
               <span>
-                Mac (<a href={getDownloadLink('mac-intel')}>Intel</a>,{' '}
-                <a href={getDownloadLink('mac-m1')}>M1</a>)
+                <a href={getDownloadLink('mac')}>Mac</a>
               </span>
             ),
             id: 'mac'
@@ -103,8 +123,7 @@ export default function Tutorial() {
           allSpans.push({
             component: (
               <span>
-                Linux (<a href={getDownloadLink('linux-deb')}>.deb</a>,{' '}
-                <a href={getDownloadLink('linux-rpm')}>.rpm</a>)
+                <a href={getDownloadLink('linux')}>Linux</a>
               </span>
             ),
             id: 'linux'
@@ -132,24 +151,12 @@ export default function Tutorial() {
         return (
           <div>
             <div className="download-div">
-              <Grid container spacing={2} justifyContent={'center'} wrap="wrap">
-                <Grid item>
-                  <a
-                    href={getDownloadLink('mac-intel')}
-                    className="download-button-small download-button-xs"
-                  >
-                    Download for Mac Intel Chip
-                  </a>
-                </Grid>
-                <Grid item>
-                  <a
-                    href={getDownloadLink('mac-m1')}
-                    className="download-button-small download-button-xs"
-                  >
-                    Download for Mac M1 Chip
-                  </a>
-                </Grid>
-              </Grid>
+              <a
+                href={getDownloadLink('mac')}
+                className="download-button-small"
+              >
+                Download for Mac
+              </a>
             </div>
             {getOtherDownloadText('mac')}
           </div>
@@ -158,24 +165,12 @@ export default function Tutorial() {
         return (
           <div>
             <div className="download-div">
-              <Grid container spacing={2} justifyContent={'center'} wrap="wrap">
-                <Grid item>
-                  <a
-                    href={getDownloadLink('linux-deb')}
-                    className="download-button-small download-button-xs"
-                  >
-                    Download for Linux (.deb)
-                  </a>
-                </Grid>
-                <Grid item>
-                  <a
-                    href={getDownloadLink('linux-rpm')}
-                    className="download-button-small download-button-xs"
-                  >
-                    Download for Linux (.rpm)
-                  </a>
-                </Grid>
-              </Grid>
+              <a
+                href={getDownloadLink('linux')}
+                className="download-button-small"
+              >
+                Download for Linux
+              </a>
             </div>
             {getOtherDownloadText('linux')}
           </div>
