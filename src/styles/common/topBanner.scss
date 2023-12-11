@@ -1,0 +1,20 @@
+@use '../global.scss';
+
+/**
+  * For use in Common/TopBanner/index.astro component.
+  */
+@layer components {
+    .top-banner__wrapper {
+        @apply bg-[linear-gradient(90deg,#E9B873_0.19%,#FEDD8F_37.17%,#B78D51_100.19%)];
+        @apply fixed top-0 left-0 right-0 z-[9999];
+        @apply flex justify-center items-center;
+
+        .top-banner__text {
+            @apply px-2 text-[clamp(10px,1.5vw,16px)] font-[600] text-center;
+
+            a {
+                @apply underline;
+            }
+        }
+    }
+}
