@@ -1,0 +1,13 @@
+---
+import '@styles/common/topBanner.scss';
+
+export interface Props {
+  bannerText: string;
+}
+
+const { bannerText } = Astro.props;
+---
+
+<div class="top-banner__wrapper">
+  <p class="top-banner__text" set:html={bannerText}></p>
+</div>
