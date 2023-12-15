@@ -1,6 +1,6 @@
 import Planner from '@assets/icons/planner';
 
-export default function Privacy() {
+export default function Shipping() {
   return (
     <main>
       <div className="total-container">
@@ -10,6 +10,10 @@ export default function Privacy() {
               <div className="row privacy-content-root">
                 <div className="privacy-top">
                   <h1 className="privacy-heading">Shipping Policy</h1>
+                  <div className="privacy-info__text">
+                    Everything you need to know about shipment processing from
+                    Cypherock
+                  </div>
                 </div>
                 <div className="privacy-image">
                   <img
@@ -43,16 +47,16 @@ export default function Privacy() {
                     SHIPMENT PROCESSING TIME
                   </div>
                   <div className="privacy-info">
-                    Once an order is created, it will usually be processed
-                    within 2-3 business days. Orders placed over the weekend
-                    will be dispatched on Mondays. Orders placed over the
+                    Once an order is created, it will usually be processed
+                    within 2-3 business days. Orders placed over the weekend
+                    will be dispatched on Mondays. Orders placed over the
                     holidays will be dispatched when the holidays are over. You
                     will receive an email when the item is shipped from
                     Cypherock's warehouse.
                   </div>
                   <div className="definition-sub__heading">SHIPPING RATES</div>
                   <div className="privacy-info">
-                    Below are the estimated delivery time and shipment costs for
+                    Below are the estimated delivery time and shipment costs for
                     some countries. Detailed shipping charges for your order
                     will be calculated and displayed at checkout.
                   </div>
@@ -89,7 +93,7 @@ export default function Privacy() {
                     </table>
                   </div>
                   <div className="privacy-info">
-                    * The estimated delivery time and shipment cost may vary
+                    * The estimated delivery time and shipment cost may vary
                     according to different situations. Please go to the checkout
                     page for the most accurate rate.
                   </div>
@@ -97,10 +101,10 @@ export default function Privacy() {
                     CUSTOM DUTIES AND TAXES
                   </div>
                   <div className="privacy-info">
-                    Please note that SafePal is not responsible for any customs
+                    Please note that SafePal is not responsible for any customs
                     and taxes applied to your order. All fees imposed during or
                     after shipping are the responsibility of the customer
-                    (tariffs, taxes, etc.). Please pay attention to the status
+                    (tariffs, taxes, etc.). Please pay attention to the status
                     of your package and assist in customs clearance in time.
                   </div>
                   <div className="definition-sub__heading">DAMAGES</div>
@@ -120,7 +124,7 @@ export default function Privacy() {
                   </div>
                   <div className="privacy-info">
                     Once an order is created, there will be two separate emails
-                    sent to the customer's mailbox at different stages:
+                    sent to the customer’s mailbox at different stages:
                   </div>
                   <div className="privacy-info__flex">
                     <div className="bullet" />
@@ -146,7 +150,7 @@ export default function Privacy() {
                     </span>
                   </div>
                   <div className="privacy-info">
-                    Please make sure to leave the correct email to us, or you
+                    * Please make sure to leave the correct email to us, or you
                     may not receive the confirmation email.
                   </div>
 

@@ -112,7 +112,7 @@ export default function Privacy() {
                     neither (i) employed by Cypherock and acting in the course
                     of his/her employment; nor (ii) engaged as a consultant or
                     otherwise providing services to Cypherock and accessing the
-                    Website in connection with the provision of such services.
+                    Website in connection with the provision of such services;
                   </div>
                   <div className="definition-sub__heading">WEBSITE</div>
                   <div className="privacy-info">
@@ -127,9 +127,9 @@ export default function Privacy() {
                     ,
                     <span style={{ color: '#E0B36A' }}>
                       {' '}
-                      www.cypherock.com/product/cypherock-x1
-                    </span>
-                    , and all subdomains of these Websites, unless they are
+                      www.store.cypherock.com
+                    </span>{' '}
+                    and all subdomains of these Websites, unless they are
                     expressly excluded from the scope of this Policy by their
                     own terms and conditions.
                   </div>
@@ -513,7 +513,7 @@ export default function Privacy() {
                     of the Singapore courts.
                   </div>
                   <div className="privacy-info">
-                    29. In case of Merger, Sale, or Other Asset Transfer.
+                    29. <b>In case of Merger, Sale, or Other Asset Transfer:</b>{' '}
                     Information about our users, including Personal Information,
                     may be disclosed and otherwise transferred to an acquirer,
                     or successor or assignee as part of any merger, acquisition,
@@ -534,7 +534,7 @@ export default function Privacy() {
                     We therefore ensure that your personal information is
                     secure; we communicate our privacy and security guidelines
                     and practices to all our employees and service providers and
-                    strictly enforce privacy safeguards within our company
+                    strictly enforce privacy safeguards within our company.
                   </div>
                   <div className="privacy-info">
                     31. Under the CCPA, among other rights, California consumers

@@ -134,6 +134,12 @@ const seo = {
       'At Cypherock, we value your privacy and are committed to protecting your personal information and data. Our privacy policy outlines how we collect, use, and secure your information. Discover our transparent approach to privacy and our commitment to keeping your data safe and confidential.'
   }),
 
+  shippingPolicy: constructWebsiteSeo({
+    title: 'Shipping Policy',
+    description:
+      'Everything you need to know about shipment processing from Cypherock.'
+  }),
+
   termsOfService: constructWebsiteSeo({
     title: 'Terms of Service - Agreement for Using Cypherock Services',
     description:
