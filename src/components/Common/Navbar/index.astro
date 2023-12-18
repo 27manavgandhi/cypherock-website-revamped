@@ -60,7 +60,7 @@ const {
     for (let x of buyNowLinks) {
       const tag = x.href.indexOf('#');
       x.href = `${x.href.slice(0, tag)}?wt_coupon=${couponCode}${
-        tag ? x.href.slice(tag) : ''
+        tag != -1 ? x.href.slice(tag) : ''
       }`;
     }
   }
