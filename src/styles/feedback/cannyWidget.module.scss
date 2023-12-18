@@ -1,0 +1,18 @@
+@use '../global.scss';
+
+/**
+  * For use in Feedback/CannyWidget component.
+  */
+
+@layer components {
+    .canny-widget__wrapper {
+        @apply bg-[#121212];
+        @apply py-[104px];
+    }
+
+    .canny-widget-iframe-container {
+        @apply cy-section-container py-[56px] px-[32px];
+        @apply md:px-[40px];
+        @apply lg:px-[156px];
+  }
+}
