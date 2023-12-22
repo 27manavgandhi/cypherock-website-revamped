@@ -7,7 +7,7 @@ import Network from '@assets/icons/network';
 import Cancel from '@assets/icons/cancel';
 import GetStartedHide from './GetStartedHide.jsx';
 
-const CHANNEL = 'beta';
+const CHANNEL = 'latest';
 const CHANNEL_LINK = `https://updater.cypherock.com/cysync-desktop/${CHANNEL}.yml`;
 
 const platformPrefix = {
