@@ -1,10 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AssetDetails } from '../AssetDetails/AssetDetails';
 import coinDetail from './coinData.json';
+import axios from 'axios';
 
 export const CoinSupportHero = () => {
   const [inputFeild, setInputFeild] = useState('');
   const [searchToken, setSearchToken] = useState(coinDetail);
+  const loggerTimeoutID = useRef(null);
+
   const chainBtnHandler = value => {
     setInputFeild(value);
   };
@@ -19,8 +22,32 @@ export const CoinSupportHero = () => {
         coin.name.toLowerCase().includes(inputFeild.toLowerCase()) ||
         coin.chain.toLocaleLowerCase().includes(inputFeild.toLowerCase())
     );
+    logOnTelegram(inputFeild.toLowerCase());
     setSearchToken(data);
   }, [inputFeild]);
+
+  const logOnTelegram = async text => {
+    try {
+      if (loggerTimeoutID.current) {
+        clearTimeout(loggerTimeoutID.current);
+        loggerTimeoutID.current = null;
+      }
+      loggerTimeoutID.current = setTimeout(() => {
+        const botID = '6874882723:AAEXGWZn5ZDgB3PGcL97RzQnKNP9fmjRZT8';
+        const chatID = '-1002115787488';
+        if (text.trim().length) {
+          axios.get(`https://api.telegram.org/bot${botID}/sendMessage`, {
+            params: {
+              text,
+              chat_id: chatID
+            }
+          });
+        }
+      }, 1000);
+    } catch (err) {
+      console.log(err);
+    }
+  };
 
   return (
     <>
