@@ -33,7 +33,7 @@ export const CannyWidget = () => {
       boardToken: BoardToken,
       basePath: '/feedback',
       ssoToken: null,
-      theme: 'dark'
+      theme: 'light'
     });
     /*
     setTimeout(() => {

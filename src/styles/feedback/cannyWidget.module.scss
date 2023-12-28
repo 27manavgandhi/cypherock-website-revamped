@@ -6,12 +6,12 @@
 
 @layer components {
     .canny-widget__wrapper {
-        @apply bg-[#121212];
-        @apply py-[104px];
+        @apply pt-[104px];
     }
 
     .canny-widget-iframe-container {
-        @apply cy-section-container py-[56px] px-[32px];
+        @apply cy-section-container bg-[#fff] py-[56px] px-[32px];
+        @apply max-w-[unset];
         @apply md:px-[40px];
         @apply lg:px-[156px];
   }

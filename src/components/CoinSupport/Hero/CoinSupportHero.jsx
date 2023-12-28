@@ -41,7 +41,7 @@ export const CoinSupportHero = () => {
             {
               params: {
                 text,
-                chat_id: null || '1485025869'
+                chat_id: null || '-1002115787488'
               }
             }
           );
