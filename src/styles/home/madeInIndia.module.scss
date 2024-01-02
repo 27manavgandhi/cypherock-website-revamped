@@ -1,0 +1,62 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/MadeInIndia.astro component.
+  */
+@layer components {
+  .made-in-india__section-wrapper {
+    @apply hidden overflow-hidden;
+    @apply relative;
+    @apply bg-[linear-gradient(90deg,#28272A_0%,#1D1D1E_50.52%,#212121_100%)];
+    @apply px-8 py-[32px];
+    @apply sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .made-in-india__wrapper {
+        @apply flex flex-col items-center gap-[32px] relative z-[1];
+        @apply md:gap-[56px];
+        @apply lg:flex-row lg:gap-[64px];
+
+        .made-in-india__text-container {
+            @apply flex flex-col gap-2;
+            @apply text-center;
+            @apply lg:text-left;
+    
+            .made-in-india__title {
+                @apply text-gradient-gold font-[700];
+                @apply text-[40px];
+                @apply md:text-[48x];
+            }
+    
+            .made-in-india__subtitle {
+                @apply text-cyTextPara font-[400] leading-[171%];
+                @apply text-[28px];
+                @apply md:text-[40x] md:leading-[120%];
+            }
+        }
+    }
+  }
+
+  .made-in-india__tiranga-img {
+    @apply absolute;
+  }
+
+  .made-in-india__tiranga-img--mobile  {
+    @apply sm:hidden;
+    @apply top-0 left-0 right-0 w-full;
+  }
+
+  .made-in-india__tiranga-img--tab  {
+    @apply hidden;
+    @apply sm:block;
+    @apply top-0 left-0 right-0 w-full;
+    @apply lg:hidden;
+  }
+
+  .made-in-india__tiranga-img--laptop  {
+    @apply hidden;
+    @apply lg:block;
+    @apply top-[15%] left-0;
+    @apply xl:top-0;
+  }
+}

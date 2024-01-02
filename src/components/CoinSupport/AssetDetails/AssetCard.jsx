@@ -24,18 +24,50 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
             <div className="coin-support__assets-coin-name">
               {coinDetail.name}
             </div>
-            <button
-              className="coin-support__assets-coin-desktop-btn"
-              value={coinDetail.chain}
-              onClick={e => {
-                e.preventDefault();
-                chainBtnHandler(e.target.value);
-              }}
-            >
-              {coinDetail.chain}
-            </button>
-            <div className="coin-support__assets-coin-btn">
-              {coinDetail.chain}
+            <div className="coin-support__chains-container-desktop">
+              {Array.isArray(coinDetail.chain) ? (
+                coinDetail.chain.map((chain, index) => (
+                  <span>
+                    <button
+                      key={chain}
+                      className="coin-support__assets-coin-desktop-btn"
+                      value={chain}
+                      onClick={e => {
+                        e.preventDefault();
+                        chainBtnHandler(e.target.value);
+                      }}
+                    >
+                      {chain}
+                    </button>
+                    {index < coinDetail.chain.length - 1 ? ', ' : ''}
+                  </span>
+                ))
+              ) : (
+                <button
+                  className="coin-support__assets-coin-desktop-btn"
+                  value={coinDetail.chain}
+                  onClick={e => {
+                    e.preventDefault();
+                    chainBtnHandler(e.target.value);
+                  }}
+                >
+                  {coinDetail.chain}
+                </button>
+              )}
+            </div>
+            <div className="coin-support__chains-container-mobile">
+              {Array.isArray(coinDetail.chain) ? (
+                coinDetail.chain.map((chain, index) => (
+                  <div key={chain} className="coin-support__assets-coin-btn">
+                    <span>{chain}</span>
+                    {index < coinDetail.chain.length - 1 ? ', ' : ''}
+                  </div>
+                ))
+              ) : (
+                <div className="coin-support__assets-coin-btn">
+                  {coinDetail.chain}
+                </div>
+              )}
             </div>
           </div>
         </div>
