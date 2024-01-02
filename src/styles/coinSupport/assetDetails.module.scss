@@ -12,44 +12,44 @@
         .coin-support-assets__nav {
           @apply hero-gradient;
           border-bottom: 1px solid #dadada;
-          @apply flex flex-row items-center justify-between;
+          @apply flex flex-row items-center justify-between gap-4;
           @apply font-bold text-[20px] py-[24px] py-6;
           @apply lg:px-[24px];
 
           .coin-support-assets__nav-coin-icon-conatiner {
             gap: 16px;
-            @apply flex flex-row items-center basis-1/2;
-            @apply sm:basis-2/12;
-            @apply lg:basis-4/12 ml-[16px];
+            @apply flex flex-row items-center basis-[30%];
+            @apply sm:basis-[30%];
+            @apply lg:basis-[30%] ml-[16px];
             div {
               @apply text-gradient-gold;
             }
           }
 
           .coin-support-assets-nav__coin-details {
-            @apply flex flex-row justify-end  basis-1/2;
+            @apply flex flex-row justify-end  basis-[70%];
             @apply sm:basis-4/5;
-            @apply lg:basis-8/12;
+            @apply lg:basis-[70%];
 
             .coin-support-assets__nav-name {
               @apply text-gradient-gold;
               @apply hidden;
-              @apply sm:block sm:font-medium sm:basis-6/12;
-              @apply lg:basis-9/12;
+              @apply sm:block sm:font-medium sm:basis-[50%];
+              @apply lg:basis-[50%];
             }
             .coin-support-assets__nav-btn {
               @apply text-gradient-gold;
               cursor: pointer;
               @apply text-right;
               @apply font-medium  mr-[16px];
-              @apply sm:basis-4/12 sm:text-left;
+              @apply sm:basis-[50%] sm:text-left;
               @apply lg:hidden;
             }
             .coin-support-assets__nav-desktop-btn {
               @apply text-gradient-gold;
               @apply font-medium;
               @apply hidden;
-              @apply lg:block lg:basis-3/12  lg:pr-[0];
+              @apply lg:block lg:basis-[50%] lg:pr-[0];
             }
           }
         }
@@ -57,15 +57,15 @@
         .coin-support__assets {
           color: #000;
           border-bottom: 1px solid #dadada;
-          @apply flex flex-row items-center justify-between;
+          @apply flex flex-row items-center justify-between gap-4;
           @apply font-bold text-[20px] py-[24px] py-6;
           @apply lg:px-[24px];
 
           .coin-support__assets-icon-conatiner {
             gap: 16px;
-            @apply flex flex-row items-center basis-1/2;
-            @apply sm:basis-2/12;
-            @apply lg:basis-4/12 ml-[16px];
+            @apply flex flex-row items-center basis-[20%];
+            @apply sm:basis-[30%];
+            @apply lg:basis-[30%] ml-[16px];
 
             img {
               @apply w-[40px] h-[40px];
@@ -73,26 +73,49 @@
           }
 
           .coin-support__coin-details {
-            @apply flex flex-row justify-end  basis-1/2;
-            @apply sm:basis-4/5;
-            @apply lg:basis-8/12;
+            @apply flex flex-row justify-end  basis-[80%];
+            @apply sm:basis-[70%];
+            @apply lg:basis-[70%];
 
             .coin-support__assets-coin-name {
               @apply hidden;
-              @apply sm:block sm:font-medium sm:basis-6/12;
-              @apply lg:basis-9/12;
+              @apply sm:block sm:font-medium sm:basis-[50%];
+              @apply lg:basis-[50%];
             }
+
+            .coin-support__chains-container-mobile {
+              @apply flex flex-wrap gap-[4px];
+              @apply text-[#575757] mr-[16px];
+              @apply sm:basis-[50%];
+              @apply lg:hidden;
+
+              & > * {
+                @apply flex;
+              }
+            }
+
+            .coin-support__chains-container-desktop {
+              @apply hidden;
+              @apply flex-wrap gap-[4px] text-[#575757];
+              @apply sm:basis-[50%];
+              @apply lg:flex lg:basis-[50%] lg:pr-[0];
+
+              & > * {
+                @apply flex;
+              }
+            }
+
             .coin-support__assets-coin-btn {
               color: #575757;
               cursor: pointer;
-              @apply font-medium  mr-[16px];
-              @apply sm:basis-4/12 sm:text-right;
+              @apply font-medium;
+              @apply sm:text-right;
               @apply lg:hidden text-left;
             }
             .coin-support__assets-coin-desktop-btn {
               color: #575757;
               @apply text-left hidden font-medium underline;
-              @apply lg:block lg:basis-3/12  lg:pr-[0] decoration-[1.5px];
+              @apply lg:block lg:pr-[0] decoration-[1.5px];
             }
           }
         }
