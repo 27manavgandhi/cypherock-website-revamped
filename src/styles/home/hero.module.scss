@@ -12,7 +12,7 @@
     @apply relative overflow-hidden flex-grow flex items-start justify-center bg-cover bg-center bg-[url('/assets/images/home/hero-bg-mobile.png')];
     @apply px-4 pt-[123px] pb-[390px];
     @apply sm:bg-[url('/assets/images/home/hero-bg-tab.png')];
-    @apply sm:px-20 sm:pt-[104px] sm:pb-[615px] sm:h-[inherit] sm:flex-center;
+    @apply sm:px-20 sm:pt-[104px] sm:pb-[660px] sm:h-[inherit] sm:flex-center;
     @apply lg:bg-[url('/assets/images/home/hero-bg.png')] lg:py-[280px];
     @apply xl:px-[156px];
   }
@@ -76,6 +76,13 @@
     @apply lg:left-[inherit] lg:bottom-[inherit] lg:top-[50%] lg:right-[2%] lg:translate-y-[-50%] lg:translate-x-[0%] lg:max-w-[600px];
     @apply xl:right-[2vw];
     @apply 2xl:right-[10vw];
+  }
+
+  .home-hero__made-in-india-container {
+    @apply hidden;
+    @apply text-cyTextLight absolute bottom-0 left-1/2 -translate-x-1/2 items-center gap-4 w-max pb-4 text-[14px];
+    @apply sm:text-[22px] sm:gap-8 sm:pb-[40px];
+    @apply lg:pb-[48px] lg:gap-4 lg:text-[28px];
   }
 }
 
