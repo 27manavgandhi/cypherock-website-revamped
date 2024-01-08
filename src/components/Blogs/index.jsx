@@ -26,10 +26,10 @@ export default function Blogs({ posts }) {
     <main>
       <div className="total-container">
         <div className="blog-frame">
-          <div className="blog-frame__container-div">
-            <div className="blog-heading-div">
-              <h1 className={'blog-heading'}>Cypherock Blog</h1>
-            </div>
+          <div className="blog-heading-div">
+            <h1 className="cypherock-blog-heading">Cypherock Blog</h1>
+          </div>
+          <div className="blog-menu-container">
             {sortedIndices.map((indice, index) => {
               if (index === 0) {
                 const { url, frontmatter: meta } = posts[indice[0]];
@@ -110,19 +110,17 @@ export default function Blogs({ posts }) {
                           style={{ background: `url(${meta.heroImage})` }}
                         >
                           <a className="post-content" href={url}>
-                            <h3 className="post-text">{meta.title}</h3>
-                            <p
-                              className="post-text"
-                              style={{ color: '#E0B36A' }}
-                            >
-                              {meta.date}
-                            </p>
-                            <p className="post-text">{meta.description}</p>
-                            <a href={url} className="post-link cool-link">
-                              {' '}
-                              Read More
-                              <ArrowRightAltIcon className="read-more-arrow" />
-                            </a>
+                            <div className="post-text-container">
+                              <h3 className="post-text">{meta.title}</h3>
+                              <div className="post-details">
+                                <p className="post-text">{meta.date}</p>
+                                <a href={url} className="post-link cool-link">
+                                  {' '}
+                                  Read More
+                                  <ArrowRightAltIcon className="read-more-arrow" />
+                                </a>
+                              </div>
+                            </div>
                           </a>
                         </div>
                       </Grid>
