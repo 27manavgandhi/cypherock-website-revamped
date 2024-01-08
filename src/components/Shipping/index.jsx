@@ -101,11 +101,12 @@ export default function Shipping() {
                     CUSTOM DUTIES AND TAXES
                   </div>
                   <div className="privacy-info">
-                    Please note that SafePal is not responsible for any customs
-                    and taxes applied to your order. All fees imposed during or
-                    after shipping are the responsibility of the customer
-                    (tariffs, taxes, etc.). Please pay attention to the status
-                    of your package and assist in customs clearance in time.
+                    Please note that Cypherock is not responsible for any
+                    customs and taxes applied to your order. All fees imposed
+                    during or after shipping are the responsibility of the
+                    customer (tariffs, taxes, etc.). Please pay attention to the
+                    status of your package and assist in customs clearance in
+                    time.
                   </div>
                   <div className="definition-sub__heading">DAMAGES</div>
                   <div className="privacy-info">
