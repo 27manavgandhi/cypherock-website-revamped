@@ -17,50 +17,124 @@
   }
 
   .gs-hide__wrapper {
-    @apply flex flex-col flex-center gap-[104px];
-    @apply overflow-hidden relative w-full;
-    @apply px-0 pt-[116px] pb-[208px];
-    height: 840px;
+    @apply flex flex-col flex-center;
+    @apply relative w-full overflow-hidden;
+    @apply px-0 pt-[48px] md:pt-[112px] md:pb-[20px];
+    @apply gap-[26px] md:gap-[77px];
 
     .gs-hide__text-wrapper {
       display: flex;
-      padding: 0 40px;
       flex-grow: 1;
       flex-direction: column;
       align-items: center;
-      gap: 40px;
+      @apply gap-[24px] md:gap-[40px] px-[32px] md:px-[40px];
 
       .gs-hide__text-title {
         font-weight: 500;
-        font-size: 40px;
-        line-height: 52px;
         text-align: center;
-        color: #ffffff;
+        @apply text-[26px] md:text-[40px] text-cyTextLight;
       }
 
       .gs-hide__text-desc {
         font-weight: 400;
-        font-size: 28px;
-        line-height: 36px;
         text-align: center;
-
-        /* Cypherock/Web/Text & Border & CTA/Primary */
-        background: linear-gradient(
-          90deg,
-          #e9b873 0.19%,
-          #fedd8f 37.17%,
-          #b78d51 100.19%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        text-fill-color: transparent;
+        @apply text-gradient-gold text-[16px] md:text-[28px];
       }
     }
 
     .gs-hide__device-image {
-      @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%];
       @apply w-full max-w-[600px];
+      @apply mb-[120px] md:mb-0;
     }
+  }
+}
+
+.gs__hero-wrapper {
+  @apply bg-[linear-gradient(103deg,#211C18_0%,#211A16_59.37%,#252219_100%)];
+  @apply px-[156px] py-[104px];
+  @apply flex gap-4 justify-between;
+
+  .gs__hero-text-content-container {
+    @apply mb-[67px];
+
+    .gs__hero-title {
+      @apply text-[40px] font-bold text-cyTextLight mb-[19px];
+
+      span {
+        @apply text-gradient-gold;
+      }
+    }
+
+    .gs__hero-subtitle {
+      @apply text-[20px] text-cyTextLight;
+    }
+  }
+
+  .gs__downloading-instruction-container {
+    .gs__hero-btns-container {
+      @apply flex items-center gap-[16px] mb-[38px];
+
+      .gs__hero-download-btn {
+        @apply bg-[#282626] px-[32px] py-[18px] border-[1px] border-solid border-[#D8B871] rounded-[4px];
+        @apply hover:no-underline;
+
+
+        span {
+          @apply text-gradient-gold font-[500] text-[14px];
+        }
+      }
+    }
+
+    p {
+      @apply text-[16px] font-[400] text-cyTextLight;
+
+      span {
+        @apply text-gradient-gold;
+      }
+    }
+  }
+
+  .gs__hero-video-container {
+    @apply max-w-[587px] bg-[#000];
+  }
+}
+
+.gs__cysync-about-wrapper {
+  @apply bg-[#000];
+  @apply px-[156px] py-[164px];
+  @apply text-center;
+
+  .gs__cysync-about-container {
+    @apply max-w-[836px] mx-auto;
+
+    .gs__cysync-about-title {
+      @apply text-[60px] font-[500] text-gradient-silver mb-[29px];
+    }
+
+    .gs__cysync-about-subtitle {
+      @apply text-[28px] text-cyTextLight max-w-[776px] mb-[80px];
+    }
+
+    img {
+      @apply mx-auto;
+    }
+  }
+}
+
+.gs__faq-wrapper {
+  @apply bg-[#150F0D] text-cyTextLight;
+  @apply py-[104px] px-[156px];
+
+  .gs__faq-title {
+    @apply text-[42px] font-[700] pb-[28px] mb-[61px];
+    @apply border-b-2 border-solid;
+  }
+
+  .gs__faqs-container {
+    @apply mb-[104px];
+  }
+
+  .gs__more-faq-btn {
+    @apply block w-fit mx-auto;
   }
 }
