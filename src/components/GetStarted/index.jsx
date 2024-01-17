@@ -842,7 +842,12 @@ export default function Tutorial() {
                 {getDownloadBtn()}
               </div>
             </div>
-            <div className="gs__hero-video-container"></div>
+            <div className="gs__hero-video-container">
+              <img
+                src="/assets/images/get-started/video-placeholder.png"
+                alt="video"
+              />
+            </div>
           </div>
           <div className="gs__cysync-about-wrapper">
             <div className="gs__cysync-about-container">
@@ -906,7 +911,7 @@ export default function Tutorial() {
                 target="_blank"
                 className="cy-btn cy-btn-secondary gs__more-faq-btn"
               >
-                Show More FAQs
+                <span>Show More FAQs</span>
               </a>
             </div>
           </div>

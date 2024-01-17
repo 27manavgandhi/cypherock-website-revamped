@@ -52,7 +52,7 @@
 .gs__hero-wrapper {
   @apply bg-[linear-gradient(103deg,#211C18_0%,#211A16_59.37%,#252219_100%)];
   @apply px-[156px] py-[104px];
-  @apply flex gap-4 justify-between;
+  @apply grid grid-cols-2 gap-4;
 
   .gs__hero-text-content-container {
     @apply mb-[67px];
@@ -95,7 +95,7 @@
   }
 
   .gs__hero-video-container {
-    @apply max-w-[587px] bg-[#000];
+    @apply max-w-[587px] flex items-center;
   }
 }
 
@@ -106,6 +106,7 @@
 
   .gs__cysync-about-container {
     @apply max-w-[836px] mx-auto;
+    @apply flex flex-col items-center;
 
     .gs__cysync-about-title {
       @apply text-[60px] font-[500] text-gradient-silver mb-[29px];
