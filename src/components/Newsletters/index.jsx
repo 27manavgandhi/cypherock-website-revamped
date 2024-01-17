@@ -24,9 +24,9 @@ export default function Newsletters({ posts }) {
   }, []);
 
   return (
-    <div className="total-container">
-      <div className="blog-frame">
-        <div className="blog-frame__container-div">
+    <div className="newsletter-total-container">
+      <div className="newsletter-frame">
+        <div className="newsletter-frame__container-div">
           <div className="newsletter-heading-div">
             <h1 className={'newsletter-heading'}>Cypherock Newsletter</h1>
             <div className="newsletter-signup-container">
@@ -42,26 +42,32 @@ export default function Newsletters({ posts }) {
                   className="container-fluid newsletter-container"
                   key={frontmatter.title}
                 >
-                  <a className="blog-card blog-card-sm row" href={url}>
+                  <a
+                    className="newsletter-card newsletter-card-sm row"
+                    href={url}
+                  >
                     <div
                       className="preview-image__div-sm preview-image__bg col-md-6"
                       style={{
                         backgroundImage: `url("${frontmatter.heroImage}")`
                       }}
                     ></div>
-                    <div className="col-md-6 blog-preview__div blog-preview__div-sm">
-                      <div className="blog-preview__heading">
+                    <div className="col-md-6 newsletter-preview__div newsletter-preview__div-sm">
+                      <div className="newsletter-preview__heading">
                         {frontmatter.title}
                       </div>
-                      <div className="blog-preview__profile">
+                      <div className="newsletter-preview__profile">
                         <div
-                          className="blog-preview__profile-label"
+                          className="newsletter-preview__profile-label"
                           style={{ marginLeft: 0 }}
                         >
                           {frontmatter.date}
                         </div>
                       </div>
-                      <a className="open-blog__button cool-link" href={url}>
+                      <a
+                        className="open-newsletter__button cool-link"
+                        href={url}
+                      >
                         <OpenInNewIcon
                           style={{
                             fill: '#DAA147',
@@ -78,7 +84,7 @@ export default function Newsletters({ posts }) {
             }
           })}
 
-          <div className={'blogs-menu'}>
+          <div className={'newsletters-menu'}>
             <Grid
               container
               spacing={3}
@@ -91,17 +97,25 @@ export default function Newsletters({ posts }) {
                   return (
                     <Grid item sm={6} xs={12} key={url}>
                       <div
-                        className="sample-post"
+                        className="newsletter__sample-post"
                         style={{
                           background: `url(${frontmatter.heroImage})`
                         }}
                       >
-                        <a className="post-content" href={url}>
-                          <h3 className="post-text">{frontmatter.title}</h3>
-                          <p className="post-text" style={{ color: '#E0B36A' }}>
+                        <a className="newsletter__post-content" href={url}>
+                          <h3 className="newsletter__post-text">
+                            {frontmatter.title}
+                          </h3>
+                          <p
+                            className="newsletter__post-text"
+                            style={{ color: '#E0B36A' }}
+                          >
                             {frontmatter.date}
                           </p>
-                          <a href={url} className="post-link cool-link">
+                          <a
+                            href={url}
+                            className="newsletter__post-link cool-link"
+                          >
                             {' '}
                             Read More
                             <ArrowRightAltIcon className="read-more-arrow" />

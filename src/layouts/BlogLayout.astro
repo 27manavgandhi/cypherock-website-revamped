@@ -25,26 +25,28 @@ const { frontmatter: meta, url } = Astro.props;
 >
   <div class="blog-main">
     <div class={'blog-heading-root'}></div>
-    <div class="container-fluid blog__container-div">
-      <div class="blog-heading">
-        <h1 class="blog-heading__text">{meta.title}</h1>
-        {
-          meta.subTitle && (
-            <h2 class="blog-heading__subtext">{meta.subTitle}</h2>
-          )
-        }
-        <div class="blog__date-read-container">
-          <p class="blog--created__at">{meta.date}</p>
-          <p class="blog--reading-time">3 minutes read</p>
+    <div class="blog__container-div">
+      <div class="individual-blog-head">
+        <div>
+          <h1 class="blog-heading__text">{meta.title}</h1>
+          {
+            meta.subTitle && (
+              <h2 class="blog-heading__subtext">{meta.subTitle}</h2>
+            )
+          }
+          <div class="blog__date-read-container">
+            <p class="blog--created__at">{meta.date}</p>
+            <p class="blog--reading-time">3 minutes read</p>
+          </div>
         </div>
-      </div>
-      <div class="container-fluid"></div>
-      <div class="blog-image__div">
-        <img
-          alt={meta.title}
-          src={meta.heroImage}
-          style={{ maxHeight: '680px' }}
-        />
+        <div class="container-fluid"></div>
+        <div>
+          <img
+            alt={meta.title}
+            src={meta.heroImage}
+            style={{ maxHeight: '680px' }}
+          />
+        </div>
       </div>
       <div class={'blog-content'}>
         <div class="user_profile-div">
