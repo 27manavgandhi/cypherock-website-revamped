@@ -7,7 +7,7 @@ const resellersList = [
   },
   {
     name: 'bitcoinwallet.sg',
-    location: 'USA',
+    location: 'Singapore',
     url: 'https://bitcoinwallet.sg/products/cypherock-x1',
     logoSrc: '/assets/images/resellers/bitcoinwallet.png'
   },
@@ -19,7 +19,7 @@ const resellersList = [
   },
   {
     name: 'BrickStreet Shop',
-    location: 'USA',
+    location: 'India',
     url: 'https://brickstreet.shop/products/cypherock-x1',
     logoSrc: '/assets/images/resellers/brickstreet-shop.png'
   },
