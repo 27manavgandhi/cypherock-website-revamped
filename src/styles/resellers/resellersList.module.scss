@@ -27,8 +27,7 @@
         @apply border-solid border-b-[1px] border-[#39322C];
 
         img {
-          @apply h-[30px];
-          @apply lg:max-w-[35%];
+          @apply w-[150px] h-[50px] object-contain;
         }
       }
 

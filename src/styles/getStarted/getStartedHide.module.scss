@@ -19,7 +19,7 @@
   .gs-hide__wrapper {
     @apply flex flex-col flex-center;
     @apply relative w-full overflow-hidden;
-    @apply px-0 pt-[48px] md:pt-[112px] md:pb-[20px];
+    @apply px-0 pt-[calc(40px+78px)] md:pt-[calc(112px+104px)] md:pb-[20px];
     @apply gap-[26px] md:gap-[77px];
 
     .gs-hide__text-wrapper {
@@ -44,98 +44,7 @@
 
     .gs-hide__device-image {
       @apply w-full max-w-[600px];
-      @apply mb-[120px] md:mb-0;
+      @apply mb-[-15%] md:mb-0;
     }
-  }
-}
-
-.gs__hero-wrapper {
-  @apply bg-[linear-gradient(103deg,#211C18_0%,#211A16_59.37%,#252219_100%)];
-  @apply px-[156px] py-[104px];
-  @apply grid grid-cols-2 gap-4;
-
-  .gs__hero-text-content-container {
-    @apply mb-[67px];
-
-    .gs__hero-title {
-      @apply text-[40px] font-bold text-cyTextLight mb-[19px];
-
-      span {
-        @apply text-gradient-gold;
-      }
-    }
-
-    .gs__hero-subtitle {
-      @apply text-[20px] text-cyTextLight;
-    }
-  }
-
-  .gs__downloading-instruction-container {
-    .gs__hero-btns-container {
-      @apply flex items-center gap-[16px] mb-[38px];
-
-      .gs__hero-download-btn {
-        @apply bg-[#282626] px-[32px] py-[18px] border-[1px] border-solid border-[#D8B871] rounded-[4px];
-        @apply hover:no-underline;
-
-
-        span {
-          @apply text-gradient-gold font-[500] text-[14px];
-        }
-      }
-    }
-
-    p {
-      @apply text-[16px] font-[400] text-cyTextLight;
-
-      span {
-        @apply text-gradient-gold;
-      }
-    }
-  }
-
-  .gs__hero-video-container {
-    @apply max-w-[587px] flex items-center;
-  }
-}
-
-.gs__cysync-about-wrapper {
-  @apply bg-[#000];
-  @apply px-[156px] py-[164px];
-  @apply text-center;
-
-  .gs__cysync-about-container {
-    @apply max-w-[836px] mx-auto;
-    @apply flex flex-col items-center;
-
-    .gs__cysync-about-title {
-      @apply text-[60px] font-[500] text-gradient-silver mb-[29px];
-    }
-
-    .gs__cysync-about-subtitle {
-      @apply text-[28px] text-cyTextLight max-w-[776px] mb-[80px];
-    }
-
-    img {
-      @apply mx-auto;
-    }
-  }
-}
-
-.gs__faq-wrapper {
-  @apply bg-[#150F0D] text-cyTextLight;
-  @apply py-[104px] px-[156px];
-
-  .gs__faq-title {
-    @apply text-[42px] font-[700] pb-[28px] mb-[61px];
-    @apply border-b-2 border-solid;
-  }
-
-  .gs__faqs-container {
-    @apply mb-[104px];
-  }
-
-  .gs__more-faq-btn {
-    @apply block w-fit mx-auto;
   }
 }
