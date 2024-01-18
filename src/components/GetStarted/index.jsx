@@ -51,7 +51,7 @@ export default function Tutorial() {
    */
   const [platform, setPlatform] = React.useState('win');
   const [loading, setLoading] = React.useState(true);
-  const [version, setVersion] = React.useState('2.0.0-beta.1');
+  const [version, setVersion] = React.useState('2.0.0');
 
   const fetchDownloadLink = async () => {
     const platform =
