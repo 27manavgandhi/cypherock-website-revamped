@@ -92,8 +92,11 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
 
             {currentCard.map((coinDetail, index) => (
               <AssetCard
-                key={`${coinDetail.id} - ${coinDetail.chain}`}
-                coinDetail={coinDetail}
+                key={`${coinDetail.id}`}
+                coinDetail={{
+                  ...coinDetail,
+                  chain: Object.keys(coinDetail.platforms)
+                }}
                 index={index}
                 chainBtnHandler={chainBtnHandler}
               />
