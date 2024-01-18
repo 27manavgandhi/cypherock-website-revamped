@@ -20,7 +20,9 @@ export const CoinSupportHero = () => {
       coin =>
         coin.symbol.toLowerCase().includes(inputFeild.toLowerCase()) ||
         coin.name.toLowerCase().includes(inputFeild.toLowerCase()) ||
-        coin.chain.toLocaleLowerCase().includes(inputFeild.toLowerCase())
+        Object.keys(coin.platforms).find(platform =>
+          platform.toLowerCase().includes(inputFeild.toLowerCase())
+        )
     );
     logOnTelegram(inputFeild.toLowerCase());
     setSearchToken(data);
