@@ -15,13 +15,13 @@ const resellersList = [
     name: 'Etherbit',
     location: 'India',
     url: 'https://www.etherbit.in/products/cypherock-x1',
-    logoSrc: '/assets/images/resellers/etherbit.png'
+    logoSrc: '/assets/images/resellers/etherbit.svg'
   },
   {
     name: 'BrickStreet Shop',
     location: 'India',
     url: 'https://brickstreet.shop/products/cypherock-x1',
-    logoSrc: '/assets/images/resellers/brickstreet-shop.png'
+    logoSrc: '/assets/images/resellers/brickstreet-shop.webp'
   },
   {
     name: 'Grapeskin HRC',
@@ -37,13 +37,13 @@ const resellersList = [
     name: 'Amazon India (Moor Trading Company)',
     location: 'India',
     url: 'https://amzn.eu/d/1FQpTcb',
-    logoSrc: '/assets/images/resellers/amazon.png'
+    logoSrc: '/assets/images/resellers/amazon.svg'
   },
   {
     name: 'amazon.com (goGlocal)',
     location: 'USA, Canada, Germany, Australia, other countries',
     url: 'https://a.co/d/68zEq0A',
-    logoSrc: '/assets/images/resellers/amazon.png'
+    logoSrc: '/assets/images/resellers/amazon.svg'
   },
   {
     name: 'Trend.HK',

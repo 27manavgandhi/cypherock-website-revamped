@@ -843,9 +843,12 @@ export default function Tutorial() {
               </div>
             </div>
             <div className="gs__hero-video-container">
-              <img
-                src="/assets/images/get-started/video-placeholder.png"
-                alt="video"
+              <iframe
+                src="https://www.youtube.com/embed/JZtqlnmZtVI?si=BPL_-JdUM8ucDkNZ"
+                title="Cypherock X1 - Unboxing"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
               />
             </div>
           </div>
