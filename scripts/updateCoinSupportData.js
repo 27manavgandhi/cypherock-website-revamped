@@ -14,7 +14,7 @@ const run = async () => {
     for (let i = 0; i < currentData.length; i++) {
       const coin = currentData[i];
       if (coin.hasOwnProperty('coinIcon')) {
-        updatedData[coin.id] = { ...coin, platforms: [{ [coin.chain]: {} }] };
+        updatedData[coin.id] = { ...coin, platforms: { [coin.chain]: {} } };
       }
     }
     for (let i = 0; i < coinData.length; i++) {
