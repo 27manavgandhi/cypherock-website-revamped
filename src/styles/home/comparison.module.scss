@@ -1,0 +1,37 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/Comparison/index.astro component.
+  */
+@layer components {
+  .comparison-banner__wrapper {
+    @apply flex flex-col justify-center items-center bg-[#120F0C] p-[32px] gap-[40px];
+    @apply sm:p-[40px];
+    @apply lg:flex-row lg:px-[156px] lg:py-[104px] lg:gap-[56px];
+  }
+
+  .comparison-banner__img-container {
+    @apply w-[90%] max-w-[600px];
+    @apply lg:w-[unset] lg:max-w-[500px] lg:basis-[100%];
+
+    img {
+      @apply w-full;
+    }
+  }
+
+  .comparison-banner__content-container {
+    @apply lg:max-w-[644px];
+
+    .comparion-banner__title {
+      @apply text-[16px] font-[700] text-cyTextLight text-center;
+      @apply mb-[32px];
+      @apply sm:text-[32px];
+      @apply lg:text-[40px] lg:mb-[48px] lg:text-left;
+    }
+
+    .comparion-banner__cta-btn {
+      @apply block mx-auto;
+      @apply lg:mx-0;
+    }
+  }
+}
