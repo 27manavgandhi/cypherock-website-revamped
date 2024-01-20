@@ -74,12 +74,13 @@
           }
 
           .coin-support__coin-details {
-            @apply flex flex-row justify-end basis-[80%] mr-[16px];
+            @apply flex flex-row justify-end items-center basis-[80%] mr-[16px];
             @apply sm:mr-0 sm:basis-[70%] sm:justify-center;
             @apply lg:basis-[70%];
           }
 
           .coin-support__assets-coin-name {
+            @apply break-all;
             @apply sm:font-medium sm:basis-[50%];
             @apply lg:basis-[50%];
           }
