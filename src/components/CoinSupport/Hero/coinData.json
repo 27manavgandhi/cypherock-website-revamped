@@ -7,7 +7,7 @@
     "chain": "Bitcoin",
     "chainDesktop": "Bitcoin",
     "market_cap": 418908344742,
-    "platforms": [{ "Bitcoin": {} }]
+    "platforms": { "Bitcoin": {} }
   },
   {
     "id": "ethereum",
@@ -17,7 +17,7 @@
     "chain": "Ethereum",
     "chainDesktop": "Ethereum Chain",
     "market_cap": 183266726298,
-    "platforms": [{ "Ethereum": {} }]
+    "platforms": { "Ethereum": {} }
   },
   {
     "id": "tether",
@@ -26,7 +26,7 @@
     "platforms": {
       "fantom": {
         "decimal_place": 6,
-        "contract_address": "0x049d68029688eabf473097a2fc38ef61633a3c7a"
+        "contrFact_address": "0x049d68029688eabf473097a2fc38ef61633a3c7a"
       },
       "ethereum": {
         "decimal_place": 6,
@@ -73,7 +73,7 @@
     "address": "0xb8c77482e45f1f44de1745f52c74426c631bdd52",
     "market_cap": 48782023065,
     "platforms": {
-      "0": { "BNB Smart Chain": {} },
+      "BNB Smart Chain": {},
       "ethereum": {
         "decimal_place": 18,
         "contract_address": "0xb8c77482e45f1f44de1745f52c74426c631bdd52"
@@ -154,7 +154,7 @@
     "chain": "Doge",
     "chainDesktop": "Doge",
     "market_cap": 11312866276,
-    "platforms": [{ "Doge": {} }]
+    "platforms": { "Doge": {} }
   },
   {
     "id": "matic-network",
@@ -263,7 +263,7 @@
     "chain": "Lite",
     "chainDesktop": "Litecoin",
     "market_cap": 6789426147,
-    "platforms": [{ "Lite": {} }]
+    "platforms": { "Lite": {} }
   },
   {
     "id": "wrapped-bitcoin",
@@ -332,7 +332,7 @@
     "name": "Avalanche (C-Chain)",
     "chain": "Avalanche ",
     "market_cap": 5624565145,
-    "platforms": [{ "Avalanche ": {} }]
+    "platforms": { "Avalanche ": {} }
   },
   {
     "id": "dai",
@@ -942,7 +942,7 @@
     "name": "Fantom Opera",
     "chain": "Fantom Opera",
     "market_cap": 1193943128,
-    "platforms": [{ "Fantom Opera": {} }]
+    "platforms": { "Fantom Opera": {} }
   },
   {
     "id": "axie-infinity",
@@ -1529,7 +1529,7 @@
     "chain": "Dash",
     "chainDesktop": "Dash",
     "market_cap": 669526186,
-    "platforms": [{ "Dash": {} }]
+    "platforms": { "Dash": {} }
   },
   {
     "id": "gatechain-token",

@@ -24,10 +24,6 @@ const resellersList = [
     logoSrc: '/assets/images/resellers/brickstreet-shop.webp'
   },
   {
-    name: 'Grapeskin HRC',
-    location: 'UAE'
-  },
-  {
     name: 'Cryptomaan.eu',
     location: 'Europe',
     url: 'https://cryptomaan.eu/products/cypherock',

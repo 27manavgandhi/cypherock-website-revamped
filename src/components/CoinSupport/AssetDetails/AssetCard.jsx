@@ -55,20 +55,20 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
                 </button>
               )}
             </div>
-            <div className="coin-support__chains-container-mobile">
-              {Array.isArray(coinDetail.chain) ? (
-                coinDetail.chain.map((chain, index) => (
-                  <div key={chain} className="coin-support__assets-coin-btn">
-                    <span>{chain}</span>
-                    {index < coinDetail.chain.length - 1 ? ', ' : ''}
-                  </div>
-                ))
-              ) : (
-                <div className="coin-support__assets-coin-btn">
-                  {coinDetail.chain}
+          </div>
+          <div className="coin-support__chains-container-mobile">
+            {Array.isArray(coinDetail.chain) ? (
+              coinDetail.chain.map((chain, index) => (
+                <div key={chain} className="coin-support__assets-coin-btn">
+                  <span>{chain}</span>
+                  {index < coinDetail.chain.length - 1 ? ', ' : ''}
                 </div>
-              )}
-            </div>
+              ))
+            ) : (
+              <div className="coin-support__assets-coin-btn">
+                {coinDetail.chain}
+              </div>
+            )}
           </div>
         </div>
       </div>
