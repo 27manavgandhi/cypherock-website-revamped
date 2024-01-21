@@ -64,8 +64,8 @@
 
           .coin-support__assets-icon-conatiner {
             gap: 16px;
-            @apply flex flex-row items-center basis-[20%];
-            @apply sm:basis-[30%];
+            @apply flex flex-row items-center flex-wrap basis-[20%];
+            @apply sm:basis-[30%] sm:flex-nowrap;
             @apply lg:basis-[30%] ml-[16px];
 
             img {
