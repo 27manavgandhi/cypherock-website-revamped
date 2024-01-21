@@ -96,7 +96,7 @@ const originalFaqs = [
         <p>
           You can interact with NFTs and Defi through Walletconnect. Here is a{' '}
           <a
-            href="https://twitter.com/CypherockWallet/status/1636704532439629825"
+            href="https://youtu.be/R0g35dKjRtI"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -105,7 +105,7 @@ const originalFaqs = [
           </a>{' '}
           for Defi and here is a{' '}
           <a
-            href="https://twitter.com/CypherockWallet/status/1640633609588465664"
+            href="https://youtu.be/cibtzk1l9rU"
             target="_blank"
             rel="noopener noreferrer"
           >

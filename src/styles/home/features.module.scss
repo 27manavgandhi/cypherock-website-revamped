@@ -5,7 +5,7 @@
   */
 @layer components {
   .hero-features__wrapper {
-    background: linear-gradient(90deg, #16120F 0.23%, #1F1915 99.82%);
+    background: linear-gradient(90deg, #16120f 0.23%, #1f1915 99.82%);
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
     @apply lg:px-[156px] lg:py-[104px];
@@ -43,6 +43,21 @@
         @apply flex flex-col gap-4 mb-[104px];
         @apply sm:mb-[160px];
 
+        .hero-features__card:nth-child(even) {
+          .hero-features__card-img {
+            @apply order-first;
+            @apply md:order-last;
+            @apply xl:order-[unset];
+          }
+        }
+
+        .hero-features__card:nth-child(odd) {
+          .hero-features__card-img {
+            @apply order-first;
+            @apply xl:order-[unset];
+          }
+        }
+
         .hero-features__cards-row {
           @apply flex flex-col gap-4;
           @apply xl:flex-row;
@@ -61,8 +76,8 @@
             }
 
             .hero-features__card-img {
-              @apply object-contain order-first h-[200px] justify-self-auto max-h-[unset];
-              @apply md:order-[unset] md:max-h-[calc(200px-32px)] md:justify-self-end;
+              @apply object-contain h-[200px] justify-self-auto max-h-[unset];
+              @apply md:max-h-[calc(200px-32px)] md:justify-self-end;
               @apply xl:h-[unset] xl:max-h-[unset];
             }
           }

@@ -1,0 +1,22 @@
+.gs__cysync-about-wrapper {
+  @apply bg-[#000];
+  @apply px-[156px] py-[164px];
+  @apply text-center;
+
+  .gs__cysync-about-container {
+    @apply max-w-[836px] mx-auto;
+    @apply flex flex-col items-center;
+
+    .gs__cysync-about-title {
+      @apply text-[60px] font-[500] text-gradient-silver mb-[29px];
+    }
+
+    .gs__cysync-about-subtitle {
+      @apply text-[28px] text-cyTextLight max-w-[776px] mb-[80px];
+    }
+
+    img {
+      @apply mx-auto;
+    }
+  }
+}

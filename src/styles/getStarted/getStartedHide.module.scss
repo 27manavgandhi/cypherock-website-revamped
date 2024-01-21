@@ -17,50 +17,34 @@
   }
 
   .gs-hide__wrapper {
-    @apply flex flex-col flex-center gap-[104px];
-    @apply overflow-hidden relative w-full;
-    @apply px-0 pt-[116px] pb-[208px];
-    height: 840px;
+    @apply flex flex-col flex-center;
+    @apply relative w-full overflow-hidden;
+    @apply px-0 pt-[calc(40px+78px)] md:pt-[calc(112px+104px)] md:pb-[20px];
+    @apply gap-[26px] md:gap-[77px];
 
     .gs-hide__text-wrapper {
       display: flex;
-      padding: 0 40px;
       flex-grow: 1;
       flex-direction: column;
       align-items: center;
-      gap: 40px;
+      @apply gap-[24px] md:gap-[40px] px-[32px] md:px-[40px];
 
       .gs-hide__text-title {
         font-weight: 500;
-        font-size: 40px;
-        line-height: 52px;
         text-align: center;
-        color: #ffffff;
+        @apply text-[26px] md:text-[40px] text-cyTextLight;
       }
 
       .gs-hide__text-desc {
         font-weight: 400;
-        font-size: 28px;
-        line-height: 36px;
         text-align: center;
-
-        /* Cypherock/Web/Text & Border & CTA/Primary */
-        background: linear-gradient(
-          90deg,
-          #e9b873 0.19%,
-          #fedd8f 37.17%,
-          #b78d51 100.19%
-        );
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        text-fill-color: transparent;
+        @apply text-gradient-gold text-[16px] md:text-[28px];
       }
     }
 
     .gs-hide__device-image {
-      @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%];
       @apply w-full max-w-[600px];
+      @apply mb-[-15%] md:mb-0;
     }
   }
 }

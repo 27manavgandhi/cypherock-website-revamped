@@ -42,7 +42,7 @@
               cursor: pointer;
               @apply text-right;
               @apply font-medium  mr-[16px];
-              @apply sm:basis-[50%] sm:text-left;
+              @apply sm:basis-[50%];
               @apply lg:hidden;
             }
             .coin-support-assets__nav-desktop-btn {
@@ -57,14 +57,15 @@
         .coin-support__assets {
           color: #000;
           border-bottom: 1px solid #dadada;
-          @apply flex flex-row items-center justify-between gap-4;
+          @apply grid grid-cols-2 gap-4;
+          @apply sm:flex sm:flex-row sm:items-center sm:justify-between;
           @apply font-bold text-[20px] py-[24px] py-6;
           @apply lg:px-[24px];
 
           .coin-support__assets-icon-conatiner {
             gap: 16px;
-            @apply flex flex-row items-center basis-[20%];
-            @apply sm:basis-[30%];
+            @apply flex flex-row items-center flex-wrap basis-[20%];
+            @apply sm:basis-[30%] sm:flex-nowrap;
             @apply lg:basis-[30%] ml-[16px];
 
             img {
@@ -73,50 +74,58 @@
           }
 
           .coin-support__coin-details {
-            @apply flex flex-row justify-end  basis-[80%];
-            @apply sm:basis-[70%];
+            @apply flex flex-row justify-end items-center basis-[80%] mr-[16px];
+            @apply sm:mr-0 sm:basis-[70%] sm:justify-center;
             @apply lg:basis-[70%];
+          }
 
-            .coin-support__assets-coin-name {
-              @apply hidden;
-              @apply sm:block sm:font-medium sm:basis-[50%];
-              @apply lg:basis-[50%];
+          .coin-support__assets-coin-name {
+            @apply break-all;
+            @apply sm:font-medium sm:basis-[50%];
+            @apply lg:basis-[50%];
+          }
+
+          .coin-support__chains-container-mobile {
+            @apply flex flex-wrap justify-center gap-[4px] col-start-1 col-end-3 w-full px-4;
+            @apply text-[#575757] capitalize mx-auto;
+            @apply sm:basis-[50%] sm:justify-end;
+            @apply lg:hidden;
+
+            & > * {
+              @apply flex;
             }
 
-            .coin-support__chains-container-mobile {
-              @apply flex flex-wrap gap-[4px];
-              @apply text-[#575757] mr-[16px];
-              @apply sm:basis-[50%];
-              @apply lg:hidden;
+            button {
+              @apply capitalize;
+            }
+          }
 
-              & > * {
-                @apply flex;
-              }
+          .coin-support__chains-container-desktop {
+            @apply hidden;
+            @apply flex-wrap gap-[4px] text-[#575757];
+            @apply sm:basis-[50%];
+            @apply lg:flex lg:basis-[50%] lg:pr-[0];
+
+            & > * {
+              @apply flex;
             }
 
-            .coin-support__chains-container-desktop {
-              @apply hidden;
-              @apply flex-wrap gap-[4px] text-[#575757];
-              @apply sm:basis-[50%];
-              @apply lg:flex lg:basis-[50%] lg:pr-[0];
+            button {
+              @apply capitalize;
+            }
+          }
 
-              & > * {
-                @apply flex;
-              }
-            }
-
-            .coin-support__assets-coin-btn {
-              color: #575757;
-              cursor: pointer;
-              @apply font-medium;
-              @apply sm:text-right;
-              @apply lg:hidden text-left;
-            }
-            .coin-support__assets-coin-desktop-btn {
-              color: #575757;
-              @apply text-left hidden font-medium underline;
-              @apply lg:block lg:pr-[0] decoration-[1.5px];
-            }
+          .coin-support__assets-coin-btn {
+            color: #575757;
+            cursor: pointer;
+            @apply font-medium underline;
+            @apply sm:text-right;
+            @apply lg:hidden text-left;
+          }
+          .coin-support__assets-coin-desktop-btn {
+            color: #575757;
+            @apply text-left hidden font-medium underline;
+            @apply lg:block lg:pr-[0] decoration-[1.5px];
           }
         }
       }

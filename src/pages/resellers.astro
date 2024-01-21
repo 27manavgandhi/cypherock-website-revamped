@@ -1,0 +1,13 @@
+---
+import '@styles/resellers/index.scss';
+import allSeo from '@utils/seo';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/Resellers/Hero.astro';
+import { ResellersList } from '@components/Resellers/ResellersList';
+---
+
+<Layout seo={allSeo.security}>
+  <Hero />
+  <ResellersList />
+</Layout>

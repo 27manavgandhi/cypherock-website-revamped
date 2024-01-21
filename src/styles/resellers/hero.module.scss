@@ -1,0 +1,33 @@
+@use '../global.scss';
+
+/**
+  * For use in Resellers/Hero component.
+  */
+
+@layer components {
+  .resellers-hero__wrapper {
+    @apply bg-[linear-gradient(103deg,#211C18_0%,#211A16_59.37%,#252219_100%)];
+    @apply px-[32px] pb-[32px] pt-[96px];
+    @apply md:pt-[128px];
+    @apply lg:pt-[156px] lg:pb-[96px] lg:px-[156px];
+
+    .resellers-hero__container {
+      @apply flex flex-col items-center justify-between gap-[40px];
+      @apply lg:flex-row;
+
+      .resellers-hero__title {
+        @apply order-1 font-bold text-[28px] text-center text-gradient-silver;
+        @apply md:text-[32px];
+        @apply lg:order-[0] lg:text-left lg:text-[52px];
+
+        .resellers-hero__title-gold {
+          @apply text-gradient-gold block;
+        }
+      }
+
+      .reseller-hero__3d-earth-img {
+
+      }
+    }
+  }
+}
