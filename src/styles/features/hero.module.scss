@@ -31,8 +31,8 @@
     }
 
     .features-hero__image {
-      @apply w-[374px] max-w-[622px] object-contain mx-auto scale-[1.5] mt-[-20%] translate-y-[40%];
-      @apply sm:translate-y-0 sm:mt-0;
+      @apply w-[374px] object-contain mx-auto scale-[1.5] mt-[-20%] translate-y-[40%];
+      @apply sm:translate-y-0 sm:mt-0 sm:max-w-[622px];
       @apply md:my-[5%];
       @apply lg:m-[unset] lg:translate-x-[15%] lg:translate-y-[-12%];
       @apply xl:w-[unset] xl:max-w-[500px] xl:max-h-[500px] xl:static xl:translate-x-0 xl:scale-[1.25] xl:translate-y-[-8%];
