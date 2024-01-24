@@ -59,36 +59,38 @@
           border-bottom: 1px solid #dadada;
           @apply grid grid-cols-2 gap-4;
           @apply sm:flex sm:flex-row sm:items-center sm:justify-between;
-          @apply font-bold text-[20px] py-[24px] py-6;
+          @apply font-bold py-[24px] py-6;
           @apply lg:px-[24px];
 
           .coin-support__assets-icon-conatiner {
-            gap: 16px;
-            @apply flex flex-row items-center flex-wrap basis-[20%];
-            @apply sm:basis-[30%] sm:flex-nowrap;
-            @apply lg:basis-[30%] ml-[16px];
+            @apply flex flex-row items-center gap-[16px] basis-[20%] text-[16px];
+            @apply sm:basis-[30%] sm:text-[20px];
+            @apply lg:basis-[30%] ml-[16px] lg:text-[24px];
 
             img {
-              @apply w-[40px] h-[40px];
+              @apply w-[30px] h-[30px] translate-y-[25%];
+              @apply sm:w-[40px] sm:h-[40px] sm:translate-y-0;
             }
           }
 
           .coin-support__coin-details {
-            @apply flex flex-row justify-end items-center basis-[80%] mr-[16px];
-            @apply sm:mr-0 sm:basis-[70%] sm:justify-center;
+            @apply col-start-1 col-end-2 ;
+            @apply flex flex-row items-center basis-[80%] ml-[62px] mt-[-20px];
+            @apply sm:ml-0 sm:mt-0 sm:justify-center sm:basis-[70%];
             @apply lg:basis-[70%];
           }
 
           .coin-support__assets-coin-name {
-            @apply break-all;
-            @apply sm:font-medium sm:basis-[50%];
+            @apply break-all text-[12px] leading-[1];
+            @apply sm:font-medium sm:text-[24px] sm:leading-normal sm:basis-[50%];
             @apply lg:basis-[50%];
           }
 
           .coin-support__chains-container-mobile {
-            @apply flex flex-wrap justify-center gap-[4px] col-start-1 col-end-3 w-full px-4;
-            @apply text-[#575757] capitalize mx-auto;
-            @apply sm:basis-[50%] sm:justify-end;
+            @apply col-start-2 col-end-3 row-start-1 row-end-4;
+            @apply flex flex-wrap justify-end gap-[4px] w-full px-4;
+            @apply text-[#575757] text-[14px] capitalize mx-auto;
+            @apply sm:basis-[50%] sm:text-[24px];
             @apply lg:hidden;
 
             & > * {
@@ -104,7 +106,7 @@
             @apply hidden;
             @apply flex-wrap gap-[4px] text-[#575757];
             @apply sm:basis-[50%];
-            @apply lg:flex lg:basis-[50%] lg:pr-[0];
+            @apply lg:text-[24px] lg:flex lg:basis-[50%] lg:pr-[0];
 
             & > * {
               @apply flex;

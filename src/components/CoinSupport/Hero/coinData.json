@@ -26,7 +26,7 @@
     "platforms": {
       "fantom": {
         "decimal_place": 6,
-        "contrFact_address": "0x049d68029688eabf473097a2fc38ef61633a3c7a"
+        "contract_address": "0x049d68029688eabf473097a2fc38ef61633a3c7a"
       },
       "ethereum": {
         "decimal_place": 6,
@@ -79,6 +79,14 @@
         "contract_address": "0xb8c77482e45f1f44de1745f52c74426c631bdd52"
       }
     }
+  },
+  {
+    "id": "solana",
+    "symbol": "sol",
+    "name": "Solana",
+    "platforms": { "Solana": {} },
+    "coinIcon": "/assets/icons/solana.png",
+    "market_cap": 37533487448
   },
   {
     "id": "usd-coin",
