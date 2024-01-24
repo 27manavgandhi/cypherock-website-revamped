@@ -18,11 +18,7 @@ export interface Props {
 const { frontmatter: meta, url } = Astro.props;
 ---
 
-<DefaultLayout
-  seo={allSeo.blog(meta, url)}
-  oldSupport={true}
-  withMargins={true}
->
+<DefaultLayout seo={allSeo.blog(meta, url)}>
   <div class="blog-main">
     <div class={'blog-heading-root'}></div>
     <div class="blog__container-div">
