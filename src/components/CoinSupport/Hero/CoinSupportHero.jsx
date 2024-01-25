@@ -72,7 +72,7 @@ export const CoinSupportHero = () => {
           ? Number.MAX_SAFE_INTEGER
           : a.weightage.symbol * 3 + a.weightage.name * 2 + a.weightage.chain)
     );
-    // logOnTelegram(query);
+    logOnTelegram(query);
     setSearchToken(sortedResults);
   }, [inputFeild]);
 
