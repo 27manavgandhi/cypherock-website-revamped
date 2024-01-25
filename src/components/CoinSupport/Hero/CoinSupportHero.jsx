@@ -3,6 +3,16 @@ import { AssetDetails } from '../AssetDetails/AssetDetails';
 import coinDetail from './coinData.json';
 import axios from 'axios';
 
+const max = nums => {
+  let currentMax = nums[0];
+  for (let i = 0; i < nums.length; i++) {
+    if (nums[i] > currentMax) {
+      currentMax = nums[i];
+    }
+  }
+  return currentMax;
+};
+
 export const CoinSupportHero = () => {
   const [inputFeild, setInputFeild] = useState('');
   const [searchToken, setSearchToken] = useState(coinDetail);
@@ -16,16 +26,54 @@ export const CoinSupportHero = () => {
   };
 
   useEffect(() => {
-    const data = coinDetail.filter(
-      coin =>
-        coin.symbol.toLowerCase().includes(inputFeild.toLowerCase()) ||
-        coin.name.toLowerCase().includes(inputFeild.toLowerCase()) ||
-        Object.keys(coin.platforms).find(platform =>
-          platform.toLowerCase().includes(inputFeild.toLowerCase())
-        )
+    if (!inputFeild.length) {
+      setSearchToken(coinDetail);
+      return;
+    }
+    const query = inputFeild.toLowerCase();
+    const results = [];
+    for (let i = 0; i < coinDetail.length; i++) {
+      const coin = coinDetail[i];
+      const weightage = {
+        symbol: 0,
+        name: 0,
+        chain: 0
+      };
+      if (coin.symbol.toLowerCase().includes(query)) {
+        weightage.symbol = (query.length / coin.symbol.length) * 100;
+      }
+      if (coin.name.toLowerCase().includes(query)) {
+        weightage.name = (query.length / coin.name.length) * 100;
+      }
+      const allChains = Object.keys(coin.platforms);
+      const matchingChain = allChains.find(chain =>
+        chain.toLowerCase().includes(query)
+      );
+      if (matchingChain) {
+        weightage.chain = (query.length / matchingChain.length) * 100;
+      }
+      const totalWeightage = Object.values(weightage).reduce(
+        (acc, num) => acc + num,
+        0
+      );
+      if (totalWeightage) {
+        results.push({
+          ...coin,
+          weightage: { ...weightage, total: totalWeightage }
+        });
+      }
+    }
+    const sortedResults = results.sort(
+      (a, b) =>
+        (b.weightage.symbol === 100 || b.weightage.name === 100
+          ? Number.MAX_SAFE_INTEGER
+          : b.weightage.symbol * 3 + b.weightage.name * 2 + b.weightage.chain) -
+        (a.weightage.symbol === 100 || a.weightage.name === 100
+          ? Number.MAX_SAFE_INTEGER
+          : a.weightage.symbol * 3 + a.weightage.name * 2 + a.weightage.chain)
     );
-    logOnTelegram(inputFeild.toLowerCase());
-    setSearchToken(data);
+    // logOnTelegram(query);
+    setSearchToken(sortedResults);
   }, [inputFeild]);
 
   const logOnTelegram = async text => {
