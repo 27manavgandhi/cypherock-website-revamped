@@ -21,6 +21,7 @@ import WorksWith from '@components/Common/WorksWith/index.astro';
 import BuyNowBackup from '@components/Common/BuyNowBackup/index.astro';
 import InNews from '@components/Common/InNews/index.astro';
 import Banner from '@components/Home/Banner.astro';
+import Comparison from '@components/SeedPhrase/Comparison.astro';
 
 const usecases = [
   {
@@ -37,6 +38,7 @@ const usecases = [
 <Layout usecases={usecases} hideOtherLinks={true}>
   <Hero />
   <InNews />
+  <Comparison />
   <SecurityAudit />
   <Testimonial id="first-carousel" testimonials={testimonials1} />
   <Security />
