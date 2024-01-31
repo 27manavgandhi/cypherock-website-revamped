@@ -85,7 +85,7 @@
     @apply absolute bottom-0 left-[50%] translate-x-[-54%] translate-y-[40%] hidden;
     @apply w-full scale-[1.5] max-w-[500px];
     @apply lg:block lg:left-[inherit] lg:bottom-[inherit] lg:top-[50%] lg:right-[2%] lg:translate-y-[-45%] lg:translate-x-[0%] lg:max-w-[600px];
-    @apply xl:right-[2vw];
+    @apply xl:right-[2vw] xl:translate-y-[-36%];
     @apply 2xl:right-[10vw];
   }
 }

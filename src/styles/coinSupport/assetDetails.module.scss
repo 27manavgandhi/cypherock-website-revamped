@@ -59,7 +59,8 @@
           border-bottom: 1px solid #dadada;
           @apply grid grid-cols-2 gap-4;
           @apply sm:flex sm:flex-row sm:items-start sm:justify-between;
-          @apply font-bold py-[24px] py-6;
+          @apply font-bold pt-[16px];
+          @apply md:py-[24px];
           @apply lg:px-[24px];
 
           .coin-support__assets-icon-conatiner {
@@ -88,9 +89,10 @@
 
           .coin-support__chains-container-mobile {
             @apply col-start-2 col-end-3 row-start-1 row-end-4;
-            @apply flex flex-wrap items-center justify-end gap-[4px] w-full px-4;
+            @apply flex flex-wrap items-start justify-end gap-[4px] w-full px-4 pb-[16px];
             @apply text-[#575757] text-[14px] capitalize mx-auto;
             @apply sm:basis-[50%] sm:text-[24px];
+            @apply md:pb-0;
             @apply lg:hidden;
 
             & > * {

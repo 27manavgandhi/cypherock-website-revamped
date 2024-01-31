@@ -12,14 +12,13 @@
     .hero-coins__container {
       @apply cy-section-container;
       .hero-coins__title {
-        @apply text-gradient-gold text-center relative z-10 py-2 font-bold;
+        @apply text-gradient-gold text-center relative z-10 py-2 font-bold mb-6;
         @apply text-[40px];
         @apply sm:text-6xl sm:mb-10;
       }
 
       .hero-coins__action-container {
-        @apply flex-center relative z-10 hidden;
-        @apply sm:flex;
+        @apply flex flex-center relative z-10;
       }
 
       .hero-coins__bg {

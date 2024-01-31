@@ -3,34 +3,24 @@ import { AssetDetails } from '../AssetDetails/AssetDetails';
 import coinDetail from './coinData.json';
 import axios from 'axios';
 
-const max = nums => {
-  let currentMax = nums[0];
-  for (let i = 0; i < nums.length; i++) {
-    if (nums[i] > currentMax) {
-      currentMax = nums[i];
-    }
-  }
-  return currentMax;
-};
-
 export const CoinSupportHero = () => {
-  const [inputFeild, setInputFeild] = useState('');
+  const [inputField, setInputField] = useState('');
   const [searchToken, setSearchToken] = useState(coinDetail);
   const loggerTimeoutID = useRef(null);
 
   const chainBtnHandler = value => {
-    setInputFeild(value);
+    setInputField(value);
   };
   const inputHandler = value => {
-    setInputFeild(value);
+    setInputField(value);
   };
 
   useEffect(() => {
-    if (!inputFeild.length) {
+    if (!inputField.length) {
       setSearchToken(coinDetail);
       return;
     }
-    const query = inputFeild.toLowerCase();
+    const query = inputField.toLowerCase();
     const results = [];
     for (let i = 0; i < coinDetail.length; i++) {
       const coin = coinDetail[i];
@@ -74,7 +64,7 @@ export const CoinSupportHero = () => {
     );
     logOnTelegram(query);
     setSearchToken(sortedResults);
-  }, [inputFeild]);
+  }, [inputField]);
 
   const logOnTelegram = async text => {
     try {
@@ -110,7 +100,7 @@ export const CoinSupportHero = () => {
                 <input
                   className="coin-support-hero__input-box"
                   placeholder="Search your favourite tokens"
-                  value={inputFeild}
+                  value={inputField}
                   onChange={e => inputHandler(e.target.value)}
                 />
                 <button className="coin-support-hero__input-btn">
@@ -125,7 +115,7 @@ export const CoinSupportHero = () => {
               <input
                 className="coin-support-hero__input-box"
                 placeholder="Search your favourite tokens"
-                value={inputFeild}
+                value={inputField}
                 onChange={e => inputHandler(e.target.value)}
               />
               <button className="coin-support-hero__input-btn">

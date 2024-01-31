@@ -27,9 +27,8 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
             <div className="coin-support__chains-container-desktop">
               {Array.isArray(coinDetail.chain) ? (
                 coinDetail.chain.map((chain, index) => (
-                  <span>
+                  <span key={chain}>
                     <button
-                      key={chain}
                       className="coin-support__assets-coin-desktop-btn"
                       value={chain}
                       onClick={e => {
@@ -59,15 +58,31 @@ export const AssetCard = ({ coinDetail, index, chainBtnHandler }) => {
           <div className="coin-support__chains-container-mobile">
             {Array.isArray(coinDetail.chain) ? (
               coinDetail.chain.map((chain, index) => (
-                <div key={chain} className="coin-support__assets-coin-btn">
-                  <span>{chain}</span>
-                  {index < coinDetail.chain.length - 1 ? ', ' : ''}
-                </div>
+                <span key={chain}>
+                  <button
+                    className="coin-support__assets-coin-btn"
+                    value={chain}
+                    onClick={e => {
+                      e.preventDefault();
+                      chainBtnHandler(e.target.value);
+                    }}
+                  >
+                    {chain}
+                    {index < coinDetail.chain.length - 1 ? ', ' : ''}
+                  </button>
+                </span>
               ))
             ) : (
-              <div className="coin-support__assets-coin-btn">
+              <button
+                className="coin-support__assets-coin-btn"
+                value={coinDetail.chain}
+                onClick={e => {
+                  e.preventDefault();
+                  chainBtnHandler(e.target.value);
+                }}
+              >
                 {coinDetail.chain}
-              </div>
+              </button>
             )}
           </div>
         </div>

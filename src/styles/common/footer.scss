@@ -112,9 +112,8 @@
         @apply sm:basis-[inherit];
 
         .footer-links__item-content {
-          @apply flex-row justify-between flex-wrap gap-[8px];
-          @apply sm:flex-col sm:items-start;
-          @apply md:flex-nowrap md:gap-0;
+          @apply flex-col justify-between items-center;
+          @apply sm:items-start;
         }
       }
 
