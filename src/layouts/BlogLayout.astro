@@ -32,7 +32,7 @@ const { frontmatter: meta, url } = Astro.props;
           }
           <div class="blog__date-read-container">
             <p class="blog--created__at">{meta.date}</p>
-            <p class="blog--reading-time">3 minutes read</p>
+            <p class="blog--reading-time">{meta.readTime} minutes read</p>
           </div>
         </div>
         <div class="container-fluid"></div>
@@ -40,7 +40,7 @@ const { frontmatter: meta, url } = Astro.props;
           <img
             alt={meta.title}
             src={meta.heroImage}
-            style={{ maxHeight: '680px' }}
+            style={{ margin: 'auto', maxHeight: '680px' }}
           />
         </div>
       </div>
@@ -71,7 +71,7 @@ const { frontmatter: meta, url } = Astro.props;
             )
           }
         </div>
-        <div class="row blog__frame" style={{ overflowX: 'hidden' }}>
+        <div class="row blog__frame">
           <div class="blog__container">
             <div class="md-blog"><slot /></div>
           </div>
