@@ -1,5 +1,25 @@
 [
   {
+    "id": "bitcoin",
+    "coinIcon": "/assets/icons/bitcoin.png",
+    "symbol": "Btc",
+    "name": "Bitcoin",
+    "chain": "Bitcoin",
+    "chainDesktop": "Bitcoin",
+    "market_cap": 418908344742,
+    "platforms": { "Bitcoin": {} }
+  },
+  {
+    "id": "ethereum",
+    "coinIcon": "/assets/icons/eth.png",
+    "symbol": "Eth",
+    "name": "Ethereum",
+    "chain": "Ethereum",
+    "chainDesktop": "Ethereum Chain",
+    "market_cap": 183266726298,
+    "platforms": { "Ethereum": {} }
+  },
+  {
     "id": "tether",
     "symbol": "usdt",
     "name": "Tether",
@@ -46,24 +66,27 @@
   },
   {
     "id": "binancecoin",
+    "coinIcon": "/assets/icons/bsc.svg",
     "symbol": "bnb",
-    "name": "BNB",
+    "name": "BNB Smart Chain (BSC)",
+    "chain": "BNB Smart Chain",
+    "address": "0xb8c77482e45f1f44de1745f52c74426c631bdd52",
+    "market_cap": 48782023065,
     "platforms": {
+      "BNB Smart Chain": {},
       "ethereum": {
         "decimal_place": 18,
         "contract_address": "0xb8c77482e45f1f44de1745f52c74426c631bdd52"
       }
-    },
-    "market_cap": 46108228290,
-    "description": {
-      "en": "Binance Coin is the cryptocurrency of the <a href=\"https://www.coingecko.com/en/exchanges/binance\">Binance</a> platform. It is a trading platform exclusively for cryptocurrencies. The name \"Binance\" is a combination of binary and finance.\r\n\r\nThus, the startup name shows that only cryptocurrencies can be traded against each other. It is not possible to trade crypto currencies against Fiat. The platform achieved an enormous success within a very short time and is focused on worldwide market with Malta headquarters. The cryptocurrency currently has a daily trading volume of 1.5 billion - 2 billion US dollars and is still increasing.\r\n\r\nIn total, there will only be 200 million BNBs. Binance uses the <a href=\"https://www.coingecko.com/en/coins/all?asset_platform_id=279\">ERC20 token standard</a> from <a href=\"https://www.coingecko.com/en/coins/ethereum\">Ethereum</a> and has distributed it as follow: 50% sold on ICO, 40% to the team and 10% to Angel investors. The coin can be used to pay fees on Binance. These include trading fees, transaction fees, listing fees and others. Binance gives you a huge discount when fees are paid in BNB. \r\n\r\nThe schedule of BNB fees discount is as follow: In the first year, 50% discount on all fees, second year 25% discount, third year 12.5% discount, fourth year 6.75 % discount, and from the fifth year onwards there is no discount. This structure is used to incentivize users to buy BNB and do trades within Binance.\r\n\r\nBinance announced in a buyback plan that it would buy back up to 100 million BNB in Q1 2018. The coins are then burned. This means that they are devaluated to increase the value of the remaining coins. This benefits investors. In the future, the cryptocurrency will remain an asset on the trading platform and will be used as gas.\r\n\r\nOther tokens that are issued by exchanges include <a href=\"https://www.coingecko.com/en/coins/bibox-token\">Bibox Token</a>, <a href=\"https://www.coingecko.com/en/coins/okb\">OKB</a>, <a href=\"https://www.coingecko.com/en/coins/huobi-token\">Huobi Token</a>, and more."
-    },
-    "image": {
-      "thumb": "https://assets.coingecko.com/coins/images/825/thumb/bnb-icon2_2x.png?1696501970",
-      "small": "https://assets.coingecko.com/coins/images/825/small/bnb-icon2_2x.png?1696501970",
-      "large": "https://assets.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970"
-    },
-    "last_updated_at": "2024-01-13T13:01:48.202Z"
+    }
+  },
+  {
+    "id": "solana",
+    "symbol": "sol",
+    "name": "Solana",
+    "platforms": { "Solana": {} },
+    "coinIcon": "/assets/icons/solana.png",
+    "market_cap": 37533487448
   },
   {
     "id": "usd-coin",
@@ -130,6 +153,16 @@
       "large": "https://assets.coingecko.com/coins/images/13442/large/steth_logo.png?1696513206"
     },
     "last_updated_at": "2024-01-13T13:08:28.687Z"
+  },
+  {
+    "id": "dogecoin",
+    "coinIcon": "/assets/icons/dogecoin.png",
+    "symbol": "Doge",
+    "name": "Dogecoin",
+    "chain": "Doge",
+    "chainDesktop": "Doge",
+    "market_cap": 11312866276,
+    "platforms": { "Doge": {} }
   },
   {
     "id": "matic-network",
@@ -231,6 +264,16 @@
     "last_updated_at": "2024-01-13T13:09:23.122Z"
   },
   {
+    "id": "litecoin",
+    "coinIcon": "/assets/icons/litecoin.png",
+    "symbol": "Ltc",
+    "name": "Litecoin",
+    "chain": "Lite",
+    "chainDesktop": "Litecoin",
+    "market_cap": 6789426147,
+    "platforms": { "Lite": {} }
+  },
+  {
     "id": "wrapped-bitcoin",
     "symbol": "wbtc",
     "name": "Wrapped Bitcoin",
@@ -289,6 +332,15 @@
       "large": "https://assets.coingecko.com/coins/images/11939/large/shiba.png?1696511800"
     },
     "last_updated_at": "2024-01-13T13:08:17.649Z"
+  },
+  {
+    "id": "avalanche-2",
+    "coinIcon": "/assets/icons/avax.svg",
+    "symbol": "avax",
+    "name": "Avalanche (C-Chain)",
+    "chain": "Avalanche ",
+    "market_cap": 5624565145,
+    "platforms": { "Avalanche ": {} }
   },
   {
     "id": "dai",
@@ -892,6 +944,15 @@
     "last_updated_at": "2024-01-13T13:04:53.742Z"
   },
   {
+    "id": "fantom",
+    "coinIcon": "/assets/icons/fantom.svg",
+    "symbol": "ftm",
+    "name": "Fantom Opera",
+    "chain": "Fantom Opera",
+    "market_cap": 1193943128,
+    "platforms": { "Fantom Opera": {} }
+  },
+  {
     "id": "axie-infinity",
     "symbol": "axs",
     "name": "Axie Infinity",
@@ -1467,6 +1528,16 @@
       "large": "https://assets.coingecko.com/coins/images/13423/large/Frax_Shares_icon.png?1696513183"
     },
     "last_updated_at": "2024-01-13T13:04:12.155Z"
+  },
+  {
+    "id": "dash",
+    "coinIcon": "/assets/icons/dashcoin.png",
+    "symbol": "Dash",
+    "name": "Dash",
+    "chain": "Dash",
+    "chainDesktop": "Dash",
+    "market_cap": 669526186,
+    "platforms": { "Dash": {} }
   },
   {
     "id": "gatechain-token",

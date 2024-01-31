@@ -18,30 +18,31 @@ export interface Props {
 const { frontmatter: meta, url } = Astro.props;
 ---
 
-<DefaultLayout
-  seo={allSeo.blog(meta, url)}
-  oldSupport={true}
-  withMargins={true}
->
+<DefaultLayout seo={allSeo.blog(meta, url)}>
   <div class="blog-main">
     <div class={'blog-heading-root'}></div>
-    <div class="container-fluid blog__container-div">
-      <div class="blog--created__at">{meta.date}</div>
-      <div class="blog-heading" style={{ marginTop: '17px' }}>
-        <h1 class="blog-heading__text">{meta.title}</h1>
-        {
-          meta.subTitle && (
-            <h2 class="blog-heading__subtext">{meta.subTitle}</h2>
-          )
-        }
-      </div>
-      <div class="container-fluid"></div>
-      <div class="blog-image__div">
-        <img
-          alt={meta.title}
-          src={meta.heroImage}
-          style={{ maxHeight: '680px' }}
-        />
+    <div class="blog__container-div">
+      <div class="individual-blog-head">
+        <div>
+          <h1 class="blog-heading__text">{meta.title}</h1>
+          {
+            meta.subTitle && (
+              <h2 class="blog-heading__subtext">{meta.subTitle}</h2>
+            )
+          }
+          <div class="blog__date-read-container">
+            <p class="blog--created__at">{meta.date}</p>
+            <p class="blog--reading-time">{meta.readTime} minutes read</p>
+          </div>
+        </div>
+        <div class="container-fluid"></div>
+        <div>
+          <img
+            alt={meta.title}
+            src={meta.heroImage}
+            style={{ margin: 'auto', maxHeight: '680px' }}
+          />
+        </div>
       </div>
       <div class={'blog-content'}>
         <div class="user_profile-div">
@@ -70,7 +71,7 @@ const { frontmatter: meta, url } = Astro.props;
             )
           }
         </div>
-        <div class="row blog__frame" style={{ overflowX: 'hidden' }}>
+        <div class="row blog__frame">
           <div class="blog__container">
             <div class="md-blog"><slot /></div>
           </div>

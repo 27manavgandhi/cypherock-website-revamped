@@ -110,7 +110,7 @@ const faqs = [
         <p>
           You can interact with NFTs and Defi through Walletconnect. Here is a{' '}
           <a
-            href="https://twitter.com/CypherockWallet/status/1636704532439629825"
+            href="https://youtu.be/R0g35dKjRtI"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -119,7 +119,7 @@ const faqs = [
           </a>{' '}
           for Defi and here is a{' '}
           <a
-            href="https://twitter.com/CypherockWallet/status/1640633609588465664"
+            href="https://youtu.be/cibtzk1l9rU"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -666,8 +666,8 @@ export default function Tutorial() {
    */
   const [platform, setPlatform] = React.useState('win');
   const [loading, setLoading] = React.useState(true);
-  const [version, setVersion] = React.useState('2.0.0-beta.1');
   const [expanded, setExpanded] = React.useState('panelfalse');
+  const [version, setVersion] = React.useState('2.0.0');
 
   const fetchDownloadLink = async () => {
     const platform =
