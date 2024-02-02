@@ -1,0 +1,97 @@
+@layer components {
+  .cob-features__section-wrapper {
+    .cob-features__feature-container {
+      @apply flex flex-col items-center justify-center px-[32px];
+      @apply sm:px-[40px];
+      @apply lg:flex-row lg:px-[156px];
+
+      .cob-features__feature-illustration {
+        @apply max-w-[min(100%,500px)];
+      }
+
+      .cob-features__feature-content-container {
+        @apply flex flex-col items-center;
+        @apply lg:max-w-[50%] lg:items-start;
+
+        .cob-features__section-title {
+          @apply text-[40px] font-[700] text-center;
+          @apply sm:text-[60px];
+          @apply lg:text-left;
+        }
+
+        .cob-features__section-subtitle {
+          @apply text-[#8B8682] text-[30px] font-[400] text-center;
+          @apply mb-[48px];
+          @apply lg:text-left;
+        }
+      }
+    }
+
+    .cob-features__personalize-container {
+      @apply bg-[#1A1817] pt-[142px] pb-[48px];
+      @apply sm:pb-[104px] sm:pt-[686px];
+      @apply lg:pt-[192px] lg:pb-[80px];
+
+      .cob-features__section-title {
+        @apply mb-[32px] sm:mb-[72px];
+      }
+    }
+
+    .cob-features__customize-container {
+      @apply bg-[#120F0C] py-[64px];
+      @apply lg:py-[104px];
+
+      .cob-features__feature-illustration {
+        @apply sm:mx-[82px] sm:mb-[100px];
+        @apply lg:mx-0 lg:mb-0 lg:mr-[64px];
+      }
+    }
+
+    .cob-features__stamp-container {
+      @apply bg-[#1A1919] py-[32px];
+      @apply sm:pt-[64px] sm:pb-[104px];
+      @apply lg:pt-[104px];
+
+      .cob-features__feature-illustration {
+        @apply mt-[32px];
+        @apply sm:mx-[82px] sm:mb-[30px] sm:mt-0 sm:order-first;
+        @apply lg:m-0 lg:order-none;
+      }
+    }
+
+    .cob-features__token-container {
+      @apply bg-[#1F1C1A] py-[32px];
+      @apply sm:pt-[64px] sm:pb-[104px];
+      @apply lg:flex-col lg:pt-[104px];
+
+      .cob-features__feature-illustration {
+        @apply mb-[32px];
+        @apply sm:mb-[80px];
+        @apply lg:mb-[104px];
+      }
+
+      .cob-features__feature-content-container {
+        @apply lg:items-center;
+
+        .cob-features__section-title {
+          @apply mb-[48px];
+          @apply lg:text-center;
+        }
+
+        .cob-features__section-subtitle {
+          @apply lg:text-center;
+        }
+      }
+    }
+
+    .cob-features__feature-container:nth-child(odd)
+      .cob-features__section-title {
+      @apply text-gradient-gold;
+    }
+
+    .cob-features__feature-container:nth-child(even)
+      .cob-features__section-title {
+      @apply text-gradient-silver;
+    }
+  }
+}

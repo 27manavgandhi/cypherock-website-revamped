@@ -151,6 +151,11 @@ const seo = {
       'Features - Discover the Disruptive Technology and Unmatched Security of Cypherock X1',
     description:
       "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments."
+  }),
+
+  cobranding: constructWebsiteSeo({
+    title: 'Cobranding - Become out cobrand | Cypherock',
+    description: ''
   })
 };
 
