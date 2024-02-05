@@ -155,8 +155,9 @@ const seo = {
 
   cySync: constructWebsiteSeo({
     title:
-      "CySync App - Discover the Disruptive Technology and Unmatched Security of Cypherock's CySync App",
-    description: ''
+      'cySync App: Elevate Your Crypto Experience with Intuitive Portfolio Management.',
+    description:
+      'Maximize your crypto potential with cySync, the dedicated app for Cypherock X1. Seamlessly manage and monitor your crypto portfolio with an intuitive interface. Take control of your crypto journey!'
   })
 };
 
