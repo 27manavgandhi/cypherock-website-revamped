@@ -1,0 +1,43 @@
+@layer components {
+  .cysync-multiple-wallets__section-wrapper {
+    @apply bg-[#22201E] px-[156px];
+
+    .cysync-multiple-wallets__highlight-section {
+      @apply cy-section-container py-[104px];
+      @apply flex items-center justify-center gap-[64px];
+
+      & > div {
+        @apply basis-[100%];
+      }
+
+      .cysync-multiple-wallets__highlight-heading {
+        @apply text-[40px] font-[700] text-gradient-gold;
+        @apply mb-[24px];
+      }
+
+      .cysync-multiple-wallets__highlight-desc {
+        @apply text-[24px] text-[#8B8682];
+      }
+    }
+
+    .cysync-multiple-wallets__key-highlights-section {
+      @apply cy-section-container text-[24px] text-[#8B8682];
+
+      .cysync-multiple-wallets__key-highlights-list-title {
+        @apply text-[#fff] mb-[24px];
+      }
+
+      .cysync-multiple-wallets__key-highlights-list {
+        @apply mb-[16px];
+
+        li {
+          @apply pl-[12px];
+
+          span {
+            @apply text-[#fff];
+          }
+        }
+      }
+    }
+  }
+}

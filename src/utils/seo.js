@@ -151,6 +151,12 @@ const seo = {
       'Features - Discover the Disruptive Technology and Unmatched Security of Cypherock X1',
     description:
       "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments."
+  }),
+
+  cySync: constructWebsiteSeo({
+    title:
+      "CySync App - Discover the Disruptive Technology and Unmatched Security of Cypherock's CySync App",
+    description: ''
   })
 };
 

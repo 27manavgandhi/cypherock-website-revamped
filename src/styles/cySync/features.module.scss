@@ -1,0 +1,45 @@
+@layer components {
+  .cysync-features__feature-container-wrapper {
+    @apply py-[104px] px-[156px];
+    
+    .cysync-features__feature-container {
+      @apply cy-section-container;
+      @apply flex items-center justify-center;
+
+      .cysync-features__feature-heading {
+        @apply text-[48px] font-[700] text-cyTextLight;
+        @apply mb-[16px];
+      }
+
+      .cysync-features__feature-desc {
+        @apply text-[28px] text-[#8B8682];
+        @apply mb-[72px];
+      }
+
+      .cysync-features__feature-img-container,
+      .cysync-features__feature-content-container {
+        @apply basis-[100%];
+      }
+    }
+  }
+
+  .cysync-features__manage-wallets-container-wrapper {
+    @apply bg-[#1B1918];
+
+    .cysync-features__feature-container {
+      @apply gap-[88px];
+    }
+  }
+
+  .cysync-features__walletconnect-container-wrapper {
+    @apply bg-[#22201E];
+  }
+
+  .cysync-features__realtime-notification-container-wrapper {
+    @apply bg-[#282624];
+
+    .cysync-features__feature-container {
+      @apply gap-[40px];
+    }
+  }
+}
