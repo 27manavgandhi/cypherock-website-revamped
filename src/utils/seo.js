@@ -154,8 +154,10 @@ const seo = {
   }),
 
   cobranding: constructWebsiteSeo({
-    title: 'Cobranding - Become out cobrand | Cypherock',
-    description: ''
+    title:
+      'Cobranding - Explore co-branding options with Cypherock X1 - safest cold wallet.',
+    description:
+      "Cypherock X1 is the world's best hardware wallet. It is an audited and open source cold wallet to store crypto securely. Users can store 5000+ tokens including BTC, ETH. Explore co-branding options now!"
   })
 };
 
