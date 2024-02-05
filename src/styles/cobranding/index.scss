@@ -2,4 +2,6 @@
   * For use in cobranding.astro page.
   */
 @use '../global.scss';
+@use './hero.module.scss';
 @use './features.module.scss';
+@use './becomeAffiliate.module.scss';
