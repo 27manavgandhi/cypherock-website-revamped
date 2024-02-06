@@ -94,7 +94,7 @@
   width: 46%;
 }
 
-.privacy-info {
+.privacy-info-content {
   font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: normal;
@@ -207,7 +207,7 @@
   .definition-sub__heading {
     font-size: 17px;
   }
-  .privacy-info {
+  .privacy-info-content {
     font-size: 14px;
     line-height: 18px;
   }
