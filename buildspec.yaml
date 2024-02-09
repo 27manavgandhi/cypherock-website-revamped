@@ -19,3 +19,5 @@ artifacts:
     - 'package.json'
     - 'server.js'
     - 'redirects.js'
+    - 'tempRedirects.js'
+    - 'underscoreRedirects.js'
