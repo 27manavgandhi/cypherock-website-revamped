@@ -151,6 +151,12 @@ const seo = {
       'Features - Discover the Disruptive Technology and Unmatched Security of Cypherock X1',
     description:
       "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments."
+  }),
+
+  resellers: constructWebsiteSeo({
+    title: 'Resellers - Cypherock',
+    description:
+      'Cypherock X1 is the best hardware wallet to store your crypto and NFTs. Check out official Cypherock X1 cold wallet resellers across the globe in this page.'
   })
 };
 
