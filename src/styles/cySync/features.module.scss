@@ -1,24 +1,42 @@
 @layer components {
   .cysync-features__feature-container-wrapper {
-    @apply py-[104px] px-[156px];
-    
+    @apply py-[40px] px-[32px];
+    @apply sm:py-[104px] sm:px-[40px];
+    @apply lg:px-[156px];
+
     .cysync-features__feature-container {
       @apply cy-section-container;
-      @apply flex items-center justify-center;
+      @apply flex flex-col items-center justify-center gap-[24px];
+      @apply lg:flex-row;
 
-      .cysync-features__feature-heading {
-        @apply text-[48px] font-[700] text-cyTextLight;
-        @apply mb-[16px];
+      .cysync-features__feature-content-container {
+        @apply flex flex-col items-center;
+        @apply lg:items-start;
+
+        .cysync-features__feature-heading {
+          @apply text-[30px] font-[700] text-cyTextLight text-center mb-[16px];
+          @apply sm:text-[48px];
+          @apply lg:text-left;
+        }
+
+        .cysync-features__feature-desc {
+          @apply text-[20px] text-center text-[#8B8682] mb-[24px];
+          @apply sm:text-[28px] sm:mb-[72px];
+          @apply lg:text-left;
+        }
+
+        .cy-btn-secondary {
+          @apply w-full sm:w-fit;
+        }
       }
 
-      .cysync-features__feature-desc {
-        @apply text-[28px] text-[#8B8682];
-        @apply mb-[72px];
+      .cysync-features__feature-img-container {
+        @apply order-first lg:order-[unset];
       }
 
       .cysync-features__feature-img-container,
       .cysync-features__feature-content-container {
-        @apply basis-[100%];
+        @apply lg:basis-[100%];
       }
     }
   }
@@ -27,7 +45,7 @@
     @apply bg-[#1B1918];
 
     .cysync-features__feature-container {
-      @apply gap-[88px];
+      @apply sm:gap-[88px];
     }
   }
 

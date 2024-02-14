@@ -20,48 +20,29 @@ const keyHighlights = [
 ---
 
 <div class="cysync-multiple-wallets__section-wrapper">
-  <section class="cysync-multiple-wallets__highlight-section">
-    <div>
-      <img
-        src="/assets/images/cysync/multiple-wallet-highlight.png"
-        alt=""
-        class="cysync-multiple-wallets__highlight-img"
-      />
-    </div>
-    <div>
-      <p class="cysync-multiple-wallets__highlight-heading">
+  <section class="cysync-multiple-wallets__section">
+    <div class="cysync-multiple-wallets__header">
+      <p class="cysync-multiple-wallets__title">
         Manage Up to 4 Wallets Seamlessly
       </p>
-      <p class="cysync-multiple-wallets__highlight-desc">
-        Cypherock X1 introduces a groundbreaking feature supporting up to four
-        sets of seed phrases, enhancing crypto asset management and security.
-        This allows users to oversee multiple crypto accounts from a single
-        hardware wallet, each with its unique seed phrase and PIN for seamless
-        transitions. The adaptability and user-friendly nature make it
-        efficient.
+      <p class="cysync-multiple-wallets__desc">
+        Cypherock X1 goes beyond supporting multiple recovery phrases, offering
+        advanced security features and flexibility for tailored crypto asset
+        management.
       </p>
     </div>
-  </section>
-  <section class="cysync-multiple-wallets__key-highlights-section">
-    <p class="cysync-multiple-wallets__key-highlights-list-title">
-      Key Highlights:
-    </p>
-    <ol class="cysync-multiple-wallets__key-highlights-list">
+    <div class="cysync-multiple-wallets__cards-container">
       {
-        keyHighlights.map((item, index) => (
-          <li>
-            <span>
-              {index + 1}. {item.title}
-            </span>
-            : {item.desc}
-          </li>
+        keyHighlights.map(({ title, desc }) => (
+          <div class="cysync-multiple-wallets__card">
+            <img class="cysync-multiple-wallets__card-img" />
+            <div class="cysync-multiple-wallets__card-content-container">
+              <h4 class="cysync-multiple-wallets__card-title">{title}</h4>
+              <p class="cysync-multiple-wallets__card-desc">{desc}</p>
+            </div>
+          </div>
         ))
       }
-    </ol>
-    <p>
-      Overall, Cypherock X1 goes beyond supporting multiple recovery phrases,
-      offering advanced security features and flexibility for tailored crypto
-      asset management.
-    </p>
+    </div>
   </section>
 </div>

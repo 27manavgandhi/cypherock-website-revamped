@@ -1,8 +1,8 @@
 @layer components {
   .cysync-coin-supported__section-wrapper {
     background: url("/assets/images/cysync/coin-supported-bg.png") no-repeat center, #0F0D0D;
-    background-size: cover;
-    @apply py-[104px] px-[156px];
+    @apply py-[104px] px-[40px] bg-auto;
+    @apply lg:px-[156px] lg:bg-cover;
 
     .cysync-coin-supported__section {
         @apply cy-section-container flex flex-col items-center py-[40px];
