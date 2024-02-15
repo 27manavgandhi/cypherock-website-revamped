@@ -14,4 +14,10 @@ phases:
 
 artifacts:
   files:
-    - '**/*'
+    - 'dist/**/*'
+    - 'node_modules/**/*'
+    - 'package.json'
+    - 'server.js'
+    - 'redirects.js'
+    - 'tempRedirects.js'
+    - 'underscoreRedirects.js'

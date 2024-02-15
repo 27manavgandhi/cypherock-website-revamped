@@ -1,5 +1,6 @@
 ---
-import { lookup } from 'geoip-lite';
+import geoip from 'geoip-lite';
+const { lookup } = geoip;
 
 const details = lookup(Astro.clientAddress);
 const toShow = details?.country === 'IN';

@@ -158,6 +158,17 @@ const seo = {
       'cySync App: Elevate Your Crypto Experience with Intuitive Portfolio Management.',
     description:
       'Maximize your crypto potential with cySync, the dedicated app for Cypherock X1. Seamlessly manage and monitor your crypto portfolio with an intuitive interface. Take control of your crypto journey!'
+  }),
+  cobranding: constructWebsiteSeo({
+    title:
+      'Cobranding - Explore co-branding options with Cypherock X1 - safest cold wallet.',
+    description:
+      "Cypherock X1 is the world's best hardware wallet. It is an audited and open source cold wallet to store crypto securely. Users can store 5000+ tokens including BTC, ETH. Explore co-branding options now!"
+  }),
+  resellers: constructWebsiteSeo({
+    title: 'Resellers - Cypherock',
+    description:
+      'Cypherock X1 is the best hardware wallet to store your crypto and NFTs. Check out official Cypherock X1 cold wallet resellers across the globe in this page.'
   })
 };
 
