@@ -153,6 +153,12 @@ const seo = {
       "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments."
   }),
 
+  cobranding: constructWebsiteSeo({
+    title:
+      'Cobranding - Explore co-branding options with Cypherock X1 - safest cold wallet.',
+    description:
+      "Cypherock X1 is the world's best hardware wallet. It is an audited and open source cold wallet to store crypto securely. Users can store 5000+ tokens including BTC, ETH. Explore co-branding options now!"
+  }),
   resellers: constructWebsiteSeo({
     title: 'Resellers - Cypherock',
     description:
