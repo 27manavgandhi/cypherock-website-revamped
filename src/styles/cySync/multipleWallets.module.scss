@@ -1,0 +1,95 @@
+@layer components {
+  .cysync-multiple-wallets__section-wrapper {
+    @apply bg-[#22201E] py-[40px] px-[32px];
+    @apply sm:py-[104px] sm:px-[40px];
+    @apply lg:px-[156px];
+
+    .cysync-multiple-wallets__section {
+      @apply cy-section-container;
+
+      .cysync-multiple-wallets__header {
+        @apply mb-[24px];
+        @apply sm:mb-[80px];
+        @apply lg:mb-[104px];
+
+        .cysync-multiple-wallets__title {
+          @apply text-[26px] font-[700] text-gradient-gold text-center mb-[24px];
+          @apply sm:text-[40px];
+        }
+
+        .cysync-multiple-wallets__desc {
+          @apply text-[20px] text-[#8B8682] text-center;
+          @apply sm:text-[24px];
+        }
+      }
+
+      .cysync-multiple-wallets__cards-container {
+        @apply flex flex-col gap-[16px];
+        @apply lg:grid lg:grid-cols-5 lg:grid-rows-2;
+
+        .cysync-multiple-wallets__card {
+          @apply p-[32px] bg-[#1A1817] rounded-[16px];
+          @apply flex flex-col gap-[16px] items-center justify-center;
+
+          .cysync-multiple-wallets__card-img {
+            @apply h-[200px] w-full bg-[#1c1c1c];
+          }
+
+          .cysync-multiple-wallets__card-content-container {
+            @apply flex flex-col gap-[16px] items-center;
+
+            .cysync-multiple-wallets__card-title {
+              @apply text-[24px] text-cyTextLight text-center;
+            }
+
+            .cysync-multiple-wallets__card-desc {
+              @apply text-[20px] text-[#8B8682] text-center;
+              @apply text-[24px];
+            }
+          }
+        }
+
+        .cysync-multiple-wallets__card:nth-child(2),
+        .cysync-multiple-wallets__card:nth-child(3) {
+          @apply lg:flex-row;
+
+          .cysync-multiple-wallets__card-img {
+            @apply lg:h-full lg:basis-[100%];
+          }
+
+          .cysync-multiple-wallets__card-content-container {
+            @apply lg:items-start lg:basis-[100%];
+
+            .cysync-multiple-wallets__card-title {
+              @apply lg:text-left;
+            }
+
+            .cysync-multiple-wallets__card-desc {
+              @apply lg:text-left;
+            }
+          }
+        }
+
+        .cysync-multiple-wallets__card:nth-child(1) {
+          @apply lg:col-start-1 lg:col-end-3;
+        }
+
+        .cysync-multiple-wallets__card:nth-child(2) {
+          @apply lg:col-start-3 lg:col-end-6;
+        }
+
+        .cysync-multiple-wallets__card:nth-child(3) {
+          @apply lg:col-start-1 lg:col-end-4;
+
+          .cysync-multiple-wallets__card-img {
+            @apply lg:order-last;
+          }
+        }
+
+        .cysync-multiple-wallets__card:nth-child(4) {
+          @apply lg:col-start-4 lg:col-end-6;
+        }
+      }
+    }
+  }
+}

@@ -153,6 +153,12 @@ const seo = {
       "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments."
   }),
 
+  cySync: constructWebsiteSeo({
+    title:
+      'cySync App: Elevate Your Crypto Experience with Intuitive Portfolio Management.',
+    description:
+      'Maximize your crypto potential with cySync, the dedicated app for Cypherock X1. Seamlessly manage and monitor your crypto portfolio with an intuitive interface. Take control of your crypto journey!'
+  }),
   cobranding: constructWebsiteSeo({
     title:
       'Cobranding - Explore co-branding options with Cypherock X1 - safest cold wallet.',

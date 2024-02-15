@@ -1,8 +1,14 @@
 ---
 import '@styles/common/buyNow.scss';
+
+export interface Props {
+  background?: string;
+}
+
+const { background } = Astro.props;
 ---
 
-<div class="buy-now__wrapper">
+<div class="buy-now__wrapper" style={{ background }}>
   <div class="buy-now__container">
     <div class="buy-now__content-container">
       <div class="buy-now__text-container">

@@ -1,0 +1,48 @@
+---
+const keyHighlights = [
+  {
+    title: 'Adaptive Asset Management',
+    desc: 'Users can create new wallets for various needs without additional hardware, ensuring operational efficiency without compromising security.'
+  },
+  {
+    title: 'Asset Segregation',
+    desc: 'Multiple seed phrases enable categorization of crypto assets based on specific needs. For instance, users can allocate phrases to Bitcoin, Ethereum & ERC20 tokens, and NFTs, adding an extra layer of security.'
+  },
+  {
+    title: 'Strategic Distribution',
+    desc: "Recovery phrases can be designated based on funds stored, creating a 'savings' wallet and 'spending' & 'decoy' wallets. This strategic distribution enhances protection, especially in coercive situations."
+  },
+  {
+    title: 'Portfolio Aggregation',
+    desc: 'Users can import seed phrase from other software and hardware wallets in the Cypherock X1 and manage all their portfolios from a single app.'
+  }
+];
+---
+
+<div class="cysync-multiple-wallets__section-wrapper">
+  <section class="cysync-multiple-wallets__section">
+    <div class="cysync-multiple-wallets__header">
+      <p class="cysync-multiple-wallets__title">
+        Manage Up to 4 Wallets Seamlessly
+      </p>
+      <p class="cysync-multiple-wallets__desc">
+        Cypherock X1 goes beyond supporting multiple recovery phrases, offering
+        advanced security features and flexibility for tailored crypto asset
+        management.
+      </p>
+    </div>
+    <div class="cysync-multiple-wallets__cards-container">
+      {
+        keyHighlights.map(({ title, desc }) => (
+          <div class="cysync-multiple-wallets__card">
+            <img class="cysync-multiple-wallets__card-img" />
+            <div class="cysync-multiple-wallets__card-content-container">
+              <h4 class="cysync-multiple-wallets__card-title">{title}</h4>
+              <p class="cysync-multiple-wallets__card-desc">{desc}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+</div>
