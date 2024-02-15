@@ -44,7 +44,7 @@ export default function Privacy() {
               </div>
               <div className="privacy-row">
                 <div className="privacy-item">
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Cypherock (hereinafter "Cypherock" or “HODL Tech Private
                     Limited” or ''we” ) regards as of paramount importance the
                     protection and security of information about you. The
@@ -53,7 +53,7 @@ export default function Privacy() {
                     ensure its integrity, and the rights you have to control the
                     management of your data.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The Privacy Policy is applicable in the existing
                     relationship between you, the User of our Website, and
                     Cypherock, owner and publisher of the Website and cySync.
@@ -64,17 +64,17 @@ export default function Privacy() {
                   <div className="definition-heading">
                     DEFINITIONS AND INTERPRETATION
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     1. In this privacy policy, the following definitions are
                     used:
                   </div>
                   <div className="definition-sub__heading">DATA</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Collectively, all information that you submit to Cypherock
                     via our Website.
                   </div>
                   <div className="definition-sub__heading">PERSONAL DATA</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Collectively, all information making you directly or
                     indirectly identifiable (e.g. your name, first name,
                     address, phone number, or email address but also the IP
@@ -82,7 +82,7 @@ export default function Privacy() {
                     relating to your browsing of our Website).
                   </div>
                   <div className="definition-sub__heading">COOKIES</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     A small text file is placed on your computer by our Website
                     when you visit certain parts of the Website and/or when you
                     use certain features of the Website.
@@ -90,7 +90,7 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     PERSONAL DATA CONTROLLER
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The processing of any personal data provided or collected on
                     the Website is carried out under the supervision of
                     Cypherock (HODL Tech Pvt. Limited) whose head office is
@@ -101,13 +101,13 @@ export default function Privacy() {
                     </span>
                   </div>
                   <div className="definition-sub__heading">GDPR</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The "General Data Protection Regulation" (EU Regulation
                     2016/679), as well as any national legislation adopted in
                     accordance therewith.
                   </div>
                   <div className="definition-sub__heading">USER OR YOU</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Any Internet user who accesses the Website and who is
                     neither (i) employed by Cypherock and acting in the course
                     of his/her employment; nor (ii) engaged as a consultant or
@@ -115,7 +115,7 @@ export default function Privacy() {
                     Website in connection with the provision of such services;
                   </div>
                   <div className="definition-sub__heading">WEBSITE</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The following websites:
                     <span style={{ color: '#E0B36A' }}> www.cypherock.com</span>
                     ,
@@ -133,37 +133,37 @@ export default function Privacy() {
                     expressly excluded from the scope of this Policy by their
                     own terms and conditions.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     2. In this Privacy Policy, unless the context requires a
                     different interpretation:
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     A. The singular includes the plural and vice versa;
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     B. References to sections, clauses, and appendices refer to
                     the sections, clauses, and appendices of this Privacy
                     Policy;
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     C. A reference to a person includes firms, companies,
                     government entities, trusts, and partnerships;
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     D. "Including" means "including but not limited to";
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     E. A reference to any legislative provision includes all
                     amendments thereto;
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     F. Headings and subheadings are not part of this Privacy
                     Policy.
                   </div>
                   <div className="definition-sub__heading">
                     SCOPE OF THIS PRIVACY POLICY
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     3. This Privacy Policy applies only to the actions of
                     Cypherock and of Users with respect to our Website and
                     Cypherock's companion desktop application cySync. It does
@@ -174,12 +174,12 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     USE OF PERSONAL DATA
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     4. When you purchase products or services from our Website,
                     we collect and process the Data that is necessary for the
                     follow-up of our contractual relationship.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     For this purpose, we use the information you provide us
                     with:
                   </div>
@@ -207,33 +207,33 @@ export default function Privacy() {
                       To manage unpaid bills, returns and claims.{' '}
                     </span>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     5. We may de-identify and aggregate information to monitor
                     and analyze the effectiveness of Service and third-party
                     marketing activities and to monitor aggregate site usage
                     metrics such as the total number of visitors and pages
                     viewed.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     6. We may use your Personal Information to: (i) personalize
                     our services, such as remembering your information so that
                     you will not have to re-enter it during your visit the next
                     time you visit the Service; (ii) provide customized
                     advertisements, content, and information.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     7. We use your Personal Information to understand and
                     analyze the usage trends and preferences of our users, to
                     improve the Service, and to develop new products, services,
                     features, and functionality.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     8. Information such as your first and last name, email and
                     mailing addresses, phone number, credit card information,
                     products purchased and, if purchasing using Bitcoin, the
                     information collected in connection with such payment.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     9. Whether you are our customer or simply an Internet user
                     viewing the pages of our Website, we may also process your
                     Data to meet our legitimate interests, consisting of:
@@ -258,16 +258,16 @@ export default function Privacy() {
                       more enjoyable shopping experience.{' '}
                     </span>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     10. The use of the data we collect is, if so, subject to
                     your consent to receive our marketing offers and/or those of
                     our partners electronically (by email or SMS).
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Depending on the purposes stated above, we may collect the
                     following types of information:
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     - <b>Information that you provide us with:</b> When you
                     purchase a product or service from Cypherock, we collect, as
                     part of the buying and selling process, the personal
@@ -293,7 +293,7 @@ export default function Privacy() {
                       number.
                     </span>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     -{' '}
                     <b>
                       Information resulting from your activity on our Website:
@@ -329,25 +329,25 @@ export default function Privacy() {
                       Your browsing history to and from the Website;
                     </span>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     In each case, in accordance with this Privacy Policy.
                   </div>
                   <div className="definition-sub__heading">
                     <b>RETENTION OF PERSONAL DATA</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     11. The retention period of Personal Data processed by
                     Cypherock may vary depending on common practice, the
                     documents considered in accordance with the legal
                     obligations, and the applicable limitation rules.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     With regard to credit card data, Cypherock uses payment
                     service providers that manage transaction data in accordance
                     with strict security rules applicable to online payments via
                     encryption methods.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     12. All Personal Data is securely stored on our servers in
                     accordance with industry standards and the GDPR. For more
                     details on the security measures implemented, please refer
@@ -357,17 +357,17 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>RECIPIENTS OF PERSONAL DATA</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     13. We transmit your Data to our employees who are
                     authorized to process them as part of their duties.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     We may also transmit some of your data to our technical and
                     logistic service providers acting on our behalf, and we
                     ensure that they provide for the necessary guarantees with
                     respect to the GDPR.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     14. To allow access to certain payment methods, we use
                     third-party providers that may also collect Personal Data.
                     In this case, such service providers are responsible for the
@@ -375,7 +375,7 @@ export default function Privacy() {
                     service. Please refer, if necessary, to their own privacy
                     policy.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     15. All Personal Data used by these third parties is used
                     solely for the purposes of the services provided at our
                     request. Any use for other purposes is strictly prohibited.
@@ -386,7 +386,7 @@ export default function Privacy() {
                     to the extent necessary to enable them to perform the
                     services they provide to us.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     16. In certain circumstances and where required by law, we
                     may transmit your data to competent administrative or
                     judicial authorities or any other authorized third party.
@@ -394,7 +394,7 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>LINKS TO OTHER WEBSITES</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     17. Our Website may, from time to time, provide links to
                     other websites. We have no control over such websites and we
                     are not responsible for their content. This Privacy Policy
@@ -405,45 +405,45 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>YOUR RIGHTS REGARDING THE USE OF YOUR PERSONAL DATA</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     18. When you provide us with your Personal Data, you stay in
                     control of such Personal Data and have the option to limit
                     their use. This limitation may concern:
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The use of Personal Data for direct marketing purposes,
                     which are subject to the opt-in rule; and The sharing of
                     Personal Data with third parties.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     19. You have the right to request access to your Personal
                     Data, their rectification or erasure, as well as the right
                     to request the restriction of the processing or to object to
                     the processing.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     You also have the right to withdraw your consent at any
                     time, in particular to have your data no longer processed
                     for the purpose of marketing by electronic means.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     You also have the right to request a copy, in an
                     interoperable format, of the Personal Data that you have
                     provided to us.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     You can address your requests to:{' '}
                     <span style={{ color: '#E0B36A' }}>
                       support@cypherock.com
                     </span>
                     .
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Your requests must be accompanied by a copy of a proof of
                     identity and will be reviewed by our services as soon as
                     possible.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     For more information on how to access your Personal Data and
                     to exercise your rights, please contact us (see contact
                     information at the end of this Privacy Policy).
@@ -451,18 +451,18 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>FUNCTIONALITY OF THE WEBSITE</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     20. In order to use all the resources and features available
                     on our Website, you may be required to transmit certain
                     Personal Data to us.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     21. You may restrict the use of Cookies in your Web browser.
                   </div>
                   <div className="definition-sub__heading">
                     <b>PERSONAL DATA SECURITY</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     22. Personal Data security is of great importance to
                     Cypherock. In order to protect your Personal Data, we have
                     implemented appropriate physical, electronic and
@@ -470,19 +470,19 @@ export default function Privacy() {
                     Personal Data collected via our Website in order to ensure
                     its integrity and confidentiality.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     23. If a password is required to access certain sections of
                     our Website, you are responsible for keeping this password
                     confidential.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     24. We endeavor to do all we can to protect your Personal
                     Data. However, the transmission of information on the
                     Internet is not fully secure and remains under your sole
                     responsibility. We cannot ensure the security of the
                     transmission of your Data to our Website.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     25. Payment Security: If you provide us with credit card
                     information, such information is encrypted using a secure
                     Internet Trade Protocol (TLS) and sent directly to our
@@ -492,7 +492,7 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>MISCELLANEOUS</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     26. If a court or competent authority considers that any
                     provision of this Privacy Policy (or any part thereof) is
                     invalid, illegal or unenforceable, that provision or
@@ -501,18 +501,18 @@ export default function Privacy() {
                     the other provisions of this Privacy Policy will not be
                     affected.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     27. Unless otherwise agreed, no delay, act or omission by a
                     party in exercising a right or remedy will be deemed a
                     waiver of such right, or of another right or remedy.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     28. This Privacy Policy will be governed by and interpreted
                     according to Singapore law. Any dispute arising out of this
                     Privacy Policy will be subject to the exclusive jurisdiction
                     of the Singapore courts.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     29. <b>In case of Merger, Sale, or Other Asset Transfer:</b>{' '}
                     Information about our users, including Personal Information,
                     may be disclosed and otherwise transferred to an acquirer,
@@ -525,18 +525,18 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>OUR COMMITMENT TO YOUR PRIVACY</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     30. We can assure you that we comply with the GDPR and that
                     we process your Data lawfully, fairly and transparently.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     We take confidentiality and privacy issues very seriously.
                     We therefore ensure that your personal information is
                     secure; we communicate our privacy and security guidelines
                     and practices to all our employees and service providers and
                     strictly enforce privacy safeguards within our company.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     31. Under the CCPA, among other rights, California consumers
                     have the right to:
                   </div>
@@ -574,7 +574,7 @@ export default function Privacy() {
                   <div className="definition-sub__heading">
                     <b>CHANGES TO THIS PRIVACY POLICY</b>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     32. We reserve the right to make changes to this Privacy
                     Policy as we deem necessary from time to time or as may be
                     required by law. All changes will be posted immediately on
@@ -582,13 +582,13 @@ export default function Privacy() {
                     terms of the Privacy Policy when you first use the Website
                     after such changes.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     33. If our company is the subject of a corporate transaction
                     such as an acquisition or merger with another company, your
                     information may be transferred to the new owners so that we
                     can continue to sell our products to you.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     34. Our Service is not aimed to be impletmented to children
                     who are under the age of 16, and we do not aim to collect a
                     children's data without the consent of their parents. We
@@ -603,11 +603,11 @@ export default function Privacy() {
                     and request that we delete that child's Personal
                     Information.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     35. In the above cases, we will take steps to protect your
                     privacy.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     HODL Tech is the entity responsible for the processing of
                     your Personal Information as described in this Policy. If
                     you have any questions or comments about this Policy, your
