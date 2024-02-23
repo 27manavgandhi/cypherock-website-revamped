@@ -5,14 +5,26 @@
   */
 
 @layer components {
-    .canny-widget__wrapper {
-        @apply pt-[104px];
-    }
+  .canny-widget__wrapper {
+    @apply pt-[104px];
+  }
 
-    .canny-widget-iframe-container {
-        @apply cy-section-container bg-[#fff] py-[56px] px-[32px];
-        @apply max-w-[unset];
-        @apply md:px-[40px];
-        @apply lg:px-[156px];
+  input {
+    @apply px-4 py-2 m-2;
+  }
+
+  button {
+    @apply bg-[#fff];
+  }
+
+  .canny-widget-iframe-container {
+    @apply cy-section-container bg-[#fff] py-[56px] px-[32px];
+    @apply max-w-[unset];
+    @apply md:px-[40px];
+    @apply lg:px-[156px];
+
+    iframe {
+      @apply h-[unset];
+    }
   }
 }
