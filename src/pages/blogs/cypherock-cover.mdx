@@ -4,9 +4,10 @@ title: "Cypherock Cover"
 description: "Cypherock Cover is an upcoming non-custodial, non-KYC, censorship-resistant hardware-based security service offered by Cypherock that allows recovery of digital assets in two of the most frequent unintended situations in which the user may lose her assets - PIN loss and death."
 date: 'February 26, 2024'
 readTime: 7
-heroImage: '/assets/images/blogs/why-is-it-important-to-have-multiple-crypto-wallet/hero.png'
+heroImage: '/assets/images/blogs/cypherock-cover/hero.jpg'
 creator: 'Team Cypherock'
 creatorImg: '/assets/images/personalities/cypherock.png'
+hideListing: true
 
 seoTitle: "Cypherock Cover"
 seoDescription: "Cypherock Cover is an upcoming non-custodial, non-KYC, censorship-resistant hardware-based security service offered by Cypherock that allows recovery of digital assets in two of the most frequent unintended situations in which the user may lose her assets - PIN loss and death."
@@ -148,7 +149,11 @@ import { Box, Text, Heading, Image } from 'rebass';
   Technically, Cypherock X1 splits the master seed into 5 cryptographic parts, each stored on 5 tamper-proof hardware such that you need any two but at least two parts to reconstruct the master seed. A blockchain transaction requires deriving a specific private key from this master seed, which occurs in real-time in the RAM itself and gets deleted once the transaction is signed. Thus, the sensitive key material never touches any permanent memory storage, making the private keys much more secure by design than any other hardware wallet in the World. The user optionally can set a PIN over these 5 hardware components as an additional layer of security, preventing unauthorized access to the digital assets even if someone obtains 2 of the 5 hardware components. Cypherock X1 still provides the option for the user to back up the seed phrase separately if she desires(5).
 </Text>
 
-// IMAGE
+<Image
+  src="/assets/images/blogs/cypherock-cover/how-x1-works.gif"
+  style={{ background: '#fff', margin: '0 0 1.5rem 0' }}
+  alt="How Cypherock X1 Works"
+/>
 
 <Heading
   sx={{
@@ -266,7 +271,11 @@ import { Box, Text, Heading, Image } from 'rebass';
   </ol>
 </Text>
 
-// IMAGE
+<Image
+  src="/assets/images/blogs/cypherock-cover/wallet-aggregation.gif"
+  style={{ background: '#fff', margin: '0 0 1.5rem 0' }}
+  alt="Cypherock Wallet Aggregation"
+/>
 
 <Text
   sx={{
