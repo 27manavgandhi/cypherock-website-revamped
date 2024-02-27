@@ -9,11 +9,13 @@ export default function Blogs({ posts }) {
 
   React.useEffect(() => {
     let dates = [];
-    posts.map((post, index) => {
-      const { frontmatter: meta } = post;
-      const datex = meta.date + ' 00:00:00';
-      dates.push([index, new Date(datex)]);
-    });
+    posts
+      .filter(post => !post.frontmatter.hideListing)
+      .map((post, index) => {
+        const { frontmatter: meta } = post;
+        const datex = meta.date + ' 00:00:00';
+        dates.push([index, new Date(datex)]);
+      });
 
     dates.sort(function (a, b) {
       return b[1] - a[1];
