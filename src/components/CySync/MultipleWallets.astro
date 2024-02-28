@@ -2,19 +2,39 @@
 const keyHighlights = [
   {
     title: 'Adaptive Asset Management',
-    desc: 'Users can create new wallets for various needs without additional hardware, ensuring operational efficiency without compromising security.'
+    desc: 'Users can create new wallets for various needs without additional hardware, ensuring operational efficiency without compromising security.',
+    imgSrc: {
+      desktop: '/assets/images/cysync/asset-management-desktop.png',
+      tab: '/assets/images/cysync/asset-management-tab.png',
+      mobile: '/assets/images/cysync/asset-management-mobile.png'
+    }
   },
   {
     title: 'Asset Segregation',
-    desc: 'Multiple seed phrases enable categorization of crypto assets based on specific needs. For instance, users can allocate phrases to Bitcoin, Ethereum & ERC20 tokens, and NFTs, adding an extra layer of security.'
+    desc: 'Multiple seed phrases enable categorization of crypto assets based on specific needs. For instance, users can allocate phrases to Bitcoin, Ethereum & ERC20 tokens, and NFTs, adding an extra layer of security.',
+    imgSrc: {
+      desktop: '/assets/images/cysync/asset-segregation-desktop.png',
+      tab: '/assets/images/cysync/asset-segregation-tab.png',
+      mobile: '/assets/images/cysync/asset-segregation-mobile.png'
+    }
   },
   {
     title: 'Strategic Distribution',
-    desc: "Recovery phrases can be designated based on funds stored, creating a 'savings' wallet and 'spending' & 'decoy' wallets. This strategic distribution enhances protection, especially in coercive situations."
+    desc: "Recovery phrases can be designated based on funds stored, creating a 'savings' wallet and 'spending' & 'decoy' wallets. This strategic distribution enhances protection, especially in coercive situations.",
+    imgSrc: {
+      desktop: '/assets/images/cysync/strategic-distribution-desktop.png',
+      tab: '/assets/images/cysync/strategic-distribution-tab.png',
+      mobile: '/assets/images/cysync/strategic-distribution-mobile.png'
+    }
   },
   {
     title: 'Portfolio Aggregation',
-    desc: 'Users can import seed phrase from other software and hardware wallets in the Cypherock X1 and manage all their portfolios from a single app.'
+    desc: 'Users can import seed phrase from other software and hardware wallets in the Cypherock X1 and manage all their portfolios from a single app.',
+    imgSrc: {
+      desktop: '/assets/images/cysync/portfolio-aggregation-desktop.png',
+      tab: '/assets/images/cysync/portfolio-aggregation-tab.png',
+      mobile: '/assets/images/cysync/portfolio-aggregation-mobile.png'
+    }
   }
 ];
 ---
@@ -33,9 +53,23 @@ const keyHighlights = [
     </div>
     <div class="cysync-multiple-wallets__cards-container">
       {
-        keyHighlights.map(({ title, desc }) => (
+        keyHighlights.map(({ title, desc, imgSrc }) => (
           <div class="cysync-multiple-wallets__card">
-            <img class="cysync-multiple-wallets__card-img" />
+            <img
+              class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--desktop"
+              src={imgSrc.desktop}
+              alt={title}
+            />
+            <img
+              class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--tab"
+              src={imgSrc.tab}
+              alt={title}
+            />
+            <img
+              class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--mobile"
+              src={imgSrc.mobile}
+              alt={title}
+            />
             <div class="cysync-multiple-wallets__card-content-container">
               <h4 class="cysync-multiple-wallets__card-title">{title}</h4>
               <p class="cysync-multiple-wallets__card-desc">{desc}</p>
