@@ -1,15 +1,13 @@
 import React from 'react';
-import OpenInNewIcon from '@mui/icons-material/OpenInNew';
-import ArrowRightAltIcon from '@mui/icons-material/ArrowRightAlt';
-
-import { Grid } from '@mui/material';
 
 export default function Blogs({ posts }) {
-  const [sortedIndices, setSortedIndices] = React.useState([]);
+  const [sortedIndicies, setSortedIndicies] = React.useState([]);
+  const [filteredIndicies, setFilteredIndicies] = React.useState([]);
 
   React.useEffect(() => {
     let dates = [];
-    posts.map((post, index) => {
+
+    posts.forEach((post, index) => {
       const { frontmatter: meta } = post;
       const datex = meta.date + ' 00:00:00';
       dates.push([index, new Date(datex)]);
@@ -19,58 +17,96 @@ export default function Blogs({ posts }) {
       return b[1] - a[1];
     });
 
-    setSortedIndices([...dates]);
+    setSortedIndicies([...dates]);
+    setFilteredIndicies([...dates]);
   }, []);
+
+  const handleSearch = term => {
+    const searchTerm = term.trim().toLowerCase();
+    setFilteredIndicies(
+      sortedIndicies.filter(
+        indice =>
+          posts[indice[0]].frontmatter.title
+            ?.toLowerCase()
+            .includes(searchTerm) ||
+          posts[indice[0]].frontmatter.description
+            ?.toLowerCase()
+            .includes(searchTerm)
+      )
+    );
+  };
 
   return (
     <main>
       <div className="total-container">
         <div className="blog-frame">
           <div className="blog-heading-div">
-            <h1 className="cypherock-blog-heading">Cypherock Blog</h1>
+            <h1 className="cypherock-blog-heading">Blogs</h1>
           </div>
-          <div className="blog-menu-container">
-            <div className={'blogs-menu'}>
-              {/*
+          <div className={'blogs-menu'}>
+            <div className="blog-filters-container">
+              <div className="blog-search-input-container">
+                <input
+                  placeholder="Search..."
+                  onChange={e => handleSearch(e.target.value)}
+                />
+                <img src="/assets/icons/search.svg" alt="Search" />
+              </div>
+            </div>
+            {/*
                 <StyledTabs value={value} onChange={handleChange} aria-label="styled tabs example">
                   <StyledTab label="All" />
                   <StyledTab label="Products" />
                   <StyledTab label="Company" />
                 </StyledTabs>
               */}
-              <Grid
-                container
-                spacing={3}
-                style={{ padding: '20px 0px !important' }}
-              >
-                {sortedIndices.map((indice, index) => {
-                  const { url, frontmatter: meta } = posts[indice[0]];
 
+            {filteredIndicies.length ? (
+              <div className="blogs-list">
+                {filteredIndicies.map((indice, index) => {
+                  const { url, frontmatter: meta } = posts[indice[0]];
                   return (
-                    <Grid item sm={6} xs={12} key={url}>
-                      <div
-                        className="sample-post"
-                        style={{ background: `url(${meta.heroImage})` }}
-                      >
-                        <a className="post-content" href={url}>
-                          <div className="post-text-container">
-                            <h3 className="post-text">{meta.title}</h3>
-                            <div className="post-details">
-                              <p className="post-text">{meta.date}</p>
-                              <a href={url} className="post-link cool-link">
-                                {' '}
-                                Read More
-                                <ArrowRightAltIcon className="read-more-arrow" />
-                              </a>
-                            </div>
+                    <div className="sample-post" key={url}>
+                      <div className="post-text-container">
+                        <div>
+                          <a href={url}>
+                            <h3 className="post-text">
+                              {meta.title?.slice(0, 85)}
+                              {meta.title?.length > 85 ? '...' : ''}
+                            </h3>
+                          </a>
+                          <p className="post-text post-description">
+                            {meta.description?.slice(0, 250)}
+                            {meta.description?.length > 250 ? '...' : ''}
+                          </p>
+                        </div>
+                        <div className="post-details">
+                          <div className="blog-date-and-readtime">
+                            <p className="post-text">{meta.date}</p>
+                            <span className="bullet" />
+                            <p className="post-text">
+                              {meta.readTime} min read
+                            </p>
+                            <span className="bullet" />
                           </div>
-                        </a>
+                          <p className="post-text">-{meta.creator}</p>
+                        </div>
                       </div>
-                    </Grid>
+                      <img
+                        className="post-thumbnail"
+                        src={meta.heroImage}
+                        alt={meta.title}
+                      />
+                    </div>
                   );
                 })}
-              </Grid>
-            </div>
+              </div>
+            ) : (
+              <div className="blog-not-found-container">
+                <p>Nothing Found!</p>
+                <p>Try searching different keyword</p>
+              </div>
+            )}
           </div>
         </div>
       </div>

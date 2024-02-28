@@ -18,60 +18,52 @@ export interface Props {
 const { frontmatter: meta, url } = Astro.props;
 ---
 
-<DefaultLayout seo={allSeo.blog(meta, url)}>
+<DefaultLayout seo={allSeo.blog(meta, url)} oldSupport={true} bg="#231E18">
   <div class="blog-main">
     <div class={'blog-heading-root'}></div>
     <div class="blog__container-div">
-      <div class="individual-blog-head">
-        <div>
-          <h1 class="blog-heading__text">{meta.title}</h1>
-          {
-            meta.subTitle && (
-              <h2 class="blog-heading__subtext">{meta.subTitle}</h2>
-            )
-          }
-          <div class="blog__date-read-container">
-            <p class="blog--created__at">{meta.date}</p>
-            <p class="blog--reading-time">{meta.readTime} minutes read</p>
-          </div>
-        </div>
-        <div class="container-fluid"></div>
-        <div>
-          <img
-            alt={meta.title}
-            src={meta.heroImage}
-            style={{ margin: 'auto', maxHeight: '680px' }}
-          />
-        </div>
-      </div>
-      <div class={'blog-content'}>
-        <div class="user_profile-div">
-          {
-            meta.creatorImg && (
-              <img
-                src={meta.creatorImg}
-                variant="avatar"
-                class="avatar_image"
-                alt={meta.creator}
-              />
-            )
-          }
+      <h1 class="blog-heading__text">{meta.title}</h1>
+      <div class="blog__meta-details-container">
+        {
+          meta.creatorImg && (
+            <img
+              src={meta.creatorImg}
+              variant="avatar"
+              class="avatar_image"
+              alt={meta.creator}
+            />
+          )
+        }
+        <div class="blog__meta-text-details-container">
           {
             meta.creator && meta.creatorLink && (
-              <div class="blog-profile__label">
+              <span class="blog__author-name">
                 <a href={meta.creatorLink} target="_blank">
                   {meta.creator}
                 </a>
-              </div>
+              </span>
             )
           }
           {
             meta.creator && !meta.creatorLink && (
-              <div class="blog-profile__label">{meta.creator}</div>
+              <span class="blog__author-name">{meta.creator}</span>
             )
           }
+          <div class="blog__date-read-container">
+            <span>{meta.date}</span>
+            <span class="bullet"></span>
+            <span>{meta.readTime} min read</span>
+            <span class="bullet"></span>
+          </div>
         </div>
-        <div class="row blog__frame">
+      </div>
+      <div class="container-fluid"></div>
+      <div>
+        <img class="blog__hero-image" alt={meta.title} src={meta.heroImage} />
+      </div>
+
+      <div class={'blog-content'}>
+        <div>
           <div class="blog__container">
             <div class="md-blog"><slot /></div>
           </div>

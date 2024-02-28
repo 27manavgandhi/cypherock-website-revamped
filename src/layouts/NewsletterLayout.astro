@@ -18,43 +18,52 @@ export interface Props {
 const { frontmatter: meta, url } = Astro.props;
 ---
 
-<DefaultLayout
-  seo={allSeo.newsletter(meta, url)}
-  oldSupport={true}
-  withPaddings={false}
->
-  <div class="newsletter-main">
+<DefaultLayout seo={allSeo.newsletter(meta, url)} oldSupport={true}>
+  <div class="blog-main">
     <div class={'blog-heading-root'}></div>
-    <div class="container-fluid blog__container-div">
-      <div class="blog--created__at">{meta.date}</div>
-      <h1 class="blog-heading" style={{ marginTop: '17px' }}>
-        <div class="blog-heading__text">{meta.title}</div>
-      </h1>
-      <div class="container-fluid"></div>
-      <div class="blog-image__div">
-        <img
-          alt={meta.title}
-          src={meta.heroImage}
-          style={{ maxHeight: '680px' }}
-        />
-      </div>
-      <div class={'newsletter-content'}>
-        <div class="user_profile-div">
+    <div class="blog__container-div">
+      <h1 class="blog-heading__text">{meta.title}</h1>
+      <div class="blog__meta-details-container">
+        {
+          meta.creatorImg && (
+            <img
+              src={meta.creatorImg}
+              variant="avatar"
+              class="avatar_image"
+              alt={meta.creator}
+            />
+          )
+        }
+        <div class="blog__meta-text-details-container">
           {
-            meta.creatorImg && (
-              <img
-                src={meta.creatorImg}
-                alt={meta.creator}
-                variant="avatar"
-                class="avatar_image"
-              />
+            meta.creator && meta.creatorLink && (
+              <span class="blog__author-name">
+                <a href={meta.creatorLink} target="_blank">
+                  {meta.creator}
+                </a>
+              </span>
             )
           }
-          <div class="blog-profile__label">
-            {meta.creator ? `${meta.creator} on ${meta.date}` : meta.date}
+          {
+            meta.creator && !meta.creatorLink && (
+              <span class="blog__author-name">{meta.creator}</span>
+            )
+          }
+          <div class="blog__date-read-container">
+            <span>{meta.date}</span>
+            <span class="bullet"></span>
+            <span>{meta.readTime} min read</span>
+            <span class="bullet"></span>
           </div>
         </div>
-        <div class="row blog__frame" style={{ overflowX: 'hidden' }}>
+      </div>
+      <div class="container-fluid"></div>
+      <div>
+        <img class="blog__hero-image" alt={meta.title} src={meta.heroImage} />
+      </div>
+
+      <div class={'blog-content'}>
+        <div>
           <div class="blog__container">
             <div class="md-blog"><slot /></div>
           </div>
