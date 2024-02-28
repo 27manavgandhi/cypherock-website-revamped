@@ -1,14 +1,12 @@
 import React from 'react';
-import OpenInNewIcon from '@mui/icons-material/OpenInNew';
-import ArrowRightAltIcon from '@mui/icons-material/ArrowRightAlt';
-
-import { Grid } from '@mui/material';
 
 export default function Blogs({ posts }) {
-  const [sortedIndices, setSortedIndices] = React.useState([]);
+  const [sortedIndicies, setSortedIndicies] = React.useState([]);
+  const [filteredIndicies, setFilteredIndicies] = React.useState([]);
 
   React.useEffect(() => {
     let dates = [];
+
     posts
       .filter(post => !post.frontmatter.hideListing)
       .map((post, index) => {
@@ -21,118 +19,96 @@ export default function Blogs({ posts }) {
       return b[1] - a[1];
     });
 
-    setSortedIndices([...dates]);
+    setSortedIndicies([...dates]);
+    setFilteredIndicies([...dates]);
   }, []);
+
+  const handleSearch = term => {
+    const searchTerm = term.trim().toLowerCase();
+    setFilteredIndicies(
+      sortedIndicies.filter(
+        indice =>
+          posts[indice[0]].frontmatter.title
+            ?.toLowerCase()
+            .includes(searchTerm) ||
+          posts[indice[0]].frontmatter.description
+            ?.toLowerCase()
+            .includes(searchTerm)
+      )
+    );
+  };
 
   return (
     <main>
       <div className="total-container">
         <div className="blog-frame">
-          <div className="blog-frame__container-div">
-            <div className="blog-heading-div">
-              <h1 className={'blog-heading'}>Cypherock Blog</h1>
+          <div className="blog-heading-div">
+            <h1 className="cypherock-blog-heading">Blogs</h1>
+          </div>
+          <div className={'blogs-menu'}>
+            <div className="blog-filters-container">
+              <div className="blog-search-input-container">
+                <input
+                  placeholder="Search..."
+                  onChange={e => handleSearch(e.target.value)}
+                />
+                <img src="/assets/icons/search.svg" alt="Search" />
+              </div>
             </div>
-            {sortedIndices.map((indice, index) => {
-              if (index === 0) {
-                const { url, frontmatter: meta } = posts[indice[0]];
-
-                return (
-                  <div
-                    className="container-fluid blog-container"
-                    key={meta.title}
-                  >
-                    <a className="blog-card row" href={url}>
-                      <div className="preview-image__div col-md-6">
-                        <img
-                          src={meta.heroImage}
-                          className="blog-preview__avatar"
-                        />
-                      </div>
-                      <div className="col-md-6 blog-preview__div">
-                        <div className="blog-preview__profile">
-                          <img
-                            src={meta.creatorImg}
-                            variant="avatar"
-                            className="avatar_image"
-                          />
-                          <div className="blog-preview__profile-label">
-                            {meta.creator} on {meta.date}
-                          </div>
-                          <div className="blog-time__limit">
-                            <img src="/assets/images/blogs/timer.svg" />
-                            <span style={{ marginLeft: '5px' }}>
-                              {meta.readTime} min read
-                            </span>
-                          </div>
-                        </div>
-                        <div className="blog-preview__heading">
-                          {meta.title}
-                        </div>
-                        <div className="short-text__div">
-                          <div className="short-text">{meta.description}</div>
-                        </div>
-                        <a className="open-blog__button cool-link" href={url}>
-                          <OpenInNewIcon
-                            style={{
-                              fill: '#DAA147',
-                              fontSize: '30px',
-                              marginTop: -3
-                            }}
-                          />
-                          <span style={{ marginLeft: '20px' }}>Know More</span>
-                        </a>
-                      </div>
-                    </a>
-                  </div>
-                );
-              }
-            })}
-
-            <div className={'blogs-menu'}>
-              {/*
+            {/*
                 <StyledTabs value={value} onChange={handleChange} aria-label="styled tabs example">
                   <StyledTab label="All" />
                   <StyledTab label="Products" />
                   <StyledTab label="Company" />
                 </StyledTabs>
               */}
-              <Grid
-                container
-                spacing={3}
-                style={{ padding: '20px 0px !important' }}
-              >
-                {sortedIndices.map((indice, index) => {
-                  if (index !== 0) {
-                    const { url, frontmatter: meta } = posts[indice[0]];
 
-                    return (
-                      <Grid item sm={6} xs={12} key={url}>
-                        <div
-                          className="sample-post"
-                          style={{ background: `url(${meta.heroImage})` }}
-                        >
-                          <a className="post-content" href={url}>
-                            <h3 className="post-text">{meta.title}</h3>
-                            <p
-                              className="post-text"
-                              style={{ color: '#E0B36A' }}
-                            >
-                              {meta.date}
-                            </p>
-                            <p className="post-text">{meta.description}</p>
-                            <a href={url} className="post-link cool-link">
-                              {' '}
-                              Read More
-                              <ArrowRightAltIcon className="read-more-arrow" />
-                            </a>
+            {filteredIndicies.length ? (
+              <div className="blogs-list">
+                {filteredIndicies.map((indice, index) => {
+                  const { url, frontmatter: meta } = posts[indice[0]];
+                  return (
+                    <div className="sample-post" key={url}>
+                      <div className="post-text-container">
+                        <div>
+                          <a href={url}>
+                            <h3 className="post-text">
+                              {meta.title?.slice(0, 85)}
+                              {meta.title?.length > 85 ? '...' : ''}
+                            </h3>
                           </a>
+                          <p className="post-text post-description">
+                            {meta.description?.slice(0, 250)}
+                            {meta.description?.length > 250 ? '...' : ''}
+                          </p>
                         </div>
-                      </Grid>
-                    );
-                  }
+                        <div className="post-details">
+                          <div className="blog-date-and-readtime">
+                            <p className="post-text">{meta.date}</p>
+                            <span className="bullet" />
+                            <p className="post-text">
+                              {meta.readTime} min read
+                            </p>
+                            <span className="bullet" />
+                          </div>
+                          <p className="post-text">-{meta.creator}</p>
+                        </div>
+                      </div>
+                      <img
+                        className="post-thumbnail"
+                        src={meta.heroImage}
+                        alt={meta.title}
+                      />
+                    </div>
+                  );
                 })}
-              </Grid>
-            </div>
+              </div>
+            ) : (
+              <div className="blog-not-found-container">
+                <p>Nothing Found!</p>
+                <p>Try searching different keyword</p>
+              </div>
+            )}
           </div>
         </div>
       </div>
