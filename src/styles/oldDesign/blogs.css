@@ -464,6 +464,7 @@ p.post-text {
   align-items: center;
   display: flex;
   gap: 16px;
+  margin-bottom: 24px;
 }
 
 .blog__meta-text-details-container {
