@@ -84,12 +84,12 @@ export default function Blogs({ posts }) {
                         </div>
                         <div className="post-details">
                           <div className="blog-date-and-readtime">
-                            <p className="post-text">{meta.date}</p>
+                            {/*<p className="post-text">{meta.date}</p>*/}
                             <span className="bullet" />
                             <p className="post-text">
                               {meta.readTime} min read
                             </p>
-                            <span className="bullet" />
+                            {/*<span className="bullet" />*/}
                           </div>
                           <p className="post-text">-{meta.creator}</p>
                         </div>
