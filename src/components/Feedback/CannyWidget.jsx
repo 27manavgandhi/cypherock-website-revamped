@@ -20,20 +20,32 @@ function getRedirectURL(ssoToken) {
   );
 }
 
-export const CannyWidget = () => {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+function redirectToCanny(token) {
+  const redirectURL = getRedirectURL(token);
+  if (redirectURL) {
+    window.location.assign(redirectURL);
+  }
+}
 
-  async function handleLogin() {
+export const CannyWidget = () => {
+  const [loginDetails, setLoginDetails] = useState({
+    email: '',
+    password: ''
+  });
+  const [signupDetails, setSignupDetails] = useState({
+    email: '',
+    name: '',
+    password: ''
+  });
+  const [showVerificationScreen, setShowVerificationScreen] = useState(false);
+  const [otp, setOTP] = useState('');
+
+  async function handleLogin(type) {
     try {
-      if (true) {
+      if (type === 'login') {
         const response = await fetch('http://localhost:8080/auth/login', {
           method: 'POST',
-          body: JSON.stringify({
-            email: email.trim(),
-            password
-          }),
+          body: JSON.stringify(loginDetails),
           headers: {
             'Content-Type': 'application/json'
           }
@@ -42,17 +54,63 @@ export const CannyWidget = () => {
           throw new Error();
         }
         const data = await response.json();
-        const redirectURL = getRedirectURL(data.token);
-        if (redirectURL) {
-          window.location.assign(redirectURL);
+        if (data.message === 'UNVERIFIED') {
+          sessionStorage.setItem('email', loginDetails.email);
+          sessionStorage.setItem('password', loginDetails.password);
+          const sendOTPResponse = await fetch(
+            'http://localhost:8080/auth/send-otp',
+            {
+              method: 'POST',
+              body: JSON.stringify(loginDetails),
+              headers: {
+                'Content-Type': 'application/json'
+              }
+            }
+          );
+          if (
+            sendOTPResponse.status !== 200 &&
+            sendOTPResponse.status !== 201
+          ) {
+            throw new Error();
+          }
+          setShowVerificationScreen(true);
+        } else {
+          redirectToCanny(data.data.token);
         }
-      } else {
+      } else if (type === 'signup') {
         const response = await fetch('http://localhost:8080/auth/signup', {
           method: 'POST',
+          body: JSON.stringify(signupDetails),
+          headers: {
+            'Content-Type': 'application/json'
+          }
+        });
+        if (response.status !== 200 && response.status !== 201) {
+          throw new Error();
+        }
+        sessionStorage.setItem('email', signupDetails.email);
+        sessionStorage.setItem('password', signupDetails.password);
+        const sendOTPResponse = await fetch(
+          'http://localhost:8080/auth/send-otp',
+          {
+            method: 'POST',
+            body: JSON.stringify(signupDetails),
+            headers: {
+              'Content-Type': 'application/json'
+            }
+          }
+        );
+        if (sendOTPResponse.status !== 200 && sendOTPResponse.status !== 201) {
+          throw new Error();
+        }
+        setShowVerificationScreen(true);
+      } else if (type === 'verify') {
+        const response = await fetch('http://localhost:8080/auth/verify', {
+          method: 'POST',
           body: JSON.stringify({
-            email: email.trim(),
-            name: name.trim(),
-            password
+            email: sessionStorage.getItem('email'),
+            password: sessionStorage.getItem('password'),
+            otp
           }),
           headers: {
             'Content-Type': 'application/json'
@@ -62,10 +120,7 @@ export const CannyWidget = () => {
           throw new Error();
         }
         const data = await response.json();
-        const redirectURL = getRedirectURL(data.token);
-        if (redirectURL) {
-          window.location.assign(redirectURL);
-        }
+        redirectToCanny(data.data.token);
       }
     } catch (err) {
       console.error('Something went wrong!');
@@ -73,29 +128,145 @@ export const CannyWidget = () => {
   }
 
   return (
-    <section className="canny-widget__wrapper">
-      <input
-        name="name"
-        type="text"
-        placeholder="Name"
-        value={name}
-        onChange={e => setName(e.target.value)}
-      />
-      <input
-        name="email"
-        type="email"
-        placeholder="Email"
-        value={email}
-        onChange={e => setEmail(e.target.value)}
-      />
-      <input
-        name="password"
-        type="password"
-        placeholder="Password"
-        value={password}
-        onChange={e => setPassword(e.target.value)}
-      />
-      <button onClick={handleLogin}>submit</button>
+    <section className="auth__wrapper">
+      <div class="auth__container">
+        {showVerificationScreen ? (
+          <div className="auth-verification__form-container">
+            <h2 className="auth__form-title">Account Verification</h2>
+            <div className="auth__input-label-container">
+              <label htmlFor="auth-verification__otp" className="auth__label">
+                OTP
+              </label>
+              <input
+                className="auth__input"
+                name="otp"
+                type="text"
+                id="auth-verification__otp"
+                value={otp}
+                onChange={e => setOTP(e.target.value)}
+              />
+            </div>
+            <button
+              disabled={otp.length !== 6}
+              onClick={() => handleLogin('verify')}
+              className="cy-btn cy-btn-secondary"
+            >
+              <span>Verify</span>
+            </button>
+          </div>
+        ) : (
+          <>
+            <div className="auth-signup__form-container">
+              <h2 className="auth__form-title">Signup</h2>
+              <div className="auth__input-label-container">
+                <label htmlFor="auth-signup__name" className="auth__label">
+                  Name
+                </label>
+                <input
+                  className="auth__input"
+                  name="name"
+                  type="text"
+                  id="auth-signup__name"
+                  value={signupDetails.name}
+                  onChange={e =>
+                    setSignupDetails(prev => ({
+                      ...prev,
+                      name: e.target.value
+                    }))
+                  }
+                />
+              </div>
+              <div className="auth__input-label-container">
+                <label htmlFor="auth-signup__email" className="auth__label">
+                  Email
+                </label>
+                <input
+                  className="auth__input"
+                  name="email"
+                  type="text"
+                  id="auth-signup__email"
+                  value={signupDetails.email}
+                  onChange={e =>
+                    setSignupDetails(prev => ({
+                      ...prev,
+                      email: e.target.value
+                    }))
+                  }
+                />
+              </div>
+              <div className="auth__input-label-container">
+                <label htmlFor="auth-signup__password" className="auth__label">
+                  Password
+                </label>
+                <input
+                  className="auth__input"
+                  name="password"
+                  type="text"
+                  id="auth-signup__password"
+                  value={signupDetails.password}
+                  onChange={e =>
+                    setSignupDetails(prev => ({
+                      ...prev,
+                      password: e.target.value
+                    }))
+                  }
+                />
+              </div>
+              <button
+                onClick={() => handleLogin('signup')}
+                className="cy-btn cy-btn-secondary"
+              >
+                <span>Signup</span>
+              </button>
+            </div>
+            <div className="auth-login__form-container">
+              <h2 className="auth__form-title">Login</h2>
+              <div className="auth__input-label-container">
+                <label htmlFor="auth-login__email" className="auth__label">
+                  Email
+                </label>
+                <input
+                  className="auth__input"
+                  name="email"
+                  type="text"
+                  id="auth-login__email"
+                  value={loginDetails.email}
+                  onChange={e =>
+                    setLoginDetails(prev => ({
+                      ...prev,
+                      email: e.target.value
+                    }))
+                  }
+                />
+              </div>
+              <div className="auth__input-label-container">
+                <label htmlFor="auth-login__password" className="auth__label">
+                  Password
+                </label>
+                <input
+                  className="auth__input"
+                  name="password"
+                  type="text"
+                  id="auth-login__password"
+                  value={loginDetails.password}
+                  onChange={e =>
+                    setLoginDetails(prev => ({
+                      ...prev,
+                      password: e.target.value
+                    }))
+                  }
+                />
+              </div>
+              <button
+                onClick={() => handleLogin('login')}
+                className="cy-btn cy-btn-secondary"
+              >
+                <span>Login</span>
+              </button>
+            </div>
+          </>
+        )}
+      </div>
     </section>
   );
 };
