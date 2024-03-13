@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 import yaml from 'js-yaml';
 import GetStartedHide from './GetStartedHide.jsx';
@@ -660,6 +660,27 @@ const faqs = [
   }
 ];
 
+const videos = [
+  {
+    title:
+      'Tom & Jerry | A Bit of Fresh Air! | Classic Cartoon Compilation | @WB Kids',
+    embedLink: 'https://www.youtube.com/embed/5oH9Nr3bKfw?si=kNNHHV8hOnXQVvJ5'
+  },
+  {
+    title: 'The UNFAIR GAME! | Mr Bean | Cartoons for Kids | WildBrain Kids',
+    embedLink: 'https://www.youtube.com/embed/7g-i-k3BYmQ?si=TwuCGngKNmoHPDd-'
+  },
+  {
+    title:
+      'Pink Panther Saves The Environment | 40 Minute Compilation | Pink Panther & Pals',
+    embedLink: 'https://www.youtube.com/embed/MglGt-9ETPk?si=veRIUnIjvbuG0Mqd'
+  },
+  {
+    title: 'The Alliance | Ben 10 Classic | Cartoon Network',
+    embedLink: 'https://www.youtube.com/embed/59aB0WuehB0?si=B8mmdI_G6qVC95BQ'
+  }
+];
+
 export default function Tutorial() {
   /**
    * Possible values: win, mac, linux, undefined
@@ -668,6 +689,7 @@ export default function Tutorial() {
   const [loading, setLoading] = React.useState(true);
   const [expanded, setExpanded] = React.useState('panelfalse');
   const [version, setVersion] = React.useState('2.0.0');
+  const [currentTutorialVideo, setCurrentTutorialVideo] = useState(0);
 
   const fetchDownloadLink = async () => {
     const platform =
@@ -852,19 +874,149 @@ export default function Tutorial() {
               />
             </div>
           </div>
+          <div className="gs__tutorials-wrapper">
+            <div className="gs__tutorials-container">
+              <h1 className="gs__tutorials-title">Tutorials</h1>
+              <div className="gs__tutorials-carousel">
+                <button
+                  className="gs__tutorials-carousel-nav-btns"
+                  onClick={() =>
+                    setCurrentTutorialVideo(prev =>
+                      prev - 1 < 0 ? videos.length - 1 : prev - 1
+                    )
+                  }
+                >
+                  <img
+                    src="/assets/images/get-started/left-arrow.svg"
+                    alt="Left"
+                  />
+                </button>
+                <div className="gs__tutorials-carousel-items-container">
+                  {videos.map(({ title, embedLink }, index) => (
+                    <div
+                      key={title}
+                      className={`gs__tutorials-video-card ${
+                        (currentTutorialVideo + 1 > videos.length
+                          ? 0
+                          : currentTutorialVideo + 1) === index
+                          ? 'gs__tutorials-video-card--next'
+                          : (currentTutorialVideo - 1 < 0
+                              ? videos.length - 1
+                              : currentTutorialVideo - 1) === index
+                          ? 'gs__tutorials-video-card--prev'
+                          : currentTutorialVideo === index
+                          ? ''
+                          : 'gs__tutorials-video-card--hidden'
+                      }`}
+                    >
+                      <div className="gs__tutorials-video-card-header">
+                        <div>
+                          <span>{index + 1}</span>
+                        </div>
+                        <div>
+                          <span>{title}</span>
+                        </div>
+                      </div>
+                      <div className="gs__tutorials-video-iframe-container">
+                        <iframe
+                          width="100%"
+                          height="100%"
+                          src={embedLink}
+                          title={title}
+                          frameBorder="0"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                          allowFullScreen
+                        ></iframe>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                <button
+                  className="gs__tutorials-carousel-nav-btns"
+                  onClick={() =>
+                    setCurrentTutorialVideo(prev =>
+                      prev + 1 >= videos.length ? 0 : prev + 1
+                    )
+                  }
+                >
+                  <img
+                    src="/assets/images/get-started/right-arrow.svg"
+                    alt="Right"
+                  />
+                </button>
+              </div>
+              <a className="cy-btn cy-btn-secondary">
+                <span>Check other tutorials</span>
+              </a>
+            </div>
+          </div>
           <div className="gs__cysync-about-wrapper">
             <div className="gs__cysync-about-container">
-              <h1 className="gs__cysync-about-title">
-                One platform to manage it all.
-              </h1>
-              <p className="gs__cysync-about-subtitle">
-                cySync App comes with your Cypherock X1 crypto hardware wallet
-                to help you seamlessly manage your Crypto.
-              </p>
+              <div>
+                <h1 className="gs__cysync-about-title">
+                  One platform to manage it all.
+                </h1>
+                <p className="gs__cysync-about-subtitle">
+                  cySync App comes with your Cypherock X1 crypto hardware wallet
+                  to help you seamlessly manage your Crypto.
+                </p>
+              </div>
               <img
                 src="/assets/images/get-started/cysync-about.png"
                 alt="cysync screen"
               />
+              <img
+                src="/assets/images/get-started/supported-stripe.svg"
+                alt="Supported Platforms"
+              />
+              {platform !== 'mac' ? (
+                <div className="gs__cysync-sys-req-container">
+                  <div>
+                    <p className="gs__cysync-sys-req-title">
+                      Minimum System Requirements
+                    </p>
+                    <ul>
+                      <li>
+                        CPU:{' '}
+                        <a
+                          href="https://ark.intel.com/content/www/us/en/ark/products/90729/intel-core-i3-6100-processor-3m-cache-3-70-ghz.html"
+                          target="_blank"
+                        >
+                          Intel® Core™ i3-6100 processor
+                        </a>
+                      </li>
+                      <li>RAM: 8 GB</li>
+                      <li>
+                        OS:{' '}
+                        {platform === 'win' ? 'Windows 10' : 'Ubuntu 22.04.3'}
+                      </li>
+                      <li>Free Disk Space: 4 GB</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p className="gs__cysync-sys-req-title">
+                      Minimum Recommended Requirements
+                    </p>
+                    <ul>
+                      <li>
+                        CPU:{' '}
+                        <a
+                          href="https://ark.intel.com/content/www/us/en/ark/products/126687/intel-core-i5-8400-processor-9m-cache-up-to-4-00-ghz.html"
+                          target="_blank"
+                        >
+                          Intel® Core™ i5-8400 Processor
+                        </a>
+                      </li>
+                      <li>RAM: 8 GB</li>
+                      <li>
+                        OS:{' '}
+                        {platform === 'win' ? 'Windows 10' : 'Ubuntu 22.04.3'}
+                      </li>
+                      <li>Free Disk Space: 6 GB</li>
+                    </ul>
+                  </div>
+                </div>
+              ) : null}
             </div>
           </div>
           <div className="gs__faq-wrapper">
