@@ -9,12 +9,12 @@
         @apply text-center;
 
       .cysync-coin-supported__title {
-        @apply text-[40px] font-[700] text-[#fff];
+        @apply text-[40px] font-[700] text-[#fff] leading-[normal];
         @apply mb-[24px];
       }
 
       .cysync-coin-supported__subtitle {
-        @apply text-[24px] text-[#8B8682] mb-[56px];
+        @apply text-[24px] text-[#8B8682] mb-[56px] leading-[normal];
       }
     }
   }

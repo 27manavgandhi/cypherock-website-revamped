@@ -13,12 +13,12 @@
         @apply lg:mb-[104px];
 
         .cysync-multiple-wallets__title {
-          @apply text-[26px] font-[700] text-gradient-gold text-center mb-[24px];
+          @apply text-[26px] font-[700] text-gradient-gold text-center mb-[24px] leading-[normal];
           @apply sm:text-[40px];
         }
 
         .cysync-multiple-wallets__desc {
-          @apply text-[20px] text-[#8B8682] text-center;
+          @apply text-[20px] text-[#8B8682] text-center leading-[normal];
           @apply sm:text-[24px];
         }
       }
@@ -52,11 +52,11 @@
             @apply flex flex-col gap-[16px] items-center;
 
             .cysync-multiple-wallets__card-title {
-              @apply text-[24px] text-cyTextLight text-center leading-[normal];
+              @apply text-[24px] text-cyTextLight text-center leading-[normal] leading-[normal];
             }
 
             .cysync-multiple-wallets__card-desc {
-              @apply text-[20px] text-[#8B8682] text-center leading-[normal];
+              @apply text-[20px] text-[#8B8682] text-center leading-[normal] leading-[normal];
               @apply text-[24px];
             }
           }
@@ -74,11 +74,11 @@
             @apply lg:items-start lg:basis-[100%];
 
             .cysync-multiple-wallets__card-title {
-              @apply lg:text-left;
+              @apply lg:text-left leading-[normal];
             }
 
             .cysync-multiple-wallets__card-desc {
-              @apply lg:text-left;
+              @apply lg:text-left leading-[normal];
             }
           }
         }

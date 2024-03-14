@@ -14,13 +14,13 @@
         @apply lg:max-w-[50%] lg:items-start;
 
         .cob-features__section-title {
-          @apply text-[40px] font-[700] text-center;
+          @apply text-[40px] font-[700] text-center leading-[normal];
           @apply sm:text-[60px];
           @apply lg:text-left;
         }
 
         .cob-features__section-subtitle {
-          @apply text-[#8B8682] text-[30px] font-[400] text-center;
+          @apply text-[#8B8682] text-[30px] font-[400] text-center leading-[normal];
           @apply mb-[48px];
           @apply lg:text-left;
         }
@@ -37,7 +37,7 @@
         @apply sm:items-start;
 
         .cob-features__section-title {
-          @apply mb-[32px] ;
+          @apply mb-[32px] leading-[normal];
           @apply sm:mb-[72px] sm:text-left;
         }
       }
@@ -85,12 +85,12 @@
         @apply max-w-[unset] lg:items-center;
 
         .cob-features__section-title {
-          @apply mb-[48px];
+          @apply mb-[48px] leading-[normal];
           @apply lg:text-center;
         }
 
         .cob-features__section-subtitle {
-          @apply lg:text-center;
+          @apply lg:text-center leading-[normal];
         }
       }
     }

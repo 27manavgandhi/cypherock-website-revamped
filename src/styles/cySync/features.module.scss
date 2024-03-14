@@ -14,13 +14,13 @@
         @apply lg:items-start;
 
         .cysync-features__feature-heading {
-          @apply text-[30px] font-[700] text-cyTextLight text-center mb-[16px];
+          @apply text-[30px] font-[700] text-cyTextLight text-center mb-[16px] leading-[normal];
           @apply sm:text-[48px];
           @apply lg:text-left;
         }
 
         .cysync-features__feature-desc {
-          @apply text-[20px] text-center text-[#8B8682] mb-[24px];
+          @apply text-[20px] text-center text-[#8B8682] mb-[24px] leading-[normal];
           @apply sm:text-[28px] sm:mb-[72px];
           @apply lg:text-left;
         }

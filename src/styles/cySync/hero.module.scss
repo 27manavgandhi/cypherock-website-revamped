@@ -14,18 +14,18 @@
         @apply lg:items-start;
 
         .cysync-hero__title {
-          @apply text-[40px] text-center font-[700] text-gradient-gold mb-[8px];
+          @apply text-[40px] text-center font-[700] text-gradient-gold mb-[8px] leading-[normal];
           @apply lg:text-left lg:text-[52px];
         }
 
         .cysync-hero__subtitle {
-          @apply text-[24px] text-center font-[500] text-gradient-silver mb-[48px];
+          @apply text-[24px] text-center font-[500] text-gradient-silver mb-[48px] leading-[normal];
           @apply lg:text-left lg:text-[32px];
         }
 
         .cysync-hero__app-features-list {
           @apply flex flex-col gap-[8px] mb-[72px];
-          @apply text-[16px] text-[#8B8682];
+          @apply text-[16px] text-[#8B8682] leading-[normal];
           @apply sm:items-center;
           @apply lg:items-start;
 
@@ -39,7 +39,7 @@
         }
 
         .cysync-hero__supported-platforms-text {
-          @apply text-[16px] text-[#8B8682] text-center leading-[200%] mt-[16px];
+          @apply text-[16px] text-[#8B8682] text-center leading-[200%] mt-[16px] leading-[normal];
           @apply lg:text-left;
 
           span {
