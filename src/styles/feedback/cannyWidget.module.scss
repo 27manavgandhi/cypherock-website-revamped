@@ -7,37 +7,55 @@
 @layer components {
   .auth__wrapper {
     @apply bg-[#120F0C];
+    @apply flex items-center justify-center;
+    @apply pt-[170px] pb-[64px];
+    @apply md:pt-[216px] md:pb-[104px];
 
     .auth__container {
-      @apply cy-section-container px-[16px] pb-[32px] pt-[121px] grid grid-rows-2 grid-cols-1;
-      @apply sm:pt-[220px] sm:pb-[104px] sm:px-[40px];
-      @apply lg:px-[156px] lg:grid-rows-1 lg:grid-cols-2;
+      box-shadow: 4px 4px 32px 0px #171310;
+      @apply pt-[32px] w-[80%] md:w-[510px];
+      @apply flex flex-col;
+      @apply bg-[#25211E] rounded-[8px];
 
       .auth-signup__form-container,
       .auth-login__form-container,
       .auth-verification__form-container {
-        @apply flex flex-col gap-[24px];
-        @apply p-[16px];
-        @apply sm:w-[480px] sm:mx-auto sm:p-[24px];
-        @apply lg:w-[unset] lg:mx-[unset] lg:p-[40px];
+        @apply flex flex-col gap-[8px] px-[32px] pb-[24px];
 
-        .auth__form-title {
-          @apply text-gradient-gold text-[40px] font-[700];
-          @apply sm:text-[48px];
+        .auth__form-header {
+          @apply mb-[32px] text-[18px] leading-[normal];
+
+          .auth__form-title {
+            @apply text-[#fff];
+          }
+
+          .auth__form-subtitle {
+            @apply text-[#8B8682];
+
+            span {
+              @apply text-[#fff] font-[500];
+            }
+          }
+        }
+
+        .auth__form-action-btns-container {
+          @apply flex flex-col pt-[32px];
         }
       }
 
-      .auth__input-label-container {
-        @apply flex flex-col text-[#8B8682] gap-[8px];
+      .auth__form-bottom-btn {
+        border-top: 1px solid #3b3530;
+        @apply flex items-center justify-center py-[16px];
+        @apply text-[#fff] text-center leading-[200%];
+      }
 
-        .auth__label {
-          @apply px-[4px];
-        }
+      .auth__input {
+        @apply bg-[#211C18] text-[#fff] py-[15px] px-[12px];
+        @apply rounded-[4px] border-solid border-[1px] border-[#2C2520] outline-none;
+      }
 
-        .auth__input {
-          @apply bg-[#272320] py-[12px] px-[24px];
-          @apply rounded-[8px] border-solid border-[1px] border-[#39322C] outline-none;
-        }
+      .auth__form-error-text {
+        @apply text-[#FF624C] py-[15px] px-[12px];
       }
     }
   }

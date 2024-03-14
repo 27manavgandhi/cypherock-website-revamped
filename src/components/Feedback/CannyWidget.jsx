@@ -35,10 +35,12 @@ export const CannyWidget = () => {
   const [signupDetails, setSignupDetails] = useState({
     email: '',
     name: '',
-    password: ''
+    password: '',
+    comfirmPassword: ''
   });
-  const [showVerificationScreen, setShowVerificationScreen] = useState(false);
   const [otp, setOTP] = useState('');
+  const [authMode, setAuthMode] = useState('login');
+  const [error, setError] = useState('');
 
   async function handleLogin(type) {
     try {
@@ -73,11 +75,12 @@ export const CannyWidget = () => {
           ) {
             throw new Error();
           }
-          setShowVerificationScreen(true);
+          setAuthMode('otpVerification');
         } else {
           redirectToCanny(data.data.token);
         }
       } else if (type === 'signup') {
+        if (signupDetails.password !== signupDetails.comfirmPassword) return;
         const response = await fetch('http://localhost:8080/auth/signup', {
           method: 'POST',
           body: JSON.stringify(signupDetails),
@@ -103,7 +106,7 @@ export const CannyWidget = () => {
         if (sendOTPResponse.status !== 200 && sendOTPResponse.status !== 201) {
           throw new Error();
         }
-        setShowVerificationScreen(true);
+        setAuthMode('otpVerification');
       } else if (type === 'verify') {
         const response = await fetch('http://localhost:8080/auth/verify', {
           method: 'POST',
@@ -130,140 +133,171 @@ export const CannyWidget = () => {
   return (
     <section className="auth__wrapper">
       <div class="auth__container">
-        {showVerificationScreen ? (
-          <div className="auth-verification__form-container">
-            <h2 className="auth__form-title">Account Verification</h2>
-            <div className="auth__input-label-container">
-              <label htmlFor="auth-verification__otp" className="auth__label">
-                OTP
-              </label>
+        {authMode === 'otpVerification' ? (
+          <>
+            <div className="auth-verification__form-container">
+              <div className="auth__form-header">
+                <h2 className="auth__form-title">Verify your email</h2>
+                <h3 className="auth__form-subtitle">
+                  Enter OTP sent to{' '}
+                  <span>{loginDetails.email || signupDetails.email}</span>
+                </h3>
+              </div>
               <input
                 className="auth__input"
                 name="otp"
                 type="text"
-                id="auth-verification__otp"
+                placeholder="Enter OTP"
                 value={otp}
                 onChange={e => setOTP(e.target.value)}
               />
+              {error ? <p className="auth__form-error-text">{error}</p> : null}
+              <div className="auth__form-action-btns-container">
+                <button
+                  disabled={otp.length !== 6}
+                  onClick={() => handleLogin('verify')}
+                  className="cy-btn cy-btn-primary"
+                >
+                  <span>Verify</span>
+                </button>
+                <button className="auth__form-secondary-action-btn">
+                  Cancel
+                </button>
+              </div>
             </div>
             <button
-              disabled={otp.length !== 6}
-              onClick={() => handleLogin('verify')}
-              className="cy-btn cy-btn-secondary"
+              className="auth__form-bottom-btn"
+              onClick={() => setAuthMode('login')}
             >
-              <span>Verify</span>
+              Didn't receive OTP? Resend
             </button>
-          </div>
-        ) : (
+          </>
+        ) : authMode === 'signup' ? (
           <>
             <div className="auth-signup__form-container">
-              <h2 className="auth__form-title">Signup</h2>
-              <div className="auth__input-label-container">
-                <label htmlFor="auth-signup__name" className="auth__label">
-                  Name
-                </label>
-                <input
-                  className="auth__input"
-                  name="name"
-                  type="text"
-                  id="auth-signup__name"
-                  value={signupDetails.name}
-                  onChange={e =>
-                    setSignupDetails(prev => ({
-                      ...prev,
-                      name: e.target.value
-                    }))
-                  }
-                />
+              <div className="auth__form-header">
+                <h2 className="auth__form-title">Signup</h2>
               </div>
-              <div className="auth__input-label-container">
-                <label htmlFor="auth-signup__email" className="auth__label">
-                  Email
-                </label>
-                <input
-                  className="auth__input"
-                  name="email"
-                  type="text"
-                  id="auth-signup__email"
-                  value={signupDetails.email}
-                  onChange={e =>
-                    setSignupDetails(prev => ({
-                      ...prev,
-                      email: e.target.value
-                    }))
-                  }
-                />
+
+              <input
+                className="auth__input"
+                name="name"
+                type="text"
+                placeholder="Full name"
+                value={signupDetails.name}
+                onChange={e =>
+                  setSignupDetails(prev => ({
+                    ...prev,
+                    name: e.target.value
+                  }))
+                }
+              />
+              <input
+                className="auth__input"
+                name="email"
+                type="text"
+                placeholder="Email"
+                value={signupDetails.email}
+                onChange={e =>
+                  setSignupDetails(prev => ({
+                    ...prev,
+                    email: e.target.value
+                  }))
+                }
+              />
+              <input
+                className="auth__input"
+                name="password"
+                type="text"
+                placeholder="Password"
+                value={signupDetails.password}
+                onChange={e =>
+                  setSignupDetails(prev => ({
+                    ...prev,
+                    password: e.target.value
+                  }))
+                }
+              />
+              <input
+                className="auth__input"
+                name="confirmPassword"
+                type="text"
+                placeholder="Confirm Password"
+                value={signupDetails.comfirmPassword}
+                onChange={e =>
+                  setSignupDetails(prev => ({
+                    ...prev,
+                    comfirmPassword: e.target.value
+                  }))
+                }
+              />
+              {error ? <p className="auth__form-error-text">{error}</p> : null}
+              <div className="auth__form-action-btns-container">
+                <button
+                  onClick={() => handleLogin('signup')}
+                  className="cy-btn cy-btn-primary"
+                >
+                  <span>Sign Up</span>
+                </button>
               </div>
-              <div className="auth__input-label-container">
-                <label htmlFor="auth-signup__password" className="auth__label">
-                  Password
-                </label>
-                <input
-                  className="auth__input"
-                  name="password"
-                  type="text"
-                  id="auth-signup__password"
-                  value={signupDetails.password}
-                  onChange={e =>
-                    setSignupDetails(prev => ({
-                      ...prev,
-                      password: e.target.value
-                    }))
-                  }
-                />
-              </div>
-              <button
-                onClick={() => handleLogin('signup')}
-                className="cy-btn cy-btn-secondary"
-              >
-                <span>Signup</span>
-              </button>
             </div>
+            <button
+              className="auth__form-bottom-btn"
+              onClick={() => setAuthMode('login')}
+            >
+              Already have an account? Log in
+            </button>
+          </>
+        ) : (
+          <>
             <div className="auth-login__form-container">
-              <h2 className="auth__form-title">Login</h2>
-              <div className="auth__input-label-container">
-                <label htmlFor="auth-login__email" className="auth__label">
-                  Email
-                </label>
-                <input
-                  className="auth__input"
-                  name="email"
-                  type="text"
-                  id="auth-login__email"
-                  value={loginDetails.email}
-                  onChange={e =>
-                    setLoginDetails(prev => ({
-                      ...prev,
-                      email: e.target.value
-                    }))
-                  }
-                />
+              <div className="auth__form-header">
+                <h2 className="auth__form-title">Login</h2>
               </div>
-              <div className="auth__input-label-container">
-                <label htmlFor="auth-login__password" className="auth__label">
-                  Password
-                </label>
-                <input
-                  className="auth__input"
-                  name="password"
-                  type="text"
-                  id="auth-login__password"
-                  value={loginDetails.password}
-                  onChange={e =>
-                    setLoginDetails(prev => ({
-                      ...prev,
-                      password: e.target.value
-                    }))
-                  }
-                />
+
+              <input
+                className="auth__input"
+                name="email"
+                type="text"
+                placeholder="Email"
+                value={loginDetails.email}
+                onChange={e =>
+                  setLoginDetails(prev => ({
+                    ...prev,
+                    email: e.target.value
+                  }))
+                }
+              />
+
+              <input
+                className="auth__input"
+                name="password"
+                type="text"
+                placeholder="Password"
+                value={loginDetails.password}
+                onChange={e =>
+                  setLoginDetails(prev => ({
+                    ...prev,
+                    password: e.target.value
+                  }))
+                }
+              />
+              {error ? <p className="auth__form-error-text">{error}</p> : null}
+              <div className="auth__form-action-btns-container">
+                <button
+                  onClick={() => handleLogin('login')}
+                  className="cy-btn cy-btn-primary"
+                >
+                  <span>Login</span>
+                </button>
               </div>
-              <button
-                onClick={() => handleLogin('login')}
-                className="cy-btn cy-btn-secondary"
-              >
-                <span>Login</span>
-              </button>
             </div>
+            <button
+              className="auth__form-bottom-btn"
+              onClick={() => setAuthMode('signup')}
+            >
+              Need an account? Sign up
+            </button>
           </>
         )}
       </div>
