@@ -662,22 +662,37 @@ const faqs = [
 
 const videos = [
   {
+    title: 'How to Set Up the Cypherock X1 Hardware Wallet?',
+    embedLink: 'https://www.youtube.com/embed/4AE--wk3XT4?si=M0anshFNgl5sMRZq'
+  },
+  {
+    title: 'How to Create Wallet in Cypherock X1 Hardware Wallet?',
+    embedLink: 'https://www.youtube.com/embed/yPDq_6RXbG4?si=-_lgLRnDhhB-y06f'
+  },
+  {
+    title: 'How to Import Wallet in Cypherock X1 Hardware Wallet?',
+    embedLink: 'https://www.youtube.com/embed/A1XqisIRbS0?si=Nrh9TXE7BPloGt_b'
+  },
+  {
+    title: 'How to Add Coins/Tokens in Cypherock X1 Hardware Wallet',
+    embedLink: 'https://www.youtube.com/embed/GrHQfiQ65XU?si=BD7lTwXLR6U4ujVk'
+  },
+  {
+    title: 'How to Receive Tokens in Cypherock X1 Hardware Wallet?',
+    embedLink: 'https://www.youtube.com/embed/kJpfP6gOPts?si=2MtP6Xt-WIfW3nc_'
+  },
+  {
+    title: 'How to Send Tokens Using the Cypherock X1 Hardware Wallet?',
+    embedLink: 'https://www.youtube.com/embed/_IBA1tGPfmQ?si=HxBYkpn_4IQFF0M1'
+  },
+  {
     title:
-      'Tom & Jerry | A Bit of Fresh Air! | Classic Cartoon Compilation | @WB Kids',
-    embedLink: 'https://www.youtube.com/embed/5oH9Nr3bKfw?si=kNNHHV8hOnXQVvJ5'
+      'How to Interact With DApps & Manage DeFi Positions Using Cypherock X1 and WalletConnect',
+    embedLink: 'https://www.youtube.com/embed/R0g35dKjRtI?si=hfdvmoEA6zFVLScm'
   },
   {
-    title: 'The UNFAIR GAME! | Mr Bean | Cartoons for Kids | WildBrain Kids',
-    embedLink: 'https://www.youtube.com/embed/7g-i-k3BYmQ?si=TwuCGngKNmoHPDd-'
-  },
-  {
-    title:
-      'Pink Panther Saves The Environment | 40 Minute Compilation | Pink Panther & Pals',
-    embedLink: 'https://www.youtube.com/embed/MglGt-9ETPk?si=veRIUnIjvbuG0Mqd'
-  },
-  {
-    title: 'The Alliance | Ben 10 Classic | Cartoon Network',
-    embedLink: 'https://www.youtube.com/embed/59aB0WuehB0?si=B8mmdI_G6qVC95BQ'
+    title: 'How to Contact Cypherock X1 Support?',
+    embedLink: 'https://www.youtube.com/embed/Za_DMeqXi9c?si=oX32cW8nf5a_qTY0'
   }
 ];
 
@@ -945,7 +960,11 @@ export default function Tutorial() {
                   />
                 </button>
               </div>
-              <a className="cy-btn cy-btn-secondary">
+              <a
+                target="_blank"
+                href="https://www.youtube.com/@CypherockWallet"
+                className="gs__tutorials-btn"
+              >
                 <span>Check other tutorials</span>
               </a>
             </div>

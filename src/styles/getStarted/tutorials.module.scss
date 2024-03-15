@@ -74,5 +74,14 @@
         }
       }
     }
+
+    .gs__tutorials-btn {
+      @apply bg-[#282626] px-[32px] py-[18px] border-[1px] border-solid border-[#D8B871] rounded-[4px];
+        @apply hover:no-underline;
+
+        span {
+          @apply text-gradient-gold font-[500] text-[14px];
+        }
+    }
   }
 }
