@@ -7,27 +7,25 @@
 
     .cysync-hero__section {
       @apply cy-section-container flex flex-col items-center justify-center gap-[56px];
-      @apply lg:flex-row lg:gap-[24px];
+      @apply gap-[104px];
 
       .cysync-hero__content-container {
         @apply flex flex-col items-center;
-        @apply lg:items-start;
 
         .cysync-hero__title {
           @apply text-[40px] text-center font-[700] text-gradient-gold mb-[8px] leading-[normal];
-          @apply lg:text-left lg:text-[52px];
+          @apply lg:text-[52px];
         }
 
         .cysync-hero__subtitle {
           @apply text-[24px] text-center font-[500] text-gradient-silver mb-[48px] leading-[normal];
-          @apply lg:text-left lg:text-[32px];
+          @apply lg:text-[32px];
         }
 
         .cysync-hero__app-features-list {
           @apply flex flex-col gap-[8px] mb-[72px];
           @apply text-[16px] text-[#8B8682] leading-[normal];
           @apply sm:items-center;
-          @apply lg:items-start;
 
           li {
             @apply flex items-center gap-[16px];
@@ -37,19 +35,11 @@
         .cy-btn-secondary {
           @apply w-full sm:w-fit;
         }
-
-        .cysync-hero__supported-platforms-text {
-          @apply text-[16px] text-[#8B8682] text-center leading-[200%] mt-[16px] leading-[normal];
-          @apply lg:text-left;
-
-          span {
-            @apply text-[#fff];
-          }
-        }
       }
 
       .cysync-hero__section-img {
-        @apply max-w-[min(100%,500px)];
+        @apply translate-x-[-5%] max-w-[min(100%,500px)];
+        @apply lg:max-w-[800px];
       }
     }
   }
