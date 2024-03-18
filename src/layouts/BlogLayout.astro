@@ -50,17 +50,25 @@ const { frontmatter: meta, url } = Astro.props;
             )
           }
           <div class="blog__date-read-container">
-            <span>{meta.date}</span>
+            <!--<span>{meta.date}</span>-->
             <span class="bullet"></span>
             <span>{meta.readTime} min read</span>
-            <span class="bullet"></span>
+            <!--<span class="bullet"></span>-->
           </div>
         </div>
       </div>
       <div class="container-fluid"></div>
-      <div>
-        <img class="blog__hero-image" alt={meta.title} src={meta.heroImage} />
-      </div>
+      {
+        meta.heroImage ? (
+          <div>
+            <img
+              class="blog__hero-image"
+              alt={meta.title}
+              src={meta.heroImage}
+            />
+          </div>
+        ) : null
+      }
 
       <div class={'blog-content'}>
         <div>

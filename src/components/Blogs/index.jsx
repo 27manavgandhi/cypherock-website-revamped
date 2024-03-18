@@ -7,11 +7,13 @@ export default function Blogs({ posts }) {
   React.useEffect(() => {
     let dates = [];
 
-    posts.forEach((post, index) => {
-      const { frontmatter: meta } = post;
-      const datex = meta.date + ' 00:00:00';
-      dates.push([index, new Date(datex)]);
-    });
+    posts
+      .filter(post => !post.frontmatter.hideListing)
+      .map((post, index) => {
+        const { frontmatter: meta } = post;
+        const datex = meta.date + ' 00:00:00';
+        dates.push([index, new Date(datex)]);
+      });
 
     dates.sort(function (a, b) {
       return b[1] - a[1];
@@ -82,12 +84,12 @@ export default function Blogs({ posts }) {
                         </div>
                         <div className="post-details">
                           <div className="blog-date-and-readtime">
-                            <p className="post-text">{meta.date}</p>
+                            {/*<p className="post-text">{meta.date}</p>*/}
                             <span className="bullet" />
                             <p className="post-text">
                               {meta.readTime} min read
                             </p>
-                            <span className="bullet" />
+                            {/*<span className="bullet" />*/}
                           </div>
                           <p className="post-text">-{meta.creator}</p>
                         </div>
