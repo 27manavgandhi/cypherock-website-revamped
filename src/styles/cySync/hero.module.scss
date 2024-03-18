@@ -1,8 +1,8 @@
 @layer components {
   .cysync-hero__section-wrapper {
     @apply bg-[linear-gradient(90deg,#16120F_0.23%,#1F1915_99.82%)];
-    @apply pt-[232px] pb-[40px] px-[32px];
-    @apply sm:px-[40px] sm:pb-[104px];
+    @apply pt-[144px] pb-[40px] px-[32px];
+    @apply sm:pt-[188px] sm:px-[40px] sm:pb-[104px];
     @apply lg:pt-[232px] lg:px-[156px];
 
     .cysync-hero__section {
@@ -38,7 +38,7 @@
       }
 
       .cysync-hero__section-img {
-        @apply translate-x-[-5%] max-w-[min(100%,500px)];
+        @apply translate-x-[-5%] max-w-[min(100%,500px)] mb-[-10%];
         @apply lg:max-w-[800px];
       }
     }

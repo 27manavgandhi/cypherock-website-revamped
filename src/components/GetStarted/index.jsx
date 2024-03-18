@@ -962,7 +962,7 @@ export default function Tutorial() {
               </div>
               <a
                 target="_blank"
-                href="https://www.youtube.com/@CypherockWallet"
+                href="https://www.youtube.com/playlist?app=desktop&list=PL0db5IfQ4iyo7GxBtFVBxxvanAngjdjLn"
                 className="gs__tutorials-btn"
               >
                 <span>Check other tutorials</span>
