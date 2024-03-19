@@ -45,7 +45,8 @@ const keyHighlights = [
     <div class="cysync-multiple-wallets__cards-container">
       {
         keyHighlights.map(({ title, desc, imgSrc }) => (
-          <div class="cysync-multiple-wallets__card">
+          // @ts-ignore
+          <div key={title} class="cysync-multiple-wallets__card">
             <img
               class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--desktop"
               src={imgSrc.desktop}

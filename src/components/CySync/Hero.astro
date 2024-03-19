@@ -17,7 +17,8 @@ const appFeatures = [
       <ul class="cysync-hero__app-features-list">
         {
           appFeatures.map(feature => (
-            <li>
+            // @ts-ignore
+            <li key={feature}>
               <img src="/assets/images/cysync/check.png" alt="" /> {feature}
             </li>
           ))
