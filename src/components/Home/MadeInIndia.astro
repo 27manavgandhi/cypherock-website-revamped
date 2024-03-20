@@ -1,7 +1,16 @@
 ---
+import geoip from 'geoip-lite';
+const { lookup } = geoip;
+
+const details = lookup(Astro.clientAddress);
+const toShow = details?.country === 'IN';
 ---
 
-<div class="made-in-india__section-wrapper" id="made-in-india__section-wrapper">
+<div
+  class="made-in-india__section-wrapper"
+  id="made-in-india__section-wrapper"
+  style={{ display: toShow ? 'block' : 'none' }}
+>
   <section class="made-in-india__wrapper">
     <img src="/assets/images/home/lion.png" />
     <div class="made-in-india__text-container">
@@ -25,21 +34,3 @@
     class="made-in-india__tiranga-img made-in-india__tiranga-img--laptop"
   />
 </div>
-
-<script>
-  fetch('https://ipinfo.io/json?token=ce6fe4c124a94f')
-    .then(response => response.json())
-    .then(data => {
-      showContentBasedOnIP(data.country);
-    });
-
-  function showContentBasedOnIP(country: string) {
-    const madeInIndiaSection = document.getElementById(
-      'made-in-india__section-wrapper'
-    );
-
-    if (madeInIndiaSection && country === 'IN') {
-      madeInIndiaSection.style.display = 'block';
-    }
-  }
-</script>

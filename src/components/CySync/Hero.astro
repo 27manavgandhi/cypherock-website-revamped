@@ -1,0 +1,37 @@
+---
+const appFeatures = [
+  '3000+ digital assets supported',
+  'Multi wallet support',
+  'Use your favorite dapps through WalletConnect',
+  'Manage other hardware & software wallets you use with the same app'
+];
+---
+
+<div class="cysync-hero__section-wrapper">
+  <section class="cysync-hero__section">
+    <div class="cysync-hero__content-container">
+      <h1 class="cysync-hero__title">CySync App</h1>
+      <h3 class="cysync-hero__subtitle">
+        The all-in-one app to manage your Crypto
+      </h3>
+      <ul class="cysync-hero__app-features-list">
+        {
+          appFeatures.map(feature => (
+            // @ts-ignore
+            <li key={feature}>
+              <img src="/assets/images/cysync/check.png" alt="" /> {feature}
+            </li>
+          ))
+        }
+      </ul>
+      <a class="cy-btn cy-btn-secondary" href="/get-started">
+        <span>Get Started</span>
+      </a>
+    </div>
+    <img
+      src="/assets/images/cysync/hero.png"
+      alt=""
+      class="cysync-hero__section-img"
+    />
+  </section>
+</div>

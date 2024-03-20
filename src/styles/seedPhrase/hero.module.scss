@@ -2,18 +2,19 @@
 
 @layer components {
   .seed-phrase-hero__section-wrapper {
+    background: linear-gradient(90deg, #1a1a1a, #1e1e1e);
     @apply flex flex-col;
   }
 
   .seed-phrase-hero__wrapper {
     @apply bg-[url('/assets/images/seed-phrase/hero-bg-mobile.png')] bg-cover bg-no-repeat bg-center;
-    @apply md:bg-[url('/assets/images/seed-phrase/hero-bg-tab.png')];
-    @apply lg:bg-[url('/assets/images/seed-phrase/hero-bg-desktop.png')];
+    @apply sm:bg-[url('/assets/images/seed-phrase/hero-bg-tab.png')];
+    @apply lg:bg-[url('/assets/images/seed-phrase/hero-bg-desktop.png')] lg:bg-contain;
 
     @apply relative overflow-hidden flex-grow flex items-start justify-center;
     @apply px-[32px] pt-[130px] pb-[390px];
     @apply sm:px-[49px] sm:pt-[210px] sm:pb-[570px] sm:h-[inherit] sm:flex-center;
-    @apply xl:px-[156px] xl:py-[204px];
+    @apply lg:px-[156px] lg:py-[204px];
   }
 
   .seed-phrase-hero__container {
@@ -24,7 +25,6 @@
   .seed-phrase-hero__text-wrapper {
     @apply flex-center flex-col;
     @apply lg:justify-start lg:items-start;
-    @apply lg:pt-[100px];
 
     @apply md:px-0;
     @apply max-w-2xl;

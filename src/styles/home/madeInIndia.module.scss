@@ -5,7 +5,7 @@
   */
 @layer components {
   .made-in-india__section-wrapper {
-    @apply hidden overflow-hidden;
+    @apply overflow-hidden;
     @apply relative;
     @apply bg-[linear-gradient(90deg,#28272A_0%,#1D1D1E_50.52%,#212121_100%)];
     @apply px-8 py-[32px];

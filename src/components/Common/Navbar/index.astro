@@ -59,9 +59,10 @@ const {
     );
     for (let x of buyNowLinks) {
       const tag = x.href.indexOf('#');
-      x.href = `${x.href.slice(0, tag)}?wt_coupon=${couponCode}${
-        tag != -1 ? x.href.slice(tag) : ''
-      }`;
+      x.href = `${x.href.slice(
+        0,
+        tag === -1 ? x.href.length : tag
+      )}?wt_coupon=${couponCode}${tag != -1 ? x.href.slice(tag) : ''}`;
     }
   }
 </script>

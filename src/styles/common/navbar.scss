@@ -35,6 +35,10 @@
       @apply text-cyTextLight no-underline;
     }
     @apply xl:mr-[56px];
+
+    label {
+      @apply lg:mb-0;
+    }
   }
 
   .nav-item:last-child {

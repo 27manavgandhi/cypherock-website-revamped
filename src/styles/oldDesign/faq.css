@@ -51,13 +51,9 @@
 
 .faq-heading__text {
   font-family: 'Lato', sans-serif;
-  font-style: normal;
   font-weight: 900;
   font-size: 70px;
-  line-height: 26px;
-  /* identical to box height, or 37% */
-
-  color: #f3f8ff;
+  color: #fff;
 }
 
 .faq-input__div {
@@ -223,6 +219,7 @@
   }
 
   .question-text {
+    margin-right: 16px !important;
     font-size: 18px !important;
   }
 
