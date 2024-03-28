@@ -244,7 +244,7 @@ Tangem Wallet supports and stores thousands of cryptocurrencies simultaneously o
 
 It supports 38 networks and has enough memory to store keys for at least a few thousand tokens. All supported networks and tokens are listed on the [support page](https://tangem.com/en/).
 
-Supporting 3000+ assets and 10 different Blockchains, Cypherock X1 already provides one of the most comprehensive ranges of support for various coins and tokens. You can find a full list on [Cypherock's coin support page](https://www.cypherock.com/coin-support). The Cypherock X1 can store thousands of assets, so there are no low memory issues here and support for other coins is on the [public roadmap](https://trello.com/b/M4hu4Kcb/cypherock-roadmap).
+Supporting 9000+ assets and 10 different Blockchains, Cypherock X1 already provides one of the most comprehensive ranges of support for various coins and tokens. You can find a full list on [Cypherock's coin support page](https://www.cypherock.com/coin-support). The Cypherock X1 can store thousands of assets, so there are no low memory issues here and support for other coins is on the [public roadmap](https://trello.com/b/M4hu4Kcb/cypherock-roadmap).
 
 Both wallets exhibit strong support for the most popular and widely used coins and networks. The EVM ecosystem is well covered on both of the wallets.
 

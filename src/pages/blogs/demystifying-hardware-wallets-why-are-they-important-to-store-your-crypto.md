@@ -48,7 +48,7 @@ Cypherock X1 leverages the power of Shamir Secret Sharing, a cryptographic metho
 
 **CySync App:**
 
-Cypherock X1 isn't just a hardware wallet; it's a comprehensive solution for managing your entire crypto kingdom. The CySync app, seamlessly integrated with Cypherock X1, allows users to track, manage, and interact with their diverse portfolio of cryptocurrencies. With support for 3000+ coins and tokens, including major players like BTC, ETH, MATIC, and DOGE, Cypherock X1 provides a versatile environment for crypto enthusiasts.
+Cypherock X1 isn't just a hardware wallet; it's a comprehensive solution for managing your entire crypto kingdom. The CySync app, seamlessly integrated with Cypherock X1, allows users to track, manage, and interact with their diverse portfolio of cryptocurrencies. With support for 9000+ coins and tokens, including major players like BTC, ETH, MATIC, and DOGE, Cypherock X1 provides a versatile environment for crypto enthusiasts.
 
 **Beyond Cold Storage:**
 

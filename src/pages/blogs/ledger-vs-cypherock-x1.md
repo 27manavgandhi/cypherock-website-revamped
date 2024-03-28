@@ -196,7 +196,7 @@ The Ledger Live companion app supports over 5,000 different cryptocurrencies. Ho
 
 This means you can only install 100 different coin apps at a time. If you have more than 100 different coins, you would have to uninstall and reinstall a few of those apps to make everything work. You can find the full list on [Ledger's coin support page](https://www.ledger.com/supported-crypto-assets).
 
-Supporting 3000+ assets and 10 different blockchains, Cypherock X1 already provides one of the most comprehensive ranges of support for various coins and tokens. You can find a full list on [Cypherock's coin support page](https://www.cypherock.com/coin-support). The Cypherock X1 can store thousands of assets, so there are no low memory issues here and support for other coins is on the [public roadmap](https://cypherock.com/roadmap).
+Supporting 9000+ assets and 10 different blockchains, Cypherock X1 already provides one of the most comprehensive ranges of support for various coins and tokens. You can find a full list on [Cypherock's coin support page](https://www.cypherock.com/coin-support). The Cypherock X1 can store thousands of assets, so there are no low memory issues here and support for other coins is on the [public roadmap](https://cypherock.com/roadmap).
 
 Both wallets exhibit strong support for the most popular and widely used coins and networks. The EVM ecosystem is well covered on both wallets.
 

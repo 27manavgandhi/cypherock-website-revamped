@@ -2,17 +2,21 @@
   @apply bg-[#150F0D] text-cyTextLight;
   @apply py-[104px] px-[156px];
 
-  .gs__faq-title {
-    font-family: 'Lato', sans-serif;
-    @apply text-[70px] font-[900] pb-[28px] mb-[61px];
-    @apply border-b-2 border-solid;
-  }
+  .gs__faq-section-container {
+    @apply cy-section-container;
 
-  .gs__faqs-container {
-    @apply mb-[104px];
-  }
+    .gs__faq-title {
+      font-family: 'Lato', sans-serif;
+      @apply text-[70px] font-[900] pb-[28px] mb-[61px];
+      @apply border-b-2 border-solid;
+    }
 
-  .gs__more-faq-btn {
-    @apply block w-fit mx-auto;
+    .gs__faqs-container {
+      @apply mb-[104px];
+    }
+
+    .gs__more-faq-btn {
+      @apply block w-fit mx-auto;
+    }
   }
 }
