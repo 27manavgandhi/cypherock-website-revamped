@@ -13,9 +13,14 @@
         @apply flex items-center gap-[16px] mb-[24px];
         @apply sm:gap-[24px];
 
-        .coin-hero__logo--mobile {
-          @apply w-[80px] h-[80px];
+        .coin-hero__logo-container--mobile {
+          @apply min-w-fit w-[80px] h-[80px] p-[12px] rounded-full border-solid border border-[#494444];
+          @apply bg-[linear-gradient(143deg,#3E3937_14.82%,#201919_86.72%)] shadow-[9px_18px_26px_0px_#050504];
           @apply lg:hidden;
+
+          img {
+            @apply w-full h-full;
+          }
         }
 
         .coin-hero__title {
@@ -25,16 +30,16 @@
         }
       }
 
-      .coin-hero__body {
+      .coin-hero__content-container {
         @apply mb-[32px];
         @apply lg:mb-[48px];
 
-        .coin-hero__body-title {
+        .coin-hero__title {
           @apply text-[20px] text-[#CCC4BE] mb-[8px];
           @apply lg:text-[28px];
         }
 
-        .coin-hero__body-desc {
+        .coin-hero__desc {
           @apply text-[16px] text-[#8B8682];
           @apply lg:text-[20px];
         }
@@ -45,9 +50,14 @@
         @apply sm:w-fit;
       }
 
-      .coin-hero__logo--desktop {
-        @apply hidden w-[300px] h-[300px];
+      .coin-hero__logo-container--desktop {
+        @apply hidden min-w-fit w-[300px] h-[300px] p-[54px] rounded-full border-solid border border-[#494444];
+        @apply bg-[linear-gradient(143deg,#3E3937_14.82%,#201919_86.72%)] shadow-[9px_18px_26px_0px_#050504];
         @apply lg:block;
+
+        img {
+          @apply w-full h-full;
+        }
       }
     }
   }
@@ -84,7 +94,7 @@
             @apply sm:px-[88px] sm:py-[24px] sm:flex-row sm:gap-[64px];
 
             .coin-about__gecko-card-coin-logo--tab {
-              @apply hidden w-[76px] h-[76px];
+              @apply hidden w-[76px] h-[76px] py-[13px] px-[16px] rounded-full bg-[#3B3735] object-contain;
               @apply sm:block;
             }
 
@@ -96,7 +106,7 @@
                 @apply sm:justify-start;
 
                 .coin-about__gecko-card-coin-logo--mobile {
-                  @apply w-[40px] h-[40px];
+                  @apply w-[40px] h-[40px] py-[5px] px-[7px] rounded-full bg-[#3B3735] object-contain;
                   @apply sm:hidden;
                 }
 
@@ -155,7 +165,7 @@
 
         .coin-about__desc-container {
           @apply flex flex-col gap-[24px];
-          @apply xl:max-w-[40%];
+          @apply xl:max-w-[45%];
 
           p {
             @apply text-[16px] text-[#8B8682];
@@ -178,7 +188,7 @@
     @apply lg:px-[156px] lg:py-[104px];
 
     .coin-cysync__section {
-      @apply cy-section-container leading-[normal];
+      @apply cy-section-container leading-[normal] text-center;
       @apply flex flex-col items-center;
 
       .coin-cysync__title {
@@ -193,7 +203,7 @@
       }
 
       .coin-cysync__cysync-app-img {
-        @apply max-w-[870px] mb-[32px];
+        @apply max-w-[min(100%,870px)] mb-[32px];
       }
 
       .coin-cysync__supported-platforms-img {
@@ -272,7 +282,7 @@
       @apply flex flex-col items-center gap-[40px];
       @apply lg:gap-[104px];
 
-      .coin-features__thumbnail {
+      .coin-features__feature-img {
         @apply w-[250px] h-[250px];
         @apply sm:w-[200px] sm:h-[200px];
         @apply lg:w-[350px] lg:h-[350px];
