@@ -1,4 +1,5 @@
 ---
+import geoip from 'geoip-lite';
 import '@styles/home/index.scss';
 import {
   testimonials1,
@@ -28,6 +29,18 @@ import BackedBy from '@components/Common/BackedBy/index.astro';
 import MadeInIndia from '@components/Home/MadeInIndia.astro';
 import Comparison from '@components/Home/Comparison.astro';
 
+const { lookup } = geoip;
+
+let toShow = false;
+await fetch('https://api64.ipify.org?format=json')
+  .then(res => res.json())
+  .then(data => {
+    const details = lookup(data.ip);
+    if (details?.country === 'IN') {
+      toShow = true;
+    }
+  });
+
 const icons = [
   {
     image: '/assets/icons/hodler/coinbase-logo.svg',
@@ -52,7 +65,7 @@ const icons = [
   <TopBanner
     bannerText="Highest rated hardware wallet in the World by Coin Bureau. <a href='https://www.coinbureau.com/review/cypherock-review/' target='_blank'>Read Review.</a>"
   />
-  <Hero />
+  <Hero toShow={toShow} />
   <InNews />
   <SecurityAudit />
   <Banner />
@@ -66,7 +79,7 @@ const icons = [
   <AUM />
   <SafestWeb3 />
   <CySync />
-  <MadeInIndia />
+  <MadeInIndia toShow={toShow} />
   <Testimonial id="third-carousel" testimonials={testimonials3} />
   <Coins />
   <Comparison />
