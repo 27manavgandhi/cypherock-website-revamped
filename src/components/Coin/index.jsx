@@ -82,7 +82,10 @@ const Coin = ({ slug }) => {
                   coins on multiple networks.
                 </p>
               </div>
-              <a className="cy-btn cy-btn-primary">
+              <a
+                className="cy-btn cy-btn-primary"
+                href="https://www.cypherock.com/product/cypherock-x1"
+              >
                 <span>Get your Cypherock X1</span>
               </a>
             </div>
@@ -201,7 +204,7 @@ const Coin = ({ slug }) => {
               alt="Supported on MacOS, Windows and Linux"
               src="/assets/images/coin/supports-mobile.svg"
             />
-            <a className="cy-btn cy-btn-secondary">
+            <a className="cy-btn cy-btn-secondary" href="/cysync">
               <span>Get Started</span>
             </a>
           </section>
