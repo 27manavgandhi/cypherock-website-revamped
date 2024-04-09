@@ -1,12 +1,12 @@
 ---
 // Old Design, need to be replaced
-import '@styles/coin/index.scss';
+import '@styles/oldDesign/app.css';
 import Layout from '@layouts/DefaultLayout.astro';
 
 import Coin from '@components/Coin';
 const { slug } = Astro.params;
 ---
 
-<Layout>
+<Layout oldSupport={true} bg="#222427">
   <Coin slug={slug} client:load />
 </Layout>
