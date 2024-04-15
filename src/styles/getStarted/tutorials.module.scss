@@ -8,7 +8,7 @@
     @apply leading-[normal];
 
     .gs__tutorials-title {
-      @apply text-[60px] font-[500] text-gradient-gold;
+      @apply text-[60px] font-[700] text-gradient-gold;
     }
 
     .gs__tutorials-carousel {
@@ -42,13 +42,13 @@
               @apply w-[80px] h-[80px] aspect-square rounded-[50%];
 
               span {
-                @apply text-[40px] font-[700] text-gradient-silver;
+                @apply text-[48px] font-[700] text-gradient-silver;
               }
             }
 
             & > div:last-child {
               span {
-                @apply text-[40px] text-[#8B8682];
+                @apply text-[34px] text-[#8B8682];
               }
             }
           }

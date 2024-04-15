@@ -81,26 +81,22 @@ export const AssetDetails = ({ searchToken, chainBtnHandler }) => {
               <div className="coin-support-assets__nav-coin-icon-conatiner">
                 <div>Symbol</div>
               </div>
-              <div className="coin-support-assets-nav__coin-details">
-                <div className="coin-support-assets__nav-name">Token Name</div>
-                <div className="coin-support-assets__nav-desktop-btn">
-                  Chain
-                </div>
-                <div className="coin-support-assets__nav-btn">Chain</div>
-              </div>
+              <div className="coin-support-assets__nav-name">Token Name</div>
+              <div className="coin-support-assets__nav-chain">Chain</div>
             </div>
-
-            {currentCard.map((coinDetail, index) => (
-              <AssetCard
-                key={`${coinDetail.id}`}
-                coinDetail={{
-                  ...coinDetail,
-                  chain: Object.keys(coinDetail.platforms)
-                }}
-                index={index}
-                chainBtnHandler={chainBtnHandler}
-              />
-            ))}
+            <div className="coin-support-assets__coins-list-container">
+              {currentCard.map((coinDetail, index) => (
+                <AssetCard
+                  key={`${coinDetail.id}`}
+                  coinDetail={{
+                    ...coinDetail,
+                    chain: Object.keys(coinDetail.platforms)
+                  }}
+                  index={index}
+                  chainBtnHandler={chainBtnHandler}
+                />
+              ))}
+            </div>
           </div>
         </div>
         <Pagination

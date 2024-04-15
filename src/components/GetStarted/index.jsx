@@ -858,6 +858,7 @@ export default function Tutorial() {
   }
 
   const handleChange = panel => (event, newExpanded) => {
+    console.log('changing');
     setExpanded(newExpanded ? panel : false);
   };
 
@@ -985,6 +986,7 @@ export default function Tutorial() {
                 alt="cysync screen"
               />
               <img
+                className="gs__cysync-about-supported-img"
                 src="/assets/images/get-started/supported-stripe.svg"
                 alt="Supported Platforms"
               />
@@ -1045,37 +1047,28 @@ export default function Tutorial() {
                 {faqs.slice(0, 10).map((faq, index) => {
                   return (
                     faq.answer && (
-                      <Accordion
-                        square
-                        expanded={expanded === `panel${index}`}
-                        onChange={handleChange(`panel${index}`)}
-                        key={`faq-${index}`}
-                      >
-                        <AccordionSummary
+                      <div key={`faq-${index}`}>
+                        <div
                           aria-controls={`panel${index}d-content`}
                           id={`panel${index}d-header`}
                         >
-                          <Typography
-                            variant={'h5'}
-                            className={'question-text content'}
-                            component={'div'}
-                            fontSize={28}
-                            fontWeight={700}
-                          >
-                            {faq.question}
-                          </Typography>
-                          {expanded === `panel${index}` ? (
-                            <DarkCollapse style={{ fill: 'rgba(0,0,0, 0)' }} />
-                          ) : (
-                            <DarkExpand style={{ fill: 'rgba(0,0,0, 0)' }} />
-                          )}
-                        </AccordionSummary>
-                        <AccordionDetails>
-                          <Typography component={'div'}>
-                            {faq.answer}
-                          </Typography>
-                        </AccordionDetails>
-                      </Accordion>
+                          <h5 className="">{faq.question}</h5>
+                          <button onClick={handleChange(`panel${index}`)}>
+                            {expanded === `panel${index}` ? (
+                              <DarkCollapse
+                                style={{ fill: 'rgba(0,0,0, 0)' }}
+                              />
+                            ) : (
+                              <DarkExpand style={{ fill: 'rgba(0,0,0, 0)' }} />
+                            )}
+                          </button>
+                        </div>
+                        {expanded === `panel${index}` ? (
+                          <div>
+                            <p>{faq.answer}</p>
+                          </div>
+                        ) : null}
+                      </div>
                     )
                   );
                 })}

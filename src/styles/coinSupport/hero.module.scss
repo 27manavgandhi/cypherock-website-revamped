@@ -5,19 +5,18 @@
 @layer components {
   .coin-support-hero__wrapper {
     @apply hero-gradient;
-    @apply px-8 py-16 pt-[148px];
-    @apply sm:px-10 sm:py-[104px] sm:pt-[216px];
-    @apply lg:px-[156px] lg:py-[104px] lg:pt-[227px];
+    @apply px-[32px] pb-[40px] pt-[112px];
+    @apply sm:px-[40px] sm:pb-[48px] sm:pt-[152px];
+    @apply lg:px-[156px] lg:pb-[104px] lg:pt-[224px];
 
     .coin-support-hero__container {
       @apply hero-gradient h-full w-full;
-      @apply cy-section-container;
-      // @apply flex items-center flex-col justify-center;
-      // @apply sm:flex-row sm:flex-wrap;
+      @apply cy-section-container leading-[normal];
 
       .coin-support-hero__body {
         @apply flex-center flex-col;
         @apply sm:flex-between sm:flex-row sm:flex-wrap;
+        @apply lg:gap-[72px] lg:flex-nowrap;
 
         .coin-support-hero__typography {
           width: 100%;
@@ -26,41 +25,43 @@
           @apply lg:basis-3/5 lg:max-w-[665px];
 
           .coin-support-hero__subheading {
-            @apply text-[26px] sm:text-[56px] lg:text-[60px] text-gradient-gold font-bold text-center;
-            @apply sm:text-left;
-            @apply lg:text-center lg:mb-[72px];
+            @apply section-heading text-gradient-gold text-center mb-[16px];
+            @apply sm:text-left sm:mb-0;
+            @apply lg:text-center lg:mb-[48px];
           }
         }
 
         .coin-support-hero__icon {
-          @apply max-w-[160px] min-w-[212px] mt-4 mb-[48px];
-          @apply sm:basis-2/5 sm:grow sm:mt-0 sm:mb-0;
-          @apply lg:basis-2/5 lg:max-w-[385.97px];
+          @apply max-w-[213px] mb-[48px];
+          @apply sm:basis-2/5 sm:grow sm:mb-0;
+          @apply lg:max-w-[386px];
         }
 
         .coin-support-hero__input-container-mobile {
           @apply flex w-full;
-          @apply sm:mt-[64px];
+          @apply sm:mt-[32px];
           @apply lg:mt-[0px] lg:hidden;
 
           .coin-support-hero__input-box {
             color: #fff;
             @apply sm:w-full bg-[#443F36];
-            @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
+            @apply px-[16px] py-[8px] text-[14px] rounded-l-lg flex-1;
+            @apply sm:text-[16px] sm:px-[24px] sm:py-[16px];
           }
           .coin-support-hero__input-btn {
             @apply cy-btn-silver rounded-r-lg min-w-[45px] flex-center;
           }
         }
+
         .coin-support-hero__input-container {
           @apply hidden w-full;
-          @apply sm:mt-[64px];
-          @apply lg:mt-[0px] lg:flex;
+          @apply lg:flex;
 
           .coin-support-hero__input-box {
             color: #fff;
             @apply sm:w-full bg-[#443F36];
-            @apply px-[14px] py-4 text-[14px] rounded-l-lg flex-1;
+            @apply text-[16px] rounded-l-lg flex-1;
+            @apply py-[16px] px-[32px];
           }
           .coin-support-hero__input-btn {
             @apply cy-btn-silver rounded-r-lg min-w-[45px] flex-center;

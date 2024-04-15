@@ -8,16 +8,15 @@
     @apply bg-[#161616];
 
     @apply px-8 py-16;
-    @apply sm:px-10;
-    @apply lg:px-[156px] lg:py-[156px];
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px];
     .features-comparison__container {
       @apply cy-section-container;
 
       .features-comparison__title {
-        @apply text-gradient-silver text-center font-bold;
-        @apply text-[40px] mb-16;
-        @apply sm:text-[56px] sm:mb-[104px];
-        @apply lg:text-6xl;
+        @apply text-gradient-silver text-center section-heading;
+        @apply mb-16;
+        @apply sm:mb-[104px];
       }
 
       .features-comparison__image {
@@ -144,7 +143,7 @@
               @apply lg:text-[20px];
 
               strong {
-                @apply text-[#FFFFFF] mr-2;
+                @apply text-[#FFFFFF] mr-2 text-[20px];
                 @apply sm:block;
                 @apply lg:inline;
               }
