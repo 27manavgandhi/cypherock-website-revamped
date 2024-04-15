@@ -1,5 +1,4 @@
 ---
-import geoip from 'geoip-lite';
 import '@styles/home/index.scss';
 import {
   testimonials1,
@@ -8,7 +7,7 @@ import {
 } from '@content/testimonials';
 
 import Layout from '@layouts/DefaultLayout.astro';
-import Hero from '@components/Home/Hero.astro';
+import Hero from '@components/Home/Hero';
 import Banner from '@components/Home/Banner.astro';
 import Testimonial from '@components/Common/Testimonial/index.astro';
 import Video from '@components/Home/Video.astro';
@@ -26,20 +25,8 @@ import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
 import SocialBanner from '@components/Common/SocialBanner/index.astro';
 import TopBanner from '@components/Common/TopBanner/index.astro';
 import BackedBy from '@components/Common/BackedBy/index.astro';
-import MadeInIndia from '@components/Home/MadeInIndia.astro';
+import MadeInIndia from '@components/Home/MadeInIndia';
 import Comparison from '@components/Home/Comparison.astro';
-
-const { lookup } = geoip;
-
-let toShow = false;
-await fetch('https://api64.ipify.org?format=json')
-  .then(res => res.json())
-  .then(data => {
-    const details = lookup(data.ip);
-    if (details?.country === 'IN') {
-      toShow = true;
-    }
-  });
 
 const icons = [
   {
@@ -65,7 +52,7 @@ const icons = [
   <TopBanner
     bannerText="Highest rated hardware wallet in the World by Coin Bureau. <a href='https://www.coinbureau.com/review/cypherock-review/' target='_blank'>Read Review.</a>"
   />
-  <Hero toShow={toShow} />
+  <Hero client:load />
   <InNews />
   <SecurityAudit />
   <Banner />
@@ -79,7 +66,7 @@ const icons = [
   <AUM />
   <SafestWeb3 />
   <CySync />
-  <MadeInIndia toShow={toShow} />
+  <MadeInIndia client:load />
   <Testimonial id="third-carousel" testimonials={testimonials3} />
   <Coins />
   <Comparison />
