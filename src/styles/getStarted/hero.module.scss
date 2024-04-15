@@ -1,54 +1,58 @@
 .gs__hero-wrapper {
   @apply bg-[linear-gradient(103deg,#211C18_0%,#211A16_59.37%,#252219_100%)];
   @apply px-[156px] pb-[104px] pt-[calc(104px+88px)];
-  @apply grid grid-cols-2 gap-4;
 
-  .gs__hero-text-content-container {
-    @apply mb-[67px];
+  .gs__hero-container {
+    @apply cy-section-container;
+    @apply grid grid-cols-2 gap-4;
 
-    .gs__hero-title {
-      @apply text-[40px] font-bold text-cyTextLight mb-[19px];
+    .gs__hero-content-container {
+      .gs__hero-title {
+        @apply text-[40px] font-bold text-cyTextLight mb-[19px];
 
-      span {
-        @apply text-gradient-gold;
+        span {
+          @apply text-gradient-gold;
+        }
+      }
+
+      .gs__hero-subtitle {
+        @apply text-[20px] text-cyTextLight;
       }
     }
 
-    .gs__hero-subtitle {
-      @apply text-[20px] text-cyTextLight;
-    }
-  }
+    .gs__downloading-instruction-container {
+      @apply mt-[67px];
 
-  .gs__downloading-instruction-container {
-    .gs__hero-btns-container {
-      @apply flex items-center gap-[16px] mb-[38px];
+      .gs__hero-btns-container {
+        @apply flex items-center gap-[16px] mb-[38px];
 
-      .gs__hero-download-btn {
-        @apply bg-[#282626] px-[32px] py-[18px] border-[1px] border-solid border-[#D8B871] rounded-[4px];
-        @apply hover:no-underline;
+        .gs__hero-download-btn {
+          @apply bg-[#282626] px-[32px] py-[18px] border-[1px] border-solid border-[#D8B871] rounded-[4px];
+          @apply hover:no-underline;
+
+          span {
+            @apply text-gradient-gold font-[500] text-[14px];
+          }
+        }
+      }
+
+      p {
+        @apply text-[16px] font-[400] text-cyTextLight;
 
         span {
-          @apply text-gradient-gold font-[500] text-[14px];
+          @apply text-gradient-gold;
         }
       }
     }
 
-    p {
-      @apply text-[16px] font-[400] text-cyTextLight;
+    .gs__hero-video-container {
+      @apply flex items-center justify-end;
 
-      span {
-        @apply text-gradient-gold;
+      iframe,
+      video,
+      image {
+        @apply w-full max-w-[587px] aspect-[1.78];
       }
-    }
-  }
-
-  .gs__hero-video-container {
-    @apply flex items-center justify-end;
-
-    iframe,
-    video,
-    image {
-      @apply w-full max-w-[587px] aspect-[1.78];
     }
   }
 }

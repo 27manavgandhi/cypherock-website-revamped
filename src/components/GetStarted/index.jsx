@@ -867,26 +867,26 @@ export default function Tutorial() {
         <div className="tutorial-frame">
           <div className="gs__hero-wrapper">
             <div className="gs__hero-container">
-              <div className="gs__hero-text-content-container">
+              <div className="gs__hero-content-container">
                 <h1 className="gs__hero-title">
                   Congratulations on getting your new <span>Cypherock X1</span>
                 </h1>
                 <p className="gs__hero-subtitle">
                   Download the cySync desktop app to get started
                 </p>
+                <div className="gs__downloading-instruction-container">
+                  {getDownloadBtn()}
+                </div>
               </div>
-              <div className="gs__downloading-instruction-container">
-                {getDownloadBtn()}
+              <div className="gs__hero-video-container">
+                <iframe
+                  src="https://www.youtube.com/embed/JZtqlnmZtVI?si=BPL_-JdUM8ucDkNZ"
+                  title="Cypherock X1 - Unboxing"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                />
               </div>
-            </div>
-            <div className="gs__hero-video-container">
-              <iframe
-                src="https://www.youtube.com/embed/JZtqlnmZtVI?si=BPL_-JdUM8ucDkNZ"
-                title="Cypherock X1 - Unboxing"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-              />
             </div>
           </div>
           <div className="gs__tutorials-wrapper">

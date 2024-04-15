@@ -1,9 +1,9 @@
 .gs__cysync-about-wrapper {
-  @apply bg-[#000];
+  @apply bg-[#000] px-[156px] py-[164px];
   @apply text-center;
 
   .gs__cysync-about-container {
-    @apply cy-section-container px-[156px] py-[164px];
+    @apply cy-section-container;
     @apply flex flex-col items-center gap-[80px];
 
     .gs__cysync-about-title {

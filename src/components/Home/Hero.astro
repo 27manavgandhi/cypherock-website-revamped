@@ -1,9 +1,9 @@
 ---
-import geoip from 'geoip-lite';
-const { lookup } = geoip;
+export interface Props {
+  toShow: boolean;
+}
 
-const details = lookup(Astro.clientAddress);
-const toShow = details?.country === 'IN';
+const { toShow } = Astro.props;
 ---
 
 <div class="home-hero__section-wrapper">
