@@ -9,11 +9,15 @@
       @apply flex flex-col items-center justify-center;
 
       .cob-ba__secondary-title {
-        @apply text-[40px] text-[#8B8682] mb-[24px];
+        @apply text-[20px] text-[#8B8682] mb-[8px] leading-[normal];
+        @apply sm:text-[34px] sm:mb-[16px];
+        @apply lg:text-[40px];
       }
 
       .cob-ba__primary-title {
-        @apply text-[48px] text-gradient-gold font-[700] mb-[80px] leading-[normal];
+        @apply text-[26px] text-gradient-gold font-[700] mb-[48px] leading-[normal];
+        @apply sm:text-[40px];
+        @apply lg:text-[50px] lg:mb-[80px];
       }
     }
   }

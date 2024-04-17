@@ -1,8 +1,8 @@
 @layer components {
   .cysync-multiple-wallets__section-wrapper {
-    @apply bg-[#1B1918] py-[40px] px-[32px];
-    @apply sm:py-[104px] sm:px-[40px];
-    @apply lg:px-[156px];
+    @apply bg-[#1B1918] p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
 
     .cysync-multiple-wallets__section {
       @apply cy-section-container;
@@ -13,13 +13,14 @@
         @apply lg:mb-[104px];
 
         .cysync-multiple-wallets__title {
-          @apply text-[30px] font-[700] text-cyTextLight text-center mb-[24px] leading-[normal];
-          @apply sm:text-[48px];
+          @apply text-[20px] font-[700] text-cyTextLight text-center mb-[24px] leading-[normal];
+          @apply sm:text-[34px];
+          @apply lg:text-[40px];
         }
 
         .cysync-multiple-wallets__desc {
-          @apply text-[20px] text-[#8B8682] text-center leading-[normal];
-          @apply sm:text-[28px];
+          @apply text-[18px] text-[#8B8682] text-center leading-[normal];
+          @apply sm:text-[24px];
         }
       }
 
@@ -53,11 +54,13 @@
             @apply flex flex-col gap-[16px] items-center;
 
             .cysync-multiple-wallets__card-title {
-              @apply text-[24px] text-cyTextLight text-center leading-[normal] w-full;
+              @apply text-[18px] text-cyTextLight text-center leading-[normal] w-full;
+              @apply sm:text-[24px];
             }
 
             .cysync-multiple-wallets__card-desc {
-              @apply text-[20px] text-[#8B8682] text-center leading-[normal];
+              @apply text-[14px] text-[#8B8682] text-center leading-[normal];
+              @apply sm:text-[16px];
             }
           }
         }
@@ -93,6 +96,10 @@
 
         .cysync-multiple-wallets__card:nth-child(3) {
           @apply lg:col-start-4 lg:col-end-6;
+
+          .cysync-multiple-wallets__card-img {
+            @apply lg:w-full lg:grow;
+          }
         }
       }
     }

@@ -1,5 +1,5 @@
 .gs__cysync-about-wrapper {
-  @apply bg-[#000] px-[156px] py-[164px];
+  @apply bg-[#000] px-[156px] py-[104px];
   @apply text-center;
 
   .gs__cysync-about-container {
@@ -11,11 +11,15 @@
     }
 
     .gs__cysync-about-subtitle {
-      @apply text-[28px] text-cyTextLight max-w-[776px];
+      @apply text-[24px] text-cyTextLight max-w-[776px];
     }
 
     img {
-      @apply max-w-[836px] mx-auto;
+      @apply max-w-[670px] mx-auto;
+    }
+
+    .gs__cysync-about-supported-img {
+      @apply max-w-[763px];
     }
 
     .gs__cysync-sys-req-container {

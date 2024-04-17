@@ -8,7 +8,7 @@
   .resellers-list__wrapper {
     @apply bg-[linear-gradient(90deg,#16120F_0.23%,#1F1915_99.82%)];
     @apply p-[32px];
-    @apply md:p-[40px];
+    @apply sm:px-[40px] sm:py-[48px];
     @apply lg:pt-[92px] lg:pb-[64px] lg:px-[156px];
   }
 
@@ -22,9 +22,9 @@
       @apply rounded-[16px];
 
       .resellers-reseller__logo-container {
-        @apply px-[24px] py-[32px];
-        @apply lg:py-[48px];
         @apply border-solid border-b-[1px] border-[#39322C];
+        @apply px-[24px] py-[32px];
+        @apply lg:py-[48px] lg:px-[32px];
 
         img {
           @apply w-[150px] h-[50px] object-contain;
@@ -33,23 +33,28 @@
 
       .resellers-reseller__details-container {
         @apply p-[32px] flex flex-col gap-[24px];
-        @apply md:px-[24px];
+        @apply sm:px-[24px];
         @apply lg:px-[32px];
 
         .resellers-reseller__name {
-          @apply text-[20px] break-all font-bold text-cyTextLight;
-          @apply md:text-[24px];
-          @apply lg:text-[28px];
+          @apply text-[18px] break-all font-bold text-cyTextLight;
+          @apply sm:text-[20px];
+          @apply lg:text-[24px];
         }
 
         a,
         p {
-          @apply break-all text-[16px] text-[#8B8682];
-          @apply md:text-[20px];
+          @apply break-all text-[14px] text-[#8B8682];
+          @apply sm:text-[16px];
         }
 
         div {
           @apply flex items-center gap-[16px];
+
+          img {
+            @apply w-[14px] h-[16px];
+            @apply sm:w-[20px] sm:h-[22px];
+          }
         }
       }
     }

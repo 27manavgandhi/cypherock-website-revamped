@@ -6,9 +6,8 @@
     @apply cy-section-container;
 
     .gs__faq-title {
-      font-family: 'Lato', sans-serif;
-      @apply text-[70px] font-[900] pb-[28px] mb-[61px];
-      @apply border-b-2 border-solid;
+      @apply text-[30px] font-[700] text-gradient-silver pb-[16px] mb-[40px];
+      @apply border-b-2 border-solid border-[#2c2520];
     }
 
     .gs__faqs-container {

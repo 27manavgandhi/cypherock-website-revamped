@@ -10,28 +10,21 @@
     background-size: cover;
     background-position: center;
 
-    @apply px-8;
-    @apply sm:px-10;
-    @apply lg:px-[156px];
+    @apply px-[32px] pt-[78px];
+    @apply sm:px-[40px] sm:pt-[112px];
+    @apply lg:px-[156px] lg:pt-[88px];
 
     .hiw-hero__container {
-      @apply cy-section-container flex-center flex-col relative overflow-hidden py-[120px];
-      @apply md:pt-[148px] md:pb-[218px];
-      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0 lg:pt-0 lg:pb-0 lg:min-h-screen;
-
-      .hiw-hero__title-mobile {
-        @apply text-gradient-gold text-center pb-4;
-        @apply text-[26px] mb-[86px] font-bold pt-10;
-        @apply sm:hidden;
-      }
+      @apply cy-section-container relative overflow-hidden leading-[normal];
+      @apply flex-center flex-col pt-[8px];
+      @apply sm:pt-[24px] sm:pb-[218px];
+      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0 lg:py-0 lg:min-h-screen;
 
       .hiw-hero__title {
-        line-height: 73px !important;
-        @apply hidden;
-        @apply text-center pb-4;
-        @apply text-[36px] mb-[86px] font-bold pt-10;
-        @apply sm:text-[56px] sm:flex sm:flex-col;
-        @apply lg:text-6xl lg:pt-20 lg:text-left;
+        @apply text-center section-heading;
+        @apply flex flex-col mb-[24px];
+        @apply sm:mb-[86px];
+        @apply lg:pt-20 lg:text-left;
       }
 
       .hiw-hero__title-highlight {
@@ -39,11 +32,12 @@
       }
 
       .hiw-hero__title-nohighlight {
-        @apply text-cyTextLight font-normal;
+        @apply text-cyTextLight;
       }
 
       .hiw-hero__btn-container {
-        @apply w-full flex-center;
+        @apply w-full flex-center mb-[115px];
+        @apply sm:mb-[104px];
         @apply lg:justify-start;
 
         a,

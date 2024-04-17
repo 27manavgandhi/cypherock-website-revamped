@@ -6,16 +6,15 @@
 @layer components {
   .hiw-security__wrapper {
     @apply bg-cyBackground-dark;
-    @apply px-8 py-[104px];
-    @apply sm:px-10 sm:py-[104px];
-    @apply lg:px-[156px] lg:py-[104px];
+    @apply px-[32px] py-[104px];
+    @apply sm:px-[40px];
+    @apply lg:px-[156px];
 
     .hiw-security__container {
-      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+      @apply cy-section-container flex-center flex-col relative overflow-hidden leading-[normal];
 
       .hiw-security__title {
-        @apply text-cyTextLight text-center font-bold;
-        @apply text-h2 mb-20;
+        @apply text-cyTextLight text-center section-heading mb-[82px];
       }
 
       .hiw-security__cards-container {
@@ -24,9 +23,9 @@
 
         .hiw-security-card__container {
           @apply bg-[#201F1B] text-cyTextLight rounded-lg;
-          @apply px-4 py-8 mb-4 w-full;
-          @apply sm:px-8 sm:py-8;
-          @apply lg:flex lg:items-stretch lg:justify-between lg:flex-col lg:mr-4 lg:mb-0;
+          @apply px-[16px] py-[32px] mb-[16px] w-full;
+          @apply sm:px-[32px] sm:py-[32px];
+          @apply lg:flex lg:items-stretch lg:justify-between lg:flex-col lg:mr-[16px] lg:mb-0;
 
           &:last-child {
             @apply mb-0;
@@ -38,11 +37,14 @@
           }
 
           .hiw-security-card__title {
-            @apply text-[28px] mb-6 font-bold;
+            @apply text-[18px] mb-[24px] font-bold;
+            @apply sm:text-[24px];
+            @apply lg:text-[30px];
           }
 
           .hiw-security-card__description {
-            @apply text-[#ABABAB] text-[22px] mb-6;
+            @apply text-[#ABABAB] text-[14px] mb-[24px];
+            @apply sm:text-[16px];
           }
 
           .hiw-security-card__link-container {
@@ -50,7 +52,7 @@
             @apply bg-[#32302B] flex-between w-full rounded-lg;
             @apply w-full;
             // @apply first:md:w-fit;
-            @apply p-4;
+            @apply p-[16px] sm:px-[32px];
 
             .hiw-security-card__link-icon {
               @apply w-[32px] h-[32px] mr-6;
@@ -71,26 +73,27 @@
 
       .hiw-security__more-container {
         @apply text-cyTextLight;
-        @apply px-8;
+        @apply px-[32px];
 
         .hiw-security__more-title-container {
-          @apply sm:flex sm:items-center sm:mb-6;
+          @apply sm:flex sm:items-center sm:mb-[24px];
           @apply lg:justify-center;
 
           .hiw-security__more-title-icon {
-            @apply mb-6 h-[24px] w-auto;
-            @apply sm:mr-6 sm:mb-0;
+            @apply mb-[24px] h-[24px] w-auto;
+            @apply sm:mr-[24px] sm:mb-0;
           }
 
           .hiw-security__more-title {
-            @apply text-[28px] font-bold mb-6;
-            @apply sm:mb-0;
+            @apply text-[18px] font-bold mb-6;
+            @apply sm:mb-0 sm:text-[24px];
+            @apply lg:text-[30px];
           }
         }
 
         .hiw-security__more-description {
-          @apply text-[#A9A39A] text-[28px];
-          @apply sm:text-center;
+          @apply text-[#A9A39A] text-[18px];
+          @apply sm:text-center sm:text-[24px];
         }
       }
     }

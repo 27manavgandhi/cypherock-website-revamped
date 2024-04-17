@@ -6,31 +6,26 @@
 @layer components {
   .hiw-seedless__wrapper {
     @apply bg-[#1E1E1E];
-    @apply px-8 py-[104px];
-    @apply sm:px-10 sm:py-[104px];
-    @apply lg:px-[156px] lg:py-[104px];
+    @apply px-[32px] py-[104px];
+    @apply sm:px-[40px];
+    @apply lg:px-[156px];
 
     .hiw-seedless__container {
-      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+      @apply cy-section-container flex-center flex-col relative overflow-hidden leading-[normal];
 
       .hiw-seedless__heading-container {
         @apply mb-[104px];
 
-        .hiw-seedless__heading-title--lg-scr {
-          @apply hidden;
-          @apply text-gradient-silver font-bold text-center;
-          @apply text-[48px] mb-6;
-          @apply sm:block;
-        }
-
-        .hiw-seedless__heading-title--sm-scr {
-          @apply sm:hidden;
-          @apply text-gradient-silver font-bold text-center;
-          @apply text-[48px] mb-6;
+        .hiw-seedless__heading-title {
+          @apply text-gradient-silver section-heading text-center;
+          @apply mb-[24px];
+          @apply lg:max-w-[85%];
         }
 
         .hiw-seedless__heading-subtitle {
-          @apply text-[#B7B0AB] text-[28px] text-center;
+          @apply text-[#B7B0AB] text-[18px] text-center;
+          @apply sm:text-[24px];
+          @apply lg:max-w-[90%];
         }
       }
 
@@ -40,8 +35,8 @@
 
         .hiw-seedless-card__container {
           @apply flex flex-col mr-auto;
-          @apply mb-[90px];
-          @apply lg:w-full lg:flex-row lg:justify-between lg:items-center lg:max-w-[inherit] lg:mr-0;
+          @apply mb-[91px];
+          @apply lg:w-full lg:flex-row lg:justify-between lg:items-center lg:max-w-[inherit] lg:mr-0 lg:mb-[104px];
 
           &:last-child {
             @apply mb-0;
@@ -49,9 +44,9 @@
 
           .hiw-seedless-card__index {
             @apply block text-gradient-gold font-bold;
-            @apply text-[48px] mb-10;
-            @apply sm:mb-16;
-            @apply lg:hidden lg:mb-8;
+            @apply text-[20px] mb-[40px];
+            @apply sm:text-[34px] sm:mb-[64px];
+            @apply lg:hidden;
           }
 
           .hiw-seedless-card__content {
@@ -59,35 +54,36 @@
             @apply lg:order-1 lg:w-[50%] lg:mr-4;
 
             .hiw-seedless-card__index {
-              @apply hidden;
+              @apply hidden text-[40px] mb-[32px];
               @apply lg:block;
             }
 
             .hiw-seedless-card__title {
               @apply text-gradient-silver font-bold;
-              @apply text-[36px] mb-6;
-              @apply sm:text-[40px];
+              @apply text-[26px] mb-[24px];
+              @apply sm:text-[24px];
+              @apply lg:text-[30px];
             }
 
             .hiw-seedless-card__description {
-              @apply text-[#EEE8DB] text-[20px];
-              @apply sm:text-[28px];
+              @apply text-[#EEE8DB] text-[14px];
+              @apply sm:text-[16px];
 
               .hiw-seedless-card__description-link {
-                @apply underline text-gradient-gold decoration-[#FEDD8F];
+                @apply text-gradient-gold decoration-[#FEDD8F];
               }
             }
 
             .hiw-seedless-card__action-link {
-              @apply text-cyTextLight text-[20px] underline;
-              @apply sm:text-[28px];
+              @apply text-cyTextLight text-[14px];
+              @apply sm:text-[16px];
             }
           }
 
           .hiw-seedless-card__image-container {
-            @apply order-1 w-full h-auto mb-10;
-            @apply sm:mb-16;
-            @apply lg:order-2 lg:w-[40%] lg:mb-0 lg:max-w-[500px];
+            @apply order-1 w-full h-auto max-w-[500px] mb-[40px];
+            @apply sm:mb-[64px];
+            @apply lg:order-2 lg:w-[40%] lg:mb-0;
 
             .hiw-seedless-card__image--lg-scr {
               @apply hidden;
