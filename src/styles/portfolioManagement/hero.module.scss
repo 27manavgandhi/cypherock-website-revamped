@@ -3,13 +3,14 @@
 @layer components {
   .portfolio-mng-hero__section-wrapper {
     @apply flex flex-col h-[inherit];
+    @apply leading-[normal];
   }
 
   .portfolio-mng-hero__wrapper {
     @apply hero-gradient relative overflow-hidden flex-grow flex items-start justify-center;
-    @apply px-4 py-[104px] pt-[120px];
-    @apply sm:px-20 sm:h-[inherit] sm:flex-center;
-    @apply xl:px-[156px] xl:pt-[204px];
+    @apply px-[32px] pb-[104px] pt-[120px];
+    @apply sm:px-[40px] sm:pb-[48px] sm:h-[inherit] sm:flex-center;
+    @apply lg:px-[156px] lg:pb-[104px] lg:pt-[204px];
   }
 
   .portfolio-mng-hero__container {
@@ -21,24 +22,25 @@
     @apply flex-center flex-col;
     @apply lg:justify-start lg:items-start;
 
-    @apply md:px-0;
+    @apply sm:px-0;
     @apply lg:max-w-lg;
   }
 
   .portfolio-mng-hero__text-container {
     @apply text-cyTextLight text-center z-[1] px-[32px];
-    @apply md:px-[40px];
+    @apply sm:px-[40px];
     @apply lg:text-left lg:px-0;
 
     @apply mb-9;
-    @apply md:mb-[72px];
+    @apply sm:mb-[72px];
   }
 
   .portfolio-mng-hero__text-1 {
     @apply font-bold;
 
-    @apply text-[26px] mb-[32px];
-    @apply md:text-[48px];
+    @apply text-[26px] mb-[16px];
+    @apply sm:text-[40px] sm:mb-[32px];
+    @apply lg:text-[50px];
 
     .portfolio-mng-hero__text_hlt {
       @apply text-gradient-gold;
@@ -50,15 +52,15 @@
 
   .portfolio-mng-hero__text-2 {
     @apply font-normal text-[#CCC4BE];
-    @apply text-[20px];
-    @apply md:text-[22px];
+    @apply text-[14px];
+    @apply sm:text-[16px];
   }
 
   .portfolio-mng-hero__btn_container {
     @apply flex-center flex-col z-[1] px-[32px];
     @apply w-full;
     @apply sm:flex-row sm:w-fit;
-    @apply md:px-0;
+    @apply sm:px-0;
   }
 
   .portfolio-mng-hero__btn_1 {
@@ -77,7 +79,7 @@
 
   .portfolio-mng-hero__device-image--sm-scr {
     @apply w-screen max-w-[unset];
-    @apply md:mt-[-10%];
+    @apply sm:mt-[-10%];
     @apply lg:hidden;
   }
 

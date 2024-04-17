@@ -12,7 +12,7 @@
     @apply relative overflow-hidden flex-grow flex items-start justify-center bg-cover bg-center bg-[url('/assets/images/home/hero-bg-mobile.png')];
     @apply px-4 pt-[123px] pb-[390px];
     @apply sm:bg-[url('/assets/images/home/hero-bg-tab.png')];
-    @apply sm:px-20 sm:pt-[104px] sm:pb-[660px] sm:h-[inherit] sm:flex-center;
+    @apply sm:px-[40px] sm:pt-[104px] sm:pb-[660px] sm:h-[inherit] sm:flex-center;
     @apply lg:bg-[url('/assets/images/home/hero-bg.png')] lg:py-[280px];
     @apply xl:px-[156px];
   }
@@ -31,22 +31,18 @@
   }
 
   .home-hero__text-container {
-    @apply text-cyTextLight text-center z-[1] max-w-[613px];
-    @apply lg:text-left;
-
-    @apply mb-9;
+    @apply text-cyTextLight text-center z-[1] mb-[32px];
     @apply md:mb-[72px];
+    @apply lg:max-w-[613px] lg:text-left;
   }
 
   .home-hero__text-1 {
-    @apply text-gradient-gold font-bold text-[36px];
-
-    @apply mb-4;
-    @apply sm:text-[52px];
+    @apply text-gradient-gold section-heading mb-[16px];
   }
 
   .home-hero__text-2 {
-    @apply text-[28px];
+    @apply text-[18px];
+    @apply sm:text-[24px];
   }
 
   .home-hero__btn_container {
@@ -59,8 +55,8 @@
   .home-hero__btn_1 {
     @apply text-center;
 
-    @apply mb-4 w-full;
-    @apply sm:mr-6 sm:mb-0 sm:w-fit;
+    @apply mb-[24px] w-full;
+    @apply sm:mr-[24px] sm:mb-0 sm:w-fit;
   }
 
   .home-hero__btn_2 {
@@ -82,6 +78,16 @@
     @apply text-cyTextLight absolute bottom-0 left-1/2 -translate-x-1/2 items-center gap-4 w-max pb-4 text-[14px];
     @apply sm:text-[22px] sm:gap-8 sm:pb-[40px];
     @apply lg:pb-[48px] lg:gap-4 lg:text-[28px];
+
+    img:first-of-type {
+      @apply max-w-[60px];
+      @apply sm:max-w-[120px];
+    }
+
+    img:last-of-type {
+      @apply max-w-[40px];
+      @apply sm:max-w-[80px];
+    }
   }
 }
 
