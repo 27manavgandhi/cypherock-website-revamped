@@ -46,7 +46,13 @@ const resellersList = [
     location: 'Hong Kong',
     url: 'https://store.trend.hk/products/cypherock-x1-hardware-wallet/',
     logoSrc: '/assets/images/resellers/trend-hk.png'
-  }
+  },
+  {
+    name: 'Nayeem Rezvan',
+    location: 'Bangladesh',
+    url: 'https://store.nayeemrezvan.com/product/cypherock-x1-crypto-hardware-wallet/',
+    logoSrc: '/assets/images/resellers/nayeem-rezvan.jpeg'
+  },
 ];
 
 export function ResellersList() {
