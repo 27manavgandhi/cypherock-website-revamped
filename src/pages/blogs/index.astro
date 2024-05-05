@@ -5,8 +5,14 @@ import allSeo from '@utils/seo';
 import Layout from '@layouts/DefaultLayout.astro';
 
 import Blogs from '@components/Blogs';
+import * as fs from "node:fs";
 
-const posts = (await Astro.glob('./*.md?(x)')).map(elem => {
+function getFileCreationDate({file}) {
+  const stats = fs.statSync(file);
+  return stats.birthtime; // You can also use stats.birthtimeMs for milliseconds
+}
+
+const posts = (await Astro.glob('./*.md?(x)')).sort((a, b) => getFileCreationDate(b) - getFileCreationDate(a)).map(elem => {
   return {
     frontmatter: elem.frontmatter,
     url: elem.url

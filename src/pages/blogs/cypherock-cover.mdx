@@ -4,6 +4,7 @@ title: "Cypherock Cover"
 description: "Cypherock Cover is an upcoming non-custodial, non-KYC, censorship-resistant hardware-based security service offered by Cypherock that allows recovery of digital assets in two of the most frequent unintended situations in which the user may lose her assets - PIN loss and death."
 date: 'February 26, 2024'
 readTime: 7
+heroImage: '/assets/images/blogs/cypherock-cover/hero.jpg'
 creator: 'Team Cypherock'
 creatorImg: '/assets/images/personalities/cypherock.png'
 hideListing: true
@@ -32,7 +33,7 @@ import { Box, Text, Heading, Image } from 'rebass';
   }}
 >
   Cypherock Cover is an upcoming non-custodial, non-KYC, censorship-resistant hardware-based security service offered by Cypherock that allows recovery of digital assets in two of the most frequent unintended situations in which the user may lose her assets - PIN loss and death.
-  
+
   Cypherock Cover plans to launch in Q2 2024.
 </Text>
 
@@ -54,22 +55,22 @@ import { Box, Text, Heading, Image } from 'rebass';
   }}
 >
   Self-custody is imperative to web3's success. Today, centralized exchanges secure a staggering amount of assets, and there exists a fundamental belief that these exchanges will eventually succumb to the same set of bureaucratic processes and regulations already present in the banking industry. This would make finance enabled through web3 not much different than finance enabled through traditional banking.
-  
+
   For self-custody to succeed, it is necessary to address and solve Crypto loss. Hardware wallets, considered today's gold standard for self-custodying a wide variety of digital assets, still fall short in safeguarding against various ways a user may lose her assets - including wallet backup compromise, physical attack, insider attack, and even human death.
-  
+
   To solve the Crypto loss problem, Rohan Agarwal & Vipul Saini established Cypherock in 2021 and launched its next-gen hardware vault, Cypherock X1, in private beta in 2022. By leveraging state-of-the-art Shamir's Secret Sharing technology, Cypherock X1 can split the Cryptocurrency private key into 5 Cryptographic parts, each stored on tamper-proof hardware further protected by a user-set PIN. The user needs any two but at least two out of the five to authorize a transaction. Since the parts never permanently reside in the same place, the resistance against theft vastly surpasses that of classic single-point-of-failure wallets.
-  
+
   Because Cypherock X1 stores private keys in a decentralized manner, it uniquely solves many issues around key management present in other single-point-of-failure wallets:
-  
+
   <ol>
     <li>
-        Physical Attacks - Making any system 100% secure is impossible. The only way to ensure optimal security is by increasing the cost of attacking the system, making it financially unfeasible for the hacker. Current wallets store private keys in one place, so if a physical attack(1) compromises the system, the private keys also become compromised. Cypherock X1 addresses this by never permanently storing the private keys in one location. 
+        Physical Attacks - Making any system 100% secure is impossible. The only way to ensure optimal security is by increasing the cost of attacking the system, making it financially unfeasible for the hacker. Current wallets store private keys in one place, so if a physical attack(1) compromises the system, the private keys also become compromised. Cypherock X1 addresses this by never permanently storing the private keys in one location.
     </li>
     <li>
         Seed phrase backup compromise - Currently, users must create a wallet backup in the form of a 12 or 24-word seed phrase, exposing the private keys on a piece of paper. Even if a user's wallet is offline and safe from hackers, the digital assets can be easily compromised through this seed phrase. The recent Lastpass hack(2), which compromised users' Crypto assets through a seed phrase, demonstrated this vulnerability. Users either attempt to make multiple copies of the seed phrase, increasing the theft probability, or split it and distribute it into different locations, increasing loss chances. Cypherock X1 eliminates the need for backing up the seed phrase, making it extremely difficult for users to lose the private keys. As long as the user has two out of the five parts and remembers the PIN she set, her digital assets are always accessible.
     </li>
     <li>
-        Insider attack - Despite decentralized networks tending to be trustless, users ultimately still  trusts the wallet provider. An insider attack could occur if a malicious actor within the wallet company pushes a malicious software update that performs an unauthorized transaction or worse, extracts the private keys. To make the wallet more trustless and protect against insider attacks, X1 cards, once shipped, are never upgradable. Since the X1 vault never permanently stores the complete private keys, executing an insider attack becomes extremely difficult. Additionally, the X1 vault is open source, and <a href="https://walletscrutiny.com/hardware/cypherockx1/" target="_blank">WalletScrutiny</a> scrutinizes its firmware builds. 
+        Insider attack - Despite decentralized networks tending to be trustless, users ultimately still  trusts the wallet provider. An insider attack could occur if a malicious actor within the wallet company pushes a malicious software update that performs an unauthorized transaction or worse, extracts the private keys. To make the wallet more trustless and protect against insider attacks, X1 cards, once shipped, are never upgradable. Since the X1 vault never permanently stores the complete private keys, executing an insider attack becomes extremely difficult. Additionally, the X1 vault is open source, and <a href="https://walletscrutiny.com/hardware/cypherockx1/" target="_blank">WalletScrutiny</a> scrutinizes its firmware builds.
     </li>
   </ol>
 </Text>
@@ -86,7 +87,7 @@ import { Box, Text, Heading, Image } from 'rebass';
     To prevent Crypto loss due to human death, the industry has explored multiple approaches over the years, none of which have proven widely adoptable so far:
     <ol>
         <li>
-            On-chain inheritance protocol - Attempts at solving the problem on-chain, specifically on blockchains that support smart contracts, have so far been futile due to the high learning curve for the nominee and the lack of a homogeneous solution that works for all of the user's digital assets. 
+            On-chain inheritance protocol - Attempts at solving the problem on-chain, specifically on blockchains that support smart contracts, have so far been futile due to the high learning curve for the nominee and the lack of a homogeneous solution that works for all of the user's digital assets.
         </li>
         <li>
             Seed phrase in a legal will - Many users today write down their seed phrase in their will and assign a nominee as the rightful owner, but the risks are too high for this to be a viable solution. The biggest risk is the lawyer compromising the assets.
@@ -172,7 +173,7 @@ import { Box, Text, Heading, Image } from 'rebass';
   }}
 >
   Due to Cypherock X1's architecture, the user is not required to back up the seed phrase separately. This eliminates the need to store the seed phrase securely in traditional wallets, replacing it with just the PIN. However, in the worst case, a user may still forget the PIN. In the current state, the user may back up the PIN separately, which remains an exponentially safer option than backing up a seed phrase. If someone steals the PIN, he must still physically locate 2 out of the 5 hardware components, whereas if he steals the seed phrase, it results in a total compromise of the assets.
-  
+
   For an optimal experience, it is imperative to solve both forgotten PIN and inheritance problems. The digital asset recovery should then meet the following requirements:
 
   <ol>
@@ -384,7 +385,7 @@ import { Box, Text, Heading, Image } from 'rebass';
   }}
 >
   Today, the industry has no simple and secure solution for self-custodial inheritance: When a user stops engaging with their digital assets, whether due to absence, injury, or death (physical or digital), their digital assets become inaccessible unless they made some complex arrangements with a seed phrase ahead of time. Cypherock solves this problem with the estate recovery feature.
-  
+
   Estate Recovery is an extended version of the PIN recovery process. Here is a high-level overview of how estate recovery will work in Cypherock Cover:
 
   <ol>
@@ -473,7 +474,7 @@ import { Box, Text, Heading, Image } from 'rebass';
         Even if the user switches either the X1 vault or the X1 cards, as long as the seed phrase is the same, she will be able to edit the recovery setup.
     </li>
     <li>
-        The user will be able to customize certain elements of the recovery setup. She will be able to set the reminder time & recovery setup years. She will also be able to define up to two nominees. Nominee #2 receives the encrypted message 3 months after nominee #1 receives it, which allows nominee #1 to take precedence in estate recovery but still ensures recovery in case nominee #1 is also deceased. Additionally, the user can also define an executor as part of the setup who does not have any financial stake but can be assigned as a helper by the user in the estate recovery process for the nominee. 
+        The user will be able to customize certain elements of the recovery setup. She will be able to set the reminder time & recovery setup years. She will also be able to define up to two nominees. Nominee #2 receives the encrypted message 3 months after nominee #1 receives it, which allows nominee #1 to take precedence in estate recovery but still ensures recovery in case nominee #1 is also deceased. Additionally, the user can also define an executor as part of the setup who does not have any financial stake but can be assigned as a helper by the user in the estate recovery process for the nominee.
     </li>
     <li>
         If the user's cySync app is reset, the user will be able to edit the estate recovery setup details by recalling the encrypted message #2 from the Cypherock server. To ensure that the right person has recalled this encrypted message #2, Cyphrock will rely on digital signatures done by the user through a private key derived from the wallet seed phrase.
