@@ -17,11 +17,11 @@ import Features from '@components/SeedPhrase/Features/index.astro';
 import SafestWeb3 from '@components/SeedPhrase/SafestWeb3/index.astro';
 import WalletTransactions from '@components/SeedPhrase/WalletTransactions/index.astro';
 import AirGapped from '@components/SeedPhrase/AirGapped/index.astro';
-import BackedBy from '@components/Common/BackedBy/index.astro';
 import WorksWith from '@components/Common/WorksWith/index.astro';
 import BuyNowBackup from '@components/Common/BuyNowBackup/index.astro';
 import InNews from '@components/Common/InNews/index.astro';
 import Banner from '@components/Home/Banner.astro';
+import Comparison from '@components/SeedPhrase/Comparison.astro';
 
 const usecases = [
   {
@@ -48,7 +48,7 @@ const usecases = [
   <Features />
   <Testimonial id="third-carousel" testimonials={testimonials3} />
   <SafestWeb3 />
+  <Comparison />
   <WalletTransactions />
-  <BackedBy />
   <BuyNowBackup />
 </Layout>

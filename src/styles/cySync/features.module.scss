@@ -1,0 +1,61 @@
+@layer components {
+  .cysync-features__feature-container-wrapper {
+    @apply py-[32px] px-[40px];
+    @apply sm:py-[48px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cysync-features__feature-container {
+      @apply cy-section-container;
+      @apply flex flex-col items-center justify-center gap-[24px];
+      @apply lg:flex-row;
+
+      .cysync-features__feature-content-container {
+        @apply flex flex-col items-center;
+        @apply lg:items-start;
+
+        .cysync-features__feature-heading {
+          @apply text-[20px] font-[700] text-cyTextLight text-center mb-[16px] leading-[normal];
+          @apply sm:text-[34px];
+          @apply lg:text-[40px] lg:text-left;
+        }
+
+        .cysync-features__feature-desc {
+          @apply text-[18px] text-center text-[#8B8682] leading-[normal];
+          @apply sm:text-[24px];
+          @apply lg:text-left;
+        }
+
+        .cy-btn-secondary {
+          @apply w-full sm:w-fit mt-[72px];
+        }
+      }
+
+      .cysync-features__feature-img-container {
+        @apply order-first lg:order-[unset];
+      }
+
+      .cysync-features__feature-img-container,
+      .cysync-features__feature-content-container {
+        @apply lg:basis-[100%];
+      }
+    }
+  }
+
+  .cysync-features__walletconnect-container-wrapper {
+    @apply bg-[#22201E];
+
+    .cysync-features__feature-img-container {
+      @apply lg:max-w-[588px];
+    }
+  }
+
+  .cysync-features__realtime-notification-container-wrapper {
+    @apply bg-[#282624] p-[32px];
+    @apply sm:py-[48px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cysync-features__feature-img-container {
+      @apply lg:max-w-[500px];
+    }
+  }
+}

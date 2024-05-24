@@ -1,0 +1,21 @@
+.gs__faq-wrapper {
+  @apply bg-[#150F0D] text-cyTextLight;
+  @apply py-[104px] px-[156px];
+
+  .gs__faq-section-container {
+    @apply cy-section-container;
+
+    .gs__faq-title {
+      @apply text-[30px] font-[700] text-gradient-silver pb-[16px] mb-[40px];
+      @apply border-b-2 border-solid border-[#2c2520];
+    }
+
+    .gs__faqs-container {
+      @apply mb-[104px];
+    }
+
+    .gs__more-faq-btn {
+      @apply block w-fit mx-auto;
+    }
+  }
+}

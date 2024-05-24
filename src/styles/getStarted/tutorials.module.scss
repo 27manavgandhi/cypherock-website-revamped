@@ -1,0 +1,88 @@
+.gs__tutorials-wrapper {
+  @apply bg-[#171410];
+  @apply px-[156px] py-[104px];
+
+  .gs__tutorials-container {
+    @apply cy-section-container;
+    @apply flex flex-col items-center gap-[56px];
+    @apply leading-[normal];
+
+    .gs__tutorials-title {
+      @apply text-[60px] font-[700] text-gradient-gold;
+    }
+
+    .gs__tutorials-carousel {
+      @apply h-[885px] w-full relative;
+
+      .gs__tutorials-carousel-nav-btns {
+        @apply flex items-center justify-center bg-[rgba(255,255,255,0.16)] absolute z-[99];
+        @apply w-[48px] h-[48px] aspect-square rounded-[50%];
+      }
+
+      .gs__tutorials-carousel-nav-btns:first-child {
+        @apply left-[-40px] top-[50%] translate-x-[-100%] translate-y-[100%];
+      }
+
+      .gs__tutorials-carousel-nav-btns:last-child {
+        @apply right-[-40px] top-[50%] translate-x-[100%] translate-y-[100%];
+      }
+
+      .gs__tutorials-carousel-items-container {
+        @apply h-[inherit] w-full relative overflow-hidden;
+
+        .gs__tutorials-video-card {
+          @apply flex flex-col items-center gap-[56px];
+          @apply absolute top-0 left-0 right-0;
+
+          .gs__tutorials-video-card-header {
+            @apply flex items-center gap-[40px] py-[24px];
+
+            & > div:first-child {
+              @apply flex items-center justify-center bg-[#2E2821];
+              @apply w-[80px] h-[80px] aspect-square rounded-[50%];
+
+              span {
+                @apply text-[48px] font-[700] text-gradient-silver;
+              }
+            }
+
+            & > div:last-child {
+              span {
+                @apply text-[34px] text-[#8B8682];
+              }
+            }
+          }
+
+          .gs__tutorials-video-iframe-container {
+            @apply w-full h-[675px];
+          }
+        }
+
+        .gs__tutorials-video-card {
+          @apply transition-all translate-x-[0%];
+        }
+
+        .gs__tutorials-video-card--prev {
+          @apply translate-x-[-100%];
+        }
+
+        .gs__tutorials-video-card--next {
+          @apply translate-x-[100%];
+        }
+
+        .gs__tutorials-video-card--hidden {
+          @apply hidden;
+        }
+      }
+    }
+
+    .gs__tutorials-btn {
+      @apply bg-[#282626] px-[32px] py-[18px] border-[1px] border-solid border-[#D8B871] rounded-[4px];
+      @apply hover:no-underline;
+
+      span {
+        @apply text-gradient-gold font-[500] text-[14px];
+      }
+    }
+  }
+}

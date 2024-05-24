@@ -1,0 +1,23 @@
+@layer components {
+  .cysync-coin-supported__section-wrapper {
+    background: url("/assets/images/cysync/coin-supported-bg.png") no-repeat center, #0F0D0D;
+    @apply py-[104px] px-[40px] bg-auto;
+    @apply lg:px-[156px] lg:bg-cover;
+
+    .cysync-coin-supported__section {
+        @apply cy-section-container flex flex-col items-center py-[40px];
+        @apply text-center;
+
+      .cysync-coin-supported__title {
+        @apply text-[20px] font-[700] text-[#fff] leading-[normal] mb-[24px];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px];
+      }
+
+      .cysync-coin-supported__subtitle {
+        @apply text-[18px] text-[#8B8682] mb-[56px] leading-[normal];
+        @apply sm:text-[24px];
+      }
+    }
+  }
+}

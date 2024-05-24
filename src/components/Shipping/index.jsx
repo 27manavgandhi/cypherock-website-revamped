@@ -46,7 +46,7 @@ export default function Shipping() {
                   <div className="definition-heading">
                     SHIPMENT PROCESSING TIME
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Once an order is created, it will usually be processed
                     within 2-3 business days. Orders placed over the weekend
                     will be dispatched on Mondays. Orders placed over the
@@ -55,12 +55,12 @@ export default function Shipping() {
                     Cypherock's warehouse.
                   </div>
                   <div className="definition-sub__heading">SHIPPING RATES</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Below are the estimated delivery time and shipment costs for
                     some countries. Detailed shipping charges for your order
                     will be calculated and displayed at checkout.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     If your country is not listed above and can't be found at
                     checkout, please contact us by email on{' '}
                     <span style={{ color: '#E0B36A' }}>
@@ -68,7 +68,7 @@ export default function Shipping() {
                     </span>{' '}
                     for further assistance.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     <table className="shipping-rates-table">
                       <tr>
                         <th>Shipment method</th>
@@ -92,7 +92,7 @@ export default function Shipping() {
                       </tr>
                     </table>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     * The estimated delivery time and shipment cost may vary
                     according to different situations. Please go to the checkout
                     page for the most accurate rate.
@@ -100,15 +100,16 @@ export default function Shipping() {
                   <div className="definition-sub__heading">
                     CUSTOM DUTIES AND TAXES
                   </div>
-                  <div className="privacy-info">
-                    Please note that SafePal is not responsible for any customs
-                    and taxes applied to your order. All fees imposed during or
-                    after shipping are the responsibility of the customer
-                    (tariffs, taxes, etc.). Please pay attention to the status
-                    of your package and assist in customs clearance in time.
+                  <div className="privacy-info-content">
+                    Please note that Cypherock is not responsible for any
+                    customs and taxes applied to your order. All fees imposed
+                    during or after shipping are the responsibility of the
+                    customer (tariffs, taxes, etc.). Please pay attention to the
+                    status of your package and assist in customs clearance in
+                    time.
                   </div>
                   <div className="definition-sub__heading">DAMAGES</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     If you received a defective product, please get in touch
                     with us by submitting a request for further assistance.
                     Please go through our{' '}
@@ -122,7 +123,7 @@ export default function Shipping() {
                   <div className="definition-sub__heading">
                     SHIPMENT NOTIFICATIONS AND ORDER TRACKING
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Once an order is created, there will be two separate emails
                     sent to the customer’s mailbox at different stages:
                   </div>
@@ -149,19 +150,19 @@ export default function Shipping() {
                       confirmation email.
                     </span>
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     * Please make sure to leave the correct email to us, or you
                     may not receive the confirmation email.
                   </div>
 
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     To make sure the package is delivered to the correct address
                     on time, please carefully examine if you have entered the
                     correct address and phone number before submitting the
                     order. Make sure you fill in a contact number that is
                     accessible in case of missing delivery calls.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     After the order is submitted, a tracking number will be
                     updated to your email. Please pay close attention to the
                     status of your package and reach out to us if you notice

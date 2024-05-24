@@ -4,27 +4,67 @@ import coinDetail from './coinData.json';
 import axios from 'axios';
 
 export const CoinSupportHero = () => {
-  const [inputFeild, setInputFeild] = useState('');
+  const [inputField, setInputField] = useState('');
   const [searchToken, setSearchToken] = useState(coinDetail);
   const loggerTimeoutID = useRef(null);
 
   const chainBtnHandler = value => {
-    setInputFeild(value);
+    setInputField(value);
   };
   const inputHandler = value => {
-    setInputFeild(value);
+    setInputField(value);
   };
 
   useEffect(() => {
-    const data = coinDetail.filter(
-      coin =>
-        coin.symbol.toLowerCase().includes(inputFeild.toLowerCase()) ||
-        coin.name.toLowerCase().includes(inputFeild.toLowerCase()) ||
-        coin.chain.toLocaleLowerCase().includes(inputFeild.toLowerCase())
+    if (!inputField.length) {
+      setSearchToken(coinDetail);
+      return;
+    }
+    const query = inputField.toLowerCase();
+    const results = [];
+    for (let i = 0; i < coinDetail.length; i++) {
+      const coin = coinDetail[i];
+      const weightage = {
+        symbol: 0,
+        name: 0,
+        chain: 0
+      };
+      if (coin.symbol.toLowerCase().includes(query)) {
+        weightage.symbol = (query.length / coin.symbol.length) * 100;
+      }
+      if (coin.name.toLowerCase().includes(query)) {
+        weightage.name = (query.length / coin.name.length) * 100;
+      }
+      const allChains = Object.keys(coin.platforms);
+      const matchingChain = allChains.find(chain =>
+        chain.toLowerCase().includes(query)
+      );
+      if (matchingChain) {
+        weightage.chain = (query.length / matchingChain.length) * 100;
+      }
+      const totalWeightage = Object.values(weightage).reduce(
+        (acc, num) => acc + num,
+        0
+      );
+      if (totalWeightage) {
+        results.push({
+          ...coin,
+          weightage: { ...weightage, total: totalWeightage }
+        });
+      }
+    }
+    const sortedResults = results.sort(
+      (a, b) =>
+        (b.weightage.symbol === 100 || b.weightage.name === 100
+          ? Number.MAX_SAFE_INTEGER
+          : b.weightage.symbol * 3 + b.weightage.name * 2 + b.weightage.chain) -
+        (a.weightage.symbol === 100 || a.weightage.name === 100
+          ? Number.MAX_SAFE_INTEGER
+          : a.weightage.symbol * 3 + a.weightage.name * 2 + a.weightage.chain)
     );
-    logOnTelegram(inputFeild.toLowerCase());
-    setSearchToken(data);
-  }, [inputFeild]);
+    logOnTelegram(query);
+    setSearchToken(sortedResults);
+  }, [inputField]);
 
   const logOnTelegram = async text => {
     try {
@@ -33,18 +73,15 @@ export const CoinSupportHero = () => {
         loggerTimeoutID.current = null;
       }
       loggerTimeoutID.current = setTimeout(() => {
+        const botID = '6874882723:AAEXGWZn5ZDgB3PGcL97RzQnKNP9fmjRZT8';
+        const chatID = '-1002115787488';
         if (text.trim().length) {
-          axios.get(
-            `https://api.telegram.org/bot${
-              null || '6874882723:AAEXGWZn5ZDgB3PGcL97RzQnKNP9fmjRZT8'
-            }/sendMessage`,
-            {
-              params: {
-                text,
-                chat_id: null || '-1002115787488'
-              }
+          axios.get(`https://api.telegram.org/bot${botID}/sendMessage`, {
+            params: {
+              text,
+              chat_id: chatID
             }
-          );
+          });
         }
       }, 1000);
     } catch (err) {
@@ -63,7 +100,7 @@ export const CoinSupportHero = () => {
                 <input
                   className="coin-support-hero__input-box"
                   placeholder="Search your favourite tokens"
-                  value={inputFeild}
+                  value={inputField}
                   onChange={e => inputHandler(e.target.value)}
                 />
                 <button className="coin-support-hero__input-btn">
@@ -78,7 +115,7 @@ export const CoinSupportHero = () => {
               <input
                 className="coin-support-hero__input-box"
                 placeholder="Search your favourite tokens"
-                value={inputFeild}
+                value={inputField}
                 onChange={e => inputHandler(e.target.value)}
               />
               <button className="coin-support-hero__input-btn">

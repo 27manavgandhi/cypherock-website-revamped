@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev --host",
     "start": "node server.js",
-    "build": "astro build",
+    "build": "cross-env NODE_OPTIONS=--max-old-space-size=8192 astro build",
     "preview": "astro preview",
     "astro": "astro",
     "lint": "eslint . --fix",
@@ -44,8 +44,10 @@
     "xml-formatter": "^2.6.1"
   },
   "devDependencies": {
+    "@types/geoip-lite": "^1.4.4",
     "@types/react": "^18.0.23",
     "@typescript-eslint/parser": "^5.38.1",
+    "cross-env": "^7.0.3",
     "eslint": "^8.24.0",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-astro": "^0.19.0",

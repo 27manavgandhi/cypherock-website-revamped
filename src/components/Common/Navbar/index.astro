@@ -58,7 +58,11 @@ const {
       'a[href^="https://www.cypherock.com/product/cypherock-x1"]'
     );
     for (let x of buyNowLinks) {
-      x.href = `${x.href}?wt_coupon=${couponCode}`;
+      const tag = x.href.indexOf('#');
+      x.href = `${x.href.slice(
+        0,
+        tag === -1 ? x.href.length : tag
+      )}?wt_coupon=${couponCode}${tag != -1 ? x.href.slice(tag) : ''}`;
     }
   }
 </script>

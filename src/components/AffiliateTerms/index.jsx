@@ -33,7 +33,7 @@ export default function AffiliateTerms() {
               </div>
               <div className="privacy-row">
                 <div className="privacy-item">
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     HODL Tech Pvt. Ltd. ("Company", "we", "us", "our")
                     manufactures and sells the Cypherock X1 hardware wallet. We
                     hereby grant to approved third parties ("Affiliate", "you",
@@ -42,7 +42,7 @@ export default function AffiliateTerms() {
                     traffic to our website through graphical or textual HTML
                     links (Referral Link).
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     To enter the Program, the Affiliate acknowledges acceptance
                     of the Program's Terms and Conditions by signing up for an
                     Affiliate account at{' '}
@@ -53,7 +53,7 @@ export default function AffiliateTerms() {
                     alongside an email that contains a link that they can share
                     containing the Affiliate Code.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The Company will provide you with specific Referral Codes
                     and Links to link products, pages, and other marketing
                     content. The management of Links and Codes will be through{' '}
@@ -65,12 +65,12 @@ export default function AffiliateTerms() {
                     purchases via your Links and Codes, and also manage your
                     payout details ("Affiliate Dashboard", "dashboard")
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The Affiliate is entitled to the Affiliate Reward. The
                     Affiliate shall have no claims to any additional
                     compensation.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The Company offers this affiliate program (the{' '}
                     <strong>"Affiliate Program"</strong>) through which an
                     approved third party (the <strong>"Affiliate"</strong>) may
@@ -81,7 +81,7 @@ export default function AffiliateTerms() {
                     Company's website or such other website as designated by the
                     Company (the <strong>"Site"</strong>).
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     By having (i) filled the relevant bank account details and
                     (ii) signing up and agreeing to the Affiliate Conditions
                     online, the Affiliate acknowledges and agrees that: (a) they
@@ -89,7 +89,7 @@ export default function AffiliateTerms() {
                     agree to be bound by all of the Affiliate Conditions with
                     immediate effect.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     This Agreement shall apply only to Affiliates who accept the
                     Terms and Conditions. Only Affiliates who accept this
                     Agreement may participate in the Program. If there is any
@@ -99,7 +99,7 @@ export default function AffiliateTerms() {
                     Affiliate Program, their data - Name, Email, Code/Links and
                     Bank Account Details will be removed from Social Snowball.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     The Affiliate Conditions shall be a binding agreement
                     between the Affiliate and HOLD Tech Pvt. Ltd., and the
                     Company reserves the right to update the Affiliate
@@ -113,7 +113,7 @@ export default function AffiliateTerms() {
                     amendments, changes, or updates, by continuing to
                     participate in the Affiliate Program.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     Capitalized terms that are not defined in the Affiliate
                     Conditions shall have the same meaning as in the Terms and
                     Conditions.
@@ -121,7 +121,7 @@ export default function AffiliateTerms() {
                   <div className="definition-sub__heading">
                     1. Affiliate Rewards
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) The Affiliate Reward is a flat commission fee of $25.
                     The Affiliate Reward is only eligible for first time
                     transactions for users. If a user has purchased a Cypherock
@@ -133,10 +133,10 @@ export default function AffiliateTerms() {
                     the program. Details of program changes and termination can
                     be found in section 3 under Amendments and Termination.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ii) The payout threshold is $100.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iii) If a user clicks on the Link, and then concludes the
                     purchase/payment procedures of the Products on the Site (the
                     "Transaction"), the Affiliate shall be entitled to receive
@@ -147,13 +147,13 @@ export default function AffiliateTerms() {
                     reason, as per the Cypherock Refund Policy, the Affiliate
                     will not receive the Affiliate Reward.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iv) A Confirmed Sale occurs when a Referred Visitor (i)
                     purchases Company goods or services, (ii) does not cancel
                     the order within fifteen (15) days, (iii) does not request a
                     refund and (iv) is purchasing a product for the first time.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (v) The Payout will occur between the 1-5th of every month.
                     Payouts will only occur if the Affiliate satisfies the
                     conditions of the payout threshold. Once a payout has been
@@ -164,7 +164,7 @@ export default function AffiliateTerms() {
                     delay from the date the Affiliate fulfilled the conditions
                     under the Affiliate Conditions.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (vi) If the Affiliate wants to quit the Cypherock Affiliate
                     program, and the Affiliate does not meet the payout
                     threshold, the Affiliate will not be eligible for the
@@ -172,7 +172,7 @@ export default function AffiliateTerms() {
                     remain active for 1 month before the referral code and the
                     account is deleted from the Cypherock Affiliate program.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (vii) No Rewards will be paid for (a) invalid Transactions
                     or Transaction carried out by automated methods, robots, or
                     any other activities conducted by machine other than a
@@ -183,14 +183,14 @@ export default function AffiliateTerms() {
                     as irregular, false or high-risk at Cypherock's sole
                     discretion.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (viii) The Affiliate is solely responsible for the payment
                     of all taxes relating to the Rewards.
                   </div>
                   <div className="definition-sub__heading">
                     2. Affiliate Obligations
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) The Affiliate agrees to check the email provided to the
                     Company on a regular basis to keep updated with developments
                     regarding the company and the Affiliate Program, as well as
@@ -198,7 +198,7 @@ export default function AffiliateTerms() {
                     purposes of marketing in accordance to the Company's
                     branding guidelines.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ii) Each party agrees not to use the other's proprietary
                     materials in any manner that is disparaging, misleading,
                     obscene, or that otherwise portrays the party in a negative
@@ -208,44 +208,44 @@ export default function AffiliateTerms() {
                     respective rights, and no right, title, or interest is
                     transferred to the other.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iii) The Affiliate agrees to not publish or operate any
                     website, explicitly or implied, that resembles our website
                     nor design your website in a manner that leads customers to
                     believe you are the Company or an affiliated business of the
                     Company.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iv) The Affiliate agrees to not commit fraud or submit fake
                     transactions.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (v) The Affiliate agrees to not use spam, adware and/or
                     malware to promote Company products.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (vi) The Affiliate agrees to not steal traffic from, or
                     interfere in any way with, other Affiliates.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (vii) The Affiliate agrees to comply with all applicable
                     laws and regulations with respect to the Affiliate's website
                     content and activities related to this Program and our
                     Company.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (viii) The Affiliate agrees that the Company may record the
                     Affiliate's sales statistics and other information provided
                     by the Affiliate during registration. The Company will take
                     reasonable steps to maintain the confidentiality of the
                     information.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ix) The Affiliate agrees to provide, on request, all
                     necessary information about the Affiliate's promotional
                     activities regarding the Affiliate Program.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (x) We may monitor your website to determine if you are
                     following the Terms and Conditions of this Agreement. We may
                     notify you of any changes to your site that we feel should
@@ -253,18 +253,18 @@ export default function AffiliateTerms() {
                     make the changes we feel are necessary, we reserve the right
                     to terminate your participation in the Affiliate Program.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xi) The Affiliate must be above the age of 18 and must be
                     of full legal capacity under the laws applicable to the
                     Affiliate to participate in the Affiliate Program.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xii) The Affiliate must not use the Company's brand name,
                     name, or typos in the "From" address line, and all e-mail
                     from the Affiliate correspondence must contain the
                     Affiliate's email addresses.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xiii) The Affiliate shall not bid for search engine traffic
                     using the terms "Cypherock", "Cypherock X1", "Cypherock
                     Wallet" or similar keywords, or any misspellings of them.
@@ -274,27 +274,27 @@ export default function AffiliateTerms() {
                     characters, wrong character sequences, and where the wrong
                     key is pressed.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xiv) The Affiliate shall not place Links on Search Engine
                     Advertising platforms such as Adwords or Bing. Affiliates
                     must ensure that websites on which they placed links in
                     remain below the Company's own paid search ads at all times
                     on Search Engine Advertising platforms.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xv) Affiliate is not allowed to place Links on couponing or
                     cashback sites. Affiliate must not purchase the Company's
                     products through any Links in order to try getting a
                     discount/retro-commission.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xvi) The Affiliate shall not use, build, or repurpose any
                     website that has a similar look and feel to the official
                     website or mislead any third person into thinking the
                     Affiliate is representing the Company or is an official
                     partner of HODL Tech Pvt. Ltd.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xvii) Whenever a link is placed on any visual image or
                     webpage, the Affiliate must follow the instructions of the
                     Company and ensure that such image or webpage (i) comply
@@ -306,7 +306,7 @@ export default function AffiliateTerms() {
                     and/or new written or oral requirements of HODL Tech Pvt.
                     Ltd.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (xviii) Neither Party may assign or otherwise transfer all
                     or any part of its rights under the Affiliate Conditions
                     without the prior written consent of the other Party.
@@ -314,7 +314,7 @@ export default function AffiliateTerms() {
                   <div className="definition-sub__heading">
                     3. Amendments and Termination
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) Either you or we may end participation in the Program AT
                     ANY TIME, with or without cause, by giving the other party
                     written (email) notice. In addition, this Agreement will
@@ -322,19 +322,19 @@ export default function AffiliateTerms() {
                     Conditions by you. The Company has the sole right to
                     determine whether or not a breach of rules occurred.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ii) The Company may amend the Terms and Conditions of the
                     Affiliate Program at any time. Amendments to the Affiliate
                     Reward Terms and Conditions will apply after a seven (7) day
                     notice period.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iii) The Affiliate agrees that upon termination from the
                     Program, for any reason, the Company and associated partners
                     bear no responsibility for any loss or damages caused by the
                     termination.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iv) The Affiliate acknowledges that termination from the
                     Program, by the Company or by the Affiliate's own decision,
                     will result in voiding all pending Rewards, such as those
@@ -344,7 +344,7 @@ export default function AffiliateTerms() {
                   <div className="definition-sub__heading">
                     4. Limitation of Liability
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) The Affiliate shall maintain adequate security and
                     control of all accounts, passwords, API keys or any other
                     codes that the Affiliate use to access or associate with the
@@ -354,7 +354,7 @@ export default function AffiliateTerms() {
                     participation in the Affiliate Program, whether or not the
                     Affiliate has authorized such activities or actions.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ii) The Affiliate acknowledges and agrees that, to the
                     maximum extent permitted by applicable law, even if HODL
                     Tech Pvt. Ltd. has been advised of the possibility of such
@@ -366,7 +366,7 @@ export default function AffiliateTerms() {
                     be liable for any damage or loss that is not reasonably
                     foreseeable.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iii) The Affiliate acknowledges and agrees that to the
                     maximum extent permitted by applicable law and to the extent
                     the Company is held liable under the aforementioned clause
@@ -377,7 +377,7 @@ export default function AffiliateTerms() {
                   <div className="definition-sub__heading">
                     5. Indemnification
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) The Affiliate agrees to defend, indemnify, and hold HODL
                     Tech Pvt. Ltd., its subsidiaries and affiliates, and their
                     officers, directors, employees, agents, representatives and
@@ -393,17 +393,17 @@ export default function AffiliateTerms() {
                   <div className="definition-sub__heading">
                     6. Governing Law and Jurisdiction
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) The Affiliate Agreement is governed by and will be
                     construed according to the laws of the Singapore Courts.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ii) If there are any issues arising under the Affiliate
                     Program and not mentioned in the Affiliate Conditions, such
                     issues shall be governed by and will be construed according
                     to the Terms and Conditions and the laws of Singapore.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iii) The Parties agree that the Supreme Court of Singapore
                     shall be the court of the first instance with jurisdiction
                     for any dispute or controversy arising from or in connection
@@ -412,7 +412,7 @@ export default function AffiliateTerms() {
                   <div className="definition-sub__heading">
                     7. Miscellaneous
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) Participation in the Affiliate Program does not
                     constitute any partnership, joint venture, agency,
                     franchise, sales representative, or employment relationship
@@ -421,23 +421,23 @@ export default function AffiliateTerms() {
                     our behalf. You will not make any statement, whether on your
                     site or otherwise, that contradicts this Section.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (ii) The Affiliate acknowledges that the Company owns and
                     has exclusive rights to any and all customer information
                     that comes into the Affiliate's possession relating to the
                     Affiliate Program.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iii) This Agreement represents the entire agreement between
                     the Company and you and shall supersede all prior agreements
                     and communications of the parties, oral or written.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (iv) The headings and titles contained in this Agreement are
                     included for convenience only, and shall not limit or
                     otherwise affect the terms of this Agreement.
                   </div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (v) If any provision of this Agreement is held to be invalid
                     or unenforceable, that provision shall be eliminated or
                     limited to the minimum extent necessary such that the intent
@@ -445,7 +445,7 @@ export default function AffiliateTerms() {
                     agreement shall have full force and effect.
                   </div>
                   <div className="definition-sub__heading">Contact</div>
-                  <div className="privacy-info">
+                  <div className="privacy-info-content">
                     (i) For any information or queries related to the Affiliate
                     Program, please contact support@cypherock.com
                   </div>

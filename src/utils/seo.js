@@ -33,7 +33,7 @@ const constructWebsiteSeo = ({ title, description, image }) => {
 const seo = {
   home: constructWebsiteSeo({
     title:
-      "Cypherock - World's Safest Hardware Wallet For Storing Your Digital Assets",
+      "Cypherock - World's Safest Hardware Wallet & Cold Wallet For Storing Your Digital Assets",
     description:
       "Welcome to Cypherock, where we are dedicated to building the world's safest cold wallet to protect your crypto. Discover Cypherock X1 with cutting-edge technology and robust security features."
   }),
@@ -115,7 +115,7 @@ const seo = {
 
   coinSupport: constructWebsiteSeo({
     title:
-      'Cypherock Wallet Coin Support - 3000+ Cryptocurrency tokens Compatibility',
+      'Cypherock Wallet Coin Support - 9000+ Cryptocurrency tokens Compatibility',
     description:
       'At Cypherock, we believe in inclusivity and security. Our hardware wallet supports over 3000 cryptocurrencies, allowing you to store and manage your diverse crypto portfolio. Learn more about our comprehensive coin support.'
   }),
@@ -153,9 +153,22 @@ const seo = {
       "Explore features of Cypherock's hardware wallet, designed to provide unparalleled security for your crypto. Learn how Cypherock sets a new standard for hardware wallet security, providing you with confidence in safeguarding crypto investments."
   }),
 
-  feedback: constructWebsiteSeo({
-    title: 'Feedback | Cypherock',
-    description: 'To update!'
+  cySync: constructWebsiteSeo({
+    title:
+      'cySync App: Elevate Your Crypto Experience with Intuitive Portfolio Management.',
+    description:
+      'Maximize your crypto potential with cySync, the dedicated app for Cypherock X1. Seamlessly manage and monitor your crypto portfolio with an intuitive interface. Take control of your crypto journey!'
+  }),
+  cobranding: constructWebsiteSeo({
+    title:
+      'Cobranding - Explore co-branding options with Cypherock X1 - safest cold wallet.',
+    description:
+      "Cypherock X1 is the world's best hardware wallet. It is an audited and open source cold wallet to store crypto securely. Users can store 5000+ tokens including BTC, ETH. Explore co-branding options now!"
+  }),
+  resellers: constructWebsiteSeo({
+    title: 'Resellers - Cypherock',
+    description:
+      'Cypherock X1 is the best hardware wallet to store your crypto and NFTs. Check out official Cypherock X1 cold wallet resellers across the globe in this page.'
   })
 };
 

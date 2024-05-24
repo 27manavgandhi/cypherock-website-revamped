@@ -1,0 +1,74 @@
+---
+const keyHighlights = [
+  {
+    title: 'Asset Segregation',
+    desc: 'Multiple seed phrases enable categorization of crypto assets based on specific needs. For instance, users can allocate phrases to Bitcoin, Ethereum & ERC20 tokens, and NFTs, adding an extra layer of security.',
+    imgSrc: {
+      desktop: '/assets/images/cysync/asset-segregation-desktop.svg',
+      tab: '/assets/images/cysync/asset-segregation-tab.svg',
+      mobile: '/assets/images/cysync/asset-segregation-mobile.svg'
+    }
+  },
+  {
+    title: 'Strategic Distribution',
+    desc: "Recovery phrases can be designated based on funds stored, creating a 'savings' wallet and 'spending' & 'decoy' wallets. This strategic distribution enhances protection, especially in coercive situations.",
+    imgSrc: {
+      desktop: '/assets/images/cysync/strategic-distribution-desktop.svg',
+      tab: '/assets/images/cysync/strategic-distribution-tab.svg',
+      mobile: '/assets/images/cysync/strategic-distribution-mobile.svg'
+    }
+  },
+  {
+    title: 'Portfolio Aggregation',
+    desc: 'Track your portfolio across any BIP-39 compatible wallet like Ledger, Metamask, Phantom in a single place',
+    imgSrc: {
+      desktop: '/assets/images/cysync/portfolio-aggregation-desktop.svg',
+      tab: '/assets/images/cysync/portfolio-aggregation-tab.svg',
+      mobile: '/assets/images/cysync/portfolio-aggregation-mobile.svg'
+    }
+  }
+];
+---
+
+<div class="cysync-multiple-wallets__section-wrapper">
+  <section class="cysync-multiple-wallets__section">
+    <div class="cysync-multiple-wallets__header">
+      <p class="cysync-multiple-wallets__title">
+        Manage Up to 4 Wallets Seamlessly
+      </p>
+      <p class="cysync-multiple-wallets__desc">
+        Cypherock X1 goes beyond supporting multiple recovery phrases, offering
+        advanced security features and flexibility for tailored crypto asset
+        management.
+      </p>
+    </div>
+    <div class="cysync-multiple-wallets__cards-container">
+      {
+        keyHighlights.map(({ title, desc, imgSrc }) => (
+          // @ts-ignore
+          <div key={title} class="cysync-multiple-wallets__card">
+            <img
+              class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--desktop"
+              src={imgSrc.desktop}
+              alt={title}
+            />
+            <img
+              class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--tab"
+              src={imgSrc.tab}
+              alt={title}
+            />
+            <img
+              class="cysync-multiple-wallets__card-img cysync-multiple-wallets__card-img--mobile"
+              src={imgSrc.mobile}
+              alt={title}
+            />
+            <div class="cysync-multiple-wallets__card-content-container">
+              <h4 class="cysync-multiple-wallets__card-title">{title}</h4>
+              <p class="cysync-multiple-wallets__card-desc">{desc}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+</div>
