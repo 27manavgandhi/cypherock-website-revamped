@@ -45,7 +45,7 @@ export const CannyWidget = () => {
   async function handleLogin(type) {
     try {
       if (type === 'login') {
-        const response = await fetch('https://api.cypherock.com/auth/login', {
+        const response = await fetch('https://api.cypherock.com/canny/login', {
           method: 'POST',
           body: JSON.stringify(loginDetails),
           headers: {
@@ -60,7 +60,7 @@ export const CannyWidget = () => {
           sessionStorage.setItem('email', loginDetails.email);
           sessionStorage.setItem('password', loginDetails.password);
           const sendOTPResponse = await fetch(
-            'https://api.cypherock.com/auth/send-otp',
+            'https://api.cypherock.com/canny/send-otp',
             {
               method: 'POST',
               body: JSON.stringify(loginDetails),
@@ -81,7 +81,7 @@ export const CannyWidget = () => {
         }
       } else if (type === 'signup') {
         if (signupDetails.password !== signupDetails.comfirmPassword) return;
-        const response = await fetch('https://api.cypherock.com/auth/signup', {
+        const response = await fetch('https://api.cypherock.com/canny/signup', {
           method: 'POST',
           body: JSON.stringify(signupDetails),
           headers: {
@@ -94,7 +94,7 @@ export const CannyWidget = () => {
         sessionStorage.setItem('email', signupDetails.email);
         sessionStorage.setItem('password', signupDetails.password);
         const sendOTPResponse = await fetch(
-          'https://api.cypherock.com/auth/send-otp',
+          'https://api.cypherock.com/canny/send-otp',
           {
             method: 'POST',
             body: JSON.stringify(signupDetails),
@@ -108,7 +108,7 @@ export const CannyWidget = () => {
         }
         setAuthMode('otpVerification');
       } else if (type === 'verify') {
-        const response = await fetch('https://api.cypherock.com/auth/verify', {
+        const response = await fetch('https://api.cypherock.com/canny/verify', {
           method: 'POST',
           body: JSON.stringify({
             email: sessionStorage.getItem('email'),
