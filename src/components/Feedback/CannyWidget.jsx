@@ -45,7 +45,7 @@ export const CannyWidget = () => {
   async function handleLogin(type) {
     try {
       if (type === 'login') {
-        const response = await fetch('http://localhost:8080/auth/login', {
+        const response = await fetch('https://api.cypherock.com/auth/login', {
           method: 'POST',
           body: JSON.stringify(loginDetails),
           headers: {
@@ -60,7 +60,7 @@ export const CannyWidget = () => {
           sessionStorage.setItem('email', loginDetails.email);
           sessionStorage.setItem('password', loginDetails.password);
           const sendOTPResponse = await fetch(
-            'http://localhost:8080/auth/send-otp',
+            'https://api.cypherock.com/auth/send-otp',
             {
               method: 'POST',
               body: JSON.stringify(loginDetails),
@@ -81,7 +81,7 @@ export const CannyWidget = () => {
         }
       } else if (type === 'signup') {
         if (signupDetails.password !== signupDetails.comfirmPassword) return;
-        const response = await fetch('http://localhost:8080/auth/signup', {
+        const response = await fetch('https://api.cypherock.com/auth/signup', {
           method: 'POST',
           body: JSON.stringify(signupDetails),
           headers: {
@@ -94,7 +94,7 @@ export const CannyWidget = () => {
         sessionStorage.setItem('email', signupDetails.email);
         sessionStorage.setItem('password', signupDetails.password);
         const sendOTPResponse = await fetch(
-          'http://localhost:8080/auth/send-otp',
+          'https://api.cypherock.com/auth/send-otp',
           {
             method: 'POST',
             body: JSON.stringify(signupDetails),
@@ -108,7 +108,7 @@ export const CannyWidget = () => {
         }
         setAuthMode('otpVerification');
       } else if (type === 'verify') {
-        const response = await fetch('http://localhost:8080/auth/verify', {
+        const response = await fetch('https://api.cypherock.com/auth/verify', {
           method: 'POST',
           body: JSON.stringify({
             email: sessionStorage.getItem('email'),
@@ -208,7 +208,7 @@ export const CannyWidget = () => {
               <input
                 className="auth__input"
                 name="password"
-                type="text"
+                type="password"
                 placeholder="Password"
                 value={signupDetails.password}
                 onChange={e =>
@@ -221,7 +221,7 @@ export const CannyWidget = () => {
               <input
                 className="auth__input"
                 name="confirmPassword"
-                type="text"
+                type="password"
                 placeholder="Confirm Password"
                 value={signupDetails.comfirmPassword}
                 onChange={e =>
@@ -272,7 +272,7 @@ export const CannyWidget = () => {
               <input
                 className="auth__input"
                 name="password"
-                type="text"
+                type="password"
                 placeholder="Password"
                 value={loginDetails.password}
                 onChange={e =>
