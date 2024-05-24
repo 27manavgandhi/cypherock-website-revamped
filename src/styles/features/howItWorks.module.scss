@@ -5,7 +5,7 @@
   */
 @layer components {
   .features-hiw__wrapper {
-    @apply hero-gradient text-center;
+    @apply hero-gradient text-center leading-[normal];
 
     @apply px-8 py-16;
     @apply sm:px-10 sm:py-[104px];
@@ -15,10 +15,9 @@
       @apply flex-col;
 
       .features-hiw__title {
-        @apply text-gradient-silver font-bold;
-        @apply text-[36px] mb-16 pb-2;
-        @apply sm:text-[56px] sm:mb-[104px];
-        @apply lg:text-6xl;
+        @apply text-gradient-silver section-heading;
+        @apply mb-16;
+        @apply sm:mb-[104px];
       }
 
       .features-hiw__action-container {

@@ -5,16 +5,17 @@
   */
 @layer components {
   .about-founders__wrapper {
-    @apply py-[104px] bg-[#2E2A26];
+    @apply py-[104px] bg-[#2E2A26] leading-[normal];
     @apply sm:px-10;
     @apply lg:px-[156px];
+
     .about-founders__container {
       @apply cy-section-container;
 
       .about-founders__title {
-        @apply text-gradient-silver text-center;
-        @apply text-[40px] mb-[104px] font-bold px-8;
-        @apply sm:text-6xl sm:px-0;
+        @apply text-gradient-silver section-heading text-center;
+        @apply mb-[104px] px-8;
+        @apply sm:px-0;
       }
 
       .about-founders__cards-container {
@@ -57,19 +58,24 @@
 
             .about-founders-card__name {
               @apply text-gradient-gold font-bold;
-              @apply text-[42px];
+              @apply text-[20px];
+              @apply sm:text-[34px];
+              @apply lg:text-[40px];
             }
             .about-founders-card__designation {
-              @apply text-[28px] mb-6;
+              @apply text-[18px] mb-[24px];
+              @apply sm:text-[24px];
             }
             .about-founders-card__description {
               @apply text-[#D6D2CF];
-              @apply text-[20px] mb-6;
+              @apply text-[16px] mb-[24px];
+              @apply sm:text-[18px];
+              @apply lg:text-[20px];
             }
             .about-founders-card__social-container {
-              @apply flex items-center justify-end;
+              @apply flex items-center justify-end gap-[24px];
               .about-founders-card__social-link {
-                @apply mr-6 w-[32px] h-[32px];
+                @apply w-[32px] h-[32px];
 
                 &:last-child {
                   @apply mr-0;

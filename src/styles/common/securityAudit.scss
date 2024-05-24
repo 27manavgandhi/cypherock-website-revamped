@@ -2,18 +2,17 @@
 
 @layer components {
   .security-audit__wrapper {
-    @apply flex flex-center bg-[#211e1c];
-    @apply px-[32px] pt-[40px];
-    @apply sm:pt-[104px] lg:py-[104px];
-    overflow: hidden;
+    @apply bg-[#211e1c] p-[32px];
+    @apply px-[40px] py-[48px];
+    @apply sm:py-[104px] lg:px-[156px];
   }
 
   .security-audit__container {
     background: linear-gradient(180deg, #15110F 0%, rgba(27, 25, 25, 0.00) 100%);
-    @apply flex flex-col  flex-center gap-[48px];
-    @apply pt-[48px] sm:pt-[64px];
-    @apply lg:flex-row lg:p-[64px];
-    @apply max-w-[1200px];
+    @apply flex flex-col flex-center gap-[48px] cy-section-container;
+    @apply pt-[48px];
+    @apply sm:py-[48px] sm:px-[64px];
+    @apply lg:flex-row lg:py-[64px];
 
     .security-audit__content {
       @apply flex flex-col flex-center;

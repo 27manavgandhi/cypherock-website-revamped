@@ -2,41 +2,39 @@
 
 @layer components {
   .portfolio-mng-how-it-works__wrapper {
-    background: #231e1a;
+    @apply bg-[#231e1a] p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
     .portfolio-mng-how-it-works__container {
-      @apply flex flex-col flex-center max-w-[1200px] mx-[auto];
-      @apply py-[64px] px-[32px] gap-[64px];
-      @apply sm:py-[104px] sm:px-[40px] sm:gap-[104px];
-      @apply xl:px-[156px];
+      @apply cy-section-container flex flex-col flex-center gap-[64px] leading-[normal];
+      @apply sm:gap-[104px];
 
       .portfolio-mng-how-it-works__title {
-        @apply text-gradient-gold;
-        @apply px-[10px] py-[10px] text-[48px] font-bold text-center;
+        @apply p-[10px] text-gradient-gold text-[26px] font-[700] text-center;
+        @apply sm:text-[40px];
+        @apply lg:text-[50px];
       }
 
       .portfolio-mng-how-it-works__steps {
-        @apply flex flex-col flex-center;
-        @apply gap-[64px];
+        @apply flex flex-col flex-center gap-[64px];
         @apply sm:gap-[88px];
 
         .portfolio-mng-how-it-works__step {
           @apply flex flex-col flex-center;
-          @apply gap-[32px];
-          @apply sm:gap-[48px];
 
           .portfolio-mng-how-it-works__number {
-            @apply text-gradient-gold;
-            @apply text-[48px] font-bold text-center;
+            @apply text-gradient-gold text-[48px] font-[700] text-center mb-[32px];
           }
 
           .portfolio-mng-how-it-works__caption {
-            @apply text-gradient-silver;
-            @apply text-[32px] font-bold text-center;
-            @apply sm:text-[40px];
+            @apply text-gradient-silver text-[20px] font-[700] text-center mb-[32px];
+            @apply sm:text-[34px] sm:mb-[48px];
+            @apply lg:text-[40px];
           }
 
           video {
-            @apply xl:max-w-[unset] xl:w-[120%];
+            @apply lg:max-w-[min(100%,1152px)];
           }
         }
       }

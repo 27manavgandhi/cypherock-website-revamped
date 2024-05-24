@@ -6,15 +6,19 @@
 @layer components {
   .in-news-by__wrapper {
     background: #27221d;
+    @apply p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
+    @apply lg:py-[64px] lg:px-[156px];
 
     .in-news-by__container {
-      @apply flex flex-col items-stretch max-w-[1200px] mx-auto;
-      @apply gap-[32px] p-[32px];
-      @apply md:gap-[48px] md:px-[40px] md:py-[64px];
+      @apply flex flex-col items-stretch cy-section-container;
+      @apply gap-[30px];
+      @apply md:gap-[40px];
+      @apply lg:gap-[48px];
 
       .in-news-by__title {
-        @apply text-center font-medium;
-        @apply text-[20px] text-[#8B8682];
+        @apply text-center text-[12px] text-[#8B8682];
+        @apply sm:text-[14px];
       }
 
       .in-news-by__icons-container {
