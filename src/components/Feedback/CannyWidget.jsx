@@ -60,7 +60,7 @@ export const CannyWidget = () => {
           sessionStorage.setItem('email', loginDetails.email);
           sessionStorage.setItem('password', loginDetails.password);
           const sendOTPResponse = await fetch(
-            'https://api.cypherock.com/canny/send-otp',
+            'https://api.cypherock.com/canny/otp',
             {
               method: 'POST',
               body: JSON.stringify(loginDetails),
@@ -94,7 +94,7 @@ export const CannyWidget = () => {
         sessionStorage.setItem('email', signupDetails.email);
         sessionStorage.setItem('password', signupDetails.password);
         const sendOTPResponse = await fetch(
-          'https://api.cypherock.com/canny/send-otp',
+          'https://api.cypherock.com/canny/otp',
           {
             method: 'POST',
             body: JSON.stringify(signupDetails),
