@@ -36,7 +36,7 @@ export const CannyWidget = () => {
     email: '',
     name: '',
     password: '',
-    comfirmPassword: ''
+    confirmPassword: ''
   });
   const [otp, setOTP] = useState('');
   const [authMode, setAuthMode] = useState('login');
@@ -80,7 +80,7 @@ export const CannyWidget = () => {
           redirectToCanny(data.data.token);
         }
       } else if (type === 'signup') {
-        if (signupDetails.password !== signupDetails.comfirmPassword) return;
+        if (signupDetails.password !== signupDetails.confirmPassword) return;
         const response = await fetch('https://api.cypherock.com/canny/signup', {
           method: 'POST',
           body: JSON.stringify(signupDetails),
@@ -223,11 +223,11 @@ export const CannyWidget = () => {
                 name="confirmPassword"
                 type="password"
                 placeholder="Confirm Password"
-                value={signupDetails.comfirmPassword}
+                value={signupDetails.confirmPassword}
                 onChange={e =>
                   setSignupDetails(prev => ({
                     ...prev,
-                    comfirmPassword: e.target.value
+                    confirmPassword: e.target.value
                   }))
                 }
               />
