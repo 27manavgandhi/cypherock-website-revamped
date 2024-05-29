@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import '@styles/feedback/cannyWidget.module.scss';
+import axios from 'axios';
 
 const BoardToken = '15a53413-5f1d-c9ea-839f-88f766d7d923';
 
@@ -42,93 +43,80 @@ export const CannyWidget = () => {
   const [authMode, setAuthMode] = useState('login');
   const [error, setError] = useState('');
 
-  async function handleLogin(type) {
+  const api = axios.create({
+    baseURL: 'https://api.cypherock.com'
+  });
+
+  const changeAuthMode = authMode => {
+    setError('');
+    setAuthMode(authMode);
+  };
+
+  const login = async () => {
     try {
-      if (type === 'login') {
-        const response = await fetch('https://api.cypherock.com/canny/login', {
-          method: 'POST',
-          body: JSON.stringify(loginDetails),
-          headers: {
-            'Content-Type': 'application/json'
-          }
-        });
-        if (response.status !== 200 && response.status !== 201) {
-          throw new Error();
-        }
-        const data = await response.json();
-        if (data.message === 'UNVERIFIED') {
-          sessionStorage.setItem('email', loginDetails.email);
-          sessionStorage.setItem('password', loginDetails.password);
-          const sendOTPResponse = await fetch(
-            'https://api.cypherock.com/canny/otp',
-            {
-              method: 'POST',
-              body: JSON.stringify(loginDetails),
-              headers: {
-                'Content-Type': 'application/json'
-              }
-            }
-          );
-          if (
-            sendOTPResponse.status !== 200 &&
-            sendOTPResponse.status !== 201
-          ) {
-            throw new Error();
-          }
-          setAuthMode('otpVerification');
-        } else {
-          redirectToCanny(data.data.token);
-        }
-      } else if (type === 'signup') {
-        if (signupDetails.password !== signupDetails.confirmPassword) return;
-        const response = await fetch('https://api.cypherock.com/canny/signup', {
-          method: 'POST',
-          body: JSON.stringify(signupDetails),
-          headers: {
-            'Content-Type': 'application/json'
-          }
-        });
-        if (response.status !== 200 && response.status !== 201) {
-          throw new Error();
-        }
-        sessionStorage.setItem('email', signupDetails.email);
-        sessionStorage.setItem('password', signupDetails.password);
-        const sendOTPResponse = await fetch(
-          'https://api.cypherock.com/canny/otp',
-          {
-            method: 'POST',
-            body: JSON.stringify(signupDetails),
-            headers: {
-              'Content-Type': 'application/json'
-            }
-          }
-        );
-        if (sendOTPResponse.status !== 200 && sendOTPResponse.status !== 201) {
-          throw new Error();
-        }
-        setAuthMode('otpVerification');
-      } else if (type === 'verify') {
-        const response = await fetch('https://api.cypherock.com/canny/verify', {
-          method: 'POST',
-          body: JSON.stringify({
-            email: sessionStorage.getItem('email'),
-            password: sessionStorage.getItem('password'),
-            otp
-          }),
-          headers: {
-            'Content-Type': 'application/json'
-          }
-        });
-        if (response.status !== 200 && response.status !== 201) {
-          throw new Error();
-        }
-        const data = await response.json();
-        redirectToCanny(data.data.token);
+      const response = await api.post('/canny/login', {
+        email: loginDetails.email,
+        password: loginDetails.password
+      });
+      redirectToCanny(response.data.data.token);
+    } catch (e) {
+      console.log(e.message);
+      const message = e.response?.data?.message || 'Error logging you in';
+      if (message === 'UNVERIFIED') {
+        sessionStorage.setItem('email', loginDetails.email);
+        sessionStorage.setItem('password', loginDetails.password);
+        changeAuthMode('otpVerification');
+        verificationRequest().then();
+        return;
       }
-    } catch (err) {
-      console.error('Something went wrong!');
+      setError(message);
     }
-  }
+  };
+
+  const register = async () => {
+    try {
+      const response = await api.post('/canny/signup', {
+        email: signupDetails.email,
+        name: signupDetails.name,
+        password: signupDetails.password,
+        confirmPassword: signupDetails.confirmPassword
+      });
+      sessionStorage.setItem('email', signupDetails.email);
+      sessionStorage.setItem('password', signupDetails.password);
+      changeAuthMode('otpVerification');
+      verificationRequest().then();
+    } catch (e) {
+      setError(e.response?.data?.message || 'Error registering');
+    }
+  };
+
+  const verificationRequest = async () => {
+    setError('');
+    try {
+      const response = await api.post('/canny/otp', {
+        email: sessionStorage.getItem('email')
+      });
+    } catch (e) {
+      setError(e.response?.data?.message || 'Error sending otp');
+    }
+  };
+
+  const verify = async () => {
+    try {
+      const response = await api.post('/canny/verify', {
+        email: sessionStorage.getItem('email'),
+        password: sessionStorage.getItem('password'),
+        otp
+      });
+      setLoginDetails({
+        email: sessionStorage.getItem('email'),
+        password: sessionStorage.getItem('password')
+      });
+      login().then();
+    } catch (e) {
+      setError(e.response?.data?.message || 'Error verifying otp');
+    }
+  };
 
   return (
     <section className="auth__wrapper">
@@ -155,7 +143,7 @@ export const CannyWidget = () => {
               <div className="auth__form-action-btns-container">
                 <button
                   disabled={otp.length !== 6}
-                  onClick={() => handleLogin('verify')}
+                  onClick={verify}
                   className="cy-btn cy-btn-primary"
                 >
                   <span>Verify</span>
@@ -167,7 +155,7 @@ export const CannyWidget = () => {
             </div>
             <button
               className="auth__form-bottom-btn"
-              onClick={() => setAuthMode('login')}
+              onClick={verificationRequest}
             >
               Didn't receive OTP? Resend
             </button>
@@ -231,19 +219,16 @@ export const CannyWidget = () => {
                   }))
                 }
               />
-              {error ? <p className="auth__form-error-text">{error}</p> : null}
               <div className="auth__form-action-btns-container">
-                <button
-                  onClick={() => handleLogin('signup')}
-                  className="cy-btn cy-btn-primary"
-                >
+                <button onClick={register} className="cy-btn cy-btn-primary">
                   <span>Sign Up</span>
                 </button>
               </div>
+              {error ? <p className="auth__form-error-text">{error}</p> : null}
             </div>
             <button
               className="auth__form-bottom-btn"
-              onClick={() => setAuthMode('login')}
+              onClick={() => changeAuthMode('login')}
             >
               Already have an account? Log in
             </button>
@@ -282,19 +267,16 @@ export const CannyWidget = () => {
                   }))
                 }
               />
-              {error ? <p className="auth__form-error-text">{error}</p> : null}
               <div className="auth__form-action-btns-container">
-                <button
-                  onClick={() => handleLogin('login')}
-                  className="cy-btn cy-btn-primary"
-                >
+                <button onClick={login} className="cy-btn cy-btn-primary">
                   <span>Login</span>
                 </button>
               </div>
+              {error ? <p className="auth__form-error-text">{error}</p> : null}
             </div>
             <button
               className="auth__form-bottom-btn"
-              onClick={() => setAuthMode('signup')}
+              onClick={() => changeAuthMode('signup')}
             >
               Need an account? Sign up
             </button>
