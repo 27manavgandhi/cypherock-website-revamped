@@ -60,7 +60,6 @@ export const CannyWidget = () => {
       });
       redirectToCanny(response.data.data.token);
     } catch (e) {
-      console.log(e.message);
       const message = e.response?.data?.message || 'Error logging you in';
       if (message === 'UNVERIFIED') {
         sessionStorage.setItem('email', loginDetails.email);
@@ -93,9 +92,11 @@ export const CannyWidget = () => {
   const verificationRequest = async () => {
     setError('');
     try {
-      const response = await api.post('/canny/otp', {
-        email: sessionStorage.getItem('email')
-      });
+      const email =
+        loginDetails.email ||
+        signupDetails.email ||
+        sessionStorage.getItem('email');
+      await api.post('/canny/otp', { email });
     } catch (e) {
       setError(e.response?.data?.message || 'Error sending otp');
     }
@@ -103,15 +104,16 @@ export const CannyWidget = () => {
 
   const verify = async () => {
     try {
-      const response = await api.post('/canny/verify', {
-        email: sessionStorage.getItem('email'),
-        password: sessionStorage.getItem('password'),
-        otp
-      });
-      setLoginDetails({
-        email: sessionStorage.getItem('email'),
-        password: sessionStorage.getItem('password')
-      });
+      const email =
+        loginDetails.email ||
+        signupDetails.email ||
+        sessionStorage.getItem('email');
+      const password =
+        loginDetails.password ||
+        signupDetails.password ||
+        sessionStorage.getItem('password');
+      await api.post('/canny/verify', { email, password, otp });
+      setLoginDetails({ email, password });
       login().then();
     } catch (e) {
       setError(e.response?.data?.message || 'Error verifying otp');
