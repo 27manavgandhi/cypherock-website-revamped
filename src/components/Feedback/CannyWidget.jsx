@@ -82,6 +82,10 @@ export const CannyWidget = () => {
       });
       sessionStorage.setItem('email', signupDetails.email);
       sessionStorage.setItem('password', signupDetails.password);
+      setLoginDetails({
+        email: signupDetails.email,
+        password: signupDetails.password
+      });
       changeAuthMode('otpVerification');
       verificationRequest().then();
     } catch (e) {
