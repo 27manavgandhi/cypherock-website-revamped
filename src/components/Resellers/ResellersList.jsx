@@ -55,7 +55,7 @@ const resellersList = [
   },
   {
     name: 'LWallet.com.ua',
-    location: 'Russia',
+    location: 'Ukraine',
     url: 'https://lwallet.com.ua/product/cypherock-x1/',
     logoSrc: '/assets/images/resellers/lwallet.png'
   }
