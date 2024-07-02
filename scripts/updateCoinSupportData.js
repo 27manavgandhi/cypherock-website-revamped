@@ -1,19 +1,18 @@
 import fs from 'fs/promises';
+import * as coins from '@cypherock/coins';
+
+const { erc20JsonList, trc20JsonList } = coins.default;
 
 const run = async () => {
   try {
-    const response = await fetch(
-      'https://raw.githubusercontent.com/Cypherock/cypherock-cysync/develop/packages/coins/src/evm/erc20.json'
-    );
-
-    const coinData = await response.json();
+    const coinData = [...trc20JsonList, ...erc20JsonList];
     let updatedData = {};
     const currentData = JSON.parse(
-      await fs.readFile('../src/components/CoinSupport/Hero/coinData.json')
+      await fs.readFile('./src/components/CoinSupport/Hero/coinData.json')
     );
     for (let i = 0; i < currentData.length; i++) {
       const coin = currentData[i];
-      if (coin.hasOwnProperty('coinIcon')) {
+      if (coin.hasOwnProperty('coinIcon') || coin.isParentCoin) {
         updatedData[coin.id] = { ...coin, platforms: { [coin.chain]: {} } };
       }
     }
@@ -29,9 +28,11 @@ const run = async () => {
       }
     }
     fs.writeFile(
-      '../src/components/CoinSupport/Hero/coinData.json',
+      './src/components/CoinSupport/Hero/coinData.json',
       JSON.stringify(
-        Object.values(updatedData).sort((a, b) => b.market_cap - a.market_cap)
+        Object.values(updatedData).sort((a, b) => b.market_cap - a.market_cap),
+        undefined,
+        2
       )
     );
   } catch (err) {
