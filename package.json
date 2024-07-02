@@ -45,6 +45,7 @@
     "xml-formatter": "^2.6.1"
   },
   "devDependencies": {
+    "@cypherock/coins": "^0.0.6",
     "@types/geoip-lite": "^1.4.4",
     "@types/react": "^18.0.23",
     "@typescript-eslint/parser": "^5.38.1",
