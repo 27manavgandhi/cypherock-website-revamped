@@ -1043,35 +1043,29 @@ export default function Tutorial() {
           <div className="gs__faq-wrapper">
             <div className="gs__faq-section-container">
               <h2 className="gs__faq-title">Frequently asked questions</h2>
-              <div className="gs__faqs-container">
-                {faqs.slice(0, 10).map((faq, index) => {
-                  return (
-                    faq.answer && (
-                      <div key={`faq-${index}`}>
-                        <div
-                          aria-controls={`panel${index}d-content`}
-                          id={`panel${index}d-header`}
-                        >
-                          <h5 className="">{faq.question}</h5>
-                          <button onClick={handleChange(`panel${index}`)}>
-                            {expanded === `panel${index}` ? (
-                              <DarkCollapse
-                                style={{ fill: 'rgba(0,0,0, 0)' }}
-                              />
-                            ) : (
-                              <DarkExpand style={{ fill: 'rgba(0,0,0, 0)' }} />
-                            )}
-                          </button>
-                        </div>
-                        {expanded === `panel${index}` ? (
-                          <div>
-                            <p>{faq.answer}</p>
-                          </div>
-                        ) : null}
-                      </div>
-                    )
-                  );
-                })}
+              <div container spacing={2} className="gs__faqs-container">
+                {faqs.slice(0, 10).map((faq, index) => (
+                  <Accordion
+                    key={index}
+                    expanded={expanded === `panel${index}`}
+                    onChange={handleChange(`panel${index}`)}
+                  >
+                    <AccordionSummary
+                      aria-controls={`panel${index}d-content`}
+                      id={`panel${index}d-header`}
+                    >
+                      <Typography variant="h5">{faq.question}</Typography>
+                      {expanded === `panel${index}` ? (
+                        <DarkCollapse style={{ fill: 'rgba(0,0,0, 0)' }} />
+                      ) : (
+                        <DarkExpand style={{ fill: 'rgba(0,0,0, 0)' }} />
+                      )}
+                    </AccordionSummary>
+                    <AccordionDetails>
+                      <Typography component="div">{faq.answer}</Typography>
+                    </AccordionDetails>
+                  </Accordion>
+                ))}
               </div>
               <a
                 href={`https://www.cypherock.com/faq`}

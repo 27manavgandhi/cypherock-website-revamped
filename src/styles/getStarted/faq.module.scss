@@ -1,6 +1,5 @@
 .gs__faq-wrapper {
-  @apply bg-[#150F0D] text-cyTextLight;
-  @apply py-[104px] px-[156px];
+  @apply bg-[#150F0D] text-cyTextLight py-[104px] px-[20px] sm:px-[40px] md:px-[80px] lg:px-[156px];
 
   .gs__faq-section-container {
     @apply cy-section-container;
@@ -11,7 +10,7 @@
     }
 
     .gs__faqs-container {
-      @apply mb-[104px];
+      @apply grid grid-cols-1 md:grid-cols-1 gap-4 mb-[104px];
     }
 
     .gs__more-faq-btn {
