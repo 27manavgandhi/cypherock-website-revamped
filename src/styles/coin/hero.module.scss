@@ -2,7 +2,7 @@
   .coin-hero__wrapper {
     @apply bg-[linear-gradient(90deg,#16120F_0.23%,#1F1915_99.82%)];
     @apply px-[32px] pb-[40px] pt-[90px];
-    @apply sm:px-[40px] sm:pt-[112px];
+    @apply sm:px-[40px];
     @apply lg:px-[156px] lg:pb-[104px] lg:pt-[192px];
 
     .coin-hero__section {
@@ -64,8 +64,8 @@
 
   .coin-about__wrapper {
     @apply bg-[#1D1A18];
-    @apply px-[32px] py-[40px];
-    @apply sm:px-[40px];
+    @apply p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
     @apply lg:px-[156px] lg:py-[104px];
 
     .coin-about__section {
@@ -74,9 +74,9 @@
       @apply sm:gap-[64px];
 
       .coin-about__title {
-        @apply text-[28px] font-[700] text-[#fff];
-        @apply sm:text-[40px];
-        @apply lg:text-[48px];
+        @apply text-[20px] font-[700] text-[#fff] p-[10px];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px];
       }
 
       .coin-about__content-container {
@@ -164,17 +164,17 @@
         }
 
         .coin-about__desc-container {
-          @apply flex flex-col gap-[24px];
+          @apply flex flex-col gap-[24px] text-[16px];
+          @apply sm:text-[18px];
+          @apply xl:text-[20px];
           @apply xl:max-w-[45%];
 
           p {
-            @apply text-[16px] text-[#8B8682];
-            @apply sm:text-[24px];
-            @apply xl:text-[28px];
+            @apply text-[#8B8682];
           }
 
           a {
-            @apply text-gradient-gold text-[20px];
+            @apply text-gradient-gold;
           }
         }
       }
@@ -183,8 +183,8 @@
 
   .coin-cysync__wrapper {
     @apply bg-[#25211E];
-    @apply px-[32px] py-[40px];
-    @apply sm:px-[40px];
+    @apply p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
     @apply lg:px-[156px] lg:py-[104px];
 
     .coin-cysync__section {
@@ -192,36 +192,37 @@
       @apply flex flex-col items-center;
 
       .coin-cysync__title {
-        @apply text-[#fff] text-[28px] mb-[16px];
-        @apply sm:text-[40px];
-        @apply lg:text-[48px];
+        @apply text-[#fff] text-[20px] mb-[16px];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px];
       }
 
       .coin-cysync__subtitle {
-        @apply text-[16px] text-[#8B8682] mb-[40px];
-        @apply sm:text-[20px] sm:mb-[64px];
+        @apply text-[18px] text-[#8B8682] mb-[40px];
+        @apply sm:text-[24px] sm:mb-[64px];
       }
 
       .coin-cysync__cysync-app-img {
-        @apply max-w-[min(100%,870px)] mb-[32px];
+        @apply max-w-[min(100%,870px)] mb-[40px];
+        @apply sm:mb-[64px];
       }
 
-      .coin-cysync__supported-platforms-img {
+      .coin-cysync__cysync-app-img-img {
         @apply mb-[40px];
         @apply sm:mb-[64px];
       }
 
-      .coin-cysync__supported-platforms-img--mobile {
+      .coin-cysync__cysync-app-img-img--mobile {
         @apply sm:hidden;
       }
 
-      .coin-cysync__supported-platforms-img--tab {
+      .coin-cysync__cysync-app-img-img--tab {
         @apply hidden;
         @apply sm:block;
         @apply lg:hidden;
       }
 
-      .coin-cysync__supported-platforms-img--desktop {
+      .coin-cysync__cysync-app-img-img--desktop {
         @apply hidden;
         @apply lg:block;
       }
@@ -235,8 +236,8 @@
 
   .coin-why-is-x1-best__wrapper {
     @apply bg-[#000];
-    @apply px-[32px] py-[40px];
-    @apply sm:px-[40px];
+    @apply p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
     @apply lg:px-[156px] lg:pt-[104px] lg:pb-[164px];
 
     .coin-why-is-x1-best__section {
@@ -250,19 +251,20 @@
       }
 
       .coin-why-is-x1-best__heading {
-        @apply text-[#fff] text-[18px] mb-[16px];
-        @apply sm:text-[22px] sm:font-[500];
-        @apply lg:text-[28px];
+        @apply text-[#fff] text-[18px] font-[700] mb-[16px];
+        @apply sm:text-[20px];
+        @apply lg:text-[24px];
       }
 
       .coin-why-is-x1-best__subheading {
-        @apply text-gradient-gold text-[20px] text-[500] mb-[16px];
-        @apply sm:font-[700] sm:text-[24px];
+        @apply text-gradient-gold text-[20px] font-[700] mb-[16px];
+        @apply sm:font-[700] sm:text-[34px];
         @apply lg:text-[40px];
       }
 
       .coin-why-is-x1-best__detail {
         @apply text-[#8B8682] text-[16px];
+        @apply sm:text-[18px];
         @apply lg:text-[20px];
 
         a {
@@ -273,8 +275,8 @@
   }
 
   .coin-features__wrapper {
-    @apply px-[32px] py-[40px];
-    @apply sm:px-[40px] sm:py-[64px];
+    @apply p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
     @apply lg:px-[156px] lg:py-[104px];
 
     .coin-features__section {
@@ -289,9 +291,9 @@
       }
 
       .coin-features__title {
-        @apply text-[20px] text-[#fff] font-[700] text-center mb-[16px];
-        @apply sm:text-left;
-        @apply lg:text-[40px];
+        @apply text-[16px] text-[#fff] font-[700] text-center mb-[16px];
+        @apply sm:text-[24px] sm:text-left;
+        @apply lg:text-[34px];
       }
 
       .coin-features__desc {
