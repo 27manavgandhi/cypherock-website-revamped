@@ -1,39 +1,27 @@
-import React from 'react';
+import { useEffect, useState } from 'react';
 
 export default function Blogs({ posts }) {
-  const [sortedIndicies, setSortedIndicies] = React.useState([]);
-  const [filteredIndicies, setFilteredIndicies] = React.useState([]);
+  const [sortedBlogs, setSortedBlogs] = useState([]);
+  const [filteredBlogs, setFilteredBlogs] = useState([]);
 
-  React.useEffect(() => {
-    let dates = [];
-
-    posts
+  useEffect(() => {
+    const structuredBlogs = posts
       .filter(post => !post.frontmatter.hideListing)
-      .map((post, index) => {
-        const { frontmatter: meta } = post;
-        const datex = meta.date + ' 00:00:00';
-        dates.push([index, new Date(datex)]);
-      });
+      .sort(
+        (a, b) => new Date(b.frontmatter.date) - new Date(a.frontmatter.date)
+      );
 
-    dates.sort(function (a, b) {
-      return b[1] - a[1];
-    });
-
-    setSortedIndicies([...dates]);
-    setFilteredIndicies([...dates]);
+    setSortedBlogs(structuredBlogs);
+    setFilteredBlogs(structuredBlogs);
   }, []);
 
   const handleSearch = term => {
     const searchTerm = term.trim().toLowerCase();
-    setFilteredIndicies(
-      sortedIndicies.filter(
-        indice =>
-          posts[indice[0]].frontmatter.title
-            ?.toLowerCase()
-            .includes(searchTerm) ||
-          posts[indice[0]].frontmatter.description
-            ?.toLowerCase()
-            .includes(searchTerm)
+    setFilteredBlogs(
+      sortedBlogs.filter(
+        blog =>
+          blog.frontmatter.title?.toLowerCase().includes(searchTerm) ||
+          blog.frontmatter.description?.toLowerCase().includes(searchTerm)
       )
     );
   };
@@ -63,10 +51,9 @@ export default function Blogs({ posts }) {
                 </StyledTabs>
               */}
 
-            {filteredIndicies.length ? (
+            {filteredBlogs.length ? (
               <div className="blogs-list">
-                {filteredIndicies.map((indice, index) => {
-                  const { url, frontmatter: meta } = posts[indice[0]];
+                {filteredBlogs.map(({ url, frontmatter: meta }, index) => {
                   return (
                     <div className="sample-post" key={url}>
                       <div className="post-text-container">
