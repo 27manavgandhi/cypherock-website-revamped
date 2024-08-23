@@ -4,9 +4,11 @@ import '@styles/coin/index.scss';
 import Layout from '@layouts/DefaultLayout.astro';
 
 import Coin from '@components/Coin';
+import BuyNow from '@components/Common/BuyNow/index.astro';
 const { slug } = Astro.params;
 ---
 
 <Layout>
   <Coin slug={slug} client:load />
+  <BuyNow />
 </Layout>

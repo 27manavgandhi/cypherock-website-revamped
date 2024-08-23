@@ -185,21 +185,26 @@ const Coin = ({ slug }) => {
               manage your crypto
             </p>
             <img
-              className="coin-cysync__cysync-app-img-img coin-cysync__cysync-app-img-img--desktop"
+              className="coin-cysync__cysync-app-img"
               alt="CySync App is supported on MacOS, Windows and Linux"
-              src="/assets/images/coin/cysync-app-img--desktop.svg"
+              src="/assets/images/coin/cysync-app-img.png"
             />
             <img
-              className="coin-cysync__cysync-app-img-img coin-cysync__cysync-app-img-img--tab"
-              alt="CySync App is supported on MacOS, Windows and Linux"
-              src="/assets/images/coin/cysync-app-img--tab.svg"
+              className="coin-cysync__supports-img coin-cysync__supports-img--desktop"
+              alt="We support all major platforms"
+              src="/assets/images/coin/supports--desktop.svg"
             />
             <img
-              className="coin-cysync__cysync-app-img-img coin-cysync__cysync-app-img-img--mobile"
-              alt="CySync App is supported on MacOS, Windows and Linux"
-              src="/assets/images/coin/cysync-app-img--mobile.svg"
+              className="coin-cysync__supports-img coin-cysync__supports-img--tab"
+              alt="We support all major platforms"
+              src="/assets/images/coin/supports--tab.svg"
             />
-            <a className="cy-btn cy-btn-secondary" href="/cysync">
+            <img
+              className="coin-cysync__supports-img coin-cysync__supports-img--mobile"
+              alt="We support all major platforms"
+              src="/assets/images/coin/supports--mobile.svg"
+            />
+            <a className="cy-btn cy-btn-secondary" href="/get-started">
               <span>Get Started</span>
             </a>
           </section>

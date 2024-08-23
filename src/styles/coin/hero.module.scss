@@ -203,28 +203,29 @@
       }
 
       .coin-cysync__cysync-app-img {
-        @apply max-w-[min(100%,870px)] mb-[40px];
-        @apply sm:mb-[64px];
+        @apply max-w-[min(100%,870px)] mb-[7.4px];
+        @apply sm:mb-[6.3px];
+        @apply lg:-mb-[88px];
       }
 
-      .coin-cysync__cysync-app-img-img {
+      .coin-cysync__supports-img {
         @apply mb-[40px];
         @apply sm:mb-[64px];
       }
 
-      .coin-cysync__cysync-app-img-img--mobile {
-        @apply sm:hidden;
+      .coin-cysync__supports-img--desktop {
+        @apply hidden;
+        @apply lg:block;
       }
 
-      .coin-cysync__cysync-app-img-img--tab {
+      .coin-cysync__supports-img--tab {
         @apply hidden;
         @apply sm:block;
         @apply lg:hidden;
       }
 
-      .coin-cysync__cysync-app-img-img--desktop {
-        @apply hidden;
-        @apply lg:block;
+      .coin-cysync__supports-img--mobile {
+        @apply sm:hidden;
       }
 
       .cy-btn-secondary {
