@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 import millify from 'millify';
 import getCoinData from '@utils/getCoinData';
@@ -39,10 +39,9 @@ const features = [
 const Coin = ({ slug }) => {
   const [coinData, setCoinData] = React.useState({});
   const [isLoading, setLoading] = React.useState(true);
+  const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
 
   React.useEffect(() => {
-    console.log(slug);
-
     getCoinData(slug).then(res => {
       setCoinData({
         ...res
@@ -67,7 +66,8 @@ const Coin = ({ slug }) => {
               </div>
               <div className="coin-hero__content-container">
                 <p className="coin-hero__title">
-                  Looking for the best hardware wallet to store ARB?
+                  Looking for the best hardware wallet to store{' '}
+                  {coinData.symbol.toUpperCase()}?
                 </p>
                 <p className="coin-hero__desc">
                   Cypherock X1 is the answer - Say goodbye to seed phrase
@@ -162,15 +162,24 @@ const Coin = ({ slug }) => {
                 </div>
               </div>
               <div className="coin-about__desc-container">
-                <p>
-                  Tezos is a coin created by a former Morgan Stanley analyst,
-                  Arthur Breitman. It is a smart contract platform which is does
-                  not involve in mining Tezos coins. It is a coin that promotes
-                  themselves on major ideas of self-amendment and on-chain
-                  governance. It is an Ethereum-like blockchain that hosts smart
-                  contracts
-                </p>
-                <a>More...</a>
+                <p
+                  dangerouslySetInnerHTML={{
+                    __html: isDescriptionExpanded
+                      ? coinData.description?.en
+                      : coinData.description?.en?.slice(0, 500)
+                  }}
+                ></p>
+                {!isDescriptionExpanded ? (
+                  <button
+                    onClick={() => {
+                      setIsDescriptionExpanded(true);
+                    }}
+                  >
+                    More...
+                  </button>
+                ) : (
+                  false
+                )}
               </div>
             </div>
           </section>
