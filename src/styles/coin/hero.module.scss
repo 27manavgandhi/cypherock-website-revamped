@@ -173,8 +173,9 @@
             @apply text-[#8B8682];
           }
 
-          a {
-            @apply text-gradient-gold;
+          a,
+          button {
+            @apply inline w-fit text-gradient-gold;
           }
         }
       }
