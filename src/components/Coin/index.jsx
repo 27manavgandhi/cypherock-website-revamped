@@ -40,12 +40,16 @@ const Coin = ({ slug }) => {
   const [coinData, setCoinData] = React.useState({});
   const [isLoading, setLoading] = React.useState(true);
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
+  const [description, setDescription] = useState('');
 
   React.useEffect(() => {
     getCoinData(slug).then(res => {
       setCoinData({
         ...res
       });
+      const div = document.createElement('div');
+      div.innerHTML = res.description?.en || '';
+      setDescription(div.textContent);
       setLoading(false);
     });
   }, []);
@@ -162,14 +166,12 @@ const Coin = ({ slug }) => {
                 </div>
               </div>
               <div className="coin-about__desc-container">
-                <p
-                  dangerouslySetInnerHTML={{
-                    __html: isDescriptionExpanded
-                      ? coinData.description?.en
-                      : coinData.description?.en?.slice(0, 500)
-                  }}
-                ></p>
-                {!isDescriptionExpanded ? (
+                <p>
+                  {isDescriptionExpanded
+                    ? description
+                    : description.slice(0, 500)}
+                </p>
+                {!isDescriptionExpanded && description.length > 500 ? (
                   <button
                     onClick={() => {
                       setIsDescriptionExpanded(true);
@@ -187,7 +189,7 @@ const Coin = ({ slug }) => {
         <div className="coin-cysync__wrapper">
           <section className="coin-cysync__section">
             <h2 className="coin-cysync__title">
-              Manage your arbitrum using cySync Desktop
+              Manage your {coinData.name.toLowerCase()} using cySync Desktop
             </h2>
             <p className="coin-cysync__subtitle">
               CySync App comes with your Cypherock X1 to help you seamlessly
