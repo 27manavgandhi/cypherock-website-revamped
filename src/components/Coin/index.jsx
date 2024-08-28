@@ -171,7 +171,7 @@ const Coin = ({ slug }) => {
                     ? description
                     : description.slice(0, 500)}
                 </p>
-                {!isDescriptionExpanded ? (
+                {!isDescriptionExpanded && description.length > 500 ? (
                   <button
                     onClick={() => {
                       setIsDescriptionExpanded(true);
