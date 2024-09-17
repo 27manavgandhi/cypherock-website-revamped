@@ -53,6 +53,18 @@ const resellersList = [
     url: 'https://store.nayeemrezvan.com/product/cypherock-x1-crypto-hardware-wallet/',
     logoSrc: '/assets/images/resellers/nayeem-rezvan.jpeg'
   },
+  {
+    name: 'LWallet.com.ua',
+    location: 'Ukraine',
+    url: 'https://lwallet.com.ua/product/cypherock-x1/',
+    logoSrc: '/assets/images/resellers/lwallet.png'
+  },
+  {
+    name: 'Krypto-Wallet.ch',
+    location: 'Switzerland',
+    url: 'https://krypto-wallet.ch/cypherock',
+    logoSrc: '/assets/images/resellers/krypto-wallet.png'
+  }
 ];
 
 export function ResellersList() {
