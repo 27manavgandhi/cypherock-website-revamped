@@ -28,7 +28,7 @@ export default {
     permanent: true
   },
   '/roadmap': {
-    destination: 'https://trello.com/b/M4hu4Kcb/cypherock-roadmap',
+    destination: 'https://cypherock.canny.io/',
     permanent: false
   },
   '/banshee': {
