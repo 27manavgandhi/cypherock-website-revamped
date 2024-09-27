@@ -1,0 +1,29 @@
+@layer components {
+  .cover-made-possible__wrapper {
+    @apply bg-[#211E1C] py-[48px] px-[32px];
+    @apply sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cover-made-possible__container {
+      @apply cy-section-container leading-[normal] flex flex-col items-center gap-[40px] py-[24px];
+      @apply bg-[linear-gradient(180deg,#15110F_0%,rgba(27,25,25,0.00)100%)] rounded-[8px];
+      @apply sm:px-[24px];
+      @apply lg:py-[48px] lg:px-[64px] lg:flex-row lg:gap-0;
+
+      .cover-made-possible__content-container {
+        @apply px-[16px] flex flex-col items-center gap-[48px];
+        @apply sm:px-0;
+        @apply lg:items-start;
+
+        .cover-made-possible__title {
+          @apply text-gradient-silver text-center text-[30px] font-[700];
+          @apply sm:text-[50px];
+          @apply lg:text-left lg:text-[60px];
+        }
+      }
+
+      .cover-made-possible__img {
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+@layer components {
+  .pin-recovery-activate__wrapper {
+    @apply bg-[#120E0A] py-[64px] px-[32px];
+    @apply sm:px-[40px];
+    @apply lg:py-[104] lg:px-[156px];
+
+    .pin-recovery-activate__container {
+      @apply cy-section-container leading-[normal];
+      @apply bg-[#1D1915] flex flex-col items-center rounded-[8px] py-[24px] px-[16px];
+      @apply sm:gap-[48px] sm:p-[72px];
+      @apply lg:flex-row lg:gap-[104px];
+
+      .pin-recovery-activate__img {
+        @apply hidden;
+        @apply sm:block sm:h-[245px];
+        @apply lg:w-[350px] lg:shrink-0;
+      }
+
+      .pin-recovery-activate__title {
+        @apply text-cyTextLight text-center text-[26px] font-[500];
+        @apply sm:text-[34px];
+        @apply lg:text-left lg:text-[40px];
+      }
+
+      .pin-recovery-activate__subtitle {
+        @apply text-cyTextPara text-center text-[22px] mb-[30px];
+        @apply lg:text-left lg:text-[20px];
+      }
+
+      .cy-btn {
+        @apply block w-fit;
+        @apply max-lg:mx-auto;
+      }
+    }
+  }
+}

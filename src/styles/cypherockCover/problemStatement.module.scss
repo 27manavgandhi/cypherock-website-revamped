@@ -1,0 +1,70 @@
+@layer components {
+  .cover-problem-statement__wrapper {
+    @apply bg-[#120F0C] py-[32px];
+    @apply sm:px-[40px] sm:py-[64px];
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .cover-problem-statement__container {
+      @apply cy-section-container leading-[normal];
+
+      .cover-problem-statement__title {
+        @apply text-cyTextLight text-center text-[20px] font-[700] mb-[32px];
+        @apply sm:text-[34px] sm:mb-[48px];
+        @apply lg:text-[40px] lg:mb-[104px];
+      }
+
+      .cover-problem-statement__cards-container {
+        @apply flex flex-col gap-[16px];
+        @apply lg:grid lg:grid-cols-2;
+
+        .cover-problem-statement__card {
+          @apply bg-[#282523] py-[16px] px-[32px] flex flex-col gap-[32px];
+          @apply sm:px-[24px] sm:rounded-[16px] sm:gap-[40px];
+
+          .cover-problem-statement__card-thumbnail--mobile {
+            @apply w-full rounded-[16px] h-[320px];
+            @apply sm:hidden;
+          }
+
+          .cover-problem-statement__card-thumbnail--tab {
+            @apply hidden w-full rounded-[16px] h-[360px];
+            @apply sm:block;
+            @apply lg:hidden;
+          }
+
+          .cover-problem-statement__card-thumbnail--desktop {
+            @apply hidden w-full rounded-[16px] h-[360px];
+            @apply lg:block;
+          }
+
+          .cover-problem-statement__card-content-container {
+            @apply py-[16px] flex flex-col gap-[8px];
+
+            .cover-problem-statement__card-title {
+              @apply text-cyTextLight text-[20px] font-[700];
+              @apply sm:text-[34px];
+              @apply lg:text-[40px];
+            }
+
+            .cover-problem-statement__card-desc {
+              @apply text-cyTextPara text-[18px] font-[400];
+              @apply sm:text-[24px];
+            }
+          }
+        }
+
+        .cover-problem-statement__card:nth-child(1) {
+          .cover-problem-statement__card-content-container {
+            @apply lg:grow lg:justify-end;
+          }
+        }
+
+        .cover-problem-statement__card:nth-child(2) {
+          .cover-problem-statement__card-thumbnail {
+            @apply lg:order-1;
+          }
+        }
+      }
+    }
+  }
+}

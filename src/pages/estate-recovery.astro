@@ -1,0 +1,19 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/estateRecovery/index.scss';
+
+import { testimonials1 } from '@content/testimonials';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/EstateRecovery/Hero.astro';
+import ProblemStatement from '@components/EstateRecovery/ProblemStatement.astro';
+import Solutions from '@components/EstateRecovery/Solutions.astro';
+import Testimonial from '@components/Common/Testimonial/index.astro';
+---
+
+<Layout seo={allSeo.home}>
+  <Hero />
+  <ProblemStatement />
+  <Solutions />
+  <Testimonial id="pin-recovery-testimonial" testimonials={testimonials1} />
+</Layout>
