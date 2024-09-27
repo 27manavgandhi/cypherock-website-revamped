@@ -1,0 +1,43 @@
+@layer components {
+  .pin-recovery-problem-statement__wrapper {
+    @apply bg-[#120F0C] p-[32px];
+    @apply sm:py-[64px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .pin-recovery-problem-statement__container {
+      @apply cy-section-container leading-normal;
+
+      .pin-recovery-problem-statement__title {
+        @apply text-cyTextLight text-center text-[20px] font-[700] mb-[24px];
+        @apply sm:text-[34px] sm:mb-[48px];
+        @apply lg:text-[40px];
+      }
+
+      .pin-recovery-problem-statement__subtitle {
+        @apply text-cyTextPara text-center text-[18px] font-[400] mb-[56px];
+        @apply sm:text-[24px];
+      }
+
+      .pin-recovery-problem-statement__img {
+        @apply w-full;
+        @apply sm:h-[360px] sm:mx-auto;
+        @apply lg:w-[544px];
+      }
+
+      .pin-recovery-problem-statement__img--mobile {
+        @apply sm:hidden;
+      }
+
+      .pin-recovery-problem-statement__img--tab {
+        @apply hidden;
+        @apply sm:block;
+        @apply lg:hidden;
+      }
+
+      .pin-recovery-problem-statement__img--desktop {
+        @apply hidden;
+        @apply lg:block;
+      }
+    }
+  }
+}
