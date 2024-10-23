@@ -174,7 +174,10 @@
     "name": "XRP",
     "chain": "XRP",
     "chainDesktop": "XRP",
-    "market_cap": 29914582670
+    "market_cap": 29914582670,
+    "platforms": {
+      "XRP": {}
+    }
   },
   {
     "id": "dogecoin",
