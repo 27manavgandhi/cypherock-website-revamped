@@ -7,7 +7,11 @@
       Cypherock Cover offers crypto recovery without compromising on web3 ethos
     </h3>
     <div class="cover-benefits__cards-container"></div>
-    <a class="cy-btn cy-btn-primary" href="/get-started">
+    <a
+      class="cy-btn cy-btn-primary"
+      target="_blank"
+      href="https://www.cypherock.com/product/cypherock-cover"
+    >
       <span>Explore Plans</span>
     </a>
   </div>
@@ -18,36 +22,42 @@
     {
       pretext: 'Enhanced Security',
       title: 'No Single Point of Failure',
+      thumbnail: '/assets/images/cypherock-cover/benefit-1.svg',
       subtitle:
         'Your crypto assets are safeguarded with a multi-layered security system, ensuring that neither Cypherock nor the nominee can compromise your assets alone.'
     },
     {
       pretext: 'Comprehensive Asset Coverage',
       title: 'Multi-Chain Support',
+      thumbnail: '/assets/images/cypherock-cover/benefit-2.svg',
       subtitle:
-        'Cypherock Cover securely transfers access to a nominee without compromising privacy and control, covering all crypto assets secured by the seed phrase, including NFTs, DeFi positions, and staked assets.'
+        'Your crypto assets are safeguarded with a multi-layered security system, ensuring that neither Cypherock nor the nominee can compromise your assets alone.'
     },
     {
       pretext: 'Hassle-Free Setup',
       title: 'No KYC Required & Globally Available',
+      thumbnail: '/assets/images/cypherock-cover/benefit-3.svg',
       subtitle:
         'Setting up Cypherock Cover does not require any KYC process, making it accessible globally without additional verification.'
     },
     {
       pretext: 'Maximum Privacy',
       title: 'Seed Phrase is Never Exposed',
+      thumbnail: '/assets/images/cypherock-cover/benefit-4.svg',
       subtitle:
         'The seed phrase remains secure within Cypherock X1 and is never exposed, ensuring maximum privacy and security for your assets.'
     },
     {
       pretext: 'Legal Flexibility',
       title: 'Non-Custodial & Decoupled from Legal Requirements',
+      thumbnail: '/assets/images/cypherock-cover/benefit-5.svg',
       subtitle:
         'Cypherock Cover functions independently of legal custody requirements, allowing you to nominate anyone, from legal representatives to close acquaintances, without legal constraints.'
     },
     {
       pretext: 'Seamless Integration',
       title: 'Complimentary to Existing Wallet Setup',
+      thumbnail: '/assets/images/cypherock-cover/benefit-6.svg',
       subtitle:
         'No need to transfer assets from your existing wallet. Simply import the seed phrases of your favourite Crypto wallets and set up the recovery process for up to four different wallets with a single Cypherock X1.'
     }
@@ -61,7 +71,9 @@
     benefits.forEach(benefit => {
       benefitsContainer.innerHTML += `
         </div><div class="cover-benefits__card">
-        <img class="cover-benefits__card-thumbnail" />
+        <div class="cover-benefits__card-thumbnail-container">
+          <img class="cover-benefits__card-thumbnail" src=${benefit.thumbnail} alt="" />  
+        </div>
         <div class="cover-benefits__card-content-container">
           <p class="cover-benefits__card-pretext">${benefit.pretext}</p>
           <h4 class="cover-benefits__card-title">${benefit.title}</h4>

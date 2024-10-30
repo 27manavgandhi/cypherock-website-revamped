@@ -2,17 +2,15 @@
   .estate-recovery-hero__wrapper {
     background: linear-gradient(90deg, #211c18 0%, #1b1714 100%);
 
-    @apply px-[32px] pt-[78px] pb-[40px];
-    @apply sm:px-[40px] sm:pt-[112px];
+    @apply px-[32px] pt-[78px] pb-[40px] overflow-hidden relative;
+    @apply sm:px-[40px] sm:pt-[112px] sm:pb-[275px];
     @apply lg:px-[156px] lg:pt-[201px] lg:pb-[163px];
 
     .estate-recovery-hero__container {
       @apply cy-section-container leading-[normal];
-      @apply flex flex-col gap-[40px];
-      @apply sm:gap-[48px];
 
       .estate-recovery-hero__content-container {
-        @apply flex flex-col items-center;
+        @apply flex flex-col items-center relative z-10;
         @apply lg:items-start lg:max-w-[808px];
 
         .estate-recovery-hero__title {
@@ -32,6 +30,22 @@
           @apply sm:w-fit sm:flex-row sm:gap-[24px];
         }
       }
+
+      .estate-recovery-hero__hero-img--mobile {
+        @apply w-[210px] mt-[40px] mx-auto;
+        @apply sm:hidden;
+      }
+    }
+
+    .estate-recovery-hero__hero-img--tab {
+      @apply hidden absolute bottom-0 inset-x-0 w-full object-cover;
+      @apply sm:block;
+      @apply lg:hidden;
+    }
+
+    .estate-recovery-hero__hero-img--desktop {
+      @apply hidden absolute right-0 top-0 bottom-0 w-[1111px] h-full object-cover;
+      @apply lg:block;
     }
   }
 }

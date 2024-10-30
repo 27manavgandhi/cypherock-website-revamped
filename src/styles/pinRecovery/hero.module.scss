@@ -8,7 +8,8 @@
 
     .pin-recovery-hero__container {
       @apply cy-section-container leading-[normal];
-      @apply flex flex-col gap-[40px];
+      @apply flex flex-col items-center gap-[40px];
+      @apply lg:flex-row lg:gap-[104px];
 
       .pin-recovery-hero__content-container {
         @apply flex flex-col items-center;
@@ -29,6 +30,10 @@
         .pin-recovery-hero__buttons-container {
           @apply w-full flex flex-col gap-[16px];
           @apply sm:w-fit sm:flex-row sm:gap-[24px];
+        }
+
+        .pin-recovery-hero__hero-img {
+          @apply max-w-[490px];
         }
       }
     }
