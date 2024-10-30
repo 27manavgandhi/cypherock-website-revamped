@@ -6,14 +6,12 @@
 
     .pin-recovery-activate__container {
       @apply cy-section-container leading-[normal];
-      @apply bg-[#1D1915] flex flex-col items-center rounded-[8px] py-[24px] px-[16px];
+      @apply bg-[#1D1915] flex flex-col items-center gap-[10px] rounded-[8px] py-[24px] px-[16px];
       @apply sm:gap-[48px] sm:p-[72px];
       @apply lg:flex-row lg:gap-[104px];
 
       .pin-recovery-activate__img {
-        @apply hidden;
-        @apply sm:block sm:h-[245px];
-        @apply lg:w-[350px] lg:shrink-0;
+        @apply max-w-[300px];
       }
 
       .pin-recovery-activate__title {

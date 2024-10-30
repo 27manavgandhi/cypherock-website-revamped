@@ -9,6 +9,8 @@ import Hero from '@components/EstateRecovery/Hero.astro';
 import ProblemStatement from '@components/EstateRecovery/ProblemStatement.astro';
 import Solutions from '@components/EstateRecovery/Solutions.astro';
 import Testimonial from '@components/Common/Testimonial/index.astro';
+import SafeGuard from '@components/EstateRecovery/SafeGuard.astro';
+import { FAQ } from '@components/Common/FAQ';
 ---
 
 <Layout seo={allSeo.home}>
@@ -16,4 +18,6 @@ import Testimonial from '@components/Common/Testimonial/index.astro';
   <ProblemStatement />
   <Solutions />
   <Testimonial id="pin-recovery-testimonial" testimonials={testimonials1} />
+  <SafeGuard />
+  <FAQ client:visible />
 </Layout>

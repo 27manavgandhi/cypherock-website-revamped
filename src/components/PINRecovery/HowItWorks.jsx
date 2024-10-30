@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const steps = [
   {
@@ -19,7 +19,18 @@ const steps = [
 ];
 
 export const HowItWorks = () => {
-  const [activeStepIndex, setActiveStepIndex] = useState(null);
+  const [activeStepIndex, setActiveStepIndex] = useState(0);
+  const timeoutIDRef = useRef(null);
+
+  useEffect(() => {
+    if (timeoutIDRef.current) clearTimeout(timeoutIDRef.current);
+    timeoutIDRef.current = setTimeout(() => {
+      // setActiveStepIndex(prev => (prev === steps.length - 1 ? 0 : prev + 1));
+    }, 2000);
+
+    return () =>
+      timeoutIDRef.current ? clearTimeout(timeoutIDRef.current) : undefined;
+  }, [activeStepIndex]);
 
   return (
     <section className="pin-recovery-hiw__wrapper">
@@ -53,36 +64,11 @@ export const HowItWorks = () => {
                   }}
                 >
                   {i + 1}
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="20"
-                    height="21"
-                    viewBox="0 0 20 21"
-                    fill="none"
-                    className="pin-recovery-hiw__active-step-border"
-                    style={{
-                      opacity: i === activeStepIndex ? 1 : 0
-                    }}
-                  >
-                    <path
-                      d="M0 0.5C2.62644 0.5 5.22716 1.01732 7.65367 2.02241C10.0802 3.0275 12.285 4.50069 14.1421 6.35787C15.9993 8.21504 17.4725 10.4198 18.4776 12.8463C19.4827 15.2728 20 17.8736 20 20.5H18C18 18.1362 17.5344 15.7956 16.6298 13.6117C15.7252 11.4278 14.3994 9.44353 12.7279 7.77208C11.0565 6.10062 9.07216 4.77475 6.8883 3.87017C4.70444 2.96558 2.36379 2.5 0 2.5V0.5Z"
-                      fill="url(#paint0_linear_1379_66416)"
-                    />
-                    <defs>
-                      <linearGradient
-                        id="paint0_linear_1379_66416"
-                        x1="-19.9237"
-                        y1="20.5"
-                        x2="20.0763"
-                        y2="20.5"
-                        gradientUnits="userSpaceOnUse"
-                      >
-                        <stop stopColor="#E9B873" />
-                        <stop offset="0.369792" stopColor="#FEDD8F" />
-                        <stop offset="1" stopColor="#B78D51" />
-                      </linearGradient>
-                    </defs>
-                  </svg>
+                  <span>
+                    <span>
+                      <span></span>
+                    </span>
+                  </span>
                 </span>
                 <div className="pin-recovery-hiw__step-text-container">
                   <div

@@ -10,10 +10,19 @@
       @apply sm:gap-[48px] sm:p-[72px];
       @apply lg:flex-row lg:gap-[104px];
 
-      .cover-buy-now__img {
-        @apply hidden;
-        @apply sm:block sm:h-[245px];
-        @apply lg:w-[350px] lg:shrink-0;
+      .cover-buy-now__img--mobile {
+        @apply sm:hidden h-[200px];
+      }
+
+      .cover-buy-now__img--tab {
+        @apply hidden h-[245px];
+        @apply sm:block;
+        @apply lg:hidden;
+      }
+
+      .cover-buy-now__img--desktop {
+        @apply hidden w-[350px] h-[245px];
+        @apply lg:block;
       }
 
       .cover-buy-now__title {

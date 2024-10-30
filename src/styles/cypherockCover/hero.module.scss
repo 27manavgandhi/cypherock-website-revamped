@@ -3,7 +3,7 @@
     background: linear-gradient(90deg, #211c18 0%, #1b1714 100%);
 
     @apply relative px-[32px] pt-[78px] pb-[40px];
-    @apply sm:px-[40px] sm:pt-[112px];
+    @apply sm:px-[40px] sm:pt-[112px] sm:pb-[155px];
     @apply lg:px-[156px] lg:pt-[192px] lg:pb-[104px];
 
     .cover-hero__container {
@@ -33,15 +33,20 @@
         }
       }
 
-      .cover-hero__img--sm {
-        @apply w-[160px] h-[203px] mx-auto;
-        @apply sm:w-[231px] sm:h-[297px];
-        @apply xl:hidden;
+      .cover-hero__img--mobile {
+        @apply absolute bottom-0 inset-x-0 w-full h-[331px] object-cover;
+        @apply sm:hidden;
       }
 
-      .cover-hero__img--xl {
+      .cover-hero__img--tab {
+        @apply hidden absolute bottom-0 inset-x-0 w-full h-[410px] object-cover;
+        @apply sm:block;
+        @apply lg:hidden;
+      }
+
+      .cover-hero__img--desktop {
         @apply hidden absolute right-0 top-0 bottom-0 w-[964px] h-full object-cover;
-        @apply xl:block;
+        @apply lg:block;
       }
     }
   }
