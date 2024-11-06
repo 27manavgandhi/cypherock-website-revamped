@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 
 import millify from 'millify';
 import getCoinData from '@utils/getCoinData';
@@ -42,6 +43,8 @@ const Coin = ({ slug }) => {
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
   const [description, setDescription] = useState('');
 
+  const canonicalUrl = `https://www.cypherock.com/coin/${slug}`;
+
   React.useEffect(() => {
     getCoinData(slug).then(res => {
       setCoinData({
@@ -57,6 +60,10 @@ const Coin = ({ slug }) => {
   return (
     !isLoading && (
       <>
+        {/*<Helmet>
+          <title>{`Best Crypto Wallet for ${coinData.name} | Cypherock`}</title>
+          <link rel="canonical" href={canonicalUrl} />
+        </Helmet> */}
         <div className="coin-hero__wrapper">
           <section className="coin-hero__section">
             <div className="coin-hero__body-container">
