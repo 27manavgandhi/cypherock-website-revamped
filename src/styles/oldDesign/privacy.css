@@ -24,7 +24,7 @@
   padding-top: 80px;
 }
 
-.privacy-heading {
+.privacy-heading, .privacy-subheading {
   font-family: 'Lato', sans-serif;
   font-style: normal;
   font-weight: 900;
@@ -36,6 +36,11 @@
 
   color: #f3f8ff;
   text-align: center;
+}
+
+.privacy-subheading {
+  font-size: 18px;
+  line-height: 30px;
 }
 
 .privacy-info__text {

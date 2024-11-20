@@ -1,0 +1,12 @@
+---
+// Old Design, need to be replaced
+import allSeo from '@utils/seo';
+import '@styles/oldDesign/app.css';
+import Layout from '@layouts/DefaultLayout.astro';
+
+import CoverPrivacy from '@components/CoverPrivacy';
+---
+
+<Layout seo={allSeo.privacyPolicy} oldSupport={true}>
+  <CoverPrivacy />
+</Layout>
