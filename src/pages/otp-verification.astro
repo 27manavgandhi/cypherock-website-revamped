@@ -1,0 +1,11 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/verifyOtp/index.scss';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import { OtpVerification } from '@components/verifyOtp';
+---
+
+<Layout seo={allSeo.home}>
+  <OtpVerification />
+</Layout>
