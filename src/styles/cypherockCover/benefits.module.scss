@@ -1,0 +1,74 @@
+@layer components {
+  .cover-benefits__wrapper {
+    @apply bg-[#161211] py-[48px] px-[32px];
+    @apply sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cover-benefits__container {
+      @apply cy-section-container leading-[normal] flex flex-col items-center gap-[40px];
+      @apply lg:gap-[104px];
+
+      .cover-benefits__title {
+        @apply text-cyTextLight text-center text-[20px] font-[700] max-w-[980px];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px];
+      }
+
+      .cover-benefits__cards-container {
+        @apply flex flex-col gap-[40px];
+
+        .cover-benefits__card {
+          @apply bg-[#221B17] rounded-[16px] flex flex-col gap-[24px] overflow-hidden;
+          @apply sm:flex-row sm:items-center;
+          @apply lg:gap-[40px];
+
+          .cover-benefits__card-thumbnail-container {
+            @apply bg-[#2E2824] grid place-items-center;
+            @apply sm:w-[350px] sm:h-[inherit] sm:self-stretch sm:shrink-0;
+
+            .cover-benefits__card-thumbnail {
+              @apply w-full h-full max-sm:max-h-[350px];
+              @apply sm:w-[350px] sm:h-full;
+              @apply xl:h-[350px] xl:object-cover;
+            }
+          }
+
+          .cover-benefits__card-content-container {
+            @apply flex flex-col gap-[8px] py-[16px] px-[24px];
+
+            .cover-benefits__card-pretext {
+              @apply text-cyTextPara text-[16px] font-[400];
+              @apply sm:text-[24px];
+              @apply lg:text-[34px];
+            }
+
+            .cover-benefits__card-title {
+              @apply text-cyTextLight text-[16px] font-[700];
+              @apply sm:text-[24px];
+              @apply lg:text-[34px];
+            }
+
+            .cover-benefits__card-subtitle {
+              @apply text-cyTextPara text-[18px] font-[400];
+              @apply sm:text-[24px];
+            }
+          }
+        }
+
+        .cover-benefits__card:nth-child(odd) {
+          .cover-benefits__card-content-container {
+            @apply lg:pr-[72px];
+          }
+        }
+
+        .cover-benefits__card:nth-child(even) {
+          @apply sm:flex-row-reverse;
+
+          .cover-benefits__card-content-container {
+            @apply lg:pl-[72px];
+          }
+        }
+      }
+    }
+  }
+}

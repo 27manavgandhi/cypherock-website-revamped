@@ -1,0 +1,26 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/pinRecovery/index.scss';
+import '@styles/oldDesign/app.css';
+
+import { testimonials1 } from '@content/testimonials';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/PINRecovery/Hero.astro';
+import ProblemStatement from '@components/PINRecovery/ProblemStatement.astro';
+import Solutions from '@components/PINRecovery/Solutions.astro';
+import { HowItWorks } from '@components/PINRecovery/HowItWorks';
+import Testimonial from '@components/Common/Testimonial/index.astro';
+import Activate from '@components/PINRecovery/Activate.astro';
+import { FAQ } from '@components/Common/FAQ';
+---
+
+<Layout seo={allSeo.home}>
+  <Hero />
+  <ProblemStatement />
+  <Solutions />
+  <HowItWorks client:visible />
+  <Testimonial id="pin-recovery-testimonial" testimonials={testimonials1} />
+  <Activate />
+  <FAQ client:visible page="pinRecovery" />
+</Layout>

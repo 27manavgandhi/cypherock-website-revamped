@@ -10,6 +10,12 @@ import MuiAccordionDetails from '@mui/material/AccordionDetails';
 import Typography from '@mui/material/Typography';
 import { Grid, styled } from '@mui/material';
 import TextField from '@mui/material/TextField';
+import {
+  EstateRecoveryFaqData,
+  FAQCoverLandingPage,
+  PinRecoveryFaqData,
+  PlanPurchaseFaqData
+} from '../Common/FAQ';
 
 const Accordion = styled(MuiAccordion)({
   margin: '1.5rem 0rem',
@@ -205,7 +211,7 @@ const originalFaqs = [
       <p>
         Yes, you can import your own seed phrase into Cypherock X1. The product
         supports 12/18/24 words for your seed phrases. Here is a{' '}
-        <a href="https://youtu.be/Jx5j2G469MI" target="_blank">
+        <a href="https://youtu.be/A1XqisIRbS0" target="_blank">
           video tutorial
         </a>{' '}
         on how to import a seed phrase into Cypherock X1.
@@ -284,6 +290,42 @@ const originalFaqs = [
     )
   },
   {
+    question: 'What happens if someone gets access to my X1 Vault or X1 Cards?',
+    answer: (
+      <>
+        <p>
+          If a malicious person gets access to either your X1 Vault or X1 Card,
+          your funds are safe because none of the individual components have the
+          complete private key to compromise your assets. Unlike other wallets,
+          Cypherock X1 never stores your private keys permanently in a single
+          place. If a malicious person gets access to more than one component,
+          your funds are still safe if you have set up PIN protection over your
+          wallet. Therefore, it is highly recommended to set up a Wallet PIN.
+          You can read more about PIN protection{' '}
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://docs.cypherock.com/design-decisions/pin-protection-on-cypherock-x1"
+          >
+            here
+          </a>
+          . If you think you can forget the PIN you can backup the PIN
+          separately so that you don't lose access to your assets.
+          Alternatively, you can setup Cypherock Cover to ensure your assets are
+          recoverable in the case of PIN loss or death. You can read more about
+          this here -{' '}
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://www.cypherock.com/blogs/cypherock-cover"
+          >
+            https://www.cypherock.com/blogs/cypherock-cover
+          </a>
+        </p>
+      </>
+    )
+  },
+  {
     question: 'Can I buy an extra set of X1 Cards separately?',
     answer: (
       <p>
@@ -344,7 +386,7 @@ const originalFaqs = [
       <p>
         Yes, you can view all of the tutorials{' '}
         <a
-          href="https://www.youtube.com/playlist?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
+          href="https://youtube.com/playlist?list=PL0db5IfQ4iyo7GxBtFVBxxvanAngjdjLn&feature=shared"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -368,34 +410,6 @@ const originalFaqs = [
         </a>
         .
       </p>
-    )
-  },
-  {
-    question: 'What happens if someone gets access to my X1 Vault or X1 Cards?',
-    answer: (
-      <>
-        <p>
-          If a malicious person gets access to either your X1 Vault or X1 Card,
-          your funds are safe because none of the individual components have the
-          complete private key to compromise your assets. Unlike other wallets,
-          Cypherock X1 never stores your private keys permanently in a single
-          place.
-        </p>
-        <p>
-          If a malicious person gets access to more than one component, your
-          funds are still safe if you have set up PIN protection over your
-          wallet. Therefore, it is highly recommended to set up a Wallet PIN.
-          You can read more about PIN protection{' '}
-          <a
-            href="https://docs.cypherock.com/design-decisions/pin-protection-on-cypherock-x1"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            here
-          </a>
-          .
-        </p>
-      </>
     )
   },
   {
@@ -456,7 +470,7 @@ const originalFaqs = [
         X1 is by importing the seed phrase from your other wallet into Cypherock
         X1. Here is the{' '}
         <a
-          href="https://youtu.be/Jx5j2G469MI?list=PL0db5IfQ4iyriWCgby_rJKeG31BLoxW7k"
+          href="https://youtu.be/A1XqisIRbS0"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -683,7 +697,13 @@ const NoResultComponent = ({ search }) => {
 export default function Faq() {
   const [search, setSearch] = React.useState('');
 
-  const [faqs, setFaqs] = React.useState([...originalFaqs]);
+  const [faqs, setFaqs] = React.useState([
+    ...originalFaqs,
+    ...FAQCoverLandingPage,
+    ...EstateRecoveryFaqData,
+    ...PinRecoveryFaqData,
+    ...PlanPurchaseFaqData
+  ]);
 
   const [expanded, setExpanded] = React.useState('panel0');
 

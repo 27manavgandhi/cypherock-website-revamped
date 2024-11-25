@@ -1,0 +1,58 @@
+---
+---
+
+<section class="pin-recovery-solutions__wrapper">
+  <div class="pin-recovery-solutions__container">
+    <h3 class="pin-recovery-solutions__title">
+      Ensure secure PIN recovery while being always in control
+    </h3>
+    <div class="pin-recovery-solutions__cards-container"></div>
+  </div>
+</section>
+
+<script>
+  const solutions = [
+    {
+      title: 'Non-Custodial Encrypted Storage',
+      subtitle:
+        'Your PIN is doubly encrypted by your X1 card and then by Cypherock server before being stored to ensure maximum security.',
+      thumbnail: '/assets/images/pin-recovery/solution-1.svg'
+    },
+    {
+      title: 'Hardware backed security',
+      subtitle:
+        "Only your X1 card can recover the PIN, neither the company nor any other Cypherock wallet user. Your X1 cards have EAL 6+ secure element, the same secure chip as that of your bank's credit card.",
+      thumbnail: '/assets/images/pin-recovery/solution-2.svg'
+    },
+    {
+      title: 'Flexible Recovery',
+      subtitle:
+        'Any one of your four X1 cards can be used to recover the PIN. Even if you replace your product while being subscribed to PIN Recovery, you can recover it on your new X1 cards as long as the wallet is same.',
+      thumbnail: '/assets/images/pin-recovery/solution-3.svg'
+    }
+  ];
+
+  const solutionsContainer = document.querySelector(
+    '.pin-recovery-solutions__cards-container'
+  );
+
+  if (solutionsContainer) {
+    solutions.forEach(solution => {
+      solutionsContainer.innerHTML += `
+       <div class="pin-recovery-solutions__card">
+        <div class="pin-recovery-solutions__card-thumbnail-container">
+          <img class="pin-recovery-solutions__card-thumbnail" src=${solution.thumbnail} alt="" />  
+        </div>
+        <div class="pin-recovery-solutions__card-content-container">
+          <h4 class="pin-recovery-solutions__card-title">
+          ${solution.title}
+          </h4>
+          <p class="pin-recovery-solutions__card-subtitle">
+          ${solution.subtitle}
+          </p>
+        </div>
+      </div>
+      `;
+    });
+  }
+</script>

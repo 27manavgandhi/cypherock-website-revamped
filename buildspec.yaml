@@ -3,7 +3,7 @@ version: 0.2
 phases:
   install:
     runtime-versions:
-      nodejs: 16
+      nodejs: 18
     commands:
       - apt-get install gcc make -y
   build:
@@ -11,7 +11,8 @@ phases:
       - npm install -g yarn
       - yarn install
       - yarn build
-
+      - rm -rf node_modules
+      - yarn install --production
 artifacts:
   files:
     - 'dist/**/*'

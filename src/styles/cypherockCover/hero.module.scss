@@ -1,0 +1,53 @@
+@layer components {
+  .cover-hero__wrapper {
+    background: linear-gradient(90deg, #211c18 0%, #1b1714 100%);
+
+    @apply relative px-[32px] pt-[78px] pb-[40px];
+    @apply sm:px-[40px] sm:pt-[112px] sm:pb-[155px];
+    @apply lg:px-[156px] lg:pt-[192px] lg:pb-[104px];
+
+    .cover-hero__container {
+      @apply cy-section-container leading-[normal];
+      @apply flex flex-col gap-[32px];
+      @apply sm:gap-[40px];
+
+      .cover-hero__content-container {
+        @apply flex flex-col items-center relative z-10;
+        @apply xl:items-start xl:max-w-[648px];
+
+        .cover-hero__title {
+          @apply text-gradient-gold text-center text-[30px] font-[700] mb-[8px];
+          @apply sm:text-[50px];
+          @apply xl:text-left xl:text-[60px];
+        }
+
+        .cover-hero__subtitle {
+          @apply text-cyTextPara text-center text-[18px] font-[400] mb-[48px];
+          @apply sm:text-[24px];
+          @apply xl:text-left xl:mb-[64px];
+        }
+
+        .cover-hero__buttons-container {
+          @apply w-full flex flex-col gap-[16px];
+          @apply sm:w-fit sm:flex-row sm:gap-[24px];
+        }
+      }
+
+      .cover-hero__img--mobile {
+        @apply absolute bottom-0 inset-x-0 w-full h-[331px] object-cover;
+        @apply sm:hidden;
+      }
+
+      .cover-hero__img--tab {
+        @apply hidden absolute bottom-0 inset-x-0 w-full h-[410px] object-cover;
+        @apply sm:block;
+        @apply lg:hidden;
+      }
+
+      .cover-hero__img--desktop {
+        @apply hidden absolute right-0 top-0 bottom-0 w-[964px] h-full object-cover;
+        @apply lg:block;
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/cypherockCover/index.scss';
+import '@styles/oldDesign/app.css';
+
+import { testimonials1 } from '@content/testimonials';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/CypherockCover/Hero.astro';
+import ProblemStatement from '@components/CypherockCover/ProblemStatement.astro';
+import PINRecovery from '@components/CypherockCover/PINRecovery.astro';
+import EstateRecovery from '@components/CypherockCover/EstateRecovery.astro';
+import Benefits from '@components/CypherockCover/Benefits.astro';
+import Testimonial from '@components/Common/Testimonial/index.astro';
+import MadePossible from '@components/CypherockCover/MadePossible.astro';
+import BuyNow from '@components/CypherockCover/BuyNow.astro';
+import Comparison from '@components/CypherockCover/Comparison.astro';
+import { FAQ } from '@components/Common/FAQ';
+---
+
+<Layout seo={allSeo.home}>
+  <Hero />
+  <ProblemStatement />
+  <PINRecovery />
+  <EstateRecovery />
+  <Benefits />
+  <Comparison />
+  <MadePossible />
+  <Testimonial id="cover-testimonial" testimonials={testimonials1} />
+  <BuyNow />
+  <FAQ client:visible />
+</Layout>
