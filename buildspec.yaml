@@ -11,7 +11,8 @@ phases:
       - npm install -g yarn
       - yarn install
       - yarn build
-
+      - rm -rf node_modules
+      - yarn install --production
 artifacts:
   files:
     - 'dist/**/*'
