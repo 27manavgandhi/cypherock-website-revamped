@@ -10,6 +10,12 @@ import MuiAccordionDetails from '@mui/material/AccordionDetails';
 import Typography from '@mui/material/Typography';
 import { Grid, styled } from '@mui/material';
 import TextField from '@mui/material/TextField';
+import {
+  EstateRecoveryFaqData,
+  FAQCoverLandingPage,
+  PinRecoveryFaqData,
+  PlanPurchaseFaqData
+} from '../Common/FAQ';
 
 const Accordion = styled(MuiAccordion)({
   margin: '1.5rem 0rem',
@@ -691,7 +697,13 @@ const NoResultComponent = ({ search }) => {
 export default function Faq() {
   const [search, setSearch] = React.useState('');
 
-  const [faqs, setFaqs] = React.useState([...originalFaqs]);
+  const [faqs, setFaqs] = React.useState([
+    ...originalFaqs,
+    ...FAQCoverLandingPage,
+    ...EstateRecoveryFaqData,
+    ...PinRecoveryFaqData,
+    ...PlanPurchaseFaqData
+  ]);
 
   const [expanded, setExpanded] = React.useState('panel0');
 
