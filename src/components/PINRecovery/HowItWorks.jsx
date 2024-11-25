@@ -39,7 +39,10 @@ export const HowItWorks = () => {
         <div className="pin-recovery-hiw__steps-container--sm">
           {steps.map(({ title, desc, imgSrc }, i) => (
             <div key={title} className="pin-recovery-hiw__step">
-              <img className="pin-recovery-hiw__step-thumbnail" />
+              <img
+                className="pin-recovery-hiw__step-thumbnail"
+                src="/assets/images/pin-recovery/pin-recovery-faq.png"
+              />
               <div className="pin-recovery-hiw__step-content-container">
                 <span className="pin-recovery-hiw__step-index">{i + 1}</span>
                 <div className="pin-recovery-hiw__step-text-container">
@@ -93,7 +96,10 @@ export const HowItWorks = () => {
               </button>
             ))}
           </div>
-          <img className="pin-recovery-hiw__step-thumbnail" />
+          <img
+            className="pin-recovery-hiw__step-thumbnail"
+            src="/assets/images/pin-recovery/pin-recovery-faq.png"
+          />
         </div>
         <a className="cy-btn cy-btn-secondary" href="/get-started">
           <span>See how it works in detail</span>
