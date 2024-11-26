@@ -57,6 +57,9 @@
       .auth__form-error-text {
         @apply text-[#FF624C] py-[15px] px-[12px];
       }
+      .auth__form-success-text {
+        @apply text-[#4BB543] py-[15px] px-[12px];
+      }
     }
   }
 }
