@@ -1,3 +1,4 @@
+import '@styles/oldDesign/app.css';
 import '@styles/common/faq.scss';
 
 import React from 'react';
@@ -603,7 +604,13 @@ export const FAQ = ({ page = 'landingPage' }) => {
                 aria-controls={`panel${index}d-content`}
                 id={`panel${index}d-header`}
               >
-                <Typography variant="h5">{faq.question}</Typography>
+                <Typography
+                  variant={'h5'}
+                  className={'question-text content'}
+                  component={'div'}
+                >
+                  {faq.question}
+                </Typography>
                 {expanded === `panel${index}` ? (
                   <DarkCollapse style={{ fill: 'rgba(0,0,0, 0)' }} />
                 ) : (
