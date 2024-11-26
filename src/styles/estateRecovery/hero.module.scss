@@ -10,7 +10,7 @@
       @apply cy-section-container leading-[normal];
 
       .estate-recovery-hero__content-container {
-        @apply flex flex-col items-center relative z-10;
+        @apply flex flex-col items-center relative z-[1];
         @apply lg:items-start lg:max-w-[808px];
 
         .estate-recovery-hero__title {
