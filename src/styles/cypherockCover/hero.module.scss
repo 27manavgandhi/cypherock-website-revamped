@@ -2,7 +2,7 @@
   .cover-hero__wrapper {
     background: linear-gradient(90deg, #211c18 0%, #1b1714 100%);
 
-    @apply relative px-[32px] pt-[78px] pb-[40px];
+    @apply relative px-[32px] pt-[112px] pb-[40px];
     @apply sm:px-[40px] sm:pt-[112px] sm:pb-[155px];
     @apply lg:px-[156px] lg:pt-[192px] lg:pb-[104px];
 
@@ -12,7 +12,7 @@
       @apply sm:gap-[40px];
 
       .cover-hero__content-container {
-        @apply flex flex-col items-center relative z-10;
+        @apply flex flex-col items-center relative z-[1];
         @apply xl:items-start xl:max-w-[648px];
 
         .cover-hero__title {

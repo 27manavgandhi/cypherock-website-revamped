@@ -11,12 +11,14 @@ import Solutions from '@components/EstateRecovery/Solutions.astro';
 import Testimonial from '@components/Common/Testimonial/index.astro';
 import SafeGuard from '@components/EstateRecovery/SafeGuard.astro';
 import { FAQ } from '@components/Common/FAQ';
+import { HowItWorks } from '@components/EstateRecovery/HowItWorks';
 ---
 
 <Layout seo={allSeo.home}>
   <Hero />
   <ProblemStatement />
   <Solutions />
+  <HowItWorks client:visible />
   <Testimonial id="pin-recovery-testimonial" testimonials={testimonials1} />
   <SafeGuard />
   <FAQ client:visible page="estateRecovery" />

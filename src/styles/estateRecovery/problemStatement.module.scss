@@ -5,7 +5,7 @@
     @apply lg:py-[104px] lg:px-[156px];
 
     .estate-recovery-problem-statement__container {
-      @apply cy-section-container leading-[normal] flex flex-col gap-[40px];
+      @apply cy-section-container leading-[normal] flex flex-col gap-[40px] items-center;
       @apply lg:gap-[56px];
 
       .estate-recovery-problem-statement__img--mobile {
