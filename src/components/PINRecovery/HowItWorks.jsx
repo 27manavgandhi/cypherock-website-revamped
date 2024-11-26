@@ -101,7 +101,10 @@ export const HowItWorks = () => {
             src="/assets/images/pin-recovery/pin-recovery-faq.png"
           />
         </div>
-        <a className="cy-btn cy-btn-secondary" href="/get-started">
+        <a
+          className="cy-btn cy-btn-secondary"
+          href="https://www.cypherock.com/blogs/cypherock-cover"
+        >
           <span>See how it works in detail</span>
         </a>
       </div>
