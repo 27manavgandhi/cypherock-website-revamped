@@ -58,4 +58,28 @@
       @apply lg:max-w-[500px];
     }
   }
+
+  .cysync-features__inheritance-container-wrapper {
+    @apply bg-[#1D1915] p-[32px];
+    @apply sm:py-[48px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cysync-features__feature-container {
+      @apply bg-[#292520] flex-col-reverse gap-[40px];
+      @apply p-[24px];
+      @apply sm:px-[64px] sm:py-[104px] sm:gap-[48px] md:p-[64px] lg:gap-[104px];
+      @apply sm:flex-col;
+      @apply lg:flex-row;
+
+      .cysync-features__feature-content-container {
+        .cysync-features__feature-desc {
+          @apply mb-[30px];
+        }
+      }
+
+      .cysync-features__feature-img-container {
+        @apply max-w-[270px];
+      }
+    }
+  }
 }
