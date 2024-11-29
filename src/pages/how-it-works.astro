@@ -9,6 +9,7 @@ import Security from '@components/HowItWorks/Security/index.astro';
 import Seedless from '@components/HowItWorks/SeedlessWallet/index.astro';
 import ThreeWayProtection from '@components/HowItWorks/3WayProtection/index.astro';
 import BuyNow from '@components/Common/BuyNow/index.astro';
+import InheritanceBanner from '@components/Common/CypherockCover/InheritanceBanner.astro';
 ---
 
 <Layout seo={allSeo.howItWorks}>
@@ -17,5 +18,6 @@ import BuyNow from '@components/Common/BuyNow/index.astro';
   <Security />
   <Seedless />
   <ThreeWayProtection />
-  <BuyNow />
+  <InheritanceBanner />
+  <BuyNow background="#120E0A" />
 </Layout>
