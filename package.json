@@ -38,6 +38,7 @@
     "path-to-regexp": "2.4.0",
     "preact": "^10.6.5",
     "react": "^18.2.0",
+    "react-circular-progressbar": "^2.1.0",
     "react-dom": "^18.2.0",
     "react-markdown": "^8.0.4",
     "rebass": "^4.0.7",

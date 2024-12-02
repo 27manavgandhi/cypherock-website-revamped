@@ -64,7 +64,7 @@
       @apply flex flex-col gap-[24px];
 
       .pin-recovery-hiw__step {
-        @apply flex items-center gap-[32px];
+        @apply flex flex-row items-center gap-[32px];
 
         .pin-recovery-hiw__step-index {
           @apply min-w-[40px] h-[40px] relative flex items-center justify-center transition-transform;
@@ -91,7 +91,7 @@
     }
 
     .pin-recovery-hiw__step-thumbnail {
-        @apply w-[260px] h-[422px] shrink-0;
+      @apply w-[260px] h-[422px] shrink-0;
     }
   }
 

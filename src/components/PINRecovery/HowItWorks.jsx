@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import { CircularProgressbarWithChildren } from 'react-circular-progressbar';
+import { svgGradients } from '../../utils/constants';
 
 const steps = [
   {
@@ -33,15 +35,34 @@ const steps = [
 export const HowItWorks = () => {
   const [activeStepIndex, setActiveStepIndex] = useState(0);
   const timeoutIDRef = useRef(null);
+  const progressIDRef = useRef(null);
+  const [progress, setProgress] = useState(0);
+
+  const sectionDuration = 1000 * 15;
+
+  useEffect(() => {
+    if (progressIDRef.current) {
+      clearInterval(progressIDRef.current);
+      setProgress(0);
+    }
+    progressIDRef.current = setInterval(() => {
+      setProgress(prev => (prev >= 100 ? 0 : prev + 1));
+    }, sectionDuration / 100);
+
+    return () => {
+      progressIDRef.current && clearInterval(progressIDRef.current);
+    };
+  }, [activeStepIndex]);
 
   useEffect(() => {
     if (timeoutIDRef.current) clearTimeout(timeoutIDRef.current);
     timeoutIDRef.current = setTimeout(() => {
-      // setActiveStepIndex(prev => (prev === steps.length - 1 ? 0 : prev + 1));
-    }, 2000);
+      setActiveStepIndex(prev => (prev === steps.length - 1 ? 0 : prev + 1));
+    }, sectionDuration);
 
-    return () =>
-      timeoutIDRef.current ? clearTimeout(timeoutIDRef.current) : undefined;
+    return () => {
+      timeoutIDRef.current && clearTimeout(timeoutIDRef.current);
+    };
   }, [activeStepIndex]);
 
   return (
@@ -49,25 +70,48 @@ export const HowItWorks = () => {
       <div className="pin-recovery-hiw__container">
         <h3 className="pin-recovery-hiw__title">How PIN Recovery works</h3>
         <div className="pin-recovery-hiw__steps-container">
-          {steps.map(({ title, desc, imgSrc }, i) => (
-            <div key={title} className="pin-recovery-hiw__step">
-              <img
-                className="pin-recovery-hiw__step-thumbnail"
-                src={imgSrc.mobile}
-              />
-              <div className="pin-recovery-hiw__step-content-container">
-                <span className="pin-recovery-hiw__step-index">{i + 1}</span>
-                <div className="pin-recovery-hiw__step-text-container">
-                  <p className="pin-recovery-hiw__step-title">{title}</p>
-                  <p className="pin-recovery-hiw__step-desc">{desc}</p>
-                </div>
+          <div className="pin-recovery-hiw__step">
+            <img
+              className="pin-recovery-hiw__step-thumbnail"
+              src={steps[activeStepIndex].imgSrc.mobile}
+            />
+            <div className="pin-recovery-hiw__step-content-container">
+              <div
+                className="pin-recovery-hiw__step-index"
+                style={{ display: 'inline-block', width: 40, height: 40 }}
+              >
+                <CircularProgressbarWithChildren
+                  value={progress}
+                  styles={{
+                    path: {
+                      stroke: `url(#${svgGradients.gold})`,
+                      strokeLinecap: 'butt'
+                    },
+                    text: {
+                      fill: '#fff',
+                      fontSize: '40px'
+                    }
+                  }}
+                >
+                  <div style={{ color: '#fff', fontSize: '20px' }}>
+                    {activeStepIndex + 1}
+                  </div>
+                </CircularProgressbarWithChildren>
+              </div>
+              <div className="pin-recovery-hiw__step-text-container">
+                <p className="pin-recovery-hiw__step-title">
+                  {steps[activeStepIndex].title}
+                </p>
+                <p className="pin-recovery-hiw__step-desc">
+                  {steps[activeStepIndex].desc}
+                </p>
               </div>
             </div>
-          ))}
+          </div>
         </div>
         <div className="pin-recovery-hiw__steps-container--sm">
           <div className="pin-recovery-hiw__steps">
-            {steps.map(({ title, desc, imgSrc }, i) => (
+            {steps.map(({ title, desc }, i) => (
               <button
                 className="pin-recovery-hiw__step"
                 onClick={() => setActiveStepIndex(i)}
@@ -75,10 +119,25 @@ export const HowItWorks = () => {
                 <span
                   className="pin-recovery-hiw__step-index"
                   style={{
-                    marginTop: i !== activeStepIndex ? '-4px' : '0'
+                    marginTop: i !== activeStepIndex ? '-4px' : '0',
+                    display: 'block',
+                    height: 40,
+                    width: 40
                   }}
                 >
-                  {i + 1}
+                  <CircularProgressbarWithChildren
+                    value={activeStepIndex === i ? progress : 0}
+                    styles={{
+                      path: {
+                        stroke: `url(#${svgGradients.gold})`,
+                        strokeLinecap: 'butt'
+                      }
+                    }}
+                  >
+                    <div style={{ color: '#fff', fontSize: '20px' }}>
+                      {i + 1}
+                    </div>
+                  </CircularProgressbarWithChildren>
                 </span>
                 <div className="pin-recovery-hiw__step-text-container">
                   <div
@@ -110,7 +169,7 @@ export const HowItWorks = () => {
         </div>
         <div className="pin-recovery-hiw__steps-container--lg">
           <div className="pin-recovery-hiw__steps">
-            {steps.map(({ title, desc, imgSrc }, i) => (
+            {steps.map(({ title, desc }, i) => (
               <button
                 className="pin-recovery-hiw__step"
                 onClick={() => setActiveStepIndex(i)}
@@ -118,10 +177,25 @@ export const HowItWorks = () => {
                 <span
                   className="pin-recovery-hiw__step-index"
                   style={{
-                    marginTop: i !== activeStepIndex ? '-4px' : '0'
+                    marginTop: i !== activeStepIndex ? '-4px' : '0',
+                    display: 'inline-block',
+                    height: 40,
+                    width: 40
                   }}
                 >
-                  {i + 1}
+                  <CircularProgressbarWithChildren
+                    value={activeStepIndex === i ? progress : 0}
+                    styles={{
+                      path: {
+                        stroke: `url(#${svgGradients.gold})`,
+                        strokeLinecap: 'butt'
+                      }
+                    }}
+                  >
+                    <span style={{ color: '#fff', fontSize: '20px' }}>
+                      {i + 1}
+                    </span>
+                  </CircularProgressbarWithChildren>
                 </span>
                 <div className="pin-recovery-hiw__step-text-container">
                   <div
