@@ -108,13 +108,15 @@
 
             .hero-features__card-img {
               @apply order-first;
-              @apply md:mr-auto;
+              @apply md:mr-auto md:order-last;
               @apply xl:mr-[unset] xl:order-[unset];
+              @apply xl:h-[unset] xl:max-h-[211px];
             }
 
             .hero-features__card-title {
               @apply flex items-end;
-              @apply md:items-start;
+              @apply sm:items-start;
+              @apply md:justify-center;
               @apply xl:items-end;
             }
           }

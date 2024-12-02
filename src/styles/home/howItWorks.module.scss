@@ -8,6 +8,7 @@
     @apply bg-cyBackground-dark2;
     .hero-how-it-works-heading__container {
       @apply cy-section-container p-8 flex-center flex-col;
+      @apply sm:px-0;
       @apply md:py-[64px];
       @apply lg:py-[104px];
     }
@@ -29,17 +30,12 @@
     @apply md:pt-28;
 
     .hero-how-it-works-heading__end-heading {
-      @apply text-[22px];
-      @apply sm:text-[40px];
+      @apply text-[32px] font-bold;
+      @apply sm:text-[60px];
 
       .text-gradient-gold:last-child {
         @apply font-bold;
       }
-    }
-
-    .hero-how-it-works-heading__end-sub-heading {
-      @apply text-[32px] font-bold;
-      @apply sm:text-[60px];
     }
   }
 }
