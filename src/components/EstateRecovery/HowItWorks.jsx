@@ -250,7 +250,10 @@ export const HowItWorks = () => {
             src={steps[activeStepIndex].imgSrc.desktop}
           />
         </div>
-        <a className="cy-btn cy-btn-secondary" href="/get-started">
+        <a
+          className="cy-btn cy-btn-secondary"
+          href="https://www.cypherock.com/blogs/cypherock-cover"
+        >
           <span>See how it works in detail</span>
         </a>
       </div>
