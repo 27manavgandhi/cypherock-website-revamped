@@ -30,6 +30,11 @@
         .cover-hero__buttons-container {
           @apply w-full flex flex-col gap-[16px];
           @apply sm:w-fit sm:flex-row sm:gap-[24px];
+
+          .cy-btn-secondary {
+            @apply backdrop-brightness-50 backdrop-blur-[1px];
+            @apply lg:backdrop-brightness-100;
+          }
         }
       }
 
