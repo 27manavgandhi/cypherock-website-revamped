@@ -8,6 +8,7 @@ export interface Props {
   seo?: {
     title: string;
     description: string;
+    canonical: string;
     openGraph?: {
       type?: string;
       url?: string;
@@ -30,7 +31,13 @@ let seo;
 const url = new URL(Astro.request.url);
 
 if (seoFunc) {
-  seo = typeof seoFunc === 'function' ? seoFunc(url.pathname) : seoFunc;
+  if (seoFunc?.title)
+    seo = typeof seoFunc === 'function' ? seoFunc(url.pathname) : seoFunc;
+  else
+    seo = typeof seoFunc === 'function' ? seoFunc(url.pathname) : {
+      ...seoFunc,
+      ...allSeo.home(url.pathname)
+    };
 } else {
   seo = allSeo.home(url.pathname);
 }
@@ -51,6 +58,11 @@ if (seoFunc) {
     {!seo.noFollow && seo.noIndex && <meta name="robots" content="follow" />}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {
+      seo.canonical && (
+        <link rel="canonical" href={seo.canonical} />
+      )
+    }
     <meta name="generator" content={Astro.generator} />
 
     <meta name="description" content={seo.description} />
