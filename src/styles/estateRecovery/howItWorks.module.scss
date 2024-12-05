@@ -115,7 +115,7 @@
         }
 
         .estate-recovery-hiw__step-text-container {
-          @apply flex flex-col pb-[8px] text-left border-b border-solid border-b-[#2C2520];
+          @apply flex flex-col pb-[8px] text-left border-b border-solid border-b-[#2C2520] w-full;
 
           .estate-recovery-hiw__step-title-bar {
             @apply flex items-center justify-between;

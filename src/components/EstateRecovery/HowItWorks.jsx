@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import { CircularProgressbarWithChildren } from 'react-circular-progressbar';
+import { svgGradients } from '../../utils/constants';
 
 const steps = [
   {
@@ -23,7 +25,7 @@ const steps = [
   },
   {
     title: 'Set your reminder time & write the final message',
-    desc: `Setup a reminder time for Cypherock to ping you to check your well-being and write the final message with the other X1 card's location you intend to give to your Nominee in case you become inactive.The final message & the wallet PIN is encrypted by your X1 card and stored in the Cypherock server.`,
+    desc: `Setup a reminder time for Cypherock to estateg you to check your well-being and write the final message with the other X1 card's location you intend to give to your Nominee in case you become inactive.The final message & the wallet PIN is encrypted by your X1 card and stored in the Cypherock server.`,
     imgSrc: {
       desktop:
         '/assets/images/estate-recovery/estate-recovery-hiw-03-desktop.png',
@@ -56,12 +58,30 @@ const steps = [
 export const HowItWorks = () => {
   const [activeStepIndex, setActiveStepIndex] = useState(0);
   const timeoutIDRef = useRef(null);
+  const progressIDRef = useRef(null);
+  const [progress, setProgress] = useState(0);
+
+  const sectionDuration = 1000 * 15;
+
+  useEffect(() => {
+    if (progressIDRef.current) {
+      clearInterval(progressIDRef.current);
+      setProgress(0);
+    }
+    progressIDRef.current = setInterval(() => {
+      setProgress(prev => (prev >= 100 ? 0 : prev + 1));
+    }, sectionDuration / 100);
+
+    return () => {
+      progressIDRef.current && clearInterval(progressIDRef.current);
+    };
+  }, [activeStepIndex]);
 
   useEffect(() => {
     if (timeoutIDRef.current) clearTimeout(timeoutIDRef.current);
     timeoutIDRef.current = setTimeout(() => {
-      // setActiveStepIndex(prev => (prev === steps.length - 1 ? 0 : prev + 1));
-    }, 2000);
+      setActiveStepIndex(prev => (prev === steps.length - 1 ? 0 : prev + 1));
+    }, sectionDuration);
 
     return () =>
       timeoutIDRef.current ? clearTimeout(timeoutIDRef.current) : undefined;
@@ -74,21 +94,44 @@ export const HowItWorks = () => {
           How Estate Recovery works
         </h3>
         <div className="estate-recovery-hiw__steps-container">
-          {steps.map(({ title, desc, imgSrc }, i) => (
-            <div key={title} className="estate-recovery-hiw__step">
-              <img
-                className="estate-recovery-hiw__step-thumbnail"
-                src={imgSrc.mobile}
-              />
-              <div className="estate-recovery-hiw__step-content-container">
-                <span className="estate-recovery-hiw__step-index">{i + 1}</span>
-                <div className="estate-recovery-hiw__step-text-container">
-                  <p className="estate-recovery-hiw__step-title">{title}</p>
-                  <p className="estate-recovery-hiw__step-desc">{desc}</p>
-                </div>
+          <div className="estate-recovery-hiw__step">
+            <img
+              className="estate-recovery-hiw__step-thumbnail"
+              src={steps[activeStepIndex].imgSrc.mobile}
+            />
+            <div className="estate-recovery-hiw__step-content-container">
+              <div
+                className="estate-recovery-hiw__step-index"
+                style={{ display: 'inline-block', width: 40, height: 40 }}
+              >
+                <CircularProgressbarWithChildren
+                  value={progress}
+                  styles={{
+                    path: {
+                      stroke: `url(#${svgGradients.gold})`,
+                      strokeLinecap: 'butt'
+                    },
+                    text: {
+                      fill: '#fff',
+                      fontSize: '40px'
+                    }
+                  }}
+                >
+                  <div style={{ color: '#fff', fontSize: '20px' }}>
+                    {activeStepIndex + 1}
+                  </div>
+                </CircularProgressbarWithChildren>
+              </div>
+              <div className="estate-recovery-hiw__step-text-container">
+                <p className="estate-recovery-hiw__step-title">
+                  {steps[activeStepIndex].title}
+                </p>
+                <p className="estate-recovery-hiw__step-desc">
+                  {steps[activeStepIndex].desc}
+                </p>
               </div>
             </div>
-          ))}
+          </div>
         </div>
         <div className="estate-recovery-hiw__steps-container--sm">
           <div className="estate-recovery-hiw__steps">
@@ -100,10 +143,25 @@ export const HowItWorks = () => {
                 <span
                   className="estate-recovery-hiw__step-index"
                   style={{
-                    marginTop: i !== activeStepIndex ? '-4px' : '0'
+                    marginTop: i !== activeStepIndex ? '-4px' : '0',
+                    display: 'inline-block',
+                    height: 40,
+                    width: 40
                   }}
                 >
-                  {i + 1}
+                  <CircularProgressbarWithChildren
+                    value={activeStepIndex === i ? progress : 0}
+                    styles={{
+                      path: {
+                        stroke: `url(#${svgGradients.gold})`,
+                        strokeLinecap: 'butt'
+                      }
+                    }}
+                  >
+                    <span style={{ color: '#fff', fontSize: '20px' }}>
+                      {i + 1}
+                    </span>
+                  </CircularProgressbarWithChildren>
                 </span>
                 <div className="estate-recovery-hiw__step-text-container">
                   <div
@@ -135,18 +193,34 @@ export const HowItWorks = () => {
         </div>
         <div className="estate-recovery-hiw__steps-container--lg">
           <div className="estate-recovery-hiw__steps">
-            {steps.map(({ title, desc, imgSrc }, i) => (
+            {steps.map(({ title, desc }, i) => (
               <button
+                key={title}
                 className="estate-recovery-hiw__step"
                 onClick={() => setActiveStepIndex(i)}
               >
                 <span
                   className="estate-recovery-hiw__step-index"
                   style={{
-                    marginTop: i !== activeStepIndex ? '-4px' : '0'
+                    marginTop: i !== activeStepIndex ? '-4px' : '0',
+                    display: 'inline-block',
+                    height: 40,
+                    width: 40
                   }}
                 >
-                  {i + 1}
+                  <CircularProgressbarWithChildren
+                    value={activeStepIndex === i ? progress : 0}
+                    styles={{
+                      path: {
+                        stroke: `url(#${svgGradients.gold})`,
+                        strokeLinecap: 'butt'
+                      }
+                    }}
+                  >
+                    <span style={{ color: '#fff', fontSize: '20px' }}>
+                      {i + 1}
+                    </span>
+                  </CircularProgressbarWithChildren>
                 </span>
                 <div className="estate-recovery-hiw__step-text-container">
                   <div
@@ -176,7 +250,10 @@ export const HowItWorks = () => {
             src={steps[activeStepIndex].imgSrc.desktop}
           />
         </div>
-        <a className="cy-btn cy-btn-secondary" href="/get-started">
+        <a
+          className="cy-btn cy-btn-secondary"
+          href="https://www.cypherock.com/blogs/cypherock-cover"
+        >
           <span>See how it works in detail</span>
         </a>
       </div>

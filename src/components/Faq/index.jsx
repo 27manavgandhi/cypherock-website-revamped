@@ -243,7 +243,7 @@ const originalFaqs = [
         Vault. You will be needing any 2 of the 4 X1 Cards in order to restore
         your recover old lost X1 Vault into the new X1 Vault. Here is the{' '}
         <a
-          href="https://www.youtube.com/watch?v=TlApEgDzsCQ"
+          href="https://www.youtube.com/watch?v=crBpWY_eh9Q"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -278,7 +278,7 @@ const originalFaqs = [
           </a>{' '}
           if you lost only X1 Cards and here is the{' '}
           <a
-            href="https://www.youtube.com/watch?v=wg-GD0I59CM"
+            href="https://www.youtube.com/watch?v=5OFLv6l0amo"
             target="_blank"
             rel="noopener noreferrer"
           >

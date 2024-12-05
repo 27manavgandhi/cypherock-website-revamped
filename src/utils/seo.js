@@ -127,6 +127,27 @@ const seo = {
       'Explore our innovative features, state-of-the-art technology, and user-friendly design and how it works. Discover why Cypherock is trusted by crypto enthusiasts around the world as the best hardware wallet.'
   }),
 
+  cypherockCover: constructWebsiteSeo({
+    title:
+      'Crypto Inheritance Made Easy | Secure Estate Planning with Cypherock Cover',
+    description:
+      'Ensure a seamless crypto inheritance process with Cypherock Cover. Non-custodial, secure, and hassle-free estate planning for digital assets. Learn more!'
+  }),
+
+  pinRecovery: constructWebsiteSeo({
+    title:
+      'Crypto Recovery Made Simple | Secure Your Crypto PIN with Cypherock Cover',
+    description:
+      'Discover Cypherock Cover, the ultimate solution for crypto recovery and protection against forgotten PINs or passwords. With non-custodial encryption, hardware-backed security, and flexible recovery options, regain access to your wallets safely and efficiently.'
+  }),
+
+  estateRecovery: constructWebsiteSeo({
+    title:
+      'Secure Crypto Inheritance & Estate Planning | Non-Custodial Recovery',
+    description:
+      'Protect your crypto legacy with Estate Recovery, the safest non-custodial and non-KYC solution for crypto inheritance and estate planning. Ensure secure asset transfer to your loved ones with complete control and hardware-backed security.'
+  }),
+
   privacyPolicy: constructWebsiteSeo({
     title:
       'Privacy Policy - Commitment to Protecting Personal Information and Data',

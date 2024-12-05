@@ -2,8 +2,8 @@
   .estate-recovery-hero__wrapper {
     background: linear-gradient(90deg, #211c18 0%, #1b1714 100%);
 
-    @apply px-[32px] pt-[112px] pb-[40px] overflow-hidden relative;
-    @apply sm:px-[40px] sm:pt-[112px] sm:pb-[275px];
+    @apply px-[32px] pt-[112px] pb-[40px] h-[600px] overflow-hidden relative;
+    @apply sm:px-[40px] sm:pt-[112px] sm:pb-[275px] sm:h-auto;
     @apply lg:px-[156px] lg:pt-[201px] lg:pb-[163px];
 
     .estate-recovery-hero__container {
@@ -28,13 +28,18 @@
         .estate-recovery-hero__buttons-container {
           @apply w-full flex flex-col gap-[16px];
           @apply sm:w-fit sm:flex-row sm:gap-[24px];
+
+          .cy-btn-secondary {
+            @apply backdrop-brightness-50 backdrop-blur-[1px];
+            @apply lg:backdrop-brightness-100;
+          }
         }
       }
+    }
 
-      .estate-recovery-hero__hero-img--mobile {
-        @apply w-[210px] mt-[40px] mx-auto;
-        @apply sm:hidden;
-      }
+    .estate-recovery-hero__hero-img--mobile {
+      @apply block absolute bottom-0 inset-x-0 w-full object-cover;
+      @apply sm:hidden;
     }
 
     .estate-recovery-hero__hero-img--tab {

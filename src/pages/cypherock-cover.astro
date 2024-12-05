@@ -14,11 +14,15 @@ import Benefits from '@components/CypherockCover/Benefits.astro';
 import Testimonial from '@components/Common/Testimonial/index.astro';
 import MadePossible from '@components/CypherockCover/MadePossible.astro';
 import BuyNow from '@components/CypherockCover/BuyNow.astro';
+import TopBanner from '@components/Common/TopBanner/index.astro';
 import Comparison from '@components/CypherockCover/Comparison.astro';
 import { FAQ } from '@components/Common/FAQ';
 ---
 
-<Layout seo={allSeo.home}>
+<Layout seo={allSeo.cypherockCover}>
+  <TopBanner
+    bannerText="Get Cypherock X1 free if you buy the Gold Plan for 2 years. Limited time offer"
+  />
   <Hero />
   <ProblemStatement />
   <PINRecovery />
