@@ -32,9 +32,9 @@
     @apply flex items-center mr-8 relative;
     @apply cursor-pointer;
     a {
-      @apply text-cyTextLight no-underline;
+      @apply text-cyTextLight no-underline whitespace-nowrap;
     }
-    @apply xl:mr-[56px];
+    @apply xl:mr-[30px];
 
     label {
       @apply lg:mb-0;
