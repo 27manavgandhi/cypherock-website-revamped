@@ -8,7 +8,11 @@ import BuyNow from '@components/Common/BuyNow/index.astro';
 const { slug } = Astro.params;
 ---
 
-<Layout>
+<Layout seo={{
+  title: `Best ${(slug|| "Cryptocurrency").toUpperCase()} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank-Grade Security`,
+  description: `Secure your ${(slug|| "Cryptocurrencies").toUpperCase()} with Cypherock X1 – the first hardware wallet without seed phrase vulnerabilities. Enjoy decentralized key storage, bank-grade security, and easy management.`,
+  canonical: `https://www.cypherock.com/coin/${slug}`
+}}>
   <Coin slug={slug} client:load />
   <BuyNow />
 </Layout>

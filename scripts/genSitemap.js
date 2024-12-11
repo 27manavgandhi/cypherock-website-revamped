@@ -1,6 +1,7 @@
 import fs from 'fs';
 import { globby } from 'globby';
 import format from 'xml-formatter';
+import getCoinList from '../src/utils/getCoinList.js';
 
 async function generateSiteMap() {
   const pages = await globby([
@@ -13,6 +14,7 @@ async function generateSiteMap() {
     '!src/pages/coin/[slug].astro',
     '!src/pages/api'
   ]);
+  const coinListData = await getCoinList();
 
   const sitemap = `
       <?xml version="1.0" encoding="UTF-8"?>
@@ -44,6 +46,17 @@ async function generateSiteMap() {
                   `;
             })
             .join('')}
+            
+            ${coinListData
+              .map(coin => {
+                const link = `https://www.cypherock.com/coin/${coin.id}`;
+                return `
+                        <url>
+                            <loc>${link}</loc>
+                        </url>
+                    `;
+              })
+              .join('')}
       </urlset>
   `;
   fs.writeFileSync('public/sitemap.xml', format(sitemap));
