@@ -48,7 +48,7 @@ words, which is used to generate the private keys. Multisig hardware
 wallets utilize a multi-signature model, where multiple parties are
 required to approve transactions. In contrast, seedless hardware
 wallets, like Cypherock X1, use alternative methods for secure key
-generation and eliminate the need for a seed phrase.
+generation and eliminate the need for a seed phrase. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 ## II. Introducing Cypherock X1
 

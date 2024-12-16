@@ -47,7 +47,7 @@ addressing the issue of a single point of failure. To compromise the
 crypto assets, hackers would need to breach a minimum of 2 out of 5
 secure hardware devices, which is highly impractical due to their
 geographically distributed nature and the secure PIN protection. This
-sets a new standard for cryptocurrency security.
+sets a new standard for cryptocurrency security. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 **_"The security of the overall Cypherock wallet is based on the
 security of several devices working together. As a result, the

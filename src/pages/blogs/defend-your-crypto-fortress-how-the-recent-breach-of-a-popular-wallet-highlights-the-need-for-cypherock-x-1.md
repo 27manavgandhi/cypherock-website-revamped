@@ -80,7 +80,7 @@ Sharing scheme. This ensures that even if a shard is compromised, the
 attacker cannot gain access to the complete key. With its multisig
 functionality, Cypherock X1 requires the presence of two out of five
 shards to authorize a transaction, providing an additional layer of
-security.
+security. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 Furthermore, [Cypherock
 X1](https://www.cypherock.com/features) incorporates
