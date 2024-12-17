@@ -167,7 +167,7 @@ celebrities\' digital collectibles.
 
 Introducing the [Cypherock X1](https://www.cypherock.com/), a revolutionary hardware
 wallet that offers a seedless solution for safeguarding and organizing
-your crypto assets, **including NFTs**.
+your crypto assets, **including NFTs**. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 With the seamless integration of WalletConnect, you can effortlessly
 link your Cypherock X1 to OpenSea, enabling smooth interaction with the
