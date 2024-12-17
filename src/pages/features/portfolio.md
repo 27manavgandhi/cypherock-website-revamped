@@ -22,7 +22,7 @@ Some users try to deal with the issue by creating multiple wallet accounts withi
 
 Cypherock X1 changes that. Cypherock X1 allows users to create up to four unique wallets completely segregated from each other. The segregation happens at such a fundamental level that each unique wallet has a separate seedphrase, thereby, acting as four completely unique hardware wallets in themselves.
 
-Now, users currently use multiple hardware wallets to manage their portfolios like company funds, personal Hodl funds, DeFi Investments, and NFTs investments. Users can manage all these multichain portfolios from within Cysync App as a single master portfolio manager app.
+Now, users currently use multiple hardware wallets to manage their portfolios like company funds, personal Hodl funds, DeFi Investments, and NFTs investments. Users can manage all these multichain portfolios from within Cysync App as a single master portfolio manager app. You can check out more about the feature [here](https://www.cypherock.com/portfolio-management).
 
 <div class="img-container">
   <img src="/assets/images/features/blogs/cypherock-portfolio.png" alt="Cypherock Portfolio Manager">
