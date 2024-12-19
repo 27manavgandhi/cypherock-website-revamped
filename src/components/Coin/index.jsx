@@ -64,26 +64,33 @@ const Coin = ({ slug }) => {
                 <div className="coin-hero__logo-container--mobile">
                   <img alt={coinData.name} src={coinData.image.large} />
                 </div>
-                <h2 className="coin-hero__title">
-                  Best crypto wallet for {coinData.name}
-                </h2>
+                <h1 className="coin-hero__title">
+                  The Best Wallet for {coinData.name}
+                </h1>
               </div>
               <div className="coin-hero__content-container">
                 <p className="coin-hero__title">
-                  Looking for the best hardware wallet to store{' '}
-                  {coinData.symbol.toUpperCase()}?
+                  Looking for the best {coinData.name.toLowerCase()} hardware
+                  wallet?
                 </p>
                 <p className="coin-hero__desc">
                   Cypherock X1 is the answer - Say goodbye to seed phrase
                   vulnerabilities and embrace a cold storage solution that
                   eliminates single points of failure. Cypherock X1 enhances
-                  private key security by decentralizing cryptographic parts
-                  across multiple tamper resistant components - 4 X1 cards and 1
-                  vault device. You just need to fetch any one of the four X1
-                  cards and tap it on the vault device to make the transaction.
-                  Losing one or two components doesn't mean losing funds.
-                  Cypherock X1 cold wallet currently supports 3000+ tokens and
-                  coins on multiple networks.
+                  private key security by decentralizing it across multiple
+                  tamper resistant components - 4 X1 cards and 1 vault device.
+                  <br />
+                  <br />
+                  To authorize a transaction, simply tap any one of the four X1
+                  Cards on the X1 Vault device. This design ensures that even if
+                  one or two components are lost, your funds remain secure and
+                  accessible. Cypherock X1 supports over 9,000 digital assets
+                  across multiple networks.
+                  <br />
+                  <br />
+                  By decentralizing private keys and eliminating the need for
+                  seed phrase backups, Cypherock X1 offers a robust and
+                  user-friendly solution for long-term {coinData.name} storage.
                 </p>
               </div>
               <a
@@ -100,9 +107,9 @@ const Coin = ({ slug }) => {
         </div>
         <div className="coin-about__wrapper">
           <section className="coin-about__section">
-            <h3 className="coin-about__title">
+            <h2 className="coin-about__title">
               What is {coinData.name} ({coinData.symbol.toUpperCase()})
-            </h3>
+            </h2>
             <div className="coin-about__content-container">
               <div className="coin-about__gecko-card-container">
                 <div className="coin-about__gecko-card-header">
@@ -189,11 +196,11 @@ const Coin = ({ slug }) => {
         <div className="coin-cysync__wrapper">
           <section className="coin-cysync__section">
             <h2 className="coin-cysync__title">
-              Manage your {coinData.name.toLowerCase()} using cySync Desktop
+              Manage your {coinData.name} Using cySync Desktop
             </h2>
             <p className="coin-cysync__subtitle">
               CySync App comes with your Cypherock X1 to help you seamlessly
-              manage your crypto
+              manage your crypto assets
             </p>
             <img
               className="coin-cysync__cysync-app-img"
@@ -227,25 +234,24 @@ const Coin = ({ slug }) => {
               alt="Rated 4.8/5 by Coinbureau"
               src="/assets/images/coin/coinbureau-badge.svg"
             />
-            <p className="coin-why-is-x1-best__heading">
-              Why is Cypherock X1 The Best Ledger Alternative?
-            </p>
-            <p className="coin-why-is-x1-best__subheading">
-              Cypherock X1 Is The Safest Hardware Wallet, Period.
-            </p>
+            <h2 className="coin-why-is-x1-best__heading">
+              Why Cypherock X1 is The Best {coinData.name} Wallet?
+            </h2>
             <p className="coin-why-is-x1-best__detail">
               Cypherock X1 reigns supreme as the best cold wallet rated by{' '}
-              <a href="" target="_blank">
+              <a
+                href="https://www.coinbureau.com/review/cypherock-review/"
+                target="_blank"
+              >
                 Coin Bureau
               </a>
               , blending open-source reliability with top-tier security. Audited
               by{' '}
-              <a href="" target="_blank">
+              <a href="https://www.cypherock.com/keylabs" target="_blank">
                 Keylabs
               </a>
               , the hardware security firm that has found vulnerabilities in
-              Ledger and Trezor, this hardware wallet is the best Ledger or
-              Trezor alternative.
+              Ledger and Trezor.
             </p>
           </section>
         </div>
