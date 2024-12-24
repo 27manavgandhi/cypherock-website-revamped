@@ -1,14 +1,6 @@
 @use '../global.scss';
 
-/**
-  * Styles for Home/Testimonial.astro component.
-  * Enhancements:
-  * - Improved maintainability by removing duplicate classes.
-  * - Enhanced accessibility with focus states.
-  * - Optimized for performance with reduced redundancy.
-  * - Fixed text visibility issues.
-  * - Added hover effect and slight enlargement for the center card.
-  */
+
 @layer components {
   .carousel__wrapper {
     display: table;
