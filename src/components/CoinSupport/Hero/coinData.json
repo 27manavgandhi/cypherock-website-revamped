@@ -172,7 +172,7 @@
     "coinIcon": "/assets/icons/xrp.png",
     "symbol": "xrp",
     "name": "Ripple",
-    "chain": "XRP",
+    "chain": "XRPL",
     "chainDesktop": "XRP",
     "market_cap": 29914582670,
     "platforms": {
