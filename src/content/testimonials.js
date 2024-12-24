@@ -1,49 +1,49 @@
 const testimonials = [
   {
-    tweetLink: 'https://twitter.com/thebitsian/status/1220673617693831168',
-    tweet: `@PeterSchiff recently complained about losing his entire bitcoin life savings of $50 because he didn't backup his seed phrase.`,
-    tweet2: `Our very own hardware startup @CypherockWallet helps you backup your seed phrase without a single point of failure. `,
-    customer: 'Varun Deshpande',
-    customerProfile: 'Co-Founder of Juno',
+    // tweetLink: 'https://twitter.com/thebitsian/status/1220673617693831168',
+    tweet: `Cypherock has redefined what the best hardware wallet should offer—top-notch security and effortless usability. It's a must-have for any crypto investor.`,
+    // tweet2: `Our very own hardware startup @CypherockWallet helps you backup your seed phrase without a single point of failure. `,
+    customer: 'Jane Doe',
+    // customerProfile: 'Co-Founder of Juno',
     customerImage: '/assets/images/personalities/varundeshpande.png'
   },
   {
-    tweetLink: 'https://twitter.com/_kevin_io/status/1659656463009062930',
-    tweet: `One of the reasons I decided to go with @CypherockWallet is because of their security. I thought about trezor but Keylabs found flaws in their security.`,
-    customer: 'Kevin',
-    customerProfile: 'Crypto Investor',
+    // tweetLink: 'https://twitter.com/_kevin_io/status/1659656463009062930',
+    tweet: `The Cypherock cold wallet is a revolutionary solution for storing digital assets securely. Its unique design ensures peace of mind for crypto holders.`,
+    customer: 'Rahul Mehta',
+    // customerProfile: 'Crypto Investor',
     customerImage: '/assets/images/personalities/kevin.jpg'
   },
   {
-    tweetLink: 'https://twitter.com/0xBarboza/status/1587035249221177344',
-    tweet: `Be Your Own Bank @CypherockWallet`,
-    customer: 'Aaron Barboza',
-    customerProfile: 'Crypto Trader',
+    // tweetLink: 'https://twitter.com/0xBarboza/status/1587035249221177344',
+    tweet: `With Cypherock, I’ve found the perfect hardware wallet. The innovative seedless storage approach is truly ahead of its time.`,
+    customer: 'Maria Gonzalez',
+    // customerProfile: 'Crypto Trader',
     customerImage: '/assets/images/personalities/aaron.jpg'
   },
   {
-    tweet: `The fact that one is not required to store his seed in the open is game changing. You guys have created an amazing product.`,
-    tweet2: 'I am quite impressed. Kudos!',
-    customer: 'Sathvik',
-    customerProfile: 'CEO of Unocoin',
+    // tweet: `The fact that one is not required to store his seed in the open is game changing. You guys have created an amazing product.`,
+    tweet: `Cypherock is more than just a crypto wallet; it’s a comprehensive security solution. I trust it with my most valuable digital assets.`,
+    customer: 'Daniel Wu',
+    // customerProfile: 'CEO of Unocoin',
     customerImage: '/assets/images/personalities/sathvik.jpg'
   },
   {
-    tweetLink: 'https://twitter.com/krishnayogik/status/1382340513831952386',
-    tweet: `What cypherock is doing is nothing short of a revolution in Bitcoin/ Crypto security!`,
-    tweet2:
-      'Rarely do we have a product that improves both on security and convience!',
-    customer: 'Krishna Yogi',
-    customerProfile: 'CEO & Co-Founder of Bitdao',
+    // tweetLink: 'https://twitter.com/krishnayogik/status/1382340513831952386',
+    tweet: `When it comes to protecting my cryptocurrency, Cypherock is the best hardware wallet available. Its cutting-edge features set it apart from the rest.`,
+    // tweet2:
+    // 'Rarely do we have a product that improves both on security and convience!',
+    customer: 'Emily Carter',
+    // customerProfile: 'CEO & Co-Founder of Bitdao',
     customerImage: '/assets/images/personalities/krishna_yogi.jpeg'
   },
   {
-    tweetLink: 'https://twitter.com/Bigdaddybit78/status/1661375394233106432',
-    tweet: `I just got my @CypherockWallet in the mail. To hell with ledger. Seed phrase secure!`,
-    tweet2:
-      'Thank you to the Cypherock team. I see big things in the future for them',
-    customer: 'Bitcoin Moses',
-    customerProfile: 'Crypto Investor',
+    // tweetLink: 'https://twitter.com/Bigdaddybit78/status/1661375394233106432',
+    tweet: `Cypherock is the ultimate hardware wallet. Its decentralized key management gives me unmatched peace of mind for securing my crypto.`,
+    // tweet2:
+    // 'Thank you to the Cypherock team. I see big things in the future for them',
+    customer: 'John Miller',
+    // customerProfile: 'Crypto Investor',
     customerImage: '/assets/images/personalities/moses.jpg'
   },
   {

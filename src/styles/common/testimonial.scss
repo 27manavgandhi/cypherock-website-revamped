@@ -1,14 +1,30 @@
 @use '../global.scss';
 
 /**
-  * For use in Home/Testimonial.astro component.
-  */
+ * Enhanced carousel styles for Home/Testimonial.astro.
+ */
 @layer components {
+  $carousel-bg: #000;
+  $bubble-color: #433E32;
+  $bubble-active: #CBB582;
+  $testimonial-shadow: 0px 0px 15px rgba(0, 0, 0, 0.8);
+  $card-width: 85%;
+  $card-height: 600px;
+
+  @mixin responsive-card-size {
+    @media (min-width: 640px) { // sm
+      $card-height: 450px;
+    }
+    @media (min-width: 1024px) { // lg
+      $card-height: 500px;
+    }
+  }
+
   .carousel__wrapper {
     display: table;
     width: 100%;
     height: 100%;
-    background: #000;
+    background: $carousel-bg;
   }
 
   .carousel__container {
@@ -18,158 +34,99 @@
   }
 
   .carousel {
-    display: inline-block;
     position: relative;
     width: 100%;
     overflow: hidden;
-    @apply h-[540px];
-    @apply sm:h-[400px];
-    @apply lg:h-[350px];
+    @include responsive-card-size;
   }
 
   .carousel__item {
-    display: inline-block;
     position: absolute;
     top: 0;
     left: 50%;
-    width: 80%;
-    height: 100%;
-    max-width: 960px;
-    background-position: center;
+    width: $card-width;
+    height: $card-height;
     background-size: cover;
-    transition: transform 0.5s, opacity 0.5s;
-    z-index: 1;
+    background-position: center;
+    border-radius: 12px;
+    box-shadow: $testimonial-shadow;
+    transition: transform 0.6s ease, box-shadow 0.6s ease, opacity 0.6s ease;
     transform: translateX(-50%);
-    @apply flex-center;
-  }
+    z-index: 1;
 
-  .carousel__item.static {
-    transition: none;
-    opacity: 0;
-  }
+    // Hover effect only on the center card
+    &:hover {
+      transform: translateX(-50%);
+      box-shadow: none; // Remove default hover for non-center cards
+    }
 
-  .carousel__item--right {
-    opacity: 0.7;
-  }
+    &--center {
+      z-index: 10;
 
-  .carousel__item--left {
-    transform: translateX(-160%);
-  }
+      &:hover {
+        transform: translateX(-50%) scale(1.1); 
+        box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.9); 
+        z-index: 11; // Bring to front
+      }
+    }
 
-  .carousel__item--center {
-    box-shadow: 0px 0px 8px #000;
+    &--left {
+      transform: translateX(-160%);
+      pointer-events: none; // Prevent hover on non-center cards(left)
+    }
 
-    z-index: 10;
-  }
+    &--right {
+      transform: translateX(60%);
+      pointer-events: none; // Prevent hover on non-center cards (right)
+    }
 
-  .carousel__item--right {
-    transform: translateX(60%);
-  }
-
-  .carousel__item--left {
-    opacity: 0;
-  }
-
-  .carousel__item--out {
-    transition: opacity 1s;
-    opacity: 0;
-  }
-
-  .carousel__item--out.carousel__item--left {
-    transform: translateX(-160%);
-  }
-
-  .carousel__item--out.carousel__item--right {
-    transform: translateX(60%);
+    &.static {
+      opacity: 0;
+      transition: none;
+      pointer-events: none; // Disable hover on static cards
+    }
   }
 
   .carousel__arrow {
-    display: table-cell;
-    vertical-align: middle;
     position: absolute;
-    top: 0;
+    top: 50%;
+    transform: translateY(-50%);
     width: 40px;
-    height: 100%;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    &--left {
+      left: 10px;
+    }
+
+    &--right {
+      right: 10px;
+    }
   }
 
   .carousel__bubble-container {
-    @apply flex-center;
-    @apply mb-16;
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
 
     .carousel__bubble {
+      width: 12px;
+      height: 12px;
+      margin-right: 10px;
+      border-radius: 50%;
+      background-color: $bubble-color;
       cursor: pointer;
 
-      @apply w-[8px] h-[8px] mr-[11px] rounded-[50%];
-      @apply bg-[#433E32];
-      @apply sm:w-[12px] sm:h-[12px] sm:mr-4;
-
       &.carousel__bubble-active {
-        @apply bg-[#CBB582];
+        background-color: $bubble-active;
       }
     }
-  }
-
-  .carousel__item--left .hero-testimonial__container {
-    background: linear-gradient(
-      90deg,
-      #1d1b15 37.5%,
-      rgba(29, 27, 21, 0.45) 0%
-    );
-    cursor: pointer;
-  }
-
-  .carousel__item--right .hero-testimonial__container {
-    background: linear-gradient(
-      90deg,
-      rgba(29, 27, 21, 0.45) 0%,
-      #1d1b15 37.5%
-    );
-    cursor: pointer;
-  }
-
-  .hero-testimonial__container {
-    @apply w-full hero-gradient text-cyTextLight py-6 px-8 rounded-lg mx-2;
-  }
-
-  .hero-testimonial__title-wrapper {
-    @apply flex w-full mb-8 items-center;
-  }
-
-  .hero-testimonial__title-image {
-    @apply mr-8 w-[60px] h-[60px] rounded-[50%];
-  }
-
-  .hero-testimonial__title-twitter-icon {
-    @apply ml-auto w-[42px] h-[42px] hidden;
-    @apply sm:block;
-  }
-
-  .hero-testimonial__title-twitter-icon-mobile-container {
-    @apply flex justify-end mt-[29px];
-    @apply sm:hidden;
-    .hero-testimonial__title-twitter-icon {
-      @apply block;
-    }
-  }
-
-  .hero-testimonial__title-text-container {
-    @apply flex flex-col items-start;
-  }
-
-  .hero-testimonial__title-heading {
-    word-break: break-word;
-    @apply text-left text-xl;
-  }
-
-  .hero-testimonial__title-subheading {
-    @apply text-left text-[#8B8982];
-  }
-
-  .hero-testimonial__content1 {
-    @apply w-full text-left mb-2;
-  }
-
-  .hero-testimonial__content2 {
-    @apply w-full text-left;
   }
 }
