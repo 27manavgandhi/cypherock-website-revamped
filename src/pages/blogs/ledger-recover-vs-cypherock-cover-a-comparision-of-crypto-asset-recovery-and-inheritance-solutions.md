@@ -1,13 +1,13 @@
 ---
 layout: '@layouts/BlogLayout.astro'
-title: 'Ledger Recover vs Cypherock Cover: A Comparision of Crypto Asset Recovery and Inheritance Solutions'
+title: 'Ledger Recover vs Cypherock Cover: A Comparison of Crypto Asset Recovery and Inheritance Solutions'
 description: 'Compare Ledger Recover and Cypherock Cover to find the best crypto asset recovery and inheritance solution. Discover features, pros, cons, and why Cypherock’s non-custodial approach leads in security and privacy.'
 date: 'Nov 26, 2023'
 readTime: 6
 heroImage: '/assets/images/blogs/ensuring-non-custodial-inheritance-with-cypherock-cover/hero.png'
 creator: 'Team Cypherock'
 creatorImg: '/assets/images/personalities/cypherock.png'
-seoTitle: 'Ledger Recover vs Cypherock Cover: A Comparision of Crypto Asset Recovery and Inheritance Solutions'
+seoTitle: 'Ledger Recover vs Cypherock Cover: A Comparison of Crypto Asset Recovery and Inheritance Solutions'
 seoDescription: 'Compare Ledger Recover and Cypherock Cover to find the best crypto asset recovery and inheritance solution. Discover features, pros, cons, and why Cypherock’s non-custodial approach leads in security and privacy.'
 ---
 
