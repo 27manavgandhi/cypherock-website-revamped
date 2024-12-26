@@ -99,23 +99,22 @@ Thank you to the Cypherock team. I see big things in the future for them.
 
   {
     // tweetLink: 'https://twitter.com/MalviyaOp/status/1569990337845919745',
-    tweet: `Just recieved my @CypherockWallet wallet. Now I have a multi-sig hardware wallet where I don't need to store any seed-phrase.`,
-    tweet2: `Can't wait to put this to work.`,
+    tweet: `Just received my Cypherock wallet. Now I have a multi-sig hardware wallet where I don't need to store any seed-phrase. Can't wait to put this to work.`,
+
     customer: 'Om Malviya',
     customerProfile: 'Crypto Fund Manager',
     customerImage: '/assets/images/personalities/omlviya.tez.jpg'
   },
   {
     // tweetLink: 'https://twitter.com/smarty_trader/status/1549269319875690497',
-    tweet: `Finally i got my @CypherockWallet yesterday and i have to say it build quality is so much good. I didnt expect goodies like camera cover and Card covers(RFID COVER) you guys did such a remarkable work @rohanagarwal94 and @ThomasRishi for keep user engaged in community`,
+    tweet: `Finally I got my Cypherock wallet yesterday and I have to say its build quality is so good. I didn't expect goodies like camera cover and Card covers (RFID COVER). You guys did such remarkable work Rohan Agarwal and Thomas Rishi for keeping users engaged in the community.`,
     customer: 'Smartytrader.crypto',
     customerProfile: 'Crypto Trader',
     customerImage: '/assets/images/personalities/smartytrader.crypto.jpg'
   },
   {
     // tweetLink: 'https://twitter.com/Cryptoking/status/1420841219379273728',
-    tweet: `New hardware wallet. I met the team in India at a conference 1 year ago and they brought their product to market!!`,
-    tweet2: `Congrats guys. @CypherockWallet love the sleek design!`,
+    tweet: `New hardware wallet. I met the team in India at a conference 1 year ago and they brought their product to market!! Congrats team Cypherock, love the sleek design!`,
     customer: 'Crypto King',
     customerProfile: 'Social Media Influencer',
     customerImage: '/assets/images/personalities/crypto-king.jpg'
