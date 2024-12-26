@@ -31,7 +31,7 @@ Rarely do we have a product that improves both on security and convenience!
     // tweet2:
     // 'Rarely do we have a product that improves both on security and convience!',
     customer: 'Krishna Yogi',
-    customerProfile: 'CEO & Co-Founder of Bitdao',
+    customerProfile: 'Crypto Investor',
     customerImage: '/assets/images/personalities/krishna_yogi.jpeg'
   },
 
@@ -43,7 +43,7 @@ Thank you to the Cypherock team. I see big things in the future for them.
     // tweet2:
     // 'Thank you to the Cypherock team. I see big things in the future for them',
     customer: 'Bitcoin Moses',
-    // customerProfile: 'Crypto Investor',
+    customerProfile: 'Crypto Investor',
     customerImage: '/assets/images/personalities/moses.jpg'
   },
 
