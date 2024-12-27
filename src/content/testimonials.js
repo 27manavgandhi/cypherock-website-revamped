@@ -25,7 +25,7 @@ Our very own hardware wallet Cypherock helps you backup your seed phrase without
   },
   {
     // tweetLink: 'https://twitter.com/krishnayogik/status/1382340513831952386',
-    tweet: `What cypherock is doing is nothing short of a revolution in Bitcoin/ Crypto security!
+    tweet: `What Cypherock is doing is nothing short of a revolution in Bitcoin/ Crypto security!
 Rarely do we have a product that improves both on security and convenience!
 `,
     // tweet2:
@@ -67,7 +67,7 @@ Thank you to the Cypherock team. I see big things in the future for them.
 
   {
     // tweet: `The fact that one is not required to store his seed in the open is game changing. You guys have created an amazing product.`,
-    tweet: `With Cypherock, I’ve found the perfect hardware wallet. The innovative seedless storage approach is truly ahead of its time.`,
+    tweet: `With Cypherock, I’ve found the perfect hardware wallet. The innovative seed phrase backup storage approach is truly ahead of its time.`,
     customer: 'Maria Gonzalez',
     customerProfile: 'Crypto Educator',
     customerImage: '/assets/images/personalities/maria.jpg'
