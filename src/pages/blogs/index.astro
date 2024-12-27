@@ -1,24 +1,17 @@
 ---
-// Old Design, need to be replaced
-import '@styles/oldDesign/app.css';
+import '@styles/oldDesign/app.css'; // Consider replacing this with the new design
 import allSeo from '@utils/seo';
 import Layout from '@layouts/DefaultLayout.astro';
-
 import Blogs from '@components/Blogs';
-// import * as fs from "fs";
 
-// function getFileCreationDate({file}) {
-//   const stats = fs.statSync(file);
-//   return stats.birthtime; // You can also use stats.birthtimeMs for milliseconds
-// }
-// .sort((a, b) => getFileCreationDate(b) - getFileCreationDate(a))
-
-const posts = (await Astro.glob('./*.md?(x)')).map(elem => {
-  return {
+// Fetching all markdown (or MDX) files in the current directory
+const posts = (await Astro.glob('./*.md?(x)'))
+  .map(elem => ({
     frontmatter: elem.frontmatter,
     url: elem.url
-  };
-});
+  }))
+  .filter(post => !post.frontmatter.hideListing) // Filter out hidden posts here
+  .sort((a, b) => new Date(b.frontmatter.date) - new Date(a.frontmatter.date)); // Sort descending
 ---
 
 <Layout seo={allSeo.blogHome}>
