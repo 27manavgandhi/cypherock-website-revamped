@@ -150,7 +150,7 @@ implications and developments to look forward to:
 ## Buy NFTs with Cypherock
 
 Cypherock X1 is the world's first seedless hardware wallet that provides
-secure storage and management of your crypto assets including NFTs.
+secure storage and management of your crypto assets including NFTs. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 By connecting your Cypherock X1 to OpenSea through WalletConnect, you
 can seamlessly interact with the marketplace and make purchases.

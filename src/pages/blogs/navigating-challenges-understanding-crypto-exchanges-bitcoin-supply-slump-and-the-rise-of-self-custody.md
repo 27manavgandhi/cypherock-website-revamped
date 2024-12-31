@@ -80,7 +80,7 @@ private keys offline and utilizing advanced encryption algorithms,
 Cypherock X1 ensures unparalleled security for your digital assets. Its
 unique seedless model, based on Shamir Secret Sharing, further enhances
 protection by distributing your private key shards across different
-locations.
+locations. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 With [Cypherock X1](https://www.cypherock.com/features),
 you can enjoy the benefits of self-custody, including full control of

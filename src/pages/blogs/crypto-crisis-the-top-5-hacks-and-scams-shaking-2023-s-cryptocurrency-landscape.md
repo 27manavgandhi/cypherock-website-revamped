@@ -131,7 +131,7 @@ scheme, the Cypherock X1 divides your private key into multiple shards,
 distributing them to different locations. This multi-shard approach
 significantly mitigates the risk of key compromise, making it
 exceedingly difficult for an attacker to gain access to your complete
-private key. Additionally, the Cypherock X1 utilizes advanced encryption
+private key. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to. Additionally, the Cypherock X1 utilizes advanced encryption
 algorithms and secure hardware components, providing an ironclad defense
 against potential threats.
 
