@@ -1,277 +1,614 @@
-import React, { useState } from 'react';
-
+// index.jsx
+import React, { useState, useEffect } from 'react';
 import millify from 'millify';
 import getCoinData from '@utils/getCoinData';
+import MuiAccordion from '@mui/material/Accordion';
+import MuiAccordionSummary from '@mui/material/AccordionSummary';
+import MuiAccordionDetails from '@mui/material/AccordionDetails';
+import Typography from '@mui/material/Typography';
+import { Grid, styled } from '@mui/material';
+import DarkExpand from '@assets/icons/darkexpand';
+import DarkCollapse from '@assets/icons/darkcollapse';
+import CoinFaq from './coinFaq';
+import CircularProgress from '@mui/material/CircularProgress';
 
+// Styled Components
+const Accordion = styled(MuiAccordion)({
+  margin: '1.5rem 0rem',
+  background: 'rgba(0,0,0,0)',
+  color: '#FFFFFF',
+  border: '1px solid rgba(0, 0, 0, 0.125)',
+  boxShadow: 'none',
+  '&:not(:last-child)': {
+    borderBottom: 0
+  },
+  '&:before': {
+    display: 'none'
+  },
+  '& .Mui-expanded': {
+    margin: 'auto'
+  }
+});
+
+const AccordionSummary = styled(MuiAccordionSummary)({
+  backgroundColor: 'rgba(0,0,0,0)',
+  borderBottom: '1px solid rgba(0, 0, 0, 0.125)',
+  marginBottom: -1,
+  minHeight: 56,
+  '& .Mui-expanded': {
+    minHeight: 56
+  },
+  '& .MuiAccordionSummary-content': {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center'
+  }
+});
+
+const AccordionDetails = styled(MuiAccordionDetails)({
+  padding: '16px',
+  borderBottom: '0.5px solid rgba(255,255,255,0.4)',
+  '& p': {
+    marginBottom: '1rem',
+    color: '#FFFFFF' // Ensures paragraph text is white
+  },
+  '& a': {
+    color: '#e0b36a',
+    textDecoration: 'none'
+  },
+  '& a:hover': {
+    color: '#aa813e'
+  },
+  '& ol, & ul': {
+    listStyle: 'auto'
+  }
+});
+
+// Features Array (Consistent JSX Descriptions)
 const features = [
   {
     title: "World's first hardware wallet without seed phrase backup",
-    desc: "Cypherock X1 eliminates seed phrase risks, waving goodbye to vulnerabilities and potential failures. No more metal backups or paper backups needed - we've redesigned security for your peace of mind.",
+    desc: (
+      <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+        <p>
+          Cypherock X1 eliminates seed phrase risks, waving goodbye to
+          vulnerabilities and potential failures. No more metal backups or paper
+          backups needed - we've redesigned security for your peace of mind.
+        </p>
+        <div style={{ marginTop: 'auto', textAlign: 'right' }}>
+          <a
+            href="https://www.cypherock.com/features/no-backup"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn more...
+          </a>
+        </div>
+      </div>
+    ),
     img: '/assets/images/coin/no-seed-phrase.svg'
   },
   {
     title: "Cypherock X1 doesn't centralize your keys like other wallets",
-    desc: "Cypherock X1 hardware wallet decentralizes your private keys to give you 10x more security. Your private keys are split into 5 parts cryptographically and are housed in 5 tamper resistant hardware components - 4 X1 cards and 1 X1 vault. Losing 1 or 2 components doesn't mean losing funds!",
+    desc: (
+      <div>
+        <p>
+          Cypherock X1 hardware wallet decentralizes your private keys to give
+          you 10x more security. Your private keys are split into 5 parts
+          cryptographically and are housed in 5 tamper-resistant hardware
+          components - 4 X1 cards and 1 X1 vault. Losing 1 or 2 components
+          doesn't mean losing funds!
+        </p>
+      </div>
+    ),
     img: '/assets/images/coin/centralize.svg'
   },
   {
     title: 'Use Cypherock X1 as a seed phrase backup',
-    desc: "You can import seed phrases of up-to 4 wallets like Metamask, Ledger, Trezor, Trust Wallet into Cypherock X1 and use Cypherock X1 as a seed phrase backup. Sounds cool isn't it?",
+    desc: (
+      <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+        <p>
+          You can import seed phrases of up-to 4 wallets like Metamask, Ledger,
+          Trezor, Trust Wallet into Cypherock X1 and use Cypherock X1 as a seed
+          phrase backup. Sounds cool isn't it?
+        </p>
+        <div style={{ marginTop: 'auto', textAlign: 'right' }}>
+          <a
+            href="https://www.cypherock.com/wallet-backup"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn more...
+          </a>
+        </div>
+      </div>
+    ),
     img: '/assets/images/coin/seed-phrase-backup.svg'
   },
   {
     title: 'Effortless Crypto Portfolio Management',
-    desc: "Simplify your crypto journey with our user-friendly app 'cySync'. Cypherock X1 is designed for both beginners and experts, ensuring seamless crypto portfolio management across multiple wallets without compromising on security.",
+    desc: (
+      <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+        <p>
+          Simplify your crypto journey with our user-friendly app 'cySync'.
+          Cypherock X1 is designed for both beginners and experts, ensuring
+          seamless crypto portfolio management across multiple wallets without
+          compromising on security.
+        </p>
+        <div style={{ marginTop: 'auto', textAlign: 'right' }}>
+          <a
+            href="https://www.cypherock.com/portfolio-management"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn more...
+          </a>
+        </div>
+      </div>
+    ),
     img: '/assets/images/coin/portfolio-management.svg'
   },
   {
     title: 'Bank-Grade Security Features',
-    desc: 'Elevate your digital asset protection with tamper-proof NFC enabled smartcards, EAL6+ certification, dual-chip architecture, OLED display, and a joystick for offline verification. Cypherock X1 offers bank-grade security in the convenience of a hardware wallet.',
+    desc: (
+      <div>
+        <p>
+          Elevate your digital asset protection with tamper-proof NFC enabled
+          smartcards, EAL6+ certification, dual-chip architecture, OLED display,
+          and a joystick for offline verification. Cypherock X1 offers
+          bank-grade security in the convenience of a hardware wallet.
+        </p>
+      </div>
+    ),
     img: '/assets/images/coin/security.svg'
   },
   {
     title: 'Seamlessly Connect With dApps',
-    desc: 'Connect with your favorite DeFi dApps effortlessly. Cypherock X1 integrates flawlessly with WalletConnect, ensuring a smooth and secure crypto experience every time.',
+    desc: (
+      <div>
+        <p>
+          Connect with your favorite DeFi dApps effortlessly. Cypherock X1
+          integrates flawlessly with WalletConnect, ensuring a smooth and secure
+          crypto experience every time.
+        </p>
+      </div>
+    ),
     img: '/assets/images/coin/dApps.svg'
   }
 ];
 
+// No Result Component (Optional)
+const NoResultComponent = () => {
+  return (
+    <div
+      className="faq-no-result__container"
+      style={{ textAlign: 'center', color: '#FFFFFF' }}
+    >
+      <Typography variant="h5" component="div">
+        No FAQs available at the moment.
+      </Typography>
+    </div>
+  );
+};
+
+// Coin Component
 const Coin = ({ slug }) => {
-  const [coinData, setCoinData] = React.useState({});
-  const [isLoading, setLoading] = React.useState(true);
+  const [coinData, setCoinData] = useState({});
+  const [isLoading, setLoading] = useState(true);
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
   const [description, setDescription] = useState('');
 
-  React.useEffect(() => {
-    getCoinData(slug).then(res => {
-      setCoinData({
-        ...res
-      });
-      const div = document.createElement('div');
-      div.innerHTML = res.description?.en || '';
-      setDescription(div.textContent);
-      setLoading(false);
-    });
-  }, []);
+  useEffect(() => {
+    let isMounted = true;
+
+    const fetchCoinData = async () => {
+      try {
+        const res = await getCoinData(slug);
+        if (isMounted) {
+          setCoinData({ ...res });
+          setDescription(res.description?.en || '');
+          setLoading(false);
+        }
+      } catch (error) {
+        if (isMounted) {
+          console.error('Error fetching coin data:', error);
+          setLoading(false);
+        }
+      }
+    };
+
+    fetchCoinData();
+
+    return () => {
+      isMounted = false;
+    };
+  }, [slug]);
+
+  if (isLoading) {
+    return (
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          height: '100vh'
+        }}
+      >
+        <CircularProgress color="primary" />
+      </div>
+    );
+  }
+
+  // Define the Coin-specific FAQs
+  const coinFaqs = [
+    {
+      question: `What is the best wallet for ${coinData.name}?`,
+      answer: (
+        <p>
+          The best wallet for {coinData.name} is one that combines advanced
+          security, ease of use, and support for multiple crypto assets.
+          Cypherock X1 stands out by eliminating seed phrase backup requirements
+          and decentralizing private keys for superior protection.
+        </p>
+      )
+    },
+    {
+      question: `How can I securely store my ${coinData.name}?`,
+      answer: (
+        <p>
+          To securely store your {coinData.name}, consider using a hardware
+          wallet like Cypherock X1. It splits your private key into five
+          cryptographic parts across secure components, ensuring your funds stay
+          safe even if you lose one, two, or even three parts.
+        </p>
+      )
+    },
+    {
+      question: 'Can I manage multiple cryptocurrencies in one wallet?',
+      answer: (
+        <p>
+          Yes, modern hardware wallets like Cypherock X1 support thousands of
+          coins and tokens, including {coinData.name}. You can manage your
+          entire crypto portfolio across multiple wallets and blockchains
+          seamlessly.
+        </p>
+      )
+    },
+    {
+      question: `How can I recover my ${coinData.name} if I lose part of my wallet?`,
+      answer: (
+        <p>
+          With Cypherock X1, your private key is split into 5 secure parts. As
+          long as you have one X1 card and the X1 Vault device, you can recover
+          your {coinData.name} even if other parts are lost.
+        </p>
+      )
+    },
+    {
+      question:
+        'What security features should I look for in a hardware wallet?',
+      answer: (
+        <p>
+          Look for tamper-proof smartcards, EAL6+ certification, offline
+          verification, and decentralized key storage. Cypherock X1 offers all
+          of these, ensuring bank-grade security for your {coinData.name}.
+        </p>
+      )
+    }
+  ];
 
   return (
-    !isLoading && (
-      <>
-        <div className="coin-hero__wrapper">
-          <section className="coin-hero__section">
-            <div className="coin-hero__body-container">
-              <div className="coin-hero__header">
-                <div className="coin-hero__logo-container--mobile">
-                  <img alt={coinData.name} src={coinData.image.large} />
-                </div>
-                <h1 className="coin-hero__title">
-                  The Best Wallet for {coinData.name}
-                </h1>
+    <>
+      {/* Coin Hero Section */}
+      <div className="coin-hero__wrapper">
+        <section className="coin-hero__section">
+          <div className="coin-hero__body-container">
+            <div className="coin-hero__header">
+              <div className="coin-hero__logo-container--mobile">
+                <img alt={coinData.name} src={coinData.image.large} />
               </div>
-              <div className="coin-hero__content-container">
-                <p className="coin-hero__title">
-                  Looking for the best {coinData.name.toLowerCase()} hardware
-                  wallet?
-                </p>
-                <p className="coin-hero__desc">
-                  Cypherock X1 is the answer - Say goodbye to seed phrase
-                  vulnerabilities and embrace a cold storage solution that
-                  eliminates single points of failure. Cypherock X1 enhances
-                  private key security by decentralizing it across multiple
-                  tamper resistant components - 4 X1 cards and 1 vault device.
-                  <br />
-                  <br />
-                  To authorize a transaction, simply tap any one of the four X1
-                  Cards on the X1 Vault device. This design ensures that even if
-                  one or two components are lost, your funds remain secure and
-                  accessible. Cypherock X1 supports over 9,000 digital assets
-                  across multiple networks.
-                  <br />
-                  <br />
-                  By decentralizing private keys and eliminating the need for
-                  seed phrase backups, Cypherock X1 offers a robust and
-                  user-friendly solution for long-term {coinData.name} storage.
-                </p>
-              </div>
-              <a
-                className="cy-btn cy-btn-primary"
-                href="https://www.cypherock.com/product/cypherock-x1"
+              <h1 className="coin-hero__title">
+                The Best Wallet for {coinData.name}
+              </h1>
+            </div>
+            <div className="coin-hero__content-container">
+              <p className="coin-hero__title">
+                Looking for the best {coinData.name.toLowerCase()} hardware
+                wallet?
+              </p>
+              <p
+                className="coin-hero__desc"
+                style={{ color: '#FFFFFF', lineHeight: '1.6' }}
               >
-                <span>Get your Cypherock X1</span>
-              </a>
+                Cypherock X1 is the answer - Say goodbye to seed phrase
+                vulnerabilities and embrace a cold storage solution that
+                eliminates single points of failure. Cypherock X1 enhances
+                private key security by decentralizing it across multiple tamper
+                resistant components - 4 X1 cards and 1 vault device.
+                <br />
+                <br />
+                To authorize a transaction, simply tap any one of the four X1
+                Cards on the X1 Vault device. This design ensures that even if
+                one or two components are lost, your funds remain secure and
+                accessible. Cypherock X1 supports over 9,000 digital assets
+                across multiple networks.
+                <br />
+                <br />
+                By decentralizing private keys and eliminating the need for seed
+                phrase backups, Cypherock X1 offers a robust and user-friendly
+                solution for long-term {coinData.name} storage.
+              </p>
             </div>
-            <div className="coin-hero__logo-container--desktop">
-              <img alt={coinData.name} src={coinData.image.large} />
-            </div>
-          </section>
-        </div>
-        <div className="coin-about__wrapper">
-          <section className="coin-about__section">
-            <h2 className="coin-about__title">
-              What is {coinData.name} ({coinData.symbol.toUpperCase()})
-            </h2>
-            <div className="coin-about__content-container">
-              <div className="coin-about__gecko-card-container">
-                <div className="coin-about__gecko-card-header">
-                  <img
-                    alt={coinData.name}
-                    src={coinData.image.large}
-                    className="coin-about__gecko-card-coin-logo--tab"
-                  />
-                  <div className="coin-about__gecko-card-header-content-container">
-                    <div>
-                      <img
-                        alt={coinData.name}
-                        src={coinData.image.large}
-                        className="coin-about__gecko-card-coin-logo--mobile"
-                      />
-                      <span className="coin-about__gecko-card-header-coin-title">
-                        {coinData.name} ({coinData.symbol.toUpperCase()})
-                      </span>
-                    </div>
-                    <span className="coin-about__gecko-card-header-coin-details">
-                      {coinData.market_data.current_price.usd.toPrecision(7)} ${' '}
-                      {`USD (${coinData.market_data.price_change_24h_in_currency.usd.toPrecision(
-                        5
-                      )} $)`}
-                    </span>
-                  </div>
-                </div>
-                <div className="coin-about__gecko-card-body">
-                  <div className="coin-about__gecko-card-body-row">
-                    <span className="coin-about__gecko-card-body-row-title">
-                      Rank
-                    </span>
-                    <span className="coin-about__gecko-card-body-row-content">
-                      {coinData.market_cap_rank}
-                    </span>
-                  </div>
-                  <div className="coin-about__gecko-card-body-row">
-                    <span className="coin-about__gecko-card-body-row-title">
-                      Market Cap
-                    </span>
-                    <span className="coin-about__gecko-card-body-row-content">
-                      $ {millify(coinData.market_data.market_cap.usd)}
-                    </span>
-                  </div>
-                  <div className="coin-about__gecko-card-body-row">
-                    <span className="coin-about__gecko-card-body-row-title">
-                      Volume
-                    </span>
-                    <span className="coin-about__gecko-card-body-row-content">
-                      {millify(coinData.market_data.circulating_supply)}
-                    </span>
-                  </div>
-                </div>
-                <div className="coin-about__gecko-card-footer">
-                  <p>
-                    Powered by{' '}
-                    <a href="https://www.coingecko.com/" target="_blank">
-                      CoinGecko
-                    </a>
-                  </p>
-                </div>
-              </div>
-              <div className="coin-about__desc-container">
-                <p>
-                  {isDescriptionExpanded
-                    ? description
-                    : description.slice(0, 500)}
-                </p>
-                {!isDescriptionExpanded && description.length > 500 ? (
-                  <button
-                    onClick={() => {
-                      setIsDescriptionExpanded(true);
-                    }}
-                  >
-                    More...
-                  </button>
-                ) : (
-                  false
-                )}
-              </div>
-            </div>
-          </section>
-        </div>
-        <div className="coin-cysync__wrapper">
-          <section className="coin-cysync__section">
-            <h2 className="coin-cysync__title">
-              Manage your {coinData.name} Using cySync Desktop
-            </h2>
-            <p className="coin-cysync__subtitle">
-              CySync App comes with your Cypherock X1 to help you seamlessly
-              manage your crypto assets
-            </p>
-            <img
-              className="coin-cysync__cysync-app-img"
-              alt="CySync App is supported on MacOS, Windows and Linux"
-              src="/assets/images/coin/cysync-app-img.png"
-            />
-            <img
-              className="coin-cysync__supports-img coin-cysync__supports-img--desktop"
-              alt="We support all major platforms"
-              src="/assets/images/coin/supports--desktop.svg"
-            />
-            <img
-              className="coin-cysync__supports-img coin-cysync__supports-img--tab"
-              alt="We support all major platforms"
-              src="/assets/images/coin/supports--tab.svg"
-            />
-            <img
-              className="coin-cysync__supports-img coin-cysync__supports-img--mobile"
-              alt="We support all major platforms"
-              src="/assets/images/coin/supports--mobile.svg"
-            />
-            <a className="cy-btn cy-btn-secondary" href="/get-started">
-              <span>Get Started</span>
+            <a
+              className="cy-btn cy-btn-primary"
+              href="https://www.cypherock.com/product/cypherock-x1"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ marginTop: '1rem' }} // Adds spacing above the button
+            >
+              <span>Get your Cypherock X1</span>
             </a>
-          </section>
-        </div>
-        <div className="coin-why-is-x1-best__wrapper">
-          <section className="coin-why-is-x1-best__section">
-            <img
-              className="coin-why-is-x1-best__coinbureau-badge"
-              alt="Rated 4.8/5 by Coinbureau"
-              src="/assets/images/coin/coinbureau-badge.svg"
-            />
-            <h2 className="coin-why-is-x1-best__heading">
-              Why Cypherock X1 is The Best {coinData.name} Wallet?
-            </h2>
-            <p className="coin-why-is-x1-best__detail">
-              Cypherock X1 reigns supreme as the best cold wallet rated by{' '}
-              <a
-                href="https://www.coinbureau.com/review/cypherock-review/"
-                target="_blank"
-              >
-                Coin Bureau
-              </a>
-              , blending open-source reliability with top-tier security. Audited
-              by{' '}
-              <a href="https://www.cypherock.com/keylabs" target="_blank">
-                Keylabs
-              </a>
-              , the hardware security firm that has found vulnerabilities in
-              Ledger and Trezor.
-            </p>
-          </section>
-        </div>
-        {features.map(({ title, desc, img }) => (
-          <div className="coin-features__wrapper" key={title}>
-            <section className="coin-features__section">
-              <img
-                className="coin-features__feature-img"
-                src={img}
-                alt={title}
-              />
-              <div className="coin-features__content-container">
-                <h3 className="coin-features__title">{title}</h3>
-                <p className="coin-features__desc">{desc}</p>
-              </div>
-            </section>
           </div>
-        ))}
-      </>
-    )
+          <div className="coin-hero__logo-container--desktop">
+            <img alt={coinData.name} src={coinData.image.large} />
+          </div>
+        </section>
+      </div>
+
+      {/* Coin About Section */}
+      <div className="coin-about__wrapper">
+        <section className="coin-about__section">
+          <h2 className="coin-about__title" style={{ color: '#FFFFFF' }}>
+            What is {coinData.name} ({coinData.symbol.toUpperCase()})
+          </h2>
+          <div className="coin-about__content-container">
+            <div className="coin-about__gecko-card-container">
+              <div className="coin-about__gecko-card-header">
+                <img
+                  alt={coinData.name}
+                  src={coinData.image.large}
+                  className="coin-about__gecko-card-coin-logo--tab"
+                />
+                <div className="coin-about__gecko-card-header-content-container">
+                  <div>
+                    <img
+                      alt={coinData.name}
+                      src={coinData.image.large}
+                      className="coin-about__gecko-card-coin-logo--mobile"
+                    />
+                    <span
+                      className="coin-about__gecko-card-header-coin-title"
+                      style={{ color: '#FFFFFF' }}
+                    >
+                      {coinData.name} ({coinData.symbol.toUpperCase()})
+                    </span>
+                  </div>
+                  <span
+                    className="coin-about__gecko-card-header-coin-details"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    {coinData.market_data.current_price.usd.toPrecision(7)} $
+                    USD (
+                    {coinData.market_data.price_change_24h_in_currency.usd.toPrecision(
+                      5
+                    )}{' '}
+                    $ )
+                  </span>
+                </div>
+              </div>
+              <div className="coin-about__gecko-card-body">
+                <div className="coin-about__gecko-card-body-row">
+                  <span
+                    className="coin-about__gecko-card-body-row-title"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    Rank
+                  </span>
+                  <span
+                    className="coin-about__gecko-card-body-row-content"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    {coinData.market_cap_rank}
+                  </span>
+                </div>
+                <div className="coin-about__gecko-card-body-row">
+                  <span
+                    className="coin-about__gecko-card-body-row-title"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    Market Cap
+                  </span>
+                  <span
+                    className="coin-about__gecko-card-body-row-content"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    $ {millify(coinData.market_data.market_cap.usd)}
+                  </span>
+                </div>
+                <div className="coin-about__gecko-card-body-row">
+                  <span
+                    className="coin-about__gecko-card-body-row-title"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    Volume (24h)
+                  </span>
+                  <span
+                    className="coin-about__gecko-card-body-row-content"
+                    style={{ color: '#FFFFFF' }}
+                  >
+                    $ {millify(coinData.market_data.total_volume.usd)}
+                  </span>
+                </div>
+              </div>
+              <div className="coin-about__gecko-card-footer">
+                <p style={{ color: '#FFFFFF' }}>
+                  Powered by{' '}
+                  <a
+                    href="https://www.coingecko.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    CoinGecko
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div
+              className="coin-about__desc-container"
+              style={{ position: 'relative', marginTop: '2rem' }}
+            >
+              <div
+                className={`coin-description ${
+                  isDescriptionExpanded ? 'expanded' : 'collapsed'
+                }`}
+                dangerouslySetInnerHTML={{ __html: description }}
+                style={{
+                  maxHeight: isDescriptionExpanded ? 'none' : '18em', // Adjusted to prevent partial lines
+                  overflow: 'hidden',
+                  transition: 'max-height 0.5s ease',
+                  lineHeight: '1.6',
+                  color: '#FFFFFF' // Ensures consistent text color
+                }}
+              ></div>
+              {description.length > 500 && (
+                <button
+                  onClick={() =>
+                    setIsDescriptionExpanded(!isDescriptionExpanded)
+                  }
+                  style={{
+                    backgroundColor: '#e0b36a', // Matching the "Get Started" button color
+                    color: '#1a1919', // Contrasting text color
+                    border: 'none',
+                    borderRadius: '4px',
+                    padding: '0.5rem 1rem',
+                    cursor: 'pointer',
+                    fontSize: '1rem',
+                    fontWeight: 'bold',
+                    position: 'absolute',
+                    bottom: '-1.5rem', // Moved the button further down
+                    right: '0'
+                  }}
+                  aria-expanded={isDescriptionExpanded}
+                  aria-label={
+                    isDescriptionExpanded
+                      ? 'Collapse description'
+                      : 'Expand description'
+                  }
+                >
+                  {isDescriptionExpanded ? 'Less...' : 'More...'}
+                </button>
+              )}
+            </div>
+          </div>
+        </section>
+      </div>
+
+      {/* cySync Section */}
+      <div className="coin-cysync__wrapper">
+        <section className="coin-cysync__section">
+          <h2 className="coin-cysync__title" style={{ color: '#FFFFFF' }}>
+            Manage your {coinData.name} Using cySync Desktop
+          </h2>
+          <p
+            className="coin-cysync__subtitle"
+            style={{ color: '#FFFFFF', lineHeight: '1.6' }}
+          >
+            CySync App comes with your Cypherock X1 to help you seamlessly
+            manage your crypto assets
+          </p>
+          <img
+            className="coin-cysync__cysync-app-img"
+            alt="CySync App is supported on MacOS, Windows and Linux"
+            src="/assets/images/coin/cysync-app-img.png"
+          />
+          <img
+            className="coin-cysync__supports-img coin-cysync__supports-img--desktop"
+            alt="We support all major platforms"
+            src="/assets/images/coin/supports--desktop.svg"
+          />
+          <img
+            className="coin-cysync__supports-img coin-cysync__supports-img--tab"
+            alt="We support all major platforms"
+            src="/assets/images/coin/supports--tab.svg"
+          />
+          <img
+            className="coin-cysync__supports-img coin-cysync__supports-img--mobile"
+            alt="We support all major platforms"
+            src="/assets/images/coin/supports--mobile.svg"
+          />
+          <a
+            className="cy-btn cy-btn-secondary"
+            href="/get-started"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ marginTop: '1rem' }} // Adds spacing above the button
+          >
+            <span>Get Started</span>
+          </a>
+        </section>
+      </div>
+
+      {/* Why Cypherock X1 is Best Section */}
+      <div className="coin-why-is-x1-best__wrapper">
+        <section className="coin-why-is-x1-best__section">
+          <img
+            className="coin-why-is-x1-best__coinbureau-badge"
+            alt="Rated 4.8/5 by Coinbureau"
+            src="/assets/images/coin/coinbureau-badge.svg"
+          />
+          <h2
+            className="coin-why-is-x1-best__heading"
+            style={{ color: '#FFFFFF' }}
+          >
+            Why Cypherock X1 is The Best {coinData.name} Wallet?
+          </h2>
+          <p
+            className="coin-why-is-x1-best__detail"
+            style={{ color: '#FFFFFF', lineHeight: '1.6' }}
+          >
+            Cypherock X1 reigns supreme as the best cold wallet rated by{' '}
+            <a
+              href="https://www.coinbureau.com/review/cypherock-review/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Coin Bureau
+            </a>
+            , blending open-source reliability with top-tier security. Audited
+            by{' '}
+            <a
+              href="https://www.cypherock.com/keylabs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Keylabs
+            </a>
+            , the hardware security firm that has found vulnerabilities in
+            Ledger and Trezor.
+          </p>
+        </section>
+      </div>
+
+      {/* Features Section */}
+      {features.map(({ title, desc, img }) => (
+        <div className="coin-features__wrapper" key={title}>
+          <section className="coin-features__section">
+            <img className="coin-features__feature-img" src={img} alt={title} />
+            <div className="coin-features__content-container">
+              <h3 className="coin-features__title" style={{ color: '#FFFFFF' }}>
+                {title}
+              </h3>
+              <div className="coin-features__desc" style={{ color: '#FFFFFF' }}>
+                {desc}
+              </div>
+            </div>
+          </section>
+        </div>
+      ))}
+
+      {/* Coin FAQ Section */}
+      <CoinFaq faqs={coinFaqs} />
+    </>
   );
 };
 
