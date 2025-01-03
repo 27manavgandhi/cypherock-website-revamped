@@ -86,9 +86,7 @@ and organizations secure their digital assets. One standout solution in
 this space is [Cypherock X1.](https://www.cypherock.com/)
 
 [Cypherock X1](https://www.cypherock.com/features) is the
-world's first hardware wallet without the seed phrase that offers
-advanced security and convenience for storing and trading
-cryptocurrencies. With its seedless security model, multi-signature
+world's first hardware wallet which does not require a seed phrase backup and offers advanced security and convenience for storing and trading cryptocurrencies. With its seedless security model, multi-signature
 support, and robust encryption, Cypherock X1 ensures the utmost
 protection for your digital assets. It has undergone thorough auditing
 by Keylabs, a trusted cybersecurity firm, guaranteeing its reliability.

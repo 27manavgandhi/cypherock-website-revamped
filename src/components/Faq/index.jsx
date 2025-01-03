@@ -687,7 +687,7 @@ const NoResultComponent = ({ search }) => {
           )}`}
           target="_blank"
         >
-          Write Us
+          Write to Us
         </a>
       </div>
     </div>

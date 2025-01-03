@@ -241,7 +241,7 @@ device and 4 X1 cards, preventing a single point of failure. With a
 threshold of 2/5 shards, the private key can be re-derived. Even if an
 X1 card is lost, the key remains recoverable. Geographically
 distributing the shards ensures added security. No more worrying about
-paper or metal backups; the 5 shards represent the private key.
+paper or metal backups; the 5 shards represent the private key. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 By implementing these strategies and best practices, hardware wallet
 manufacturers can mitigate the security vulnerabilities and limitations

@@ -46,7 +46,7 @@ different physical locations or entrusted to trusted individuals. By
 dividing the private key into multiple parts, Cypherock X1 ensures that
 even if one shard is compromised or lost, the complete key cannot be
 accessed without a minimum threshold of shards i.e two (1 card and a
-device).
+device). Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 With Cypherock X1, MrBeast and other cryptocurrency owners can stay rest
 assured knowing that their digital assets are safeguarded against theft

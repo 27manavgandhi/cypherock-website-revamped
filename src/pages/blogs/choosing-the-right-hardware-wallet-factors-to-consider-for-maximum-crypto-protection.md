@@ -176,10 +176,7 @@ Cypherock X1 stands out as the right choice:
 
 1.  Seedless Security: Unlike traditional hardware wallets that rely on
 
-    seed phrases for key generation, Cypherock X1 eliminates the need
-    for a seed phrase. This seedless approach significantly reduces
-    the risk of seed phrase loss or theft, providing enhanced security
-    for your digital assets.
+    seed phrases for key generation, Cypherock X1 eliminates the need for a seed phrase backup. This seedless approach significantly reduces the risk of seed phrase loss or theft, providing enhanced security for your digital assets. Do note that Cypherock X1 is BIP39 compatible, and seedless does not mean Cypherock X1 has no seed phrase. Rather, you are not required to back up the seed phrase if you do not want to.
 
 2.  Shamir Secret Sharing: Cypherock X1 utilizes the Shamir Secret
 
