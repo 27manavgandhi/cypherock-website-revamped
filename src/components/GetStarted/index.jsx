@@ -79,7 +79,6 @@ export const downloadFile = async url => {
   const buffer = await response.arrayBuffer();
 
   const enc = new TextDecoder('utf-8');
-
   return enc.decode(new Uint8Array(buffer));
 };
 
@@ -377,6 +376,7 @@ const faqs = [
         <a
           href="https://www.cypherock.com/cancellation-and-replacement-policy"
           target="_blank"
+          rel="noopener noreferrer"
         >
           replacement policy
         </a>
@@ -805,7 +805,7 @@ export default function Tutorial() {
             <div className="gs__hero-btns-container">
               <a
                 href={getDownloadLink('mac')}
-                className="gs__hero-download-btn"
+                className="gs__hero-download-btn cy-btn cy-btn-primary"
               >
                 <span>Download for Mac</span>
               </a>
@@ -819,7 +819,7 @@ export default function Tutorial() {
             <div className="gs__hero-btns-container">
               <a
                 href={getDownloadLink('linux')}
-                className="gs__hero-download-btn"
+                className="gs__hero-download-btn cy-btn cy-btn-primary"
               >
                 <span>Download for Linux</span>
               </a>
@@ -866,6 +866,7 @@ export default function Tutorial() {
     <main>
       <div className="total-container">
         <div className="tutorial-frame">
+          {/* Hero Section */}
           <div className="gs__hero-wrapper">
             <div className="gs__hero-container">
               <div className="gs__hero-content-container">
@@ -883,13 +884,15 @@ export default function Tutorial() {
                 <iframe
                   src="https://www.youtube.com/embed/JZtqlnmZtVI?si=BPL_-JdUM8ucDkNZ"
                   title="Cypherock X1 - Unboxing"
-                  frameborder="0"
+                  frameBorder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowfullscreen
+                  allowFullScreen
                 />
               </div>
             </div>
           </div>
+
+          {/* Tutorials Section */}
           <div className="gs__tutorials-wrapper">
             <div className="gs__tutorials-container">
               <h1 className="gs__tutorials-title">Tutorials</h1>
@@ -964,12 +967,14 @@ export default function Tutorial() {
               <a
                 target="_blank"
                 href="https://www.youtube.com/playlist?app=desktop&list=PL0db5IfQ4iyo7GxBtFVBxxvanAngjdjLn"
-                className="gs__tutorials-btn"
+                className="gs__tutorials-btn cy-btn cy-btn-secondary"
               >
                 <span>Check other tutorials</span>
               </a>
             </div>
           </div>
+
+          {/* cySync About Section */}
           <div className="gs__cysync-about-wrapper">
             <div className="gs__cysync-about-container">
               <div>
@@ -1002,6 +1007,7 @@ export default function Tutorial() {
                         <a
                           href="https://ark.intel.com/content/www/us/en/ark/products/90729/intel-core-i3-6100-processor-3m-cache-3-70-ghz.html"
                           target="_blank"
+                          rel="noopener noreferrer"
                         >
                           Intel® Core™ i3-6100 processor
                         </a>
@@ -1024,6 +1030,7 @@ export default function Tutorial() {
                         <a
                           href="https://ark.intel.com/content/www/us/en/ark/products/126687/intel-core-i5-8400-processor-9m-cache-up-to-4-00-ghz.html"
                           target="_blank"
+                          rel="noopener noreferrer"
                         >
                           Intel® Core™ i5-8400 Processor
                         </a>
@@ -1038,8 +1045,28 @@ export default function Tutorial() {
                   </div>
                 </div>
               ) : null}
+
+              {/* Added "Learn More" CTA Button Below Device Specifications */}
+              {platform !== 'mac' && (
+                <div
+                  className="gs__learn-more-container"
+                  style={{ marginTop: '1.5rem' }}
+                >
+                  <a
+                    href="https://www.cypherock.com/cysync"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="cy-btn cy-btn-primary gs__learn-more-btn"
+                    aria-label="Learn more about cySync"
+                  >
+                    <span>Learn More</span>
+                  </a>
+                </div>
+              )}
             </div>
           </div>
+
+          {/* FAQ Section */}
           <div className="gs__faq-wrapper">
             <div className="gs__faq-section-container">
               <h2 className="gs__faq-title">Frequently asked questions</h2>
@@ -1070,6 +1097,7 @@ export default function Tutorial() {
               <a
                 href={`https://www.cypherock.com/faq`}
                 target="_blank"
+                rel="noopener noreferrer"
                 className="cy-btn cy-btn-secondary gs__more-faq-btn"
               >
                 <span>Show More FAQs</span>

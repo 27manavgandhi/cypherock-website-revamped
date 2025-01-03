@@ -1,4 +1,3 @@
-// index.jsx
 import React, { useState, useEffect } from 'react';
 import millify from 'millify';
 import getCoinData from '@utils/getCoinData';
@@ -177,6 +176,63 @@ const features = [
   }
 ];
 
+// --- NEW HELPERS BELOW ---
+
+/**
+ * Takes a string, splits it by period followed by a space (. ),
+ * and injects a blank line (<br/>) after every 4 sentences.
+ * Adjust the splitting logic to match your actual text structure.
+ */
+const formatTextWithBlankLines = originalText => {
+  if (!originalText) return '';
+
+  // Split by period followed by a space to create sentences
+  const sentences = originalText.split('. ').filter(s => s.trim() !== '');
+
+  let result = '';
+  for (let i = 0; i < sentences.length; i++) {
+    // Add period back if it was removed by split
+    const sentence = sentences[i].endsWith('.')
+      ? sentences[i]
+      : sentences[i] + '.';
+    result += sentence + '<br/>'; // normal line break
+    // After every 4 sentences, add an extra blank line
+    if ((i + 1) % 4 === 0) {
+      result += '<br/>'; // extra blank line
+    }
+  }
+  return result;
+};
+
+// We’ll override the default description with the newly formatted text
+// Remove the conditional check to always format the description
+const formatCoinDescription = (name, desc) => {
+  return formatTextWithBlankLines(desc);
+};
+
+// Hard-code the "best wallet" answer with line breaks after every 4 lines
+const getBestWalletText = coinName => {
+  // You can decide how you want to split or place your text lines:
+  const textLines = [
+    `The best wallet for ${coinName} is one that combines advanced security, ease of use, and support for multiple crypto assets.`,
+    `Cypherock X1 stands out by eliminating seed phrase backup requirements and decentralizing private keys for superior protection.`,
+    `By removing the need for traditional backups, Cypherock X1 ensures your digital assets remain protected from both online and physical threats, offering unmatched convenience and peace of mind for long-term storage.`,
+    `Additionally, the decentralized storage model drastically reduces single points of failure, safeguarding your keys from hacks, theft, or accidental damage.`,
+    `With Cypherock X1, you get the perfect blend of security, convenience, and multi-asset compatibility all in one place.`,
+    `Explore new ways to securely store, manage, and transact with your digital assets, leveraging the best of hardware and software solutions, all in a single, comprehensive device.`
+  ];
+
+  let result = '';
+  textLines.forEach((line, idx) => {
+    result += line + '<br/>';
+    // Extra blank line after every 4 lines
+    if ((idx + 1) % 4 === 0) {
+      result += '<br/>';
+    }
+  });
+  return result;
+};
+
 // No Result Component (Optional)
 const NoResultComponent = () => {
   return (
@@ -206,7 +262,12 @@ const Coin = ({ slug }) => {
         const res = await getCoinData(slug);
         if (isMounted) {
           setCoinData({ ...res });
-          setDescription(res.description?.en || '');
+          // Format the coin's description to insert blank lines after every 4 sentences
+          const formattedDescription = formatCoinDescription(
+            res.name,
+            res.description?.en || ''
+          );
+          setDescription(formattedDescription);
           setLoading(false);
         }
       } catch (error) {
@@ -244,12 +305,12 @@ const Coin = ({ slug }) => {
     {
       question: `What is the best wallet for ${coinData.name}?`,
       answer: (
-        <p>
-          The best wallet for {coinData.name} is one that combines advanced
-          security, ease of use, and support for multiple crypto assets.
-          Cypherock X1 stands out by eliminating seed phrase backup requirements
-          and decentralizing private keys for superior protection.
-        </p>
+        // Render our best-wallet paragraph with blank lines every 4 lines:
+        <div
+          dangerouslySetInnerHTML={{
+            __html: getBestWalletText(coinData.name)
+          }}
+        />
       )
     },
     {
@@ -316,28 +377,30 @@ const Coin = ({ slug }) => {
                 Looking for the best {coinData.name.toLowerCase()} hardware
                 wallet?
               </p>
-              <p
+              <div
                 className="coin-hero__desc"
                 style={{ color: '#FFFFFF', lineHeight: '1.6' }}
               >
-                Cypherock X1 is the answer - Say goodbye to seed phrase
-                vulnerabilities and embrace a cold storage solution that
-                eliminates single points of failure. Cypherock X1 enhances
-                private key security by decentralizing it across multiple tamper
-                resistant components - 4 X1 cards and 1 vault device.
-                <br />
-                <br />
-                To authorize a transaction, simply tap any one of the four X1
-                Cards on the X1 Vault device. This design ensures that even if
-                one or two components are lost, your funds remain secure and
-                accessible. Cypherock X1 supports over 9,000 digital assets
-                across multiple networks.
-                <br />
-                <br />
-                By decentralizing private keys and eliminating the need for seed
-                phrase backups, Cypherock X1 offers a robust and user-friendly
-                solution for long-term {coinData.name} storage.
-              </p>
+                <p>
+                  Cypherock X1 is the answer - Say goodbye to seed phrase
+                  vulnerabilities and embrace a cold storage solution that
+                  eliminates single points of failure. Cypherock X1 enhances
+                  private key security by decentralizing it across multiple
+                  tamper resistant components - 4 X1 cards and 1 vault device.
+                </p>
+                <p>
+                  To authorize a transaction, simply tap any one of the four X1
+                  Cards on the X1 Vault device. This design ensures that even if
+                  one or two components are lost, your funds remain secure and
+                  accessible. Cypherock X1 supports over 9,000 digital assets
+                  across multiple networks.
+                </p>
+                <p>
+                  By decentralizing private keys and eliminating the need for
+                  seed phrase backups, Cypherock X1 offers a robust and
+                  user-friendly solution for long-term {coinData.name} storage.
+                </p>
+              </div>
             </div>
             <a
               className="cy-btn cy-btn-primary"
@@ -457,6 +520,10 @@ const Coin = ({ slug }) => {
               className="coin-about__desc-container"
               style={{ position: 'relative', marginTop: '2rem' }}
             >
+              {/* 
+                Here, we use `dangerouslySetInnerHTML` with the 
+                formatted description.
+              */}
               <div
                 className={`coin-description ${
                   isDescriptionExpanded ? 'expanded' : 'collapsed'
@@ -470,6 +537,7 @@ const Coin = ({ slug }) => {
                   color: '#FFFFFF' // Ensures consistent text color
                 }}
               ></div>
+
               {description.length > 500 && (
                 <button
                   onClick={() =>
@@ -485,7 +553,7 @@ const Coin = ({ slug }) => {
                     fontSize: '1rem',
                     fontWeight: 'bold',
                     position: 'absolute',
-                    bottom: '-1.5rem', // Moved the button further down
+                    bottom: '-1.5rem',
                     right: '0'
                   }}
                   aria-expanded={isDescriptionExpanded}
@@ -541,7 +609,7 @@ const Coin = ({ slug }) => {
             href="/get-started"
             target="_blank"
             rel="noopener noreferrer"
-            style={{ marginTop: '1rem' }} // Adds spacing above the button
+            style={{ marginTop: '1rem' }}
           >
             <span>Get Started</span>
           </a>
@@ -601,7 +669,8 @@ const Coin = ({ slug }) => {
               <div className="coin-features__desc" style={{ color: '#FFFFFF' }}>
                 {desc}
               </div>
-            </div>
+            </div>{' '}
+            {/* ← Add this closing div here */}
           </section>
         </div>
       ))}
