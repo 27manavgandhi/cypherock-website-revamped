@@ -176,43 +176,29 @@ const features = [
   }
 ];
 
-// --- NEW HELPERS BELOW ---
-
-/**
- * Takes a string, splits it by period followed by a space (. ),
- * and injects a blank line (<br/>) after every 4 sentences.
- * Adjust the splitting logic to match your actual text structure.
- */
 const formatTextWithBlankLines = originalText => {
   if (!originalText) return '';
 
-  // Split by period followed by a space to create sentences
   const sentences = originalText.split('. ').filter(s => s.trim() !== '');
 
   let result = '';
   for (let i = 0; i < sentences.length; i++) {
-    // Add period back if it was removed by split
     const sentence = sentences[i].endsWith('.')
       ? sentences[i]
       : sentences[i] + '.';
-    result += sentence + '<br/>'; // normal line break
-    // After every 4 sentences, add an extra blank line
+    result += sentence + '<br/>';
     if ((i + 1) % 4 === 0) {
-      result += '<br/>'; // extra blank line
+      result += '<br/>';
     }
   }
   return result;
 };
 
-// We’ll override the default description with the newly formatted text
-// Remove the conditional check to always format the description
 const formatCoinDescription = (name, desc) => {
   return formatTextWithBlankLines(desc);
 };
 
-// Hard-code the "best wallet" answer with line breaks after every 4 lines
 const getBestWalletText = coinName => {
-  // You can decide how you want to split or place your text lines:
   const textLines = [
     `The best wallet for ${coinName} is one that combines advanced security, ease of use, and support for multiple crypto assets.`,
     `Cypherock X1 stands out by eliminating seed phrase backup requirements and decentralizing private keys for superior protection.`,
@@ -233,7 +219,6 @@ const getBestWalletText = coinName => {
   return result;
 };
 
-// No Result Component (Optional)
 const NoResultComponent = () => {
   return (
     <div
@@ -247,7 +232,6 @@ const NoResultComponent = () => {
   );
 };
 
-// Coin Component
 const Coin = ({ slug }) => {
   const [coinData, setCoinData] = useState({});
   const [isLoading, setLoading] = useState(true);
