@@ -274,6 +274,8 @@ const Coin = ({ slug }) => {
         if (isMounted) {
           console.error('Error fetching coin data:', error);
           setLoading(false);
+          // Redirect to 404 page
+          window.location.href = '/404';
         }
       }
     };
@@ -285,6 +287,7 @@ const Coin = ({ slug }) => {
     };
   }, [slug]);
 
+  // If loading, show the spinner
   if (isLoading) {
     return (
       <div
@@ -298,6 +301,12 @@ const Coin = ({ slug }) => {
         <CircularProgress color="primary" />
       </div>
     );
+  }
+
+  // Additional safeguard: If coinData is empty after loading, redirect to 404
+  if (!coinData || !coinData.id) {
+    window.location.href = '/404';
+    return null; // Prevent rendering the rest of the component
   }
 
   // Define the Coin-specific FAQs
@@ -669,8 +678,7 @@ const Coin = ({ slug }) => {
               <div className="coin-features__desc" style={{ color: '#FFFFFF' }}>
                 {desc}
               </div>
-            </div>{' '}
-            {/* ← Add this closing div here */}
+            </div>
           </section>
         </div>
       ))}
