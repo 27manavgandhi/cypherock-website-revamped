@@ -233,7 +233,7 @@ const NoResultComponent = () => {
 };
 
 const Coin = ({ slug }) => {
-  const [coinData, setCoinData] = useState({});
+  const [coinData, setCoinData] = useState(null); // Initialize to null
   const [isLoading, setLoading] = useState(true);
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
   const [description, setDescription] = useState('');
@@ -245,7 +245,7 @@ const Coin = ({ slug }) => {
       try {
         const res = await getCoinData(slug);
         if (isMounted) {
-          setCoinData({ ...res });
+          setCoinData(res); // Update to set the entire response object
           // Format the coin's description to insert blank lines after every 4 sentences
           const formattedDescription = formatCoinDescription(
             res.name,
@@ -287,18 +287,30 @@ const Coin = ({ slug }) => {
     );
   }
 
-  // Additional safeguard: If coinData is empty after loading, redirect to 404
-  if (!coinData || !coinData.id) {
-    window.location.href = '/404';
-    return null; // Prevent rendering the rest of the component
+  // Handle the case where coinData is null (e.g., after an error or initially)
+  if (!coinData) {
+    return (
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          height: '100vh',
+          color: 'white'
+        }}
+      >
+        <Typography variant="h5">
+          Error: Could not load data for {slug}.
+        </Typography>
+      </div>
+    );
   }
 
-  // Define the Coin-specific FAQs
+  // Define the Coin-specific FAQs - safe to use coinData now
   const coinFaqs = [
     {
       question: `What is the best wallet for ${coinData.name}?`,
       answer: (
-        // Render our best-wallet paragraph with blank lines every 4 lines:
         <div
           dangerouslySetInnerHTML={{
             __html: getBestWalletText(coinData.name)
@@ -359,7 +371,10 @@ const Coin = ({ slug }) => {
           <div className="coin-hero__body-container">
             <div className="coin-hero__header">
               <div className="coin-hero__logo-container--mobile">
-                <img alt={coinData.name} src={coinData.image.large} />
+                {/* Ensure coinData.image is checked before accessing large */}
+                {coinData.image?.large && (
+                  <img alt={coinData.name} src={coinData.image.large} />
+                )}
               </div>
               <h1 className="coin-hero__title">
                 The Best Wallet for {coinData.name}
@@ -367,8 +382,9 @@ const Coin = ({ slug }) => {
             </div>
             <div className="coin-hero__content-container">
               <p className="coin-hero__title">
-                Looking for the best {coinData.name.toLowerCase()} hardware
-                wallet?
+                Looking for the best{' '}
+                {coinData.name ? coinData.name.toLowerCase() : 'crypto'}{' '}
+                hardware wallet?
               </p>
               <div
                 className="coin-hero__desc"
@@ -391,7 +407,9 @@ const Coin = ({ slug }) => {
                 <p>
                   By decentralizing private keys and eliminating the need for
                   seed phrase backups, Cypherock X1 offers a robust and
-                  user-friendly solution for long-term {coinData.name} storage.
+                  user-friendly solution for long-term{' '}
+                  {coinData.name ? coinData.name.toLowerCase() : 'crypto'}{' '}
+                  storage.
                 </p>
               </div>
             </div>
@@ -406,7 +424,10 @@ const Coin = ({ slug }) => {
             </a>
           </div>
           <div className="coin-hero__logo-container--desktop">
-            <img alt={coinData.name} src={coinData.image.large} />
+            {/* Ensure coinData.image is checked before accessing large */}
+            {coinData.image?.large && (
+              <img alt={coinData.name} src={coinData.image.large} />
+            )}
           </div>
         </section>
       </div>
@@ -415,40 +436,52 @@ const Coin = ({ slug }) => {
       <div className="coin-about__wrapper">
         <section className="coin-about__section">
           <h2 className="coin-about__title" style={{ color: '#FFFFFF' }}>
-            What is {coinData.name} ({coinData.symbol.toUpperCase()})
+            What is {coinData.name} ({coinData.symbol?.toUpperCase()})
           </h2>
           <div className="coin-about__content-container">
             <div className="coin-about__gecko-card-container">
               <div className="coin-about__gecko-card-header">
-                <img
-                  alt={coinData.name}
-                  src={coinData.image.large}
-                  className="coin-about__gecko-card-coin-logo--tab"
-                />
+                {/* Ensure coinData.image is checked before accessing large */}
+                {coinData.image?.large && (
+                  <img
+                    alt={coinData.name}
+                    src={coinData.image.large}
+                    className="coin-about__gecko-card-coin-logo--tab"
+                  />
+                )}
                 <div className="coin-about__gecko-card-header-content-container">
                   <div>
-                    <img
-                      alt={coinData.name}
-                      src={coinData.image.large}
-                      className="coin-about__gecko-card-coin-logo--mobile"
-                    />
+                    {/* Ensure coinData.image is checked before accessing large */}
+                    {coinData.image?.large && (
+                      <img
+                        alt={coinData.name}
+                        src={coinData.image.large}
+                        className="coin-about__gecko-card-coin-logo--mobile"
+                      />
+                    )}
                     <span
                       className="coin-about__gecko-card-header-coin-title"
                       style={{ color: '#FFFFFF' }}
                     >
-                      {coinData.name} ({coinData.symbol.toUpperCase()})
+                      {/* Handle case where name or symbol might be null */}
+                      {coinData.name} ({coinData.symbol?.toUpperCase() || ''})
                     </span>
                   </div>
                   <span
                     className="coin-about__gecko-card-header-coin-details"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {coinData.market_data.current_price.usd.toPrecision(7)} $
-                    USD (
-                    {coinData.market_data.price_change_24h_in_currency.usd.toPrecision(
-                      5
-                    )}{' '}
-                    $ )
+                    {/* Handle cases where current_price or price_change_24h_in_currency might be null */}
+                    {coinData.market_data?.current_price?.usd
+                      ? coinData.market_data.current_price.usd.toFixed(7)
+                      : 'N/A'}{' '}
+                    $ USD (
+                    {coinData.market_data?.price_change_24h_in_currency?.usd
+                      ? `${coinData.market_data.price_change_24h_in_currency.usd.toFixed(
+                          5
+                        )} $`
+                      : 'N/A'}
+                    )
                   </span>
                 </div>
               </div>
@@ -464,7 +497,10 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {coinData.market_cap_rank}
+                    {/* Handle null market_cap_rank */}
+                    {coinData.market_cap_rank
+                      ? coinData.market_cap_rank
+                      : 'N/A'}
                   </span>
                 </div>
                 <div className="coin-about__gecko-card-body-row">
@@ -478,7 +514,10 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    $ {millify(coinData.market_data.market_cap.usd)}
+                    {/* Handle null or 0 market cap */}
+                    {coinData.market_data?.market_cap?.usd
+                      ? `$ ${millify(coinData.market_data.market_cap.usd)}`
+                      : 'N/A'}
                   </span>
                 </div>
                 <div className="coin-about__gecko-card-body-row">
@@ -492,7 +531,10 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    $ {millify(coinData.market_data.total_volume.usd)}
+                    {/* Handle null or 0 volume */}
+                    {coinData.market_data?.total_volume?.usd
+                      ? `$ ${millify(coinData.market_data.total_volume.usd)}`
+                      : 'N/A'}
                   </span>
                 </div>
               </div>
