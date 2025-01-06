@@ -1,4 +1,3 @@
-// index.jsx
 import React, { useState, useEffect } from 'react';
 import millify from 'millify';
 import getCoinData from '@utils/getCoinData';
@@ -177,7 +176,49 @@ const features = [
   }
 ];
 
-// No Result Component (Optional)
+const formatTextWithBlankLines = originalText => {
+  if (!originalText) return '';
+
+  const sentences = originalText.split('. ').filter(s => s.trim() !== '');
+
+  let result = '';
+  for (let i = 0; i < sentences.length; i++) {
+    const sentence = sentences[i].endsWith('.')
+      ? sentences[i]
+      : sentences[i] + '.';
+    result += sentence + '<br/>';
+    if ((i + 1) % 4 === 0) {
+      result += '<br/>';
+    }
+  }
+  return result;
+};
+
+const formatCoinDescription = (name, desc) => {
+  return formatTextWithBlankLines(desc);
+};
+
+const getBestWalletText = coinName => {
+  const textLines = [
+    `The best wallet for ${coinName} is one that combines advanced security, ease of use, and support for multiple crypto assets.`,
+    `Cypherock X1 stands out by eliminating seed phrase backup requirements and decentralizing private keys for superior protection.`,
+    `By removing the need for traditional backups, Cypherock X1 ensures your digital assets remain protected from both online and physical threats, offering unmatched convenience and peace of mind for long-term storage.`,
+    `Additionally, the decentralized storage model drastically reduces single points of failure, safeguarding your keys from hacks, theft, or accidental damage.`,
+    `With Cypherock X1, you get the perfect blend of security, convenience, and multi-asset compatibility all in one place.`,
+    `Explore new ways to securely store, manage, and transact with your digital assets, leveraging the best of hardware and software solutions, all in a single, comprehensive device.`
+  ];
+
+  let result = '';
+  textLines.forEach((line, idx) => {
+    result += line + '<br/>';
+    // Extra blank line after every 4 lines
+    if ((idx + 1) % 4 === 0) {
+      result += '<br/>';
+    }
+  });
+  return result;
+};
+
 const NoResultComponent = () => {
   return (
     <div
@@ -191,9 +232,8 @@ const NoResultComponent = () => {
   );
 };
 
-// Coin Component
 const Coin = ({ slug }) => {
-  const [coinData, setCoinData] = useState({});
+  const [coinData, setCoinData] = useState(null); // Initialize to null
   const [isLoading, setLoading] = useState(true);
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
   const [description, setDescription] = useState('');
@@ -205,14 +245,21 @@ const Coin = ({ slug }) => {
       try {
         const res = await getCoinData(slug);
         if (isMounted) {
-          setCoinData({ ...res });
-          setDescription(res.description?.en || '');
+          setCoinData(res); // Update to set the entire response object
+          // Format the coin's description to insert blank lines after every 4 sentences
+          const formattedDescription = formatCoinDescription(
+            res.name,
+            res.description?.en || ''
+          );
+          setDescription(formattedDescription);
           setLoading(false);
         }
       } catch (error) {
         if (isMounted) {
           console.error('Error fetching coin data:', error);
           setLoading(false);
+          // Redirect to 404 page
+          window.location.href = '/404';
         }
       }
     };
@@ -224,6 +271,7 @@ const Coin = ({ slug }) => {
     };
   }, [slug]);
 
+  // If loading, show the spinner
   if (isLoading) {
     return (
       <div
@@ -239,17 +287,35 @@ const Coin = ({ slug }) => {
     );
   }
 
-  // Define the Coin-specific FAQs
+  // Handle the case where coinData is null (e.g., after an error or initially)
+  if (!coinData) {
+    return (
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          height: '100vh',
+          color: 'white'
+        }}
+      >
+        <Typography variant="h5">
+          Error: Could not load data for {slug}.
+        </Typography>
+      </div>
+    );
+  }
+
+  // Define the Coin-specific FAQs - safe to use coinData now
   const coinFaqs = [
     {
       question: `What is the best wallet for ${coinData.name}?`,
       answer: (
-        <p>
-          The best wallet for {coinData.name} is one that combines advanced
-          security, ease of use, and support for multiple crypto assets.
-          Cypherock X1 stands out by eliminating seed phrase backup requirements
-          and decentralizing private keys for superior protection.
-        </p>
+        <div
+          dangerouslySetInnerHTML={{
+            __html: getBestWalletText(coinData.name)
+          }}
+        />
       )
     },
     {
@@ -305,7 +371,10 @@ const Coin = ({ slug }) => {
           <div className="coin-hero__body-container">
             <div className="coin-hero__header">
               <div className="coin-hero__logo-container--mobile">
-                <img alt={coinData.name} src={coinData.image.large} />
+                {/* Ensure coinData.image is checked before accessing large */}
+                {coinData.image?.large && (
+                  <img alt={coinData.name} src={coinData.image.large} />
+                )}
               </div>
               <h1 className="coin-hero__title">
                 The Best Wallet for {coinData.name}
@@ -313,31 +382,36 @@ const Coin = ({ slug }) => {
             </div>
             <div className="coin-hero__content-container">
               <p className="coin-hero__title">
-                Looking for the best {coinData.name.toLowerCase()} hardware
-                wallet?
+                Looking for the best{' '}
+                {coinData.name ? coinData.name.toLowerCase() : 'crypto'}{' '}
+                hardware wallet?
               </p>
-              <p
+              <div
                 className="coin-hero__desc"
                 style={{ color: '#FFFFFF', lineHeight: '1.6' }}
               >
-                Cypherock X1 is the answer - Say goodbye to seed phrase
-                vulnerabilities and embrace a cold storage solution that
-                eliminates single points of failure. Cypherock X1 enhances
-                private key security by decentralizing it across multiple tamper
-                resistant components - 4 X1 cards and 1 vault device.
-                <br />
-                <br />
-                To authorize a transaction, simply tap any one of the four X1
-                Cards on the X1 Vault device. This design ensures that even if
-                one or two components are lost, your funds remain secure and
-                accessible. Cypherock X1 supports over 9,000 digital assets
-                across multiple networks.
-                <br />
-                <br />
-                By decentralizing private keys and eliminating the need for seed
-                phrase backups, Cypherock X1 offers a robust and user-friendly
-                solution for long-term {coinData.name} storage.
-              </p>
+                <p>
+                  Cypherock X1 is the answer - Say goodbye to seed phrase
+                  vulnerabilities and embrace a cold storage solution that
+                  eliminates single points of failure. Cypherock X1 enhances
+                  private key security by decentralizing it across multiple
+                  tamper resistant components - 4 X1 cards and 1 vault device.
+                </p>
+                <p>
+                  To authorize a transaction, simply tap any one of the four X1
+                  Cards on the X1 Vault device. This design ensures that even if
+                  one or two components are lost, your funds remain secure and
+                  accessible. Cypherock X1 supports over 9,000 digital assets
+                  across multiple networks.
+                </p>
+                <p>
+                  By decentralizing private keys and eliminating the need for
+                  seed phrase backups, Cypherock X1 offers a robust and
+                  user-friendly solution for long-term{' '}
+                  {coinData.name ? coinData.name.toLowerCase() : 'crypto'}{' '}
+                  storage.
+                </p>
+              </div>
             </div>
             <a
               className="cy-btn cy-btn-primary"
@@ -350,7 +424,10 @@ const Coin = ({ slug }) => {
             </a>
           </div>
           <div className="coin-hero__logo-container--desktop">
-            <img alt={coinData.name} src={coinData.image.large} />
+            {/* Ensure coinData.image is checked before accessing large */}
+            {coinData.image?.large && (
+              <img alt={coinData.name} src={coinData.image.large} />
+            )}
           </div>
         </section>
       </div>
@@ -359,40 +436,52 @@ const Coin = ({ slug }) => {
       <div className="coin-about__wrapper">
         <section className="coin-about__section">
           <h2 className="coin-about__title" style={{ color: '#FFFFFF' }}>
-            What is {coinData.name} ({coinData.symbol.toUpperCase()})
+            What is {coinData.name} ({coinData.symbol?.toUpperCase()})
           </h2>
           <div className="coin-about__content-container">
             <div className="coin-about__gecko-card-container">
               <div className="coin-about__gecko-card-header">
-                <img
-                  alt={coinData.name}
-                  src={coinData.image.large}
-                  className="coin-about__gecko-card-coin-logo--tab"
-                />
+                {/* Ensure coinData.image is checked before accessing large */}
+                {coinData.image?.large && (
+                  <img
+                    alt={coinData.name}
+                    src={coinData.image.large}
+                    className="coin-about__gecko-card-coin-logo--tab"
+                  />
+                )}
                 <div className="coin-about__gecko-card-header-content-container">
                   <div>
-                    <img
-                      alt={coinData.name}
-                      src={coinData.image.large}
-                      className="coin-about__gecko-card-coin-logo--mobile"
-                    />
+                    {/* Ensure coinData.image is checked before accessing large */}
+                    {coinData.image?.large && (
+                      <img
+                        alt={coinData.name}
+                        src={coinData.image.large}
+                        className="coin-about__gecko-card-coin-logo--mobile"
+                      />
+                    )}
                     <span
                       className="coin-about__gecko-card-header-coin-title"
                       style={{ color: '#FFFFFF' }}
                     >
-                      {coinData.name} ({coinData.symbol.toUpperCase()})
+                      {/* Handle case where name or symbol might be null */}
+                      {coinData.name} ({coinData.symbol?.toUpperCase() || ''})
                     </span>
                   </div>
                   <span
                     className="coin-about__gecko-card-header-coin-details"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {coinData.market_data.current_price.usd.toPrecision(7)} $
-                    USD (
-                    {coinData.market_data.price_change_24h_in_currency.usd.toPrecision(
-                      5
-                    )}{' '}
-                    $ )
+                    {/* Handle cases where current_price or price_change_24h_in_currency might be null */}
+                    {coinData.market_data?.current_price?.usd
+                      ? coinData.market_data.current_price.usd.toFixed(7)
+                      : 'N/A'}{' '}
+                    $ USD (
+                    {coinData.market_data?.price_change_24h_in_currency?.usd
+                      ? `${coinData.market_data.price_change_24h_in_currency.usd.toFixed(
+                          5
+                        )} $`
+                      : 'N/A'}
+                    )
                   </span>
                 </div>
               </div>
@@ -408,7 +497,10 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {coinData.market_cap_rank}
+                    {/* Handle null market_cap_rank */}
+                    {coinData.market_cap_rank
+                      ? coinData.market_cap_rank
+                      : 'N/A'}
                   </span>
                 </div>
                 <div className="coin-about__gecko-card-body-row">
@@ -422,7 +514,10 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    $ {millify(coinData.market_data.market_cap.usd)}
+                    {/* Handle null or 0 market cap */}
+                    {coinData.market_data?.market_cap?.usd
+                      ? `$ ${millify(coinData.market_data.market_cap.usd)}`
+                      : 'N/A'}
                   </span>
                 </div>
                 <div className="coin-about__gecko-card-body-row">
@@ -436,7 +531,10 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    $ {millify(coinData.market_data.total_volume.usd)}
+                    {/* Handle null or 0 volume */}
+                    {coinData.market_data?.total_volume?.usd
+                      ? `$ ${millify(coinData.market_data.total_volume.usd)}`
+                      : 'N/A'}
                   </span>
                 </div>
               </div>
@@ -457,6 +555,10 @@ const Coin = ({ slug }) => {
               className="coin-about__desc-container"
               style={{ position: 'relative', marginTop: '2rem' }}
             >
+              {/* 
+                Here, we use `dangerouslySetInnerHTML` with the 
+                formatted description.
+              */}
               <div
                 className={`coin-description ${
                   isDescriptionExpanded ? 'expanded' : 'collapsed'
@@ -470,6 +572,7 @@ const Coin = ({ slug }) => {
                   color: '#FFFFFF' // Ensures consistent text color
                 }}
               ></div>
+
               {description.length > 500 && (
                 <button
                   onClick={() =>
@@ -485,7 +588,7 @@ const Coin = ({ slug }) => {
                     fontSize: '1rem',
                     fontWeight: 'bold',
                     position: 'absolute',
-                    bottom: '-1.5rem', // Moved the button further down
+                    bottom: '-1.5rem',
                     right: '0'
                   }}
                   aria-expanded={isDescriptionExpanded}
@@ -541,7 +644,7 @@ const Coin = ({ slug }) => {
             href="/get-started"
             target="_blank"
             rel="noopener noreferrer"
-            style={{ marginTop: '1rem' }} // Adds spacing above the button
+            style={{ marginTop: '1rem' }}
           >
             <span>Get Started</span>
           </a>
