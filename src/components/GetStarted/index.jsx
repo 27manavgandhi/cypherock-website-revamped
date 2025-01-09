@@ -805,7 +805,7 @@ export default function Tutorial() {
             <div className="gs__hero-btns-container">
               <a
                 href={getDownloadLink('mac')}
-                className="gs__hero-download-btn cy-btn cy-btn-primary"
+                className="gs__hero-download-btn"
               >
                 <span>Download for Mac</span>
               </a>
@@ -819,7 +819,7 @@ export default function Tutorial() {
             <div className="gs__hero-btns-container">
               <a
                 href={getDownloadLink('linux')}
-                className="gs__hero-download-btn cy-btn cy-btn-primary"
+                className="gs__hero-download-btn"
               >
                 <span>Download for Linux</span>
               </a>
