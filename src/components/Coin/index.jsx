@@ -5,14 +5,12 @@ import MuiAccordion from '@mui/material/Accordion';
 import MuiAccordionSummary from '@mui/material/AccordionSummary';
 import MuiAccordionDetails from '@mui/material/AccordionDetails';
 import Typography from '@mui/material/Typography';
-import { Grid, styled } from '@mui/material';
-import DarkExpand from '@assets/icons/darkexpand';
-import DarkCollapse from '@assets/icons/darkcollapse';
-import CoinFaq from './coinFaq';
+import { styled } from '@mui/material';
 import CircularProgress from '@mui/material/CircularProgress';
+import CoinFaq from './CoinFaq';
 
-// Styled Components
-const Accordion = styled(MuiAccordion)({
+// Styled Components for Accordion
+const AccordionStyled = styled(MuiAccordion)({
   margin: '1.5rem 0rem',
   background: 'rgba(0,0,0,0)',
   color: '#FFFFFF',
@@ -29,7 +27,7 @@ const Accordion = styled(MuiAccordion)({
   }
 });
 
-const AccordionSummary = styled(MuiAccordionSummary)({
+const AccordionSummaryStyled = styled(MuiAccordionSummary)({
   backgroundColor: 'rgba(0,0,0,0)',
   borderBottom: '1px solid rgba(0, 0, 0, 0.125)',
   marginBottom: -1,
@@ -44,12 +42,12 @@ const AccordionSummary = styled(MuiAccordionSummary)({
   }
 });
 
-const AccordionDetails = styled(MuiAccordionDetails)({
+const AccordionDetailsStyled = styled(MuiAccordionDetails)({
   padding: '16px',
   borderBottom: '0.5px solid rgba(255,255,255,0.4)',
   '& p': {
     marginBottom: '1rem',
-    color: '#FFFFFF' // Ensures paragraph text is white
+    color: '#FFFFFF'
   },
   '& a': {
     color: '#e0b36a',
@@ -63,7 +61,7 @@ const AccordionDetails = styled(MuiAccordionDetails)({
   }
 });
 
-// Features Array (Consistent JSX Descriptions)
+// Features Array with JSX Descriptions
 const features = [
   {
     title: "World's first hardware wallet without seed phrase backup",
@@ -176,62 +174,104 @@ const features = [
   }
 ];
 
-const formatTextWithBlankLines = originalText => {
-  if (!originalText) return '';
+/**
+ * Helper Function: Splits text into sentences without breaking HTML tags.
+ * Inserts an empty line after every four sentences to enhance readability.
+ * @param {string} text - The original text with possible HTML tags.
+ * @param {number} groupSize - Number of sentences per paragraph.
+ * @returns {Array<JSX.Element>} - An array of <p> elements.
+ */
+const formatParagraph = (text, groupSize = 4) => {
+  if (!text) return null;
 
-  const sentences = originalText.split('. ').filter(s => s.trim() !== '');
+  const sentences = [];
+  let currentSentence = '';
+  let insideTag = false;
 
-  let result = '';
-  for (let i = 0; i < sentences.length; i++) {
-    const sentence = sentences[i].endsWith('.')
-      ? sentences[i]
-      : sentences[i] + '.';
-    result += sentence + '<br/>';
-    if ((i + 1) % 4 === 0) {
-      result += '<br/>';
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+
+    if (char === '<') {
+      insideTag = true;
+    }
+
+    if (char === '>') {
+      insideTag = false;
+    }
+
+    currentSentence += char;
+
+    if (!insideTag) {
+      if (char === '.' || char === '!' || char === '?') {
+        // Check if the next character is a space or end of string
+        const nextChar = text[i + 1];
+        if (nextChar === ' ' || nextChar === undefined) {
+          sentences.push(currentSentence.trim());
+          currentSentence = '';
+          // Skip the space after punctuation if it's there
+          if (nextChar === ' ') {
+            i++;
+          }
+        }
+      }
     }
   }
-  return result;
+
+  // Push any remaining sentence
+  if (currentSentence.trim()) {
+    sentences.push(currentSentence.trim());
+  }
+
+  // Group sentences into specified batch sizes
+  const groupedSentences = [];
+  for (let i = 0; i < sentences.length; i += groupSize) {
+    groupedSentences.push(sentences.slice(i, i + groupSize).join(' '));
+  }
+
+  // Return an array of <p> elements with preserved HTML using dangerouslySetInnerHTML
+  return groupedSentences.map((para, idx) => (
+    <p
+      key={idx}
+      style={{ marginBottom: '1em', color: '#FFFFFF' }}
+      dangerouslySetInnerHTML={{ __html: para }}
+    />
+  ));
 };
 
-const formatCoinDescription = (name, desc) => {
-  return formatTextWithBlankLines(desc);
+/**
+ * NEW Helper Function: Splits text by lines and inserts a break after every 4 lines.
+ * @param {string} text - The original text (multi-line string).
+ * @param {number} linesPerGroup - Number of lines per group.
+ * @returns {Array<JSX.Element>} - An array of <p> elements.
+ */
+const formatParagraphByLine = (text, linesPerGroup = 4) => {
+  if (!text) return null;
+
+  // Split text by new lines
+  const allLines = text
+    .split('\n')
+    // Trim each line and filter out empty lines
+    .map(line => line.trim())
+    .filter(line => line !== '');
+
+  const groupedLines = [];
+  for (let i = 0; i < allLines.length; i += linesPerGroup) {
+    groupedLines.push(allLines.slice(i, i + linesPerGroup).join(' '));
+  }
+
+  return groupedLines.map((para, idx) => (
+    <p
+      key={idx}
+      style={{ marginBottom: '1em', color: '#FFFFFF' }}
+      dangerouslySetInnerHTML={{ __html: para }}
+    />
+  ));
 };
 
-const getBestWalletText = coinName => {
-  const textLines = [
-    `The best wallet for ${coinName} is one that combines advanced security, ease of use, and support for multiple crypto assets.`,
-    `Cypherock X1 stands out by eliminating seed phrase backup requirements and decentralizing private keys for superior protection.`,
-    `By removing the need for traditional backups, Cypherock X1 ensures your digital assets remain protected from both online and physical threats, offering unmatched convenience and peace of mind for long-term storage.`,
-    `Additionally, the decentralized storage model drastically reduces single points of failure, safeguarding your keys from hacks, theft, or accidental damage.`,
-    `With Cypherock X1, you get the perfect blend of security, convenience, and multi-asset compatibility all in one place.`,
-    `Explore new ways to securely store, manage, and transact with your digital assets, leveraging the best of hardware and software solutions, all in a single, comprehensive device.`
-  ];
-
-  let result = '';
-  textLines.forEach((line, idx) => {
-    result += line + '<br/>';
-    // Extra blank line after every 4 lines
-    if ((idx + 1) % 4 === 0) {
-      result += '<br/>';
-    }
-  });
-  return result;
-};
-
-const NoResultComponent = () => {
-  return (
-    <div
-      className="faq-no-result__container"
-      style={{ textAlign: 'center', color: '#FFFFFF' }}
-    >
-      <Typography variant="h5" component="div">
-        No FAQs available at the moment.
-      </Typography>
-    </div>
-  );
-};
-
+/**
+ * Component: Coin
+ * Displays detailed information about a specific cryptocurrency.
+ */
 const Coin = ({ slug }) => {
   const [coinData, setCoinData] = useState(null); // Initialize to null
   const [isLoading, setLoading] = useState(true);
@@ -246,10 +286,10 @@ const Coin = ({ slug }) => {
         const res = await getCoinData(slug);
         if (isMounted) {
           setCoinData(res); // Update to set the entire response object
-          // Format the coin's description to insert blank lines after every 4 sentences
-          const formattedDescription = formatCoinDescription(
-            res.name,
-            res.description?.en || ''
+          // Format the coin's description to insert empty lines after every 4 sentences
+          const formattedDescription = formatParagraph(
+            res.description?.en || '',
+            4
           );
           setDescription(formattedDescription);
           setLoading(false);
@@ -306,16 +346,13 @@ const Coin = ({ slug }) => {
     );
   }
 
-  // Define the Coin-specific FAQs - safe to use coinData now
+  // Define the Coin-specific FAQs
   const coinFaqs = [
     {
       question: `What is the best wallet for ${coinData.name}?`,
-      answer: (
-        <div
-          dangerouslySetInnerHTML={{
-            __html: getBestWalletText(coinData.name)
-          }}
-        />
+      answer: formatParagraph(
+        `The best wallet for ${coinData.name} is one that combines advanced security, ease of use, and support for multiple crypto assets. Cypherock X1 stands out by eliminating seed phrase backup requirements and decentralizing private keys for superior protection. By removing the need for traditional backups, Cypherock X1 ensures your digital assets remain protected from both online and physical threats, offering unmatched convenience and peace of mind for long-term storage. Additionally, the decentralized storage model drastically reduces single points of failure, safeguarding your keys from hacks, theft, or accidental damage. With Cypherock X1, you get the perfect blend of security, convenience, and multi-asset compatibility all in one place. Explore new ways to securely store, manage, and transact with your digital assets, leveraging the best of hardware and software solutions, all in a single, comprehensive device.`,
+        4
       )
     },
     {
@@ -371,7 +408,6 @@ const Coin = ({ slug }) => {
           <div className="coin-hero__body-container">
             <div className="coin-hero__header">
               <div className="coin-hero__logo-container--mobile">
-                {/* Ensure coinData.image is checked before accessing large */}
                 {coinData.image?.large && (
                   <img alt={coinData.name} src={coinData.image.large} />
                 )}
@@ -381,36 +417,31 @@ const Coin = ({ slug }) => {
               </h1>
             </div>
             <div className="coin-hero__content-container">
-              <p className="coin-hero__title">
-                Looking for the best{' '}
-                {coinData.name ? coinData.name.toLowerCase() : 'crypto'}{' '}
-                hardware wallet?
-              </p>
+              {/* Best Wallet For Paragraph */}
               <div
                 className="coin-hero__desc"
                 style={{ color: '#FFFFFF', lineHeight: '1.6' }}
               >
-                <p>
+                {formatParagraphByLine(
+                  `
                   Cypherock X1 is the answer - Say goodbye to seed phrase
                   vulnerabilities and embrace a cold storage solution that
                   eliminates single points of failure. Cypherock X1 enhances
                   private key security by decentralizing it across multiple
                   tamper resistant components - 4 X1 cards and 1 vault device.
-                </p>
-                <p>
+
                   To authorize a transaction, simply tap any one of the four X1
                   Cards on the X1 Vault device. This design ensures that even if
                   one or two components are lost, your funds remain secure and
                   accessible. Cypherock X1 supports over 9,000 digital assets
                   across multiple networks.
-                </p>
-                <p>
+
                   By decentralizing private keys and eliminating the need for
                   seed phrase backups, Cypherock X1 offers a robust and
-                  user-friendly solution for long-term{' '}
-                  {coinData.name ? coinData.name.toLowerCase() : 'crypto'}{' '}
-                  storage.
-                </p>
+                  user-friendly solution for long-term crypto storage.
+                `,
+                  5
+                )}
               </div>
             </div>
             <a
@@ -418,13 +449,12 @@ const Coin = ({ slug }) => {
               href="https://www.cypherock.com/product/cypherock-x1"
               target="_blank"
               rel="noopener noreferrer"
-              style={{ marginTop: '1rem' }} // Adds spacing above the button
+              style={{ marginTop: '1rem' }}
             >
               <span>Get your Cypherock X1</span>
             </a>
           </div>
           <div className="coin-hero__logo-container--desktop">
-            {/* Ensure coinData.image is checked before accessing large */}
             {coinData.image?.large && (
               <img alt={coinData.name} src={coinData.image.large} />
             )}
@@ -441,7 +471,6 @@ const Coin = ({ slug }) => {
           <div className="coin-about__content-container">
             <div className="coin-about__gecko-card-container">
               <div className="coin-about__gecko-card-header">
-                {/* Ensure coinData.image is checked before accessing large */}
                 {coinData.image?.large && (
                   <img
                     alt={coinData.name}
@@ -451,7 +480,6 @@ const Coin = ({ slug }) => {
                 )}
                 <div className="coin-about__gecko-card-header-content-container">
                   <div>
-                    {/* Ensure coinData.image is checked before accessing large */}
                     {coinData.image?.large && (
                       <img
                         alt={coinData.name}
@@ -463,7 +491,6 @@ const Coin = ({ slug }) => {
                       className="coin-about__gecko-card-header-coin-title"
                       style={{ color: '#FFFFFF' }}
                     >
-                      {/* Handle case where name or symbol might be null */}
                       {coinData.name} ({coinData.symbol?.toUpperCase() || ''})
                     </span>
                   </div>
@@ -471,7 +498,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-header-coin-details"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle cases where current_price or price_change_24h_in_currency might be null */}
                     {coinData.market_data?.current_price?.usd
                       ? coinData.market_data.current_price.usd.toFixed(7)
                       : 'N/A'}{' '}
@@ -497,7 +523,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle null market_cap_rank */}
                     {coinData.market_cap_rank
                       ? coinData.market_cap_rank
                       : 'N/A'}
@@ -514,7 +539,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle null or 0 market cap */}
                     {coinData.market_data?.market_cap?.usd
                       ? `$ ${millify(coinData.market_data.market_cap.usd)}`
                       : 'N/A'}
@@ -531,7 +555,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle null or 0 volume */}
                     {coinData.market_data?.total_volume?.usd
                       ? `$ ${millify(coinData.market_data.total_volume.usd)}`
                       : 'N/A'}
@@ -555,52 +578,61 @@ const Coin = ({ slug }) => {
               className="coin-about__desc-container"
               style={{ position: 'relative', marginTop: '2rem' }}
             >
-              {/* 
-                Here, we use `dangerouslySetInnerHTML` with the 
-                formatted description.
-              */}
+              {/* Render the formatted description as <p> elements */}
               <div
                 className={`coin-description ${
                   isDescriptionExpanded ? 'expanded' : 'collapsed'
                 }`}
-                dangerouslySetInnerHTML={{ __html: description }}
                 style={{
-                  maxHeight: isDescriptionExpanded ? 'none' : '18em', // Adjusted to prevent partial lines
+                  maxHeight: isDescriptionExpanded ? 'none' : '18em',
                   overflow: 'hidden',
                   transition: 'max-height 0.5s ease',
                   lineHeight: '1.6',
-                  color: '#FFFFFF' // Ensures consistent text color
+                  color: '#FFFFFF'
                 }}
-              ></div>
+              >
+                {description}
+              </div>
 
-              {description.length > 500 && (
-                <button
-                  onClick={() =>
-                    setIsDescriptionExpanded(!isDescriptionExpanded)
-                  }
-                  style={{
-                    backgroundColor: '#e0b36a', // Matching the "Get Started" button color
-                    color: '#1a1919', // Contrasting text color
-                    border: 'none',
-                    borderRadius: '4px',
-                    padding: '0.5rem 1rem',
-                    cursor: 'pointer',
-                    fontSize: '1rem',
-                    fontWeight: 'bold',
-                    position: 'absolute',
-                    bottom: '-1.5rem',
-                    right: '0'
-                  }}
-                  aria-expanded={isDescriptionExpanded}
-                  aria-label={
-                    isDescriptionExpanded
-                      ? 'Collapse description'
-                      : 'Expand description'
-                  }
-                >
-                  {isDescriptionExpanded ? 'Less...' : 'More...'}
-                </button>
-              )}
+              {/* Button to toggle description expansion */}
+              {(() => {
+                // Calculate the plain text length by stripping HTML tags
+                const plainText = coinData.description?.en.replace(
+                  /<[^>]+>/g,
+                  ''
+                );
+                if (plainText && plainText.length > 500) {
+                  return (
+                    <button
+                      onClick={() =>
+                        setIsDescriptionExpanded(!isDescriptionExpanded)
+                      }
+                      style={{
+                        backgroundColor: '#e0b36a',
+                        color: '#1a1919',
+                        border: 'none',
+                        borderRadius: '4px',
+                        padding: '0.5rem 1rem',
+                        cursor: 'pointer',
+                        fontSize: '1rem',
+                        fontWeight: 'bold',
+                        position: 'absolute',
+                        bottom: '-1.5rem',
+                        right: '0'
+                      }}
+                      aria-expanded={isDescriptionExpanded}
+                      aria-label={
+                        isDescriptionExpanded
+                          ? 'Collapse description'
+                          : 'Expand description'
+                      }
+                    >
+                      {isDescriptionExpanded ? 'Less...' : 'More...'}
+                    </button>
+                  );
+                }
+                return null;
+              })()}
             </div>
           </div>
         </section>
