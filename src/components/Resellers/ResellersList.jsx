@@ -60,9 +60,9 @@ const resellersList = [
     logoSrc: '/assets/images/resellers/lwallet.png'
   },
   {
-    name: 'Krypto-Wallet.ch',
+    name: 'hodl.swiss',
     location: 'Switzerland',
-    url: 'https://krypto-wallet.ch/cypherock',
+    url: 'https://hodl.swiss',
     logoSrc: '/assets/images/resellers/krypto-wallet.png'
   }
 ];
