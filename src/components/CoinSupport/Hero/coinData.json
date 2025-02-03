@@ -584,7 +584,7 @@
   },
   {
     "description": {
-      "en": "Render Network Foundation The Render Network® is the leading provider of decentralized GPU based rendering solutions, revolutionizing the digital creation process. The network connects node operators looking to monetize their idle GPU compute power with artists looking to scale intensive 3D rendering work and applications to the cloud. Through a decentralized peer-to-peer network, the Render Network achieves unprecedented levels of scale, speed, and economic efficiency. On top of a decentralized GPU computing network, Render provides a platform for artists and developers to build services and applications for the emerging digital economy, including next generation digital rights management (DRM), artificial intelligence (AI), and virtual assets (NFTs).\t"
+      "en": "Render Network Foundation The Render Network® is the leading provider of decentralized GPU based rendering solutions, revolutionizing the digital creation process. The network connects node operators looking to monetize their idle GPU compute power with artists looking to scale intensive 3D rendering work and applications to the cloud. Through a decentralized peer-to-peer network, the Render Network achieves unprecedented levels of scale, speed, and economic efficiency. On top of a decentralized GPU computing network, Render provides a platform for artists and developers to build services and applications for the emerging digital economy, including next generation digital rights management (DRM), artificial intelligence (AI), and virtual assets (NFTs)."
     },
     "id": "render-token",
     "image": {
@@ -603,10 +603,15 @@
       "polygon": {
         "contract_address": "0x61299774020da444af134c82fa83e3810b309991",
         "decimal_place": 18
+      },
+      "solana": {
+        "contract_address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+        "decimal_place": 8
       }
     },
-    "symbol": "rndr"
+    "symbol": "RENDER"
   },
+
   {
     "description": {
       "en": "The Cosmos network consists of many independent, parallel blockchains, called zones, each powered by classical Byzantine fault-tolerant (BFT) consensus protocols like Tendermint (already used by platforms like ErisDB). Some zones act as hubs with respect to other zones, allowing many zones to interoperate through a shared hub. The architecture is a more general application of the Bitcoin sidechains concept, using classic BFT and Proof-of-Stake algorithms, instead of Proof-of-Work.Cosmos can interoperate with multiple other applications and cryptocurrencies, something other blockchains can’t do well. By creating a new zone, you can plug any blockchain system into the Cosmos hub and pass tokens back and forth between those zones, without the need for an intermediary.\r\n\r\nWhile the Cosmos Hub is a multi-asset distributed ledger, there is a special native token called the atom. Atoms have three use cases: as a spam-prevention mechanism, as staking tokens, and as a voting mechanism in governance.\r\n\r\nAs a spam prevention mechanism, Atoms are used to pay fees. The fee may be proportional to the amount of computation required by the transaction, similar to Ethereum’s concept of “gas”. Fee distribution is done in-protocol and a protocol specification is described here.\r\n\r\nAs staking tokens, Atoms can be “bonded” in order to earn block rewards. The economic security of the Cosmos Hub is a function of the amount of Atoms staked. The more Atoms that are collateralized, the more “skin” there is at stake and the higher the cost of attacking the network. Thus, the more Atoms there are bonded, the greater the economic security of the network.\r\n\r\nAtom holders may govern the Cosmos Hub by voting on proposals with their staked Atoms."
@@ -969,10 +974,15 @@
       "polygon": {
         "contract_address": "0xe5b49820e5a1063f6f4ddf851327b5e8b2301048",
         "decimal_place": 5
+      },
+      "solana": {
+        "contract_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "decimal_place": 5
       }
     },
     "symbol": "bonk"
   },
+
   {
     "description": {
       "en": "BGB (Bitget Token) is the native utility token of Bitget. BGB has made adjustments for the rights and interests of the application. BGB has multiple use cases within the Bitget ecosystem. Besides being used by traders to get discounts on trading fees, BGB can also be used as proof of rights and interests for users of different levels, and as a social token for the interaction between fans and copy traders."
@@ -322665,48 +322675,6 @@
       }
     },
     "symbol": "usds"
-  },
-  {
-    "description": {
-      "en": "The Render Network is a leading decentralized GPU compute platform for applications ranging from 3D rendering to machine learning and generative AI.  The network connects node operators looking to monetize their idle GPU compute power with artists and developers looking to scale intensive 3D rendering work and machine learning applications in the cloud. Through a decentralized peer-to-peer network, the Render Network achieves unprecedented levels of scale, speed, and economic efficiency. Facilitated by the Render Network Foundation, the ecosystem empowers artists and developers to build services and applications for the emerging digital economy."
-    },
-    "id": "render-token",
-    "image": {
-      "large": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
-      "small": "https://coin-images.coingecko.com/coins/images/11636/small/rndr.png?1696511529",
-      "thumb": "https://coin-images.coingecko.com/coins/images/11636/thumb/rndr.png?1696511529"
-    },
-    "last_updated_at": "2025-01-17T13:59:06.622Z",
-    "market_cap": 4073837441,
-    "name": "Render",
-    "platforms": {
-      "solana": {
-        "contract_address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
-        "decimal_place": 8
-      }
-    },
-    "symbol": "render"
-  },
-  {
-    "description": {
-      "en": "Bonk is the first Solana dog coin for the people, by the people with 50% of the total supply airdropped to the Solana community. The Bonk contributors were tired of toxic “Alameda” tokenomics and wanted to make a fun memecoin where everyone gets a fair shot. "
-    },
-    "id": "bonk",
-    "image": {
-      "large": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
-      "small": "https://coin-images.coingecko.com/coins/images/28600/small/bonk.jpg?1696527587",
-      "thumb": "https://coin-images.coingecko.com/coins/images/28600/thumb/bonk.jpg?1696527587"
-    },
-    "last_updated_at": "2025-01-17T13:56:15.761Z",
-    "market_cap": 2304747548,
-    "name": "Bonk",
-    "platforms": {
-      "solana": {
-        "contract_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-        "decimal_place": 5
-      }
-    },
-    "symbol": "bonk"
   },
   {
     "description": {

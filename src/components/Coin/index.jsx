@@ -418,13 +418,12 @@ const Coin = ({ slug }) => {
               href="https://www.cypherock.com/product/cypherock-x1"
               target="_blank"
               rel="noopener noreferrer"
-              style={{ marginTop: '1rem' }} // Adds spacing above the button
+              style={{ marginTop: '1rem' }}
             >
               <span>Get your Cypherock X1</span>
             </a>
           </div>
           <div className="coin-hero__logo-container--desktop">
-            {/* Ensure coinData.image is checked before accessing large */}
             {coinData.image?.large && (
               <img alt={coinData.name} src={coinData.image.large} />
             )}
@@ -441,7 +440,6 @@ const Coin = ({ slug }) => {
           <div className="coin-about__content-container">
             <div className="coin-about__gecko-card-container">
               <div className="coin-about__gecko-card-header">
-                {/* Ensure coinData.image is checked before accessing large */}
                 {coinData.image?.large && (
                   <img
                     alt={coinData.name}
@@ -451,7 +449,6 @@ const Coin = ({ slug }) => {
                 )}
                 <div className="coin-about__gecko-card-header-content-container">
                   <div>
-                    {/* Ensure coinData.image is checked before accessing large */}
                     {coinData.image?.large && (
                       <img
                         alt={coinData.name}
@@ -463,7 +460,6 @@ const Coin = ({ slug }) => {
                       className="coin-about__gecko-card-header-coin-title"
                       style={{ color: '#FFFFFF' }}
                     >
-                      {/* Handle case where name or symbol might be null */}
                       {coinData.name} ({coinData.symbol?.toUpperCase() || ''})
                     </span>
                   </div>
@@ -471,7 +467,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-header-coin-details"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle cases where current_price or price_change_24h_in_currency might be null */}
                     {coinData.market_data?.current_price?.usd
                       ? coinData.market_data.current_price.usd.toFixed(7)
                       : 'N/A'}{' '}
@@ -497,7 +492,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle null market_cap_rank */}
                     {coinData.market_cap_rank
                       ? coinData.market_cap_rank
                       : 'N/A'}
@@ -514,7 +508,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle null or 0 market cap */}
                     {coinData.market_data?.market_cap?.usd
                       ? `$ ${millify(coinData.market_data.market_cap.usd)}`
                       : 'N/A'}
@@ -531,7 +524,6 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {/* Handle null or 0 volume */}
                     {coinData.market_data?.total_volume?.usd
                       ? `$ ${millify(coinData.market_data.total_volume.usd)}`
                       : 'N/A'}
@@ -555,21 +547,17 @@ const Coin = ({ slug }) => {
               className="coin-about__desc-container"
               style={{ position: 'relative', marginTop: '2rem' }}
             >
-              {/* 
-                Here, we use `dangerouslySetInnerHTML` with the 
-                formatted description.
-              */}
               <div
                 className={`coin-description ${
                   isDescriptionExpanded ? 'expanded' : 'collapsed'
                 }`}
                 dangerouslySetInnerHTML={{ __html: description }}
                 style={{
-                  maxHeight: isDescriptionExpanded ? 'none' : '18em', // Adjusted to prevent partial lines
+                  maxHeight: isDescriptionExpanded ? 'none' : '18em',
                   overflow: 'hidden',
                   transition: 'max-height 0.5s ease',
                   lineHeight: '1.6',
-                  color: '#FFFFFF' // Ensures consistent text color
+                  color: '#FFFFFF'
                 }}
               ></div>
 
@@ -579,8 +567,8 @@ const Coin = ({ slug }) => {
                     setIsDescriptionExpanded(!isDescriptionExpanded)
                   }
                   style={{
-                    backgroundColor: '#e0b36a', // Matching the "Get Started" button color
-                    color: '#1a1919', // Contrasting text color
+                    backgroundColor: '#e0b36a',
+                    color: '#1a1919',
                     border: 'none',
                     borderRadius: '4px',
                     padding: '0.5rem 1rem',
@@ -606,7 +594,6 @@ const Coin = ({ slug }) => {
         </section>
       </div>
 
-      {/* cySync Section */}
       <div className="coin-cysync__wrapper">
         <section className="coin-cysync__section">
           <h2 className="coin-cysync__title" style={{ color: '#FFFFFF' }}>
@@ -650,8 +637,6 @@ const Coin = ({ slug }) => {
           </a>
         </section>
       </div>
-
-      {/* Why Cypherock X1 is Best Section */}
       <div className="coin-why-is-x1-best__wrapper">
         <section className="coin-why-is-x1-best__section">
           <img
@@ -691,8 +676,6 @@ const Coin = ({ slug }) => {
           </p>
         </section>
       </div>
-
-      {/* Features Section */}
       {features.map(({ title, desc, img }) => (
         <div className="coin-features__wrapper" key={title}>
           <section className="coin-features__section">
@@ -709,7 +692,6 @@ const Coin = ({ slug }) => {
         </div>
       ))}
 
-      {/* Coin FAQ Section */}
       <CoinFaq faqs={coinFaqs} />
     </>
   );
