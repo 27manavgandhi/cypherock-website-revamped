@@ -59,7 +59,7 @@ async function generateSiteMap() {
               })
               .join('')}
         <url>
-            <loc>http://www.cypherock.com/sitemap_index.xml</loc>
+            <loc>https://www.cypherock.com/sitemap_index.xml</loc>
         </url>
       </urlset>
   `;
