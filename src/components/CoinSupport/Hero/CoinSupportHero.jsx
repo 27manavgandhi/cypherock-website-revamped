@@ -104,12 +104,18 @@ export const CoinSupportHero = () => {
                   onChange={e => inputHandler(e.target.value)}
                 />
                 <button className="coin-support-hero__input-btn">
-                  <img src="/assets/icons/arrow-right-2.svg" />
+                  <img
+                    src="/assets/icons/arrow-right-2.svg"
+                    alt="Submit search"
+                  />
                 </button>
               </div>
             </div>
             <div className="coin-support-hero__icon">
-              <img src="/assets/images/support-coin/hero-icon.png" alt="" />
+              <img
+                src="/assets/images/support-coin/hero-icon.png"
+                alt="Coin support hero illustration"
+              />
             </div>
             <div className="coin-support-hero__input-container-mobile">
               <input
@@ -119,7 +125,10 @@ export const CoinSupportHero = () => {
                 onChange={e => inputHandler(e.target.value)}
               />
               <button className="coin-support-hero__input-btn">
-                <img src="/assets/icons/arrow-right-2.svg" />
+                <img
+                  src="/assets/icons/arrow-right-2.svg"
+                  alt="Submit search"
+                />
               </button>
             </div>
           </div>
