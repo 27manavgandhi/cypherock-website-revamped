@@ -20,11 +20,11 @@ const Hero = () => {
           <div className="home-hero__text-wrapper">
             <div className="home-hero__text-container">
               <h1 className="home-hero__text-1">
-                Say Goodbye To Loss of Crypto
+                Say Goodbye to loss of Crypto
               </h1>
               <h2 className="home-hero__text-2">
-                The World's Safest Hardware Wallet with Non-Custodial
-                Inheritance
+                Cypherock X1 is the World's Safest Hardware Wallet with
+                Non-Custodial Inheritance
               </h2>
             </div>
             <div className="home-hero__btn_container">
