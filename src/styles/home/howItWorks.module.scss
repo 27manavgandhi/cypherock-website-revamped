@@ -91,17 +91,18 @@
 @layer components {
   .hero-how-it-works-keyframes__wrapper {
     @apply bg-cyBackground-dark2 text-cyTextLight;
-    @apply px-[32px] py-[104px];
-    @apply sm:px-[40px];
-    @apply lg:px-[156px];
+    /* Outer padding reduced further */
+    @apply px-[24px] py-[80px];
+    @apply sm:px-[32px];
+    @apply lg:px-[120px];
   }
 
   .hero-how-it-works-keyframes__container {
     @apply cy-section-container bg-cyBackground-dark2 text-cyTextLight;
 
     .hero-how-it-works-keyframes-first-item__container {
-      @apply flex-center flex-col mb-[104px];
-      @apply sm:mb-[160px];
+      @apply flex-center flex-col mb-[60px]; 
+      @apply sm:mb-[70px];               
 
       .hero-how-it-works-keyframes-first-item__img {
         @apply mb-8 w-[276px] h-auto;
@@ -110,7 +111,7 @@
 
       .hero-how-it-works-keyframes-first-item__title {
         @apply text-gradient-silver text-[40px] text-center font-bold;
-        @apply sm:text-6xl sm:pb-4;
+        @apply sm:text-6xl sm:pb-2;          
       }
     }
 
@@ -156,8 +157,7 @@
               flex-shrink: 0;
               margin-right: 24px;
               vertical-align: middle;
-              background: url('/assets/icons/check-list.png') no-repeat left
-                center;
+              background: url('/assets/icons/check-list.png') no-repeat left center;
               background-size: contain;
               content: '';
 
