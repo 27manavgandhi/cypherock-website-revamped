@@ -23,8 +23,8 @@ const Hero = () => {
                 Say Goodbye to loss of Crypto
               </h1>
               <h2 className="home-hero__text-2">
-                Cypherock X1 is the World's Safest Hardware Wallet with
-                Non-Custodial Inheritance
+                Cypherock X1 is the World's safest hardware wallet with
+                non-custodial inheritance
               </h2>
             </div>
             <div className="home-hero__btn_container">

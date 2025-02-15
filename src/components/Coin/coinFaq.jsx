@@ -128,7 +128,7 @@ const CoinFaq = ({ faqs }) => {
                         <Typography
                           variant="h5"
                           className="question-text content"
-                          component="div"
+                          component="h3" // Render FAQ question as h3
                           style={{ color: '#FFFFFF' }}
                         >
                           {faq.question}
