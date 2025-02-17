@@ -11,14 +11,14 @@ Our very own hardware wallet Cypherock helps you backup your seed phrase without
   },
   {
     // tweetLink: 'https://twitter.com/_kevin_io/status/1659656463009062930',
-    tweet: `One of the reasons I decided to go with Cypherock cold Wallet is because of their security. I thought about trezor but Keylabs found flaws in their security.`,
+    tweet: `One of the reasons I decided to go with Cypherock hardware Wallet is because of their security. I thought about trezor but Keylabs found flaws in their security.`,
     customer: 'Kevin ',
     customerProfile: 'Crypto Investor',
     customerImage: '/assets/images/personalities/kevin.jpg'
   },
   {
     // tweetLink: 'https://twitter.com/0xBarboza/status/1587035249221177344',
-    tweet: `Be Your Own Bank with the Cypherock Cold Wallet.`,
+    tweet: `Be Your Own Bank with the Cypherock hardware Wallet.`,
     customer: 'Aaron Barboza',
     customerProfile: 'Crypto Trader',
     customerImage: '/assets/images/personalities/aaron.jpg'
@@ -59,7 +59,7 @@ Thank you to the Cypherock team. I see big things in the future for them.
 
   {
     // tweet: `The fact that one is not required to store his seed in the open is game changing. You guys have created an amazing product.`,
-    tweet: `The Cypherock cold wallet is a revolutionary solution for storing digital assets securely. Its unique design ensures peace of mind for crypto holders.`,
+    tweet: `The Cypherock hardware wallet is a revolutionary solution for storing digital assets securely. Its unique design ensures peace of mind for crypto holders.`,
     customer: 'Rahul Mehta',
     customerProfile: 'Crypto Enthusiast',
     customerImage: '/assets/images/personalities/sathvik.jpg'
