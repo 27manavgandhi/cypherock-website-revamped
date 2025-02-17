@@ -5,16 +5,17 @@ export interface Props {
   description: string;
   link: string;
   actionText: string;
+  alt: string;
 }
 
-const { title, image, description, link, actionText } = Astro.props;
+const { title, image, description, link, actionText, alt } = Astro.props;
 ---
 
 <div class="hero-hackable-card__container">
   <div class="hero-hackable-card__heading-wrapper">
     <div class="hero-hackable-card__heading-image-wrapper">
-      <a href={link} target="_blank"
-        ><img class="hero-hackable-card__heading-image" src={image} />
+      <a href={link} target="_blank">
+        <img class="hero-hackable-card__heading-image" src={image} alt={alt} />
       </a>
     </div>
     <div class="hero-hackable-card__heading-text-container">

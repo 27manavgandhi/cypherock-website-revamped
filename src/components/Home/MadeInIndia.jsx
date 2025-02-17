@@ -16,7 +16,7 @@ const MadeInIndia = () => {
   return isInIndia ? (
     <div className="made-in-india__section-wrapper">
       <section className="made-in-india__wrapper">
-        <img src="/assets/images/home/lion.png" />
+        <img src="/assets/images/home/lion.png" alt=" made in india lion" />
         <div className="made-in-india__text-container">
           <h2 className="made-in-india__title">Manufactured in India</h2>
           <p className="made-in-india__subtitle">
@@ -27,6 +27,7 @@ const MadeInIndia = () => {
       </section>
       <img
         src="/assets/images/home/tiranga-mobile.png"
+        alt="indian flag"
         className="made-in-india__tiranga-img made-in-india__tiranga-img--mobile"
       />
       <img

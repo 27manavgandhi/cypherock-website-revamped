@@ -4,20 +4,20 @@ import Content from './Content.astro';
 
 <div class="hero-how-it-works-keyframes__wrapper">
   <div class="hero-how-it-works-keyframes__container">
-    <Content
+    <!-- <Content
       alt="Your Crypto Private Key"
       image="/assets/images/home/hiw-1.png"
       isFirst={true}
     >
       <Fragment slot="title">Your Crypto Private Key</Fragment>
-    </Content>
+    </Content>  -->
 
     <Content
       alt="Splitting the Key"
       image="/assets/images/home/hiw-2.png"
       isFirst={false}
     >
-      <Fragment slot="title">Splitting the Key</Fragment>
+      <Fragment slot="title">Splitting the Private Key</Fragment>
       <Fragment slot="description">
         Your Crypto private key is cryptographically split into 5 parts using
         Shamir's Secret Sharing.
@@ -29,9 +29,9 @@ import Content from './Content.astro';
       image="/assets/images/home/hiw-3.png"
       isFirst={false}
     >
-      <Fragment slot="title">Storing it</Fragment>
+      <Fragment slot="title">Storing Key Shards</Fragment>
       <Fragment slot="description">
-        Each part is uniquely stored on the X1 Vault and the 4 X1 Cards that
+        Each part is securely stored across your X1 Vault and four X1 Cards that
         only you control.
       </Fragment>
     </Content>
@@ -41,9 +41,10 @@ import Content from './Content.astro';
       image="/assets/images/home/hiw-4.png"
       isFirst={false}
     >
-      <Fragment slot="title">Distributing it</Fragment>
+      <Fragment slot="title">Distributed for Maximum Security</Fragment>
       <Fragment slot="description">
-        Which you distribute into geographically different locations.
+        You can store these cards in separate locations, eliminating any single
+        point of failure.
       </Fragment>
     </Content>
 
@@ -52,10 +53,10 @@ import Content from './Content.astro';
       image="/assets/images/home/hiw-5.png"
       isFirst={false}
     >
-      <Fragment slot="title">Making Transactions</Fragment>
+      <Fragment slot="title">Effortless Transactions</Fragment>
       <Fragment slot="description">
-        To make a Crypto transaction, just fetch and tap any 1 out of the 4
-        cards on the X1 vault.
+        To make a crypto transaction, simply tap any one of your four X1 Cards
+        on the X1 Vault.
       </Fragment>
     </Content>
 

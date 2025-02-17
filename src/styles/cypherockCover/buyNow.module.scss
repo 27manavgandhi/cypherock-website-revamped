@@ -1,40 +1,40 @@
 @layer components {
-  .cover-buy-now__wrapper {
-    @apply bg-[#120E0A] p-[32px];
-    @apply sm:py-[64px] sm:px-[40px];
-    @apply lg:py-[104] lg:px-[156px];
-
-    .cover-buy-now__container {
-      @apply cy-section-container leading-[normal];
-      @apply bg-[#1D1915] flex flex-col items-center gap-[30px] rounded-[8px] py-[24px] px-[16px];
-      @apply sm:gap-[48px] sm:p-[72px];
-      @apply lg:flex-row lg:gap-[104px];
-
-      .cover-buy-now__img--mobile {
-        @apply sm:hidden h-[200px];
-      }
-
-      .cover-buy-now__img--tab {
-        @apply hidden h-[245px];
-        @apply sm:block;
-        @apply lg:hidden;
-      }
-
-      .cover-buy-now__img--desktop {
-        @apply hidden w-[350px] h-[245px];
-        @apply lg:block;
-      }
-
-      .cover-buy-now__title {
-        @apply text-cyTextLight text-center text-[20px] font-[500] mb-[30px];
-        @apply sm:text-[34px];
-        @apply lg:text-left lg:text-[40px];
-      }
-
-      .cy-btn {
-        @apply block w-fit mx-auto;
-        @apply lg:ml-0;
+    .cover-buy-now__wrapper {
+      @apply bg-[#120E0A] p-[32px];
+      @apply sm:py-[64px] sm:px-[40px];
+      @apply lg:py-[104] lg:px-[156px];
+  
+      .cover-buy-now__container {
+        @apply cy-section-container leading-[normal];
+        @apply bg-[#1D1915] flex flex-col items-center gap-[30px] rounded-[8px] py-[24px] px-[16px];
+        @apply sm:gap-[48px] sm:p-[72px];
+        @apply lg:flex-row lg:gap-[104px];
+  
+        .cover-buy-now__img--mobile {
+          @apply sm:hidden h-[200px];
+        }
+  
+        .cover-buy-now__img--tab {
+          @apply hidden h-[245px];
+          @apply sm:block;
+          @apply lg:hidden;
+        }
+  
+        .cover-buy-now__img--desktop {
+          @apply hidden w-[350px] h-[245px];
+          @apply lg:block;
+        }
+  
+        .cover-buy-now__title {
+          @apply text-cyTextLight text-center text-[20px] font-[500] mb-[30px];
+          @apply sm:text-[34px];
+          @apply lg:text-left lg:text-[40px];
+        }
+  
+        .cy-btn {
+          @apply block w-fit mx-auto;
+          @apply lg:ml-0;
+        }
       }
     }
   }
-}
