@@ -59,7 +59,7 @@ Thank you to the Cypherock team. I see big things in the future for them.
 
   {
     // tweet: `The fact that one is not required to store his seed in the open is game changing. You guys have created an amazing product.`,
-    tweet: `The Cypherock cold wallet is a revolutionary solution for storing digital assets securely. Its unique design ensures peace of mind for crypto holders.`,
+    tweet: `The Cypherock hardware wallet is a revolutionary solution for storing digital assets securely. Its unique design ensures peace of mind for crypto holders.`,
     customer: 'Rahul Mehta',
     customerProfile: 'Crypto Enthusiast',
     customerImage: '/assets/images/personalities/sathvik.jpg'

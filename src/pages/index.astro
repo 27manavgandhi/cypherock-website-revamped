@@ -27,7 +27,7 @@ import TopBanner from '@components/Common/TopBanner/index.astro';
 import BackedBy from '@components/Common/BackedBy/index.astro';
 import MadeInIndia from '@components/Home/MadeInIndia';
 import Comparison from '@components/Home/Comparison.astro';
-import { FAQ } from '@components/Common/HomeFAQ';
+import PurchaseNotification from '@components/Common/PurchaseNotification.astro'; // Import
 
 const icons = [
   {
@@ -74,5 +74,6 @@ const icons = [
   <BackedBy />
   <SocialBanner />
   <BuyNow />
-  <FAQ client:visible />
+  <PurchaseNotification client:idle />
+  {/* Add the component, client:idle for performance */}
 </Layout>

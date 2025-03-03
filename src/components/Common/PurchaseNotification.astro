@@ -1,0 +1,325 @@
+---
+interface Props {
+  displayDuration?: number; // Duration in milliseconds (default 5 seconds)
+  interval?: number; // Time between notifications in seconds (default 10)
+  enableLocation?: boolean; // Enable/disable location display (default: false)
+}
+
+const {
+  displayDuration = 5000,
+  interval = 10,
+  enableLocation = false
+} = Astro.props;
+
+const messages = [
+  'Someone just secured their crypto with Cypherock X1!',
+  'Another Cypherock X1 is on its way!',
+  'Protecting digital assets, one Cypherock X1 at a time!',
+  'New Cypherock X1 owner joining the community!',
+  'Someone just took control of their crypto keys!'
+];
+
+// Placeholder locations. Only use if enableLocation is true AND you have consent.
+const locations = [
+  'in India',
+  'in the United States',
+  'in Europe',
+  'in Asia',
+  'in South America',
+  'in Africa',
+  'in Australia'
+];
+---
+
+<div
+  id="purchase-notification"
+  class="purchase-notification"
+  aria-live="polite"
+  role="status"
+>
+  <div class="image_container">
+    <img src="/assets/images/home/buy-now-card.png" alt="Cypherock x1" />
+  </div>
+  <div class="text-container">
+    <p class="notification-message"></p>
+    <p class="recent-purchases-toggle">
+      Recent Purchases
+      <span class="dropdown-arrow">▼</span>
+      <!-- Downward-pointing arrow -->
+    </p>
+  </div>
+
+  <div class="recent-purchases-list">
+    <ul id="purchaser-list">
+      <!-- List items will be added here by JavaScript -->
+      <li>Loading...</li>
+    </ul>
+  </div>
+</div>
+
+<style lang="scss">
+  /* Styles (no changes needed here) */
+  .purchase-notification {
+    position: fixed;
+    bottom: 20px; /* Position at the bottom */
+    left: 20px; /* Position at the left */
+    background-color: #221b17;
+    color: #fff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Ensure it's on top */
+    display: none; /* Hidden by default */
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out; /* Smooth transitions */
+    transform: translateY(20px); /* Start slightly below */
+    max-width: 450px;
+    flex-direction: row;
+    @media (max-width: 768px) {
+      width: 80%;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+    }
+  }
+
+  /* styles to make image and text inline */
+  .purchase-notification {
+    display: flex; /* Use Flexbox */
+    align-items: center; /* Vertically center items */
+    gap: 16px; /* Add some space between image and text */
+  }
+
+  /* style to make image size constant */
+  .image_container {
+    flex-shrink: 0; /* Prevent the image from shrinking */
+    width: 60px; /* Fixed width for the image container */
+    height: 60px; /* Fixed height for the image container */
+  }
+
+  .image_container img {
+    max-width: 100%; /* Make sure the image fits inside the container */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 4px; /* Optional: If you want rounded corners */
+  }
+
+  .text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .text-container > p {
+    margin: 2px 0;
+  }
+
+  .purchase-notification.show {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0); /* Move to final position */
+    @media (max-width: 768px) {
+      transform: translateX(-50%) translateY(0);
+    }
+  }
+
+  .purchaser-name {
+    font-weight: bold;
+  }
+
+  .recent-purchases-toggle {
+    cursor: pointer;
+    text-decoration: underline;
+    margin-top: 4px;
+    font-size: 0.875rem;
+    color: #e0b36a;
+    display: flex; /* Use flexbox */
+    align-items: center; /* Vertically center the arrow */
+  }
+
+  .dropdown-arrow {
+    margin-left: 5px; /* Add some space between text and arrow */
+    transition: transform 0.3s ease; /* Smooth rotation */
+    font-size: 1rem;
+  }
+
+  .recent-purchases-list {
+    display: none; /* Hide by default */
+    position: absolute;
+    bottom: 100%; /* Position above the notification */
+    left: 0;
+    background-color: #333;
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    width: 100%; /* Take full width of the parent */
+    box-sizing: border-box; /* Include padding in width */
+    z-index: 1001; /* Ensure it's above the notification */
+  }
+
+  .recent-purchases-list.show {
+    display: block;
+  }
+
+  .recent-purchases-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 200px; /* Limit height and add scroll */
+    overflow-y: auto;
+    /* Custom Scrollbar - WebKit (Chrome, Safari) */
+    &::-webkit-scrollbar {
+      width: 6px; /* Width of the scrollbar */
+    }
+    &::-webkit-scrollbar-track {
+      background: #444; /* Color of the track */
+      border-radius: 3px;
+    }
+    &::-webkit-scrollbar-thumb {
+      background-color: #888; /* Color of the scroll thumb */
+      border-radius: 3px;
+      &:hover {
+        background-color: #e0b36a;
+      }
+    }
+    /* Custom Scrollbar - Firefox */
+    scrollbar-width: thin; /* "auto" or "thin" */
+    scrollbar-color: #888 #444; /* thumb and track color */
+  }
+
+  .recent-purchases-list li {
+    padding: 4px 8px;
+    color: #ddd;
+    white-space: nowrap; /* Prevent line breaks */
+    overflow: hidden; /* Hide overflowing text */
+    text-overflow: ellipsis; /* Add ellipsis for overflow */
+    &:hover {
+      background-color: #444;
+    }
+  }
+
+  /* Rotate arrow when dropdown is open */
+  .recent-purchases-list.show + .recent-purchases-toggle .dropdown-arrow {
+    transform: rotate(180deg);
+  }
+</style>
+
+<script define:vars={{ displayDuration, interval, enableLocation }}>
+  let currentIndex = 0;
+  let purchasers = []; // Will hold the fetched data
+  const notificationDiv = document.getElementById('purchase-notification');
+  const messageElement = notificationDiv.querySelector('.notification-message');
+  const purchaserList = document.getElementById('purchaser-list');
+  const toggleButton = notificationDiv.querySelector(
+    '.recent-purchases-toggle'
+  );
+  let timeoutId;
+
+  // Function to get a random message (and possibly location)
+  function getMessage() {
+    const messages = [
+      'Someone just secured their crypto with Cypherock X1!',
+      'Another Cypherock X1 is on its way!',
+      'Protecting digital assets, one Cypherock X1 at a time!',
+      'New Cypherock X1 owner joining the community!',
+      'Someone just took control of their crypto keys!'
+    ];
+    const location = enableLocation
+      ? ` ${locations[Math.floor(Math.random() * locations.length)]}`
+      : '';
+    const purchaser = purchasers[currentIndex]; // Get purchaser from fetched array
+    if (!purchaser) {
+      return 'Loading...'; // Or some other placeholder
+    }
+
+    const message = `${purchaser.name} from ${purchaser.location} ${
+      messages[Math.floor(Math.random() * messages.length)]
+    }`;
+    return message;
+  }
+
+  // Toggle the dropdown list
+  function togglePurchaserList() {
+    purchaserList.closest('.recent-purchases-list').classList.toggle('show');
+  }
+
+  function showNotification() {
+    if (purchasers.length > 0) {
+      const message = getMessage();
+      messageElement.textContent = message;
+      notificationDiv.classList.add('show');
+      currentIndex = (currentIndex + 1) % purchasers.length; // Cycle through purchasers
+    }
+
+    // Set a timeout to hide the notification *only if* the dropdown isn't open
+    timeoutId = setTimeout(() => {
+      if (
+        !purchaserList
+          .closest('.recent-purchases-list')
+          .classList.contains('show')
+      ) {
+        notificationDiv.classList.remove('show');
+      }
+    }, displayDuration);
+  }
+
+  // Function to clear the timeout
+  function clearHideTimeout() {
+    if (timeoutId) {
+      clearTimeout(timeoutId);
+      timeoutId = null; // Reset the ID
+    }
+  }
+
+  async function fetchRecentPurchasers() {
+    try {
+      const response = await fetch('/api/purchasers.json');
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      purchasers = await response.json(); // Store fetched data in the purchasers array
+
+      // Clear "Loading..." and populate the dropdown list:
+      purchaserList.innerHTML = ''; // Clear the loading message.
+      purchasers.forEach(purchaser => {
+        const listItem = document.createElement('li');
+        listItem.textContent = `${purchaser.name} from ${purchaser.location} - ${purchaser.date}`;
+        purchaserList.appendChild(listItem);
+      });
+    } catch (error) {
+      console.error('Failed to fetch recent purchasers:', error);
+      purchaserList.innerHTML = '<li>Error loading purchasers.</li>'; // Display error
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    fetchRecentPurchasers(); // Fetch data on page load
+    showNotification();
+    setInterval(showNotification, interval * 1000);
+
+    if (toggleButton) {
+      toggleButton.addEventListener('click', togglePurchaserList);
+    }
+    // Prevent the notification from disappearing while the dropdown is open.
+    purchaserList
+      .closest('.recent-purchases-list')
+      .addEventListener('mouseenter', clearHideTimeout);
+
+    // Set timeout again on leaving the list
+    purchaserList
+      .closest('.recent-purchases-list')
+      .addEventListener('mouseleave', () => {
+        timeoutId = setTimeout(() => {
+          notificationDiv.classList.remove('show');
+          if (
+            purchaserList
+              .closest('.recent-purchases-list')
+              .classList.contains('show')
+          ) {
+            purchaserList
+              .closest('.recent-purchases-list')
+              .classList.remove('show');
+          }
+        }, displayDuration);
+      });
+  });
+</script>
