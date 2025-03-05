@@ -1,36 +1,31 @@
 ---
 interface Props {
   displayDuration?: number; // Duration in milliseconds (default 5 seconds)
-  interval?: number; // Time between notifications in seconds (default 10)
+  interval?: number; // Time between notifications in seconds (default 120 seconds for 2 minutes)
   enableLocation?: boolean; // Enable/disable location display (default: false)
 }
 
 const {
   displayDuration = 5000,
-  interval = 10,
+  interval = 120,
   enableLocation = false
 } = Astro.props;
 
 const messages = [
-  'Someone just secured their crypto with Cypherock X1!',
-  'Another Cypherock X1 is on its way!',
-  'Protecting digital assets, one Cypherock X1 at a time!',
-  'New Cypherock X1 owner joining the community!',
-  'Someone just took control of their crypto keys!'
-];
-
-// Placeholder locations. Only use if enableLocation is true AND you have consent.
-const locations = [
-  'in India',
-  'in the United States',
-  'in Europe',
-  'in Asia',
-  'in South America',
-  'in Africa',
-  'in Australia'
+  'just secured their crypto with Cypherock X1!',
+  'has just purchased a Cypherock X1!',
+  'secured their digital assets with Cypherock X1!',
+  'joined the Cypherock community!',
+  'took control of their crypto keys with Cypherock X1!'
 ];
 ---
 
+<!-- Chat icon (initially hidden) – for mobile only -->
+<div id="chat-icon" class="chat-icon">
+  <img src="/assets/icons/chat.svg" alt="Chat Icon" />
+</div>
+
+<!-- Notification popup -->
 <div
   id="purchase-notification"
   class="purchase-notification"
@@ -38,68 +33,46 @@ const locations = [
   role="status"
 >
   <div class="image_container">
-    <img src="/assets/images/home/buy-now-card.png" alt="Cypherock x1" />
+    <img src="/assets/images/home/buy-now-card.png" alt="Cypherock X1" />
   </div>
   <div class="text-container">
     <p class="notification-message"></p>
-    <p class="recent-purchases-toggle">
-      Recent Purchases
-      <span class="dropdown-arrow">▼</span>
-      <!-- Downward-pointing arrow -->
-    </p>
-  </div>
-
-  <div class="recent-purchases-list">
-    <ul id="purchaser-list">
-      <!-- List items will be added here by JavaScript -->
-      <li>Loading...</li>
-    </ul>
   </div>
 </div>
 
 <style lang="scss">
-  /* Styles (no changes needed here) */
+  /* ===================== Desktop & Common Styles ===================== */
+
   .purchase-notification {
     position: fixed;
-    bottom: 20px; /* Position at the bottom */
-    left: 20px; /* Position at the left */
+    bottom: 20px;
+    left: 20px;
     background-color: #221b17;
     color: #fff;
     padding: 16px 24px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    z-index: 1000; /* Ensure it's on top */
-    display: none; /* Hidden by default */
+    z-index: 1000;
+    /* Initially hidden */
+    display: none;
     opacity: 0;
-    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out; /* Smooth transitions */
-    transform: translateY(20px); /* Start slightly below */
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    transform: translateY(20px);
     max-width: 450px;
-    flex-direction: row;
-    @media (max-width: 768px) {
-      width: 80%;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-    }
+    display: flex;
+    align-items: center;
+    gap: 16px;
   }
 
-  /* styles to make image and text inline */
-  .purchase-notification {
-    display: flex; /* Use Flexbox */
-    align-items: center; /* Vertically center items */
-    gap: 16px; /* Add some space between image and text */
-  }
-
-  /* style to make image size constant */
   .image_container {
-    flex-shrink: 0; /* Prevent the image from shrinking */
-    width: 60px; /* Fixed width for the image container */
-    height: 60px; /* Fixed height for the image container */
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
   }
-
   .image_container img {
-    max-width: 100%; /* Make sure the image fits inside the container */
-    height: auto; /* Maintain aspect ratio */
-    border-radius: 4px; /* Optional: If you want rounded corners */
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
   }
 
   .text-container {
@@ -107,7 +80,6 @@ const locations = [
     flex-direction: column;
     align-items: start;
   }
-
   .text-container > p {
     margin: 2px 0;
   }
@@ -115,211 +87,173 @@ const locations = [
   .purchase-notification.show {
     display: flex;
     opacity: 1;
-    transform: translateY(0); /* Move to final position */
-    @media (max-width: 768px) {
+    transform: translateY(0);
+  }
+
+  /* ===================== Chat Icon Styles ===================== */
+
+  .chat-icon {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    z-index: 1000;
+    /* On mobile the icon is normally hidden until the notification cycle triggers it */
+    display: none;
+    transition: opacity 0.3s ease;
+  }
+  .chat-icon img {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* ===================== Mobile Overrides ===================== */
+  @media (max-width: 768px) {
+    .purchase-notification {
+      /* On mobile, the popup (detailed view) appears above the icon */
+      display: none;
+      max-width: 90%;
+      bottom: 90px; /* leave space for the icon */
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+    }
+    .purchase-notification.show {
+      display: flex;
       transform: translateX(-50%) translateY(0);
     }
-  }
-
-  .purchaser-name {
-    font-weight: bold;
-  }
-
-  .recent-purchases-toggle {
-    cursor: pointer;
-    text-decoration: underline;
-    margin-top: 4px;
-    font-size: 0.875rem;
-    color: #e0b36a;
-    display: flex; /* Use flexbox */
-    align-items: center; /* Vertically center the arrow */
-  }
-
-  .dropdown-arrow {
-    margin-left: 5px; /* Add some space between text and arrow */
-    transition: transform 0.3s ease; /* Smooth rotation */
-    font-size: 1rem;
-  }
-
-  .recent-purchases-list {
-    display: none; /* Hide by default */
-    position: absolute;
-    bottom: 100%; /* Position above the notification */
-    left: 0;
-    background-color: #333;
-    border: 1px solid #555;
-    border-radius: 4px;
-    padding: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-    width: 100%; /* Take full width of the parent */
-    box-sizing: border-box; /* Include padding in width */
-    z-index: 1001; /* Ensure it's above the notification */
-  }
-
-  .recent-purchases-list.show {
-    display: block;
-  }
-
-  .recent-purchases-list ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    max-height: 200px; /* Limit height and add scroll */
-    overflow-y: auto;
-    /* Custom Scrollbar - WebKit (Chrome, Safari) */
-    &::-webkit-scrollbar {
-      width: 6px; /* Width of the scrollbar */
-    }
-    &::-webkit-scrollbar-track {
-      background: #444; /* Color of the track */
-      border-radius: 3px;
-    }
-    &::-webkit-scrollbar-thumb {
-      background-color: #888; /* Color of the scroll thumb */
-      border-radius: 3px;
-      &:hover {
-        background-color: #e0b36a;
-      }
-    }
-    /* Custom Scrollbar - Firefox */
-    scrollbar-width: thin; /* "auto" or "thin" */
-    scrollbar-color: #888 #444; /* thumb and track color */
-  }
-
-  .recent-purchases-list li {
-    padding: 4px 8px;
-    color: #ddd;
-    white-space: nowrap; /* Prevent line breaks */
-    overflow: hidden; /* Hide overflowing text */
-    text-overflow: ellipsis; /* Add ellipsis for overflow */
-    &:hover {
-      background-color: #444;
+    /* The chat icon is our mobile trigger */
+    .chat-icon {
+      display: none; /* Initially hidden; it appears only when a notification cycle triggers it */
     }
   }
 
-  /* Rotate arrow when dropdown is open */
-  .recent-purchases-list.show + .recent-purchases-toggle .dropdown-arrow {
-    transform: rotate(180deg);
+  /* 
+  Style for the clickable "Cypherock X1" link.
+  Added higher specificity + !important to ensure it overrides any parent styles.
+*/
+  .purchase-notification .notification-message a.cypherock-link {
+    color: gold !important;
+    text-decoration: underline !important;
   }
 </style>
 
-<script define:vars={{ displayDuration, interval, enableLocation }}>
-  let currentIndex = 0;
-  let purchasers = []; // Will hold the fetched data
+<script define:vars={{ displayDuration, interval, enableLocation, messages }}>
   const notificationDiv = document.getElementById('purchase-notification');
   const messageElement = notificationDiv.querySelector('.notification-message');
-  const purchaserList = document.getElementById('purchaser-list');
-  const toggleButton = notificationDiv.querySelector(
-    '.recent-purchases-toggle'
-  );
+  const chatIcon = document.getElementById('chat-icon');
   let timeoutId;
 
-  // Function to get a random message (and possibly location)
-  function getMessage() {
-    const messages = [
-      'Someone just secured their crypto with Cypherock X1!',
-      'Another Cypherock X1 is on its way!',
-      'Protecting digital assets, one Cypherock X1 at a time!',
-      'New Cypherock X1 owner joining the community!',
-      'Someone just took control of their crypto keys!'
-    ];
-    const location = enableLocation
-      ? ` ${locations[Math.floor(Math.random() * locations.length)]}`
-      : '';
-    const purchaser = purchasers[currentIndex]; // Get purchaser from fetched array
-    if (!purchaser) {
-      return 'Loading...'; // Or some other placeholder
+  // Helper: Fetch the full purchaser list from the API (with the secret token).
+  async function fetchPurchasers() {
+    const response = await fetch('/api/purchasers.json?token=MY_SECRET_TOKEN');
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
     }
-
-    const message = `${purchaser.name} from ${purchaser.location} ${
-      messages[Math.floor(Math.random() * messages.length)]
-    }`;
-    return message;
+    return response.json();
   }
 
-  // Toggle the dropdown list
-  function togglePurchaserList() {
-    purchaserList.closest('.recent-purchases-list').classList.toggle('show');
+  // Helper: Shuffle an array using the Fisher-Yates algorithm.
+  function shuffleArray(array) {
+    const arr = array.slice();
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
   }
 
-  function showNotification() {
-    if (purchasers.length > 0) {
-      const message = getMessage();
-      messageElement.textContent = message;
-      notificationDiv.classList.add('show');
-      currentIndex = (currentIndex + 1) % purchasers.length; // Cycle through purchasers
+  // Retrieve or initialize the notification sequence and current index in sessionStorage.
+  async function getNotificationSequence() {
+    let sequence = sessionStorage.getItem('notificationSequence');
+    let index = sessionStorage.getItem('notificationIndex');
+
+    if (!sequence || index === null) {
+      // Fetch all purchasers
+      const purchasers = await fetchPurchasers();
+      sequence = shuffleArray(purchasers);
+      index = 0;
+      sessionStorage.setItem('notificationSequence', JSON.stringify(sequence));
+      sessionStorage.setItem('notificationIndex', index);
+    } else {
+      sequence = JSON.parse(sequence);
+      index = parseInt(index, 10);
     }
 
-    // Set a timeout to hide the notification *only if* the dropdown isn't open
-    timeoutId = setTimeout(() => {
-      if (
-        !purchaserList
-          .closest('.recent-purchases-list')
-          .classList.contains('show')
-      ) {
-        notificationDiv.classList.remove('show');
+    return { sequence, index };
+  }
+
+  // Build the notification message using the next name in the sequence.
+  async function getMessage() {
+    try {
+      const { sequence, index } = await getNotificationSequence();
+      const purchaser = sequence[index];
+      const randomMessage =
+        messages[Math.floor(Math.random() * messages.length)];
+      const locationText = enableLocation ? ` from ${purchaser.location}` : '';
+
+      // Update the index for the next notification.
+      let nextIndex = index + 1;
+      if (nextIndex >= sequence.length) {
+        // All names have been used. Re-fetch and reshuffle.
+        const newPurchasers = await fetchPurchasers();
+        const newSequence = shuffleArray(newPurchasers);
+        nextIndex = 0;
+        sessionStorage.setItem(
+          'notificationSequence',
+          JSON.stringify(newSequence)
+        );
       }
+      sessionStorage.setItem('notificationIndex', nextIndex);
+
+      return `${purchaser.name}${locationText} ${randomMessage}`;
+    } catch (error) {
+      console.error('Failed to fetch purchasers:', error);
+      // Fallback message.
+      return `Someone ${messages[Math.floor(Math.random() * messages.length)]}`;
+    }
+  }
+
+  // Regex to match "Cypherock X1" plus an optional punctuation character like !, ., or ?
+  function makeCypherockLink(text) {
+    return text.replace(
+      /(Cypherock X1)([!.,?])?/g,
+      '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer">$1</a>$2'
+    );
+  }
+
+  // Show the notification (handles desktop and mobile behavior).
+  async function showNotification() {
+    if (window.innerWidth > 768) {
+      // Desktop: fetch and display the notification immediately.
+      const message = await getMessage();
+      messageElement.innerHTML = makeCypherockLink(message);
+      notificationDiv.classList.add('show');
+    } else {
+      // Mobile: show the chat icon.
+      chatIcon.style.display = 'block';
+    }
+    timeoutId = setTimeout(() => {
+      notificationDiv.classList.remove('show');
+      chatIcon.style.display = 'none';
     }, displayDuration);
   }
 
-  // Function to clear the timeout
-  function clearHideTimeout() {
-    if (timeoutId) {
-      clearTimeout(timeoutId);
-      timeoutId = null; // Reset the ID
-    }
-  }
-
-  async function fetchRecentPurchasers() {
-    try {
-      const response = await fetch('/api/purchasers.json');
-      if (!response.ok) {
-        throw new Error(`HTTP error! status: ${response.status}`);
-      }
-      purchasers = await response.json(); // Store fetched data in the purchasers array
-
-      // Clear "Loading..." and populate the dropdown list:
-      purchaserList.innerHTML = ''; // Clear the loading message.
-      purchasers.forEach(purchaser => {
-        const listItem = document.createElement('li');
-        listItem.textContent = `${purchaser.name} from ${purchaser.location} - ${purchaser.date}`;
-        purchaserList.appendChild(listItem);
-      });
-    } catch (error) {
-      console.error('Failed to fetch recent purchasers:', error);
-      purchaserList.innerHTML = '<li>Error loading purchasers.</li>'; // Display error
-    }
-  }
-
   document.addEventListener('DOMContentLoaded', () => {
-    fetchRecentPurchasers(); // Fetch data on page load
+    // Show a notification immediately and then every 'interval' seconds.
     showNotification();
     setInterval(showNotification, interval * 1000);
 
-    if (toggleButton) {
-      toggleButton.addEventListener('click', togglePurchaserList);
-    }
-    // Prevent the notification from disappearing while the dropdown is open.
-    purchaserList
-      .closest('.recent-purchases-list')
-      .addEventListener('mouseenter', clearHideTimeout);
-
-    // Set timeout again on leaving the list
-    purchaserList
-      .closest('.recent-purchases-list')
-      .addEventListener('mouseleave', () => {
-        timeoutId = setTimeout(() => {
-          notificationDiv.classList.remove('show');
-          if (
-            purchaserList
-              .closest('.recent-purchases-list')
-              .classList.contains('show')
-          ) {
-            purchaserList
-              .closest('.recent-purchases-list')
-              .classList.remove('show');
-          }
-        }, displayDuration);
+    // Mobile: clicking the chat icon shows the full notification.
+    if (chatIcon) {
+      chatIcon.addEventListener('click', async () => {
+        if (!notificationDiv.classList.contains('show')) {
+          const message = await getMessage();
+          messageElement.innerHTML = makeCypherockLink(message);
+          notificationDiv.classList.add('show');
+        }
       });
+    }
   });
 </script>
