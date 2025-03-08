@@ -25,8 +25,10 @@ const recentPurchasers = [
   { name: 'N. Verma', location: 'Rajasthan' },
   { name: 'S. Mukherjee', location: 'West Bengal' },
   { name: 'R. Kapoor', location: 'Delhi' },
-  { name: 'T. Rao', location: 'Andhra Pradesh' }
-  // Add more fake data as needed...
+  { name: 'T. Rao', location: 'Andhra Pradesh' },
+  // New purchaser entry
+  { name: 'Lo**y', location: 'Germany' }
+  // Add more if needed...
 ];
 
 export const get: APIRoute = async ({ request }) => {

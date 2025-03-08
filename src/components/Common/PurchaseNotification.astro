@@ -11,12 +11,19 @@ const {
   enableLocation = false
 } = Astro.props;
 
+/**
+ * We added a new message referencing "Cypherock Cover".
+ * The random selection might pair any purchaser with any message,
+ * including "Lo**y from Germany subscribed to Cypherock Cover".
+ */
 const messages = [
   'just secured their crypto with Cypherock X1!',
   'has just purchased a Cypherock X1!',
   'secured their digital assets with Cypherock X1!',
   'joined the Cypherock community!',
-  'took control of their crypto keys with Cypherock X1!'
+  'took control of their crypto keys with Cypherock X1!',
+  // New message for Cypherock Cover
+  'subscribed to Cypherock Cover!'
 ];
 ---
 
@@ -33,7 +40,11 @@ const messages = [
   role="status"
 >
   <div class="image_container">
-    <img src="/assets/images/home/buy-now-card.png" alt="Cypherock X1" />
+    <!-- Using the same image for both products as requested -->
+    <img
+      src="/assets/images/home/buy-now-card.png"
+      alt="Cypherock X1 or Cover"
+    />
   </div>
   <div class="text-container">
     <p class="notification-message"></p>
@@ -130,8 +141,8 @@ const messages = [
   }
 
   /* 
-  Style for the clickable "Cypherock X1" link.
-  Added higher specificity + !important to ensure it overrides any parent styles.
+  Style for the clickable product links (both X1 and Cover).
+  We use high specificity + !important to override any parent styles.
 */
   .purchase-notification .notification-message a.cypherock-link {
     color: gold !important;
@@ -207,20 +218,30 @@ const messages = [
       }
       sessionStorage.setItem('notificationIndex', nextIndex);
 
+      // e.g. "Lo**y from Germany subscribed to Cypherock Cover!"
       return `${purchaser.name}${locationText} ${randomMessage}`;
     } catch (error) {
       console.error('Failed to fetch purchasers:', error);
-      // Fallback message.
+      // Fallback message if the API fails.
       return `Someone ${messages[Math.floor(Math.random() * messages.length)]}`;
     }
   }
 
-  // Regex to match "Cypherock X1" plus an optional punctuation character like !, ., or ?
-  function makeCypherockLink(text) {
-    return text.replace(
+  // Convert any "Cypherock X1" or "Cypherock Cover" text into clickable links.
+  function makeProductLinks(text) {
+    // Linkify "Cypherock X1"
+    text = text.replace(
       /(Cypherock X1)([!.,?])?/g,
       '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer">$1</a>$2'
     );
+
+    // Linkify "Cypherock Cover"
+    text = text.replace(
+      /(Cypherock Cover)([!.,?])?/g,
+      '<a class="cypherock-link" href="https://www.cypherock.com/blogs/cypherock-cover" target="_blank" rel="noopener noreferrer">$1</a>$2'
+    );
+
+    return text;
   }
 
   // Show the notification (handles desktop and mobile behavior).
@@ -228,12 +249,13 @@ const messages = [
     if (window.innerWidth > 768) {
       // Desktop: fetch and display the notification immediately.
       const message = await getMessage();
-      messageElement.innerHTML = makeCypherockLink(message);
+      messageElement.innerHTML = makeProductLinks(message);
       notificationDiv.classList.add('show');
     } else {
       // Mobile: show the chat icon.
       chatIcon.style.display = 'block';
     }
+
     timeoutId = setTimeout(() => {
       notificationDiv.classList.remove('show');
       chatIcon.style.display = 'none';
@@ -250,7 +272,7 @@ const messages = [
       chatIcon.addEventListener('click', async () => {
         if (!notificationDiv.classList.contains('show')) {
           const message = await getMessage();
-          messageElement.innerHTML = makeCypherockLink(message);
+          messageElement.innerHTML = makeProductLinks(message);
           notificationDiv.classList.add('show');
         }
       });
