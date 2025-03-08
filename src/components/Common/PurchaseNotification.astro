@@ -11,18 +11,12 @@ const {
   enableLocation = false
 } = Astro.props;
 
-/**
- * We added a new message referencing "Cypherock Cover".
- * The random selection might pair any purchaser with any message,
- * including "Lo**y from Germany subscribed to Cypherock Cover".
- */
 const messages = [
   'just secured their crypto with Cypherock X1!',
   'has just purchased a Cypherock X1!',
   'secured their digital assets with Cypherock X1!',
   'joined the Cypherock community!',
   'took control of their crypto keys with Cypherock X1!',
-  // New message for Cypherock Cover
   'subscribed to Cypherock Cover!'
 ];
 ---
@@ -140,10 +134,6 @@ const messages = [
     }
   }
 
-  /* 
-  Style for the clickable product links (both X1 and Cover).
-  We use high specificity + !important to override any parent styles.
-*/
   .purchase-notification .notification-message a.cypherock-link {
     color: gold !important;
     text-decoration: underline !important;
@@ -155,8 +145,6 @@ const messages = [
   const messageElement = notificationDiv.querySelector('.notification-message');
   const chatIcon = document.getElementById('chat-icon');
   let timeoutId;
-
-  // Helper: Fetch the full purchaser list from the API (with the secret token).
   async function fetchPurchasers() {
     const response = await fetch('/api/purchasers.json?token=MY_SECRET_TOKEN');
     if (!response.ok) {
@@ -165,7 +153,6 @@ const messages = [
     return response.json();
   }
 
-  // Helper: Shuffle an array using the Fisher-Yates algorithm.
   function shuffleArray(array) {
     const arr = array.slice();
     for (let i = arr.length - 1; i > 0; i--) {
@@ -175,7 +162,6 @@ const messages = [
     return arr;
   }
 
-  // Retrieve or initialize the notification sequence and current index in sessionStorage.
   async function getNotificationSequence() {
     let sequence = sessionStorage.getItem('notificationSequence');
     let index = sessionStorage.getItem('notificationIndex');
@@ -195,7 +181,6 @@ const messages = [
     return { sequence, index };
   }
 
-  // Build the notification message using the next name in the sequence.
   async function getMessage() {
     try {
       const { sequence, index } = await getNotificationSequence();
@@ -227,7 +212,6 @@ const messages = [
     }
   }
 
-  // Convert any "Cypherock X1" or "Cypherock Cover" text into clickable links.
   function makeProductLinks(text) {
     // Linkify "Cypherock X1"
     text = text.replace(
@@ -244,15 +228,12 @@ const messages = [
     return text;
   }
 
-  // Show the notification (handles desktop and mobile behavior).
   async function showNotification() {
     if (window.innerWidth > 768) {
-      // Desktop: fetch and display the notification immediately.
       const message = await getMessage();
       messageElement.innerHTML = makeProductLinks(message);
       notificationDiv.classList.add('show');
     } else {
-      // Mobile: show the chat icon.
       chatIcon.style.display = 'block';
     }
 
@@ -263,11 +244,8 @@ const messages = [
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    // Show a notification immediately and then every 'interval' seconds.
     showNotification();
     setInterval(showNotification, interval * 1000);
-
-    // Mobile: clicking the chat icon shows the full notification.
     if (chatIcon) {
       chatIcon.addEventListener('click', async () => {
         if (!notificationDiv.classList.contains('show')) {
