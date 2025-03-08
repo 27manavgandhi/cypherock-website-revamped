@@ -21,6 +21,7 @@ import Coins from '@components/Home/Coins/index.astro';
 import BuyNow from '@components/Common/BuyNow/index.astro';
 import InNews from '@components/Common/InNews/index.astro';
 import Stripe from '@components/Common/Stripe/index.astro';
+import { FAQ } from '@components/Common/HomeFAQ';
 import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
 import SocialBanner from '@components/Common/SocialBanner/index.astro';
 import TopBanner from '@components/Common/TopBanner/index.astro';
@@ -74,6 +75,6 @@ const icons = [
   <BackedBy />
   <SocialBanner />
   <BuyNow />
+  <FAQ client:visible />
   <PurchaseNotification client:idle />
-  {/* Add the component, client:idle for performance */}
 </Layout>
