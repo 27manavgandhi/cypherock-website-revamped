@@ -1,27 +1,24 @@
 ---
 interface Props {
-  displayDuration?: number; // Duration in milliseconds (default 5 seconds)
-  interval?: number; // Time between notifications in seconds (default 120 seconds for 2 minutes)
-  enableLocation?: boolean; // Enable/disable location display (default: false)
+  displayDuration?: number; // Duration in ms (popup stays visible)
+  interval?: number; // Time in seconds between notifications
 }
 
-const {
-  displayDuration = 5000,
-  interval = 120,
-  enableLocation = false
-} = Astro.props;
+// Example X1 & Cover message templates
 
-const messages = [
-  'just secured their crypto with Cypherock X1!',
-  'has just purchased a Cypherock X1!',
-  'secured their digital assets with Cypherock X1!',
-  'joined the Cypherock community!',
-  'took control of their crypto keys with Cypherock X1!',
-  'subscribed to Cypherock Cover!'
+const x1Templates = [
+  'has chosen Cypherock X1 to secure their NFTs and crypto.',
+  'just bought the safest hardware wallet - Cypherock X1.'
 ];
+const coverTemplates = [
+  'subscribed to Cypherock Cover for 2 years.',
+  'subscribed to Cypherock Cover (Inheritance plan).'
+];
+
+const { displayDuration = 5000, interval = 15 } = Astro.props;
 ---
 
-<!-- Chat icon (initially hidden) – for mobile only -->
+<!-- Chat icon (mobile trigger) -->
 <div id="chat-icon" class="chat-icon">
   <img src="/assets/icons/chat.svg" alt="Chat Icon" />
 </div>
@@ -34,10 +31,11 @@ const messages = [
   role="status"
 >
   <div class="image_container">
-    <!-- Using the same image for both products as requested -->
+    <!-- We'll dynamically change this src via JS depending on the product -->
     <img
+      id="product-image"
       src="/assets/images/home/buy-now-card.png"
-      alt="Cypherock X1 or Cover"
+      alt="Cypherock Product"
     />
   </div>
   <div class="text-container">
@@ -46,8 +44,6 @@ const messages = [
 </div>
 
 <style lang="scss">
-  /* ===================== Desktop & Common Styles ===================== */
-
   .purchase-notification {
     position: fixed;
     bottom: 20px;
@@ -58,7 +54,6 @@ const messages = [
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1000;
-    /* Initially hidden */
     display: none;
     opacity: 0;
     transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
@@ -67,36 +62,37 @@ const messages = [
     display: flex;
     align-items: center;
     gap: 16px;
+
+    &.show {
+      display: flex;
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   .image_container {
     flex-shrink: 0;
     width: 60px;
     height: 60px;
-  }
-  .image_container img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 4px;
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
   }
 
   .text-container {
     display: flex;
     flex-direction: column;
     align-items: start;
-  }
-  .text-container > p {
-    margin: 2px 0;
-  }
 
-  .purchase-notification.show {
-    display: flex;
-    opacity: 1;
-    transform: translateY(0);
+    > p {
+      margin: 2px 0;
+    }
   }
 
-  /* ===================== Chat Icon Styles ===================== */
-
+  /* Chat Icon (mobile) */
   .chat-icon {
     position: fixed;
     bottom: 20px;
@@ -105,46 +101,65 @@ const messages = [
     height: 60px;
     cursor: pointer;
     z-index: 1000;
-    /* On mobile the icon is normally hidden until the notification cycle triggers it */
     display: none;
     transition: opacity 0.3s ease;
-  }
-  .chat-icon img {
-    width: 100%;
-    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
   }
 
-  /* ===================== Mobile Overrides ===================== */
   @media (max-width: 768px) {
     .purchase-notification {
-      /* On mobile, the popup (detailed view) appears above the icon */
       display: none;
       max-width: 90%;
-      bottom: 90px; /* leave space for the icon */
+      bottom: 90px;
       left: 50%;
       transform: translateX(-50%) translateY(20px);
+
+      &.show {
+        display: flex;
+        transform: translateX(-50%) translateY(0);
+      }
     }
-    .purchase-notification.show {
-      display: flex;
-      transform: translateX(-50%) translateY(0);
-    }
-    /* The chat icon is our mobile trigger */
+
     .chat-icon {
-      display: none; /* Initially hidden; it appears only when a notification cycle triggers it */
+      display: none; /* or block if you want to show it by default on mobile */
     }
   }
 
+  /*
+  Highlight style for "Cypherock X1" and "Cypherock Cover"
+  - e.g. gold background with dark text
+*/
   .purchase-notification .notification-message a.cypherock-link {
-    color: gold !important;
-    text-decoration: underline !important;
+    background-color: gold !important;
+    color: #221b17 !important;
+    text-decoration: none !important; /* Remove default link underline */
+    padding: 0 6px;
+    border-radius: 4px;
+    font-weight: 600;
+
+    u {
+      /* Style the underline tag */
+      text-decoration: underline !important; /* Force underline */
+      text-decoration-color: #e0b36a !important; /* Make underline golden */
+      text-underline-offset: 2px; /* Adjust underline position if needed */
+    }
   }
 </style>
 
-<script define:vars={{ displayDuration, interval, enableLocation, messages }}>
+<script define:vars={{ displayDuration, interval, x1Templates, coverTemplates }}
+>
   const notificationDiv = document.getElementById('purchase-notification');
   const messageElement = notificationDiv.querySelector('.notification-message');
   const chatIcon = document.getElementById('chat-icon');
+  const productImage = document.getElementById('product-image');
+
   let timeoutId;
+
+  // ================== Data & Ratio Handling (5:1) ==================
   async function fetchPurchasers() {
     const response = await fetch('/api/purchasers.json?token=MY_SECRET_TOKEN');
     if (!response.ok) {
@@ -165,78 +180,118 @@ const messages = [
   async function getNotificationSequence() {
     let sequence = sessionStorage.getItem('notificationSequence');
     let index = sessionStorage.getItem('notificationIndex');
+    let ratioCounter = sessionStorage.getItem('ratioCounter');
 
-    if (!sequence || index === null) {
-      // Fetch all purchasers
+    if (!sequence || index === null || ratioCounter === null) {
       const purchasers = await fetchPurchasers();
       sequence = shuffleArray(purchasers);
       index = 0;
+      ratioCounter = 0;
       sessionStorage.setItem('notificationSequence', JSON.stringify(sequence));
       sessionStorage.setItem('notificationIndex', index);
+      sessionStorage.setItem('ratioCounter', ratioCounter);
     } else {
       sequence = JSON.parse(sequence);
       index = parseInt(index, 10);
+      ratioCounter = parseInt(ratioCounter, 10);
     }
 
-    return { sequence, index };
+    return { sequence, index, ratioCounter };
   }
 
-  async function getMessage() {
+  /**
+   * Return an object with:
+   *  - message: The final notification text
+   *  - productType: 'x1' or 'cover'
+   */
+  async function getNextNotification() {
     try {
-      const { sequence, index } = await getNotificationSequence();
-      const purchaser = sequence[index];
-      const randomMessage =
-        messages[Math.floor(Math.random() * messages.length)];
-      const locationText = enableLocation ? ` from ${purchaser.location}` : '';
+      let { sequence, index, ratioCounter } = await getNotificationSequence();
 
-      // Update the index for the next notification.
-      let nextIndex = index + 1;
-      if (nextIndex >= sequence.length) {
-        // All names have been used. Re-fetch and reshuffle.
+      // If we've used all purchasers, refetch
+      if (index >= sequence.length) {
         const newPurchasers = await fetchPurchasers();
-        const newSequence = shuffleArray(newPurchasers);
-        nextIndex = 0;
-        sessionStorage.setItem(
-          'notificationSequence',
-          JSON.stringify(newSequence)
-        );
+        sequence = shuffleArray(newPurchasers);
+        index = 0;
       }
-      sessionStorage.setItem('notificationIndex', nextIndex);
 
-      // e.g. "Lo**y from Germany subscribed to Cypherock Cover!"
-      return `${purchaser.name}${locationText} ${randomMessage}`;
+      const purchaser = sequence[index];
+      let finalMessage = '';
+      let productType = 'x1';
+
+      // 5:1 ratio => If ratioCounter % 6 === 5 => Cover
+      if (ratioCounter % 6 === 5) {
+        // Cover
+        const randomCover =
+          coverTemplates[Math.floor(Math.random() * coverTemplates.length)];
+        finalMessage = `${purchaser.name} from ${purchaser.location} ${randomCover}`;
+        productType = 'cover';
+      } else {
+        // X1
+        const randomX1 =
+          x1Templates[Math.floor(Math.random() * x1Templates.length)];
+        finalMessage = `${purchaser.name} from ${purchaser.location} ${randomX1}`;
+      }
+
+      index += 1;
+      ratioCounter += 1;
+
+      sessionStorage.setItem('notificationSequence', JSON.stringify(sequence));
+      sessionStorage.setItem('notificationIndex', index.toString());
+      sessionStorage.setItem('ratioCounter', ratioCounter.toString());
+
+      return { message: finalMessage, productType };
     } catch (error) {
       console.error('Failed to fetch purchasers:', error);
-      // Fallback message if the API fails.
-      return `Someone ${messages[Math.floor(Math.random() * messages.length)]}`;
+      return {
+        message: 'Someone from somewhere just bought a Cypherock X1.',
+        productType: 'x1'
+      };
     }
   }
 
-  function makeProductLinks(text) {
+  // ================== Linkify X1 & Cover ==================
+  function linkifyProducts(text) {
     // Linkify "Cypherock X1"
     text = text.replace(
-      /(Cypherock X1)([!.,?])?/g,
-      '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer">$1</a>$2'
+      /(Cypherock X1)([!.,?])?/gi,
+      '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer"><u>$1</u></a>$2'
     );
 
     // Linkify "Cypherock Cover"
     text = text.replace(
-      /(Cypherock Cover)([!.,?])?/g,
-      '<a class="cypherock-link" href="https://www.cypherock.com/blogs/cypherock-cover" target="_blank" rel="noopener noreferrer">$1</a>$2'
+      /(Cypherock Cover)([!.,?])?/gi,
+      '<a class="cypherock-link" href="https://www.cypherock.com/cypherock-cover" target="_blank" rel="noopener noreferrer"><u>$1</u></a>$2'
     );
 
     return text;
   }
 
+  // ================== Show the Notification ==================
   async function showNotification() {
+    const { message, productType } = await getNextNotification();
+
+    // For desktop
     if (window.innerWidth > 768) {
-      const message = await getMessage();
-      messageElement.innerHTML = makeProductLinks(message);
+      messageElement.innerHTML = linkifyProducts(message);
+
+      // Dynamically set the image source based on the product
+      if (productType === 'cover') {
+        productImage.src = '/assets/images/home/cypherock-cover.png';
+        productImage.alt = 'Cypherock Cover';
+      } else {
+        productImage.src = '/assets/images/home/buy-now-card.png';
+        productImage.alt = 'Cypherock X1';
+      }
+
       notificationDiv.classList.add('show');
-    } else {
+    }
+    // For mobile
+    else {
       chatIcon.style.display = 'block';
     }
 
+    // Hide after displayDuration
     timeoutId = setTimeout(() => {
       notificationDiv.classList.remove('show');
       chatIcon.style.display = 'none';
@@ -244,13 +299,26 @@ const messages = [
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    // Show immediately, then repeat every `interval` seconds
     showNotification();
     setInterval(showNotification, interval * 1000);
+
+    // Mobile: tapping chat icon triggers popup
     if (chatIcon) {
       chatIcon.addEventListener('click', async () => {
         if (!notificationDiv.classList.contains('show')) {
-          const message = await getMessage();
-          messageElement.innerHTML = makeProductLinks(message);
+          const { message, productType } = await getNextNotification();
+          messageElement.innerHTML = linkifyProducts(message);
+
+          // Switch image for X1 vs Cover
+          if (productType === 'cover') {
+            productImage.src = '/assets/images/cover.png';
+            productImage.alt = 'Cypherock Cover';
+          } else {
+            productImage.src = '/assets/images/home/buy-now-card.png';
+            productImage.alt = 'Cypherock X1';
+          }
+
           notificationDiv.classList.add('show');
         }
       });
