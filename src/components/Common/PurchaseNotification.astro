@@ -1,41 +1,29 @@
 ---
 interface Props {
-  displayDuration?: number; // Duration in ms (popup stays visible)
-  interval?: number; // Time in seconds between notifications
+  displayDuration?: number;
 }
 
-// Example X1 & Cover message templates
+const { displayDuration = 5000 } = Astro.props;
 
 const x1Templates = [
-  'has chosen Cypherock X1 to secure their NFTs and crypto.',
-  'just bought the safest hardware wallet - Cypherock X1.'
+  'has purchased a Cypherock X1 cold wallet!',
+  'has chosen Cypherock X1 to secure their NFTs and crypto!',
+  'just bought the safest hardware wallet - Cypherock X1!'
 ];
 const coverTemplates = [
-  'subscribed to Cypherock Cover for 2 years.',
-  'subscribed to Cypherock Cover (Inheritance plan).'
+  'subscribed to Cypherock Cover for 2 years!',
+  'subscribed to Cypherock Cover (Inheritance plan)!'
 ];
 
-const { displayDuration = 5000, interval = 15 } = Astro.props;
+const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
 ---
 
-<!-- Chat icon (mobile trigger) -->
-<div id="chat-icon" class="chat-icon">
-  <img src="/assets/icons/chat.svg" alt="Chat Icon" />
-</div>
-
-<!-- Notification popup -->
-<div
-  id="purchase-notification"
-  class="purchase-notification"
-  aria-live="polite"
-  role="status"
->
+<div id="purchase-notification" class="purchase-notification">
   <div class="image_container">
-    <!-- We'll dynamically change this src via JS depending on the product -->
     <img
       id="product-image"
       src="/assets/images/home/buy-now-card.png"
-      alt="Cypherock Product"
+      alt="Cypherock X1"
     />
   </div>
   <div class="text-container">
@@ -44,9 +32,10 @@ const { displayDuration = 5000, interval = 15 } = Astro.props;
 </div>
 
 <style lang="scss">
+  /* Base styles for the popup */
   .purchase-notification {
     position: fixed;
-    bottom: 20px;
+    bottom: 10px;
     left: 20px;
     background-color: #221b17;
     color: #fff;
@@ -54,118 +43,101 @@ const { displayDuration = 5000, interval = 15 } = Astro.props;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1000;
-    display: none;
-    opacity: 0;
-    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
-    transform: translateY(20px);
     max-width: 450px;
     display: flex;
     align-items: center;
     gap: 16px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
 
     &.show {
-      display: flex;
       opacity: 1;
       transform: translateY(0);
     }
-  }
 
-  .image_container {
-    flex-shrink: 0;
-    width: 60px;
-    height: 60px;
-
-    img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 4px;
-    }
-  }
-
-  .text-container {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-
-    > p {
-      margin: 2px 0;
-    }
-  }
-
-  /* Chat Icon (mobile) */
-  .chat-icon {
-    position: fixed;
-    bottom: 20px;
-    left: 20px;
-    width: 60px;
-    height: 60px;
-    cursor: pointer;
-    z-index: 1000;
-    display: none;
-    transition: opacity 0.3s ease;
-
-    img {
-      width: 100%;
-      height: 100%;
-    }
-  }
-
-  @media (max-width: 768px) {
-    .purchase-notification {
-      display: none;
-      max-width: 90%;
-      bottom: 90px;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-
-      &.show {
-        display: flex;
-        transform: translateX(-50%) translateY(0);
+    .image_container {
+      flex-shrink: 0;
+      width: 60px;
+      height: 60px;
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
       }
     }
 
-    .chat-icon {
-      display: none; /* or block if you want to show it by default on mobile */
+    .text-container {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      > p {
+        margin: 2px 0;
+      }
+    }
+
+    @media (max-width: 768px) {
+      bottom: 20px;
+      left: 20px;
+      max-width: 70%;
+      padding: 12px 16px;
+      font-size: 0.9rem;
     }
   }
 
-  /*
-  Highlight style for "Cypherock X1" and "Cypherock Cover"
-  - e.g. gold background with dark text
-*/
-  .purchase-notification .notification-message a.cypherock-link {
+  /* Highlight styles - Using stronger specificity and multiple !important for maximum override */
+  .purchase-notification
+    .text-container
+    .notification-message
+    a.cypherock-link {
     background-color: gold !important;
     color: #221b17 !important;
-    text-decoration: none !important; /* Remove default link underline */
+    text-decoration: underline !important;
+    text-decoration-thickness: 2px !important;
+    text-decoration-color: #221b17 !important;
+    text-underline-offset: 2px !important;
+    border-bottom: 1px solid #221b17 !important;
     padding: 0 6px;
     border-radius: 4px;
-    font-weight: 600;
+    font-weight: bold;
+  }
 
-    u {
-      /* Style the underline tag */
-      text-decoration: underline !important; /* Force underline */
-      text-decoration-color: #e0b36a !important; /* Make underline golden */
-      text-underline-offset: 2px; /* Adjust underline position if needed */
-    }
+  .purchase-notification
+    .text-container
+    .notification-message
+    a.cypherock-cover-link {
+    background-color: gold !important;
+    color: #221b17 !important;
+    text-decoration: underline !important;
+    text-decoration-thickness: 2px !important;
+    text-decoration-color: #221b17 !important;
+    text-underline-offset: 2px !important;
+    border-bottom: 1px solid #221b17 !important;
+    padding: 0 6px;
+    border-radius: 4px;
   }
 </style>
 
-<script define:vars={{ displayDuration, interval, x1Templates, coverTemplates }}
+<script
+  define:vars={{
+    displayDuration,
+    x1Templates,
+    coverTemplates,
+    desktopIntervals
+  }}
 >
+  let desktopIntervalIndex = 0;
+
   const notificationDiv = document.getElementById('purchase-notification');
   const messageElement = notificationDiv.querySelector('.notification-message');
-  const chatIcon = document.getElementById('chat-icon');
   const productImage = document.getElementById('product-image');
 
-  let timeoutId;
-
-  // ================== Data & Ratio Handling (5:1) ==================
   async function fetchPurchasers() {
-    const response = await fetch('/api/purchasers.json?token=MY_SECRET_TOKEN');
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
+    const res = await fetch('/api/purchasers.json?token=MY_SECRET_TOKEN');
+    if (!res.ok) {
+      throw new Error(`HTTP error! status: ${res.status}`);
     }
-    return response.json();
+    return res.json();
   }
 
   function shuffleArray(array) {
@@ -184,100 +156,89 @@ const { displayDuration = 5000, interval = 15 } = Astro.props;
 
     if (!sequence || index === null || ratioCounter === null) {
       const purchasers = await fetchPurchasers();
-      sequence = shuffleArray(purchasers);
-      index = 0;
-      ratioCounter = 0;
-      sessionStorage.setItem('notificationSequence', JSON.stringify(sequence));
-      sessionStorage.setItem('notificationIndex', index);
-      sessionStorage.setItem('ratioCounter', ratioCounter);
+      const shuffled = shuffleArray(purchasers);
+      sessionStorage.setItem('notificationSequence', JSON.stringify(shuffled));
+      sessionStorage.setItem('notificationIndex', '0');
+      sessionStorage.setItem('ratioCounter', '0');
+      return { sequence: shuffled, index: 0, ratioCounter: 0 };
     } else {
-      sequence = JSON.parse(sequence);
-      index = parseInt(index, 10);
-      ratioCounter = parseInt(ratioCounter, 10);
-    }
-
-    return { sequence, index, ratioCounter };
-  }
-
-  /**
-   * Return an object with:
-   *  - message: The final notification text
-   *  - productType: 'x1' or 'cover'
-   */
-  async function getNextNotification() {
-    try {
-      let { sequence, index, ratioCounter } = await getNotificationSequence();
-
-      // If we've used all purchasers, refetch
-      if (index >= sequence.length) {
-        const newPurchasers = await fetchPurchasers();
-        sequence = shuffleArray(newPurchasers);
-        index = 0;
-      }
-
-      const purchaser = sequence[index];
-      let finalMessage = '';
-      let productType = 'x1';
-
-      // 5:1 ratio => If ratioCounter % 6 === 5 => Cover
-      if (ratioCounter % 6 === 5) {
-        // Cover
-        const randomCover =
-          coverTemplates[Math.floor(Math.random() * coverTemplates.length)];
-        finalMessage = `${purchaser.name} from ${purchaser.location} ${randomCover}`;
-        productType = 'cover';
-      } else {
-        // X1
-        const randomX1 =
-          x1Templates[Math.floor(Math.random() * x1Templates.length)];
-        finalMessage = `${purchaser.name} from ${purchaser.location} ${randomX1}`;
-      }
-
-      index += 1;
-      ratioCounter += 1;
-
-      sessionStorage.setItem('notificationSequence', JSON.stringify(sequence));
-      sessionStorage.setItem('notificationIndex', index.toString());
-      sessionStorage.setItem('ratioCounter', ratioCounter.toString());
-
-      return { message: finalMessage, productType };
-    } catch (error) {
-      console.error('Failed to fetch purchasers:', error);
       return {
-        message: 'Someone from somewhere just bought a Cypherock X1.',
-        productType: 'x1'
+        sequence: JSON.parse(sequence),
+        index: parseInt(index, 10),
+        ratioCounter: parseInt(ratioCounter, 10)
       };
     }
   }
 
-  // ================== Linkify X1 & Cover ==================
+  async function getNextNotification() {
+    const { sequence, index, ratioCounter } = await getNotificationSequence();
+    if (index >= sequence.length) {
+      const newPurchasers = await fetchPurchasers();
+      const newSequence = shuffleArray(newPurchasers);
+      sessionStorage.setItem(
+        'notificationSequence',
+        JSON.stringify(newSequence)
+      );
+      sessionStorage.setItem('notificationIndex', '0');
+      return getNextNotification();
+    }
+
+    const purchaser = sequence[index];
+    let finalMessage = '';
+    let productType = 'x1';
+
+    if (ratioCounter % 6 === 5) {
+      const randomCover =
+        coverTemplates[Math.floor(Math.random() * coverTemplates.length)];
+      finalMessage = `${purchaser.name} from ${purchaser.location} ${randomCover}`;
+      productType = 'cover';
+    } else {
+      const randomX1 =
+        x1Templates[Math.floor(Math.random() * x1Templates.length)];
+      finalMessage = `${purchaser.name} from ${purchaser.location} ${randomX1}`;
+    }
+
+    sessionStorage.setItem('notificationIndex', (index + 1).toString());
+    sessionStorage.setItem('ratioCounter', (ratioCounter + 1).toString());
+
+    return { message: finalMessage, productType };
+  }
+
   function linkifyProducts(text) {
-    // Linkify "Cypherock X1"
+    console.log('linkifyProducts IN:', text);
     text = text.replace(
       /(Cypherock X1)([!.,?])?/gi,
-      '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer"><u>$1</u></a>$2'
+      '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer" style="text-decoration: underline !important; border-bottom: 1px solid #221b17 !important;">$1</a>$2'
     );
 
-    // Linkify "Cypherock Cover"
-    text = text.replace(
-      /(Cypherock Cover)([!.,?])?/gi,
-      '<a class="cypherock-link" href="https://www.cypherock.com/cypherock-cover" target="_blank" rel="noopener noreferrer"><u>$1</u></a>$2'
-    );
+    text = text.replace(/(Cypherock Cover)([!.,?])?/gi, (match, p1, p2) => {
+      console.log('MATCHED Cypherock Cover:', match); // Log when "Cypherock Cover" is matched
+      return (
+        '<a class="cypherock-link cypherock-cover-link" href="https://www.cypherock.com/blogs/cypherock-cover" target="_blank" rel="noopener noreferrer" style="text-decoration: underline !important; border-bottom: 1px solid #221b17 !important;">' +
+        p1 +
+        '</a>' +
+        (p2 || '')
+      );
+    });
 
+    console.log('linkifyProducts OUT:', text);
     return text;
   }
 
-  // ================== Show the Notification ==================
   async function showNotification() {
-    const { message, productType } = await getNextNotification();
-
-    // For desktop
-    if (window.innerWidth > 768) {
+    try {
+      const { message, productType } = await getNextNotification();
       messageElement.innerHTML = linkifyProducts(message);
+      setTimeout(() => {
+        const links = messageElement.querySelectorAll('a');
+        links.forEach(link => {
+          link.style.textDecoration = 'underline';
+          link.style.borderBottom = '1px solid #221b17';
+        });
+      }, 10);
 
-      // Dynamically set the image source based on the product
       if (productType === 'cover') {
-        productImage.src = '/assets/images/home/cypherock-cover.png';
+        productImage.src = '/assets/images/home/cover.png';
         productImage.alt = 'Cypherock Cover';
       } else {
         productImage.src = '/assets/images/home/buy-now-card.png';
@@ -285,43 +246,23 @@ const { displayDuration = 5000, interval = 15 } = Astro.props;
       }
 
       notificationDiv.classList.add('show');
-    }
-    // For mobile
-    else {
-      chatIcon.style.display = 'block';
-    }
 
-    // Hide after displayDuration
-    timeoutId = setTimeout(() => {
-      notificationDiv.classList.remove('show');
-      chatIcon.style.display = 'none';
-    }, displayDuration);
+      setTimeout(() => {
+        notificationDiv.classList.remove('show');
+      }, displayDuration);
+    } catch (error) {
+      console.error('Error showing notification:', error);
+    }
+  }
+
+  function scheduleNotification() {
+    showNotification();
+    const delay = desktopIntervals[desktopIntervalIndex] * 1000;
+    desktopIntervalIndex = (desktopIntervalIndex + 1) % desktopIntervals.length;
+    setTimeout(scheduleNotification, delay);
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    // Show immediately, then repeat every `interval` seconds
-    showNotification();
-    setInterval(showNotification, interval * 1000);
-
-    // Mobile: tapping chat icon triggers popup
-    if (chatIcon) {
-      chatIcon.addEventListener('click', async () => {
-        if (!notificationDiv.classList.contains('show')) {
-          const { message, productType } = await getNextNotification();
-          messageElement.innerHTML = linkifyProducts(message);
-
-          // Switch image for X1 vs Cover
-          if (productType === 'cover') {
-            productImage.src = '/assets/images/cover.png';
-            productImage.alt = 'Cypherock Cover';
-          } else {
-            productImage.src = '/assets/images/home/buy-now-card.png';
-            productImage.alt = 'Cypherock X1';
-          }
-
-          notificationDiv.classList.add('show');
-        }
-      });
-    }
+    scheduleNotification();
   });
 </script>
