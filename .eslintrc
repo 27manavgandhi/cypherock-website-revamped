@@ -16,7 +16,7 @@
     }
   ],
   "rules": {
-    "prettier/prettier": ["warn"]
+    "prettier/prettier": 0,
   },
   "ignorePatterns": ["dist/", "public/"]
 }

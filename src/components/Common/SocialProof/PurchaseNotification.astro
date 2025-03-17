@@ -12,6 +12,7 @@ const x1Templates = [
   'has chosen Cypherock X1 to secure their NFTs and crypto!',
   'just bought the safest hardware wallet - Cypherock X1!'
 ];
+
 const coverTemplates = [
   'subscribed to Cypherock Cover for 2 years!',
   'subscribed to Cypherock Cover (Inheritance plan)!'
@@ -59,8 +60,10 @@ try {
   const messageElement = notificationDiv.querySelector('.notification-message');
   const productImage = document.getElementById('product-image');
 
+  // Data fetched from the server.
   const recentPurchasers = purchaserData;
 
+  // Utility: Shuffle an array (Fisher-Yates)
   function shuffleArray(array) {
     const arr = array.slice();
     for (let i = arr.length - 1; i > 0; i--) {
@@ -70,6 +73,7 @@ try {
     return arr;
   }
 
+  // Get or initialize the notification sequence, index, and ratio counter.
   async function getNotificationSequence() {
     let sequence = sessionStorage.getItem('notificationSequence');
     let index = sessionStorage.getItem('notificationIndex');
@@ -90,8 +94,13 @@ try {
     }
   }
 
+  // Get the next notification. If no data is available, return an empty message.
   async function getNextNotification() {
     const { sequence, index, ratioCounter } = await getNotificationSequence();
+    // If the sequence is empty, return an empty message to avoid recursion.
+    if (!sequence.length) {
+      return { message: '', productType: 'x1' };
+    }
     if (index >= sequence.length) {
       const newSequence = shuffleArray(recentPurchasers);
       sessionStorage.setItem(
@@ -123,6 +132,7 @@ try {
     return { message: finalMessage, productType };
   }
 
+  // Convert product names into clickable links.
   function linkifyProducts(text) {
     text = text.replace(
       /(Cypherock X1)([!.,?])?/gi,
@@ -139,9 +149,11 @@ try {
     return text;
   }
 
+  // Show a single notification. If no message is produced, skip.
   async function showNotification() {
     try {
       const { message, productType } = await getNextNotification();
+      if (!message) return;
       messageElement.innerHTML = linkifyProducts(message);
       setTimeout(() => {
         const links = messageElement.querySelectorAll('a');
@@ -168,7 +180,14 @@ try {
     }
   }
 
+  // Schedule notifications recursively. Only start if data exists.
   function scheduleNotification() {
+    if (recentPurchasers.length === 0) {
+      console.warn(
+        'No purchaser data available. Notifications will not be scheduled.'
+      );
+      return;
+    }
     showNotification();
     const delay = desktopIntervals[desktopIntervalIndex] * 1000;
     desktopIntervalIndex = (desktopIntervalIndex + 1) % desktopIntervals.length;
