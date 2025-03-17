@@ -61,11 +61,9 @@ try {
   const notificationDiv = document.getElementById('purchase-notification');
   const messageElement = notificationDiv.querySelector('.notification-message');
   const productImage = document.getElementById('product-image');
-
-  // Data fetched from the server.
   const recentPurchasers = purchaserData;
 
-  // Utility: Shuffle an array (Fisher-Yates)
+  //(Fisher-Yates)
   function shuffleArray(array) {
     const arr = array.slice();
     for (let i = arr.length - 1; i > 0; i--) {
@@ -74,8 +72,6 @@ try {
     }
     return arr;
   }
-
-  // Get or initialize the notification sequence, index, and ratio counter.
   async function getNotificationSequence() {
     let sequence = sessionStorage.getItem('notificationSequence');
     let index = sessionStorage.getItem('notificationIndex');
@@ -95,11 +91,8 @@ try {
       };
     }
   }
-
-  // Get the next notification. If no data is available, return an empty message.
   async function getNextNotification() {
     const { sequence, index, ratioCounter } = await getNotificationSequence();
-    // If the sequence is empty, return an empty message to avoid recursion.
     if (!sequence.length) {
       return { message: '', productType: 'x1' };
     }
@@ -134,7 +127,6 @@ try {
     return { message: finalMessage, productType };
   }
 
-  // Convert product names into clickable links.
   function linkifyProducts(text) {
     text = text.replace(
       /(Cypherock X1)([!.,?])?/gi,
