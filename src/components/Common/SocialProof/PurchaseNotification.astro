@@ -25,7 +25,9 @@ try {
   // Use Astro.site if defined; otherwise, fallback to localhost.
   const siteUrl = Astro.site || 'http://localhost:3000';
   const apiUrl = new URL('/api/purchasers.json', siteUrl).href;
-  const response = await fetch(apiUrl);
+  const response = await fetch(apiUrl, {
+    cache: 'no-store'
+  });
   purchaserData = await response.json();
 } catch (error) {
   console.error('Error fetching purchaser data:', error);
@@ -55,15 +57,20 @@ try {
     purchaserData
   }}
 >
+  // Clear any cached notification data from sessionStorage
+  sessionStorage.removeItem('notificationSequence');
+  sessionStorage.removeItem('notificationIndex');
+  sessionStorage.removeItem('ratioCounter');
+
   let desktopIntervalIndex = 0;
   const notificationDiv = document.getElementById('purchase-notification');
   const messageElement = notificationDiv.querySelector('.notification-message');
   const productImage = document.getElementById('product-image');
 
-  // Data fetched from the server.
+  // Use the purchaser data fetched from the server
   const recentPurchasers = purchaserData;
 
-  // Utility: Shuffle an array (Fisher-Yates)
+  // Utility: Shuffle an array (Fisher-Yates algorithm)
   function shuffleArray(array) {
     const arr = array.slice();
     for (let i = arr.length - 1; i > 0; i--) {
@@ -94,11 +101,10 @@ try {
     }
   }
 
-  // Get the next notification. If no data is available, return an empty message.
+  // Get the next notification. If no data exists, return an empty message.
   async function getNextNotification() {
     const { sequence, index, ratioCounter } = await getNotificationSequence();
-    // If the sequence is empty, return an empty message to avoid recursion.
-    if (!sequence.length) {
+    if (sequence.length === 0) {
       return { message: '', productType: 'x1' };
     }
     if (index >= sequence.length) {
@@ -110,11 +116,9 @@ try {
       sessionStorage.setItem('notificationIndex', '0');
       return getNextNotification();
     }
-
     const purchaser = sequence[index];
     let finalMessage = '';
     let productType = 'x1';
-
     if (ratioCounter % 6 === 5) {
       const randomCover =
         coverTemplates[Math.floor(Math.random() * coverTemplates.length)];
@@ -125,10 +129,8 @@ try {
         x1Templates[Math.floor(Math.random() * x1Templates.length)];
       finalMessage = `${purchaser.name} from ${purchaser.location} ${randomX1}`;
     }
-
     sessionStorage.setItem('notificationIndex', (index + 1).toString());
     sessionStorage.setItem('ratioCounter', (ratioCounter + 1).toString());
-
     return { message: finalMessage, productType };
   }
 
@@ -149,7 +151,7 @@ try {
     return text;
   }
 
-  // Show a single notification. If no message is produced, skip.
+  // Show a single notification. If no message is produced, skip showing.
   async function showNotification() {
     try {
       const { message, productType } = await getNextNotification();
@@ -162,7 +164,6 @@ try {
           link.style.borderBottom = '1px solid #221b17';
         });
       }, 10);
-
       if (productType === 'cover') {
         productImage.src = '/assets/images/home/cover.png';
         productImage.alt = 'Cypherock Cover';
@@ -170,7 +171,6 @@ try {
         productImage.src = '/assets/images/home/buy-now-card.png';
         productImage.alt = 'Cypherock X1';
       }
-
       notificationDiv.classList.add('show');
       setTimeout(() => {
         notificationDiv.classList.remove('show');
@@ -180,7 +180,7 @@ try {
     }
   }
 
-  // Schedule notifications recursively. Only start if data exists.
+  // Schedule notifications recursively only if there is purchaser data.
   function scheduleNotification() {
     if (recentPurchasers.length === 0) {
       console.warn(
