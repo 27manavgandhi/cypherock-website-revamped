@@ -15,7 +15,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ray**** Bis****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ra** She****',
@@ -27,7 +27,7 @@ const recentPurchasers = [
   },
   {
     name: 'Hec*** Mele****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ghis**** Cun***',
@@ -35,11 +35,11 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Sta****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ko** Thru****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Joa*** Bang****',
@@ -59,15 +59,15 @@ const recentPurchasers = [
   },
   {
     name: 'Mar**** Monk*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Char**** Rog***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Wa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu** Eat***',
@@ -91,7 +91,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** Mar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Har*** Schwi*****',
@@ -99,7 +99,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** May****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'San*** Ta***',
@@ -115,11 +115,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** V** Leu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jus*** Swa****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sc*** Ga***',
@@ -143,7 +143,7 @@ const recentPurchasers = [
   },
   {
     name: 'Al** Yo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jona**** Pitc*****',
@@ -151,7 +151,7 @@ const recentPurchasers = [
   },
   {
     name: 'J** Pet***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'And**** Ot**',
@@ -159,7 +159,7 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Gra****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kat*** Ak***',
@@ -195,19 +195,19 @@ const recentPurchasers = [
   },
   {
     name: 'T** Wolfofb*******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Inve***** Cen***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ti** R**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Nel***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vi*** L**',
@@ -215,23 +215,23 @@ const recentPurchasers = [
   },
   {
     name: 'Sa** Ta**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa** Ta**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Li** Gr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'jo** ma***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ke*** Je**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Su*** Jeth****',
@@ -243,7 +243,7 @@ const recentPurchasers = [
   },
   {
     name: 'jo** ma***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mar*** Mittel******',
@@ -251,31 +251,31 @@ const recentPurchasers = [
   },
   {
     name: 'Ru** Val***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'leo**** tamb****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Thom****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Le***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Wal**** Sty***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'R** N Lit***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gor*** Holm*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ren*** Mada****',
@@ -303,11 +303,11 @@ const recentPurchasers = [
   },
   {
     name: 'Sky*** Cha***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Jo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jav*** Ber****',
@@ -315,7 +315,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ot** Dic****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Su*** ku*** Ba**',
@@ -323,11 +323,11 @@ const recentPurchasers = [
   },
   {
     name: 'Zac**** Men****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'St*** Giang*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'A** Nak****',
@@ -335,7 +335,7 @@ const recentPurchasers = [
   },
   {
     name: 'JOS*** GRAMM*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ka*** Kha***',
@@ -351,7 +351,7 @@ const recentPurchasers = [
   },
   {
     name: 'Li** Gib***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'R** Mir****',
@@ -363,7 +363,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** Pel***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Ru***',
@@ -383,23 +383,23 @@ const recentPurchasers = [
   },
   {
     name: 'Seba***** Me***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Is***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Eu*** Mou***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Shel**** Re***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Je** Vand*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kotha****** Vijaya*******',
@@ -407,11 +407,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ch** Dell*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tre**** Nor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'S** Con***',
@@ -419,7 +419,7 @@ const recentPurchasers = [
   },
   {
     name: 'Za** Jo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Eu*** Schn*****',
@@ -427,11 +427,11 @@ const recentPurchasers = [
   },
   {
     name: 'no** jim****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tif**** Kni***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tra*** Shep****',
@@ -443,7 +443,7 @@ const recentPurchasers = [
   },
   {
     name: 'Emi*** Bel****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Hars**** A C',
@@ -467,7 +467,7 @@ const recentPurchasers = [
   },
   {
     name: 'Co** Bord*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'te** purc****',
@@ -479,19 +479,19 @@ const recentPurchasers = [
   },
   {
     name: 'St*** Jaco****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Schi*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fr*** Musa*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'To** Sylv*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Art**** Klim****',
@@ -515,7 +515,7 @@ const recentPurchasers = [
   },
   {
     name: 'ja*** gib***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aris***** Bo**',
@@ -531,7 +531,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ob** Ro***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jer*** Wil***',
@@ -547,23 +547,23 @@ const recentPurchasers = [
   },
   {
     name: 'Je*** Hav***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Br*** Will****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Mill****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'LO** BUSH****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'MIL**** VILL*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tus*** Mah****',
@@ -571,11 +571,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Gapi****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Om*** Sy**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Sh***',
@@ -583,19 +583,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ron*** Cal****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'To** Tod***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mel*** Ca**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dus*** McCo*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'G Ku***',
@@ -615,15 +615,15 @@ const recentPurchasers = [
   },
   {
     name: 'Sha*** St***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'As*** Ru**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Nel***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ba*** Wh***',
@@ -655,7 +655,7 @@ const recentPurchasers = [
   },
   {
     name: 'Spe**** Ken***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ham*** Gil***',
@@ -691,11 +691,11 @@ const recentPurchasers = [
   },
   {
     name: 'Aus*** Ba**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Two*** .',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'حم** بی**',
@@ -707,15 +707,15 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Go**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Emma**** Spe***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Moha**** Jea***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Manj***** Si***',
@@ -727,7 +727,7 @@ const recentPurchasers = [
   },
   {
     name: 'Stu*** Shige*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'fr*** mend****',
@@ -739,11 +739,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ch*** Doug*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Ha***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Le** Jaco****',
@@ -751,7 +751,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** Boo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Joaq**** Man***',
@@ -759,15 +759,15 @@ const recentPurchasers = [
   },
   {
     name: 'No** Voi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'L** Wa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'to*** r**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Moha**** Ir*** Kh**',
@@ -775,11 +775,11 @@ const recentPurchasers = [
   },
   {
     name: 'Cha*** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** How***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Quí*** Fan***',
@@ -795,23 +795,23 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** Fl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nat*** Seldo******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Don*** Reyn****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ru*** Riv*** Clem**** J*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ur*** Sch****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Stä***',
@@ -819,15 +819,15 @@ const recentPurchasers = [
   },
   {
     name: 'HU*** V** TRU***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Al** Yelf****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bils***** Mar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'iL*** R Rex***',
@@ -843,7 +843,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bra**** Ba**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'M** We***',
@@ -851,7 +851,7 @@ const recentPurchasers = [
   },
   {
     name: 'Di*** Bra****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'F** Ya**',
@@ -863,7 +863,7 @@ const recentPurchasers = [
   },
   {
     name: 'Raf*** Fa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat*** Mon***',
@@ -875,11 +875,11 @@ const recentPurchasers = [
   },
   {
     name: 'Fr*** Wag***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bra**** Geo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Joa**** Ju**',
@@ -891,7 +891,7 @@ const recentPurchasers = [
   },
   {
     name: 'Je** Se***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ir*** Kh**',
@@ -923,11 +923,11 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** Bea***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Che**** Acke****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T** Anv****',
@@ -935,7 +935,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mon*** Mazzuc******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nay*** Rez***',
@@ -947,19 +947,19 @@ const recentPurchasers = [
   },
   {
     name: 'Os*** Mats*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vict**** Se***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** Kone*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Ts***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Art*** Ba***',
@@ -967,7 +967,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cyn**** Wi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ad** Edw****',
@@ -975,7 +975,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ant**** Geo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Flo**** Buhr****',
@@ -983,7 +983,7 @@ const recentPurchasers = [
   },
   {
     name: 'Os*** Mats*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'La*** Luk***',
@@ -995,11 +995,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** McCu*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Bull****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Fi**',
@@ -1007,11 +1007,11 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Per***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jus*** Sema****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ni*** Si***',
@@ -1019,11 +1019,11 @@ const recentPurchasers = [
   },
   {
     name: 'Don*** Le**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Alf**** Ar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An*** Na***',
@@ -1035,11 +1035,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Mi**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** Rod****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ca** Whit****',
@@ -1051,7 +1051,7 @@ const recentPurchasers = [
   },
   {
     name: 'DIMI***** MANORW******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'En*** Zul****',
@@ -1059,23 +1059,23 @@ const recentPurchasers = [
   },
   {
     name: 'gab**** boa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rus**** Han***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gr*** Su**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu** Guait*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** Ly**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Stép**** Lac****',
@@ -1087,15 +1087,15 @@ const recentPurchasers = [
   },
   {
     name: 'John***** Ech***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'eliz***** mun***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'St*** Gr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kac*** Ma***',
@@ -1107,15 +1107,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ke** Turn*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo*** Nik****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ch*** Eck***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu*** Moti*****',
@@ -1127,15 +1127,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Gor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** J* Gar*** I*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Wil**** Lau***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa*** Ste***',
@@ -1143,7 +1143,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jef**** S* C**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vri*** Di***',
@@ -1151,15 +1151,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Gu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Bur***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tr*** DeR***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Syl*** Westen******',
@@ -1171,7 +1171,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ron*** Wa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Edm*** Che***',
@@ -1183,7 +1183,7 @@ const recentPurchasers = [
   },
   {
     name: 'Day*** Igu**** Corr****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Iv** Pav***',
@@ -1195,7 +1195,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tay*** Gren****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'RE*** rem****',
@@ -1203,11 +1203,11 @@ const recentPurchasers = [
   },
   {
     name: 'Mat**** We**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sha**** Da***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vi*** Greed*****',
@@ -1223,11 +1223,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ant**** Bel****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sam*** Jos*** I**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Krish***** Chakr******',
@@ -1239,31 +1239,31 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Gue****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Za** We***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Br*** Ro**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kath**** Rei***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Pf***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** L*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Te*** Wil****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'AN*** MORC**** BEL***',
@@ -1271,7 +1271,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** Kn**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Col****',
@@ -1279,15 +1279,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ni** Me**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Cro***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mi** Fis***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Salv**** Del**** Fern*****',
@@ -1299,15 +1299,15 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** St***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** C**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bra**** Jac****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Budd***** P**',
@@ -1315,23 +1315,23 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** Litt****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ar*** Pa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Je** Kum***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ry** For***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jul*** Dua***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Raf*** Lo***',
@@ -1339,15 +1339,15 @@ const recentPurchasers = [
   },
   {
     name: 'Za** Cipr****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'R** Sm*** I*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'J** Sen****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mar*** Te***',
@@ -1355,11 +1355,11 @@ const recentPurchasers = [
   },
   {
     name: 'Arm**** Ela***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tr*** Cl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'cv*** d**',
@@ -1375,7 +1375,7 @@ const recentPurchasers = [
   },
   {
     name: 'TIMOTH******* ODON****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** L**',
@@ -1395,11 +1395,11 @@ const recentPurchasers = [
   },
   {
     name: 'Tim**** Hutch*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Ho**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T Gi**',
@@ -1407,7 +1407,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Gra****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste*** Lot****',
@@ -1419,19 +1419,19 @@ const recentPurchasers = [
   },
   {
     name: 'Bry*** Wal****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Br*** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** Ri***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sc*** Gra****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pas*** MART*****',
@@ -1439,7 +1439,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Rho****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Sung*****',
@@ -1455,11 +1455,11 @@ const recentPurchasers = [
   },
   {
     name: 'Nat*** Vro****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Meta****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ars*** A**',
@@ -1475,7 +1475,7 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Pete****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'sidd***** sha***',
@@ -1487,11 +1487,11 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** Sny***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ch*** Rooks*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ea*** Ah*** Bismil******* Sha***',
@@ -1499,7 +1499,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Si**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gou*** Hal***',
@@ -1511,11 +1511,11 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** She****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kry**** Da***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Rei***',
@@ -1531,11 +1531,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jer*** McDa****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fran***** Le***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'L** Nei***',
@@ -1551,19 +1551,19 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Pet***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Conce*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ray**** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kam**** Pu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mar*** Schmidt*******',
@@ -1571,19 +1571,19 @@ const recentPurchasers = [
   },
   {
     name: 'OKECHI****** OKA***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da** Mart****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Jeff****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Da***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ar** Hik*** Aci****',
@@ -1591,19 +1591,19 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Bea****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ale*** Belf****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Pa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ell*** Tip***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fla**** chaus******',
@@ -1615,7 +1615,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ell*** Tip***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fe*** Aci****',
@@ -1623,11 +1623,11 @@ const recentPurchasers = [
   },
   {
     name: 'Os*** Domi*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'H G',
@@ -1635,15 +1635,15 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Sive****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vict**** LaF****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'J* Schw****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sua*** Ah***',
@@ -1651,11 +1651,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jac**** Tas***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Br** Ba***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nor*** Cry***',
@@ -1663,11 +1663,11 @@ const recentPurchasers = [
   },
   {
     name: 'Dea*** Mad****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sam*** McDo****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ale**** Kel***',
@@ -1679,11 +1679,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ed*** Wh***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jer*** Gon***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fel*** Ka***',
@@ -1695,7 +1695,7 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Car****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kha*** Os***',
@@ -1703,7 +1703,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Ir**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pra*** Ku***',
@@ -1711,15 +1711,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ko** Sche****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'jenn**** ur***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pierr****** He***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Al** Jac***',
@@ -1739,19 +1739,19 @@ const recentPurchasers = [
   },
   {
     name: 'Kimb**** Yo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Osv**** Gar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pa** My**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Alex***** Rog***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** D**',
@@ -1759,7 +1759,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** OBe***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Álv**** Álv****',
@@ -1767,7 +1767,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** Haw****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lorr**** Bro****',
@@ -1779,19 +1779,19 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Agr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos**** Go***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Iv** Mil***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rod*** Hude****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mar**** Koor*****',
@@ -1799,27 +1799,27 @@ const recentPurchasers = [
   },
   {
     name: 'Wil*** Weath******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Edw*** Gla****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ken**** Pel***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cry*** T* Hay***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T* Fle****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tam*** Rod***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu*** Ma***',
@@ -1835,7 +1835,7 @@ const recentPurchasers = [
   },
   {
     name: 'Moi*** Conce*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Ma*** Bur**** Di***',
@@ -1847,7 +1847,7 @@ const recentPurchasers = [
   },
   {
     name: 'Rob*** Ly*** I*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'L** Mars****',
@@ -1855,15 +1855,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ste**** Doo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'DAVIND****** CHIN*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ang*** Ho**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Pa***',
@@ -1895,7 +1895,7 @@ const recentPurchasers = [
   },
   {
     name: 'An*** Ham***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An*** Vi*** Rampa*****',
@@ -1907,19 +1907,19 @@ const recentPurchasers = [
   },
   {
     name: 'Har*** Sl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob*** Man****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ed*** Ped****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Br*** Hew***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Ma*** Bur**** Di***',
@@ -1927,11 +1927,11 @@ const recentPurchasers = [
   },
   {
     name: 'Je** McS****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pat**** Bow***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Arn*** Pira****',
@@ -1939,7 +1939,7 @@ const recentPurchasers = [
   },
   {
     name: 'Guil**** Ez***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Iek**** Bla*** Bla***',
@@ -1947,11 +1947,11 @@ const recentPurchasers = [
   },
   {
     name: 'Gr** Tho***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mi** Dann****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Nwi***',
@@ -1963,7 +1963,7 @@ const recentPurchasers = [
   },
   {
     name: 'Br** Bar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'BRUN***** DUA***',
@@ -1979,7 +1979,7 @@ const recentPurchasers = [
   },
   {
     name: 'To** Sei****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chri***** Mor***',
@@ -1995,7 +1995,7 @@ const recentPurchasers = [
   },
   {
     name: 'Han*** Ma**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'As*** Mon***',
@@ -2007,11 +2007,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Re**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cl*** Ho***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'O R',
@@ -2031,7 +2031,7 @@ const recentPurchasers = [
   },
   {
     name: 'Lu** Ham****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'San**** Sha***',
@@ -2043,11 +2043,11 @@ const recentPurchasers = [
   },
   {
     name: 'Li*** Alva****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Leet**** Su***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An*** Rant****',
@@ -2063,7 +2063,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** Sch***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'B** Ste****',
@@ -2071,7 +2071,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Jaco****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob*** Cla***',
@@ -2079,7 +2079,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ty*** Al***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Leon**** Gi***',
@@ -2087,7 +2087,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Ams****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'San**** Jali**** Sap***',
@@ -2095,11 +2095,11 @@ const recentPurchasers = [
   },
   {
     name: 'Al** Hami****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ka*** Bl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'SOUND***** PRA*** SHA****',
@@ -2107,7 +2107,7 @@ const recentPurchasers = [
   },
   {
     name: 'ROB*** PH**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** Iva***',
@@ -2115,23 +2115,23 @@ const recentPurchasers = [
   },
   {
     name: 'Al*** Tay***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Salv**** Gonz****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jer*** Fr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mel**** Ver****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mel**** Ver****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sha*** Chamb*****',
@@ -2143,11 +2143,11 @@ const recentPurchasers = [
   },
   {
     name: 'Da** Gr**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Wen**** Kr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'So** Mi***',
@@ -2155,7 +2155,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ara**** Chandra*******',
@@ -2175,11 +2175,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jav*** Con***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'L** Mul****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pa*** Kuz****',
@@ -2187,27 +2187,27 @@ const recentPurchasers = [
   },
   {
     name: 'Je** Fleur*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bra**** Spi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jus*** Fa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Sc***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Prin****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jes**** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sidd***** Sem***',
@@ -2215,7 +2215,7 @@ const recentPurchasers = [
   },
   {
     name: 'And*** San***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'C* A*',
@@ -2227,11 +2227,11 @@ const recentPurchasers = [
   },
   {
     name: 'Agu*** Loz***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'vir**** Loz***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ra** Chou*****',
@@ -2239,7 +2239,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Ge**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ra*** Mit***',
@@ -2255,7 +2255,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ge** Mon***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bj*** Fran****',
@@ -2271,7 +2271,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bra**** Mil***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'S* Poub**** Subra******',
@@ -2279,11 +2279,11 @@ const recentPurchasers = [
   },
   {
     name: 'Dar*** Ryk***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Cu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jür*** Sch***',
@@ -2295,7 +2295,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** McG****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dar*** Ow**',
@@ -2315,11 +2315,11 @@ const recentPurchasers = [
   },
   {
     name: 'Des**** Mi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Em*** Sch****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Er** Wa**',
@@ -2331,15 +2331,15 @@ const recentPurchasers = [
   },
   {
     name: 'sam*** yo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mil**** For***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Os*** Sald****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'As** Chou*****',
@@ -2347,7 +2347,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jef**** Da***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Smel****',
@@ -2359,7 +2359,7 @@ const recentPurchasers = [
   },
   {
     name: 'sam*** yo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mi*** ol*** Ba** lask****',
@@ -2375,7 +2375,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bra**** Nab***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Men*** d* co***',
@@ -2383,11 +2383,11 @@ const recentPurchasers = [
   },
   {
     name: 'Tho*** Mar****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'He*** Jeno****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ric**** Br***',
@@ -2395,11 +2395,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** Niern******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'S Fra**** Be**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gou*** Hal***',
@@ -2411,7 +2411,7 @@ const recentPurchasers = [
   },
   {
     name: 'Dor**** For****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gre**** Kin****',
@@ -2419,15 +2419,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Niede******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aut*** To***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cl*** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An** Ch**',
@@ -2463,7 +2463,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mat**** Fel****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jan-**** Har***',
@@ -2471,11 +2471,11 @@ const recentPurchasers = [
   },
   {
     name: 'Tim**** Bel****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Kol***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kri**** Kol****',
@@ -2499,19 +2499,19 @@ const recentPurchasers = [
   },
   {
     name: 'C** For***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** O**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vict**** Wi**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'To*** Abra****',
@@ -2519,15 +2519,15 @@ const recentPurchasers = [
   },
   {
     name: 'WAL**** MCKN**** I**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nor*** Nov***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'To** McCl****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** Hoffe*****',
@@ -2543,15 +2543,15 @@ const recentPurchasers = [
   },
   {
     name: 'T** sull****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'D* Lis**** A Manz****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'E** Mon***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ale*** ro***',
@@ -2559,15 +2559,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ant**** Thur****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ke*** Castl******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ga** Fa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa*** Cri***',
@@ -2579,15 +2579,15 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Lama****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Ch***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Coo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cas*** St***',
@@ -2611,7 +2611,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ne** Hemp*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'JO** CANADASTE**********',
@@ -2647,7 +2647,7 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Dy**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Kru****',
@@ -2675,7 +2675,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Ren***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Emidj***** Sem***',
@@ -2683,7 +2683,7 @@ const recentPurchasers = [
   },
   {
     name: 'Don*** Tru****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'gur**** si***',
@@ -2695,7 +2695,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ch*** Kni***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tob*** Malh*****',
@@ -2703,15 +2703,15 @@ const recentPurchasers = [
   },
   {
     name: 'Dr** Bec***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** kard****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste*** La***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Lo***',
@@ -2723,7 +2723,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Sim***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ke** jun***',
@@ -2743,11 +2743,11 @@ const recentPurchasers = [
   },
   {
     name: 'Gil**** Hei****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** St***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'De*** Str****',
@@ -2759,7 +2759,7 @@ const recentPurchasers = [
   },
   {
     name: 'Kath**** V** d* Voo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mon*** Ku**',
@@ -2767,7 +2767,7 @@ const recentPurchasers = [
   },
   {
     name: 'Kle*** Vil***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mi** Ro**',
@@ -2783,11 +2783,11 @@ const recentPurchasers = [
   },
   {
     name: 'Pa*** Kap***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'R** Pe***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'car*** oj***',
@@ -2803,11 +2803,11 @@ const recentPurchasers = [
   },
   {
     name: 'Fa** V*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'De*** Good****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ibra**** Mug***',
@@ -2815,7 +2815,7 @@ const recentPurchasers = [
   },
   {
     name: 'Lau*** Ma**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** Da**',
@@ -2827,7 +2827,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bra**** Ams****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'SOUND***** PRA*** SHA****',
@@ -2839,11 +2839,11 @@ const recentPurchasers = [
   },
   {
     name: 'S K',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob*** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'VIC*** JIM**** SIREL******',
@@ -2851,7 +2851,7 @@ const recentPurchasers = [
   },
   {
     name: 'eliz***** zie****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** Cam***',
@@ -2859,7 +2859,7 @@ const recentPurchasers = [
   },
   {
     name: 'Phu*** Ngu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kar**** Thom****',
@@ -2879,7 +2879,7 @@ const recentPurchasers = [
   },
   {
     name: 'T** Ngu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Rol*** So***',
@@ -2887,7 +2887,7 @@ const recentPurchasers = [
   },
   {
     name: 'And*** Ka**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ke*** Sch****',
@@ -2895,11 +2895,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** Ha**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bry*** Gar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ar*** Paul*****',
@@ -2907,11 +2907,11 @@ const recentPurchasers = [
   },
   {
     name: 'Sco*** Mai***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ric**** Hes****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'vipu***** Go***',
@@ -2923,7 +2923,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Pon****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Lac****',
@@ -2931,15 +2931,15 @@ const recentPurchasers = [
   },
   {
     name: 'Cha**** Mi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sam*** Po**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** St***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tr** Pal***',
@@ -2947,7 +2947,7 @@ const recentPurchasers = [
   },
   {
     name: 'To** Shep****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Ho**',
@@ -2955,7 +2955,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja** Bar****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ste*** marr****',
@@ -2967,11 +2967,11 @@ const recentPurchasers = [
   },
   {
     name: 'LO*** PERRI*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Camp****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ry** Whea****',
@@ -2979,7 +2979,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Camp****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Phi**** Do***',
@@ -2987,7 +2987,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Jo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sv** Jõe****',
@@ -3007,11 +3007,11 @@ const recentPurchasers = [
   },
   {
     name: 'Lo*** Donn****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Mar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ch*** Ram***',
@@ -3019,7 +3019,7 @@ const recentPurchasers = [
   },
   {
     name: 'Spe**** Ch***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ju*** Came*****',
@@ -3031,19 +3031,19 @@ const recentPurchasers = [
   },
   {
     name: 'Gr** Ur***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Den*** Loug*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mon*** Cou****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'St*** Da**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Her**** Ahr***',
@@ -3059,7 +3059,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tr*** Eck***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ne** Sh**',
@@ -3067,7 +3067,7 @@ const recentPurchasers = [
   },
   {
     name: "Jam**** O'G****",
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Pe***',
@@ -3079,7 +3079,7 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Camp****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pa** Kitc*****',
@@ -3091,11 +3091,11 @@ const recentPurchasers = [
   },
   {
     name: 'T** Ngu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'JO** CANADA******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'B Kh**',
@@ -3103,7 +3103,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Liw****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Man*** Pra***',
@@ -3111,15 +3111,15 @@ const recentPurchasers = [
   },
   {
     name: 'To** McCl****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pe*** Wi**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'D* Wil***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Za** Do***',
@@ -3131,7 +3131,7 @@ const recentPurchasers = [
   },
   {
     name: 'De*** To**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Si*** whap****',
@@ -3139,7 +3139,7 @@ const recentPurchasers = [
   },
   {
     name: 'La*** Bache*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Eu*** Av***',
@@ -3147,7 +3147,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Ly**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Si*** Bo**',
@@ -3167,23 +3167,23 @@ const recentPurchasers = [
   },
   {
     name: 'jo** st***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ble**** Wa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Br*** Hea****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Laa*** Cra***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dar*** Ba***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fab*** Cu***',
@@ -3199,7 +3199,7 @@ const recentPurchasers = [
   },
   {
     name: 'Kar*** Buc****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cla*** Kley*****',
@@ -3207,7 +3207,7 @@ const recentPurchasers = [
   },
   {
     name: 'Io*** po***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dou**** Broo****',
@@ -3215,7 +3215,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ken*** Clam****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'La** Pant*****',
@@ -3231,7 +3231,7 @@ const recentPurchasers = [
   },
   {
     name: 'ALESS***** GRA***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'De*** Sch****',
@@ -3239,7 +3239,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ad** A**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'HEM**** KU*** GH***',
@@ -3251,23 +3251,23 @@ const recentPurchasers = [
   },
   {
     name: 'Att*** Hev***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ki** Ell****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Bec***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** La**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aa*** Char****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nic**** Fra*** Hid****',
@@ -3275,11 +3275,11 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** R**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jenn**** Far***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'B** Jan***',
@@ -3287,7 +3287,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Yu** Ka***',
@@ -3307,19 +3307,19 @@ const recentPurchasers = [
   },
   {
     name: 'Step***** Hat***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ho*** Kilk****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Kis****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ga** Mis***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tho*** Möl***',
@@ -3335,11 +3335,11 @@ const recentPurchasers = [
   },
   {
     name: 'La** Har***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Mac****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Agu**** Rum****',
@@ -3351,11 +3351,11 @@ const recentPurchasers = [
   },
   {
     name: 'Cam**** Neih*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'j** sch****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Math**** Ba***',
@@ -3375,7 +3375,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Shm*** Schn*****',
@@ -3383,19 +3383,19 @@ const recentPurchasers = [
   },
   {
     name: 'Chri***** Gor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ron*** St***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jan*** Hug***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Edw*** Roo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'X* Ch**',
@@ -3411,7 +3411,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** fern*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vin**** Mer****',
@@ -3423,7 +3423,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ka*** Culp*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'leon**** con****',
@@ -3443,7 +3443,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cha**** Matt****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Myu**** Kw**',
@@ -3459,19 +3459,19 @@ const recentPurchasers = [
   },
   {
     name: 'Z** vonH****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ad** Ba***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'GIB*** D* WASHIN*******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Ande****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'And**** Ha**',
@@ -3479,7 +3479,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cyn**** Tad***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'har*** spe****',
@@ -3487,7 +3487,7 @@ const recentPurchasers = [
   },
   {
     name: 'Han*** Mo**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Raff**** Li**',
@@ -3495,7 +3495,7 @@ const recentPurchasers = [
   },
   {
     name: 'She**** Be***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ju** Casa**** Gar***',
@@ -3507,7 +3507,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bra**** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'And**** Fr***',
@@ -3527,7 +3527,7 @@ const recentPurchasers = [
   },
   {
     name: 'Dal*** Re***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Al** Will****',
@@ -3539,15 +3539,15 @@ const recentPurchasers = [
   },
   {
     name: 'Che*** God***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aleks***** Pelli*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Wil**** Craw****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'gil*** m** nug****',
@@ -3555,7 +3555,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jes**** Con***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ode*** Sab****',
@@ -3575,7 +3575,7 @@ const recentPurchasers = [
   },
   {
     name: 'Al** Crut****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ju** Car*** So**',
@@ -3587,15 +3587,15 @@ const recentPurchasers = [
   },
   {
     name: 'We*** Ha***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dar**** Zura****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cr*** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'E T**',
@@ -3611,7 +3611,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Mil***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jona**** Bar****',
@@ -3619,11 +3619,11 @@ const recentPurchasers = [
   },
   {
     name: 'MICHI****** TIRTA*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tho*** Wack****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ra*** Gru****',
@@ -3639,7 +3639,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Faw****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Agu**** Rum****',
@@ -3647,7 +3647,7 @@ const recentPurchasers = [
   },
   {
     name: 'Qui**** Di***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'I Ha***',
@@ -3667,7 +3667,7 @@ const recentPurchasers = [
   },
   {
     name: 'Co** Nem****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Waller*******',
@@ -3683,15 +3683,15 @@ const recentPurchasers = [
   },
   {
     name: 'Oluwab****** Sob**** Am**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Mac****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Patr**** Camp****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sho*** Sh**',
@@ -3715,15 +3715,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ky*** Scha****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ra*** Fryd****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sha*** For****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Shun**** Ha**',
@@ -3739,7 +3739,7 @@ const recentPurchasers = [
   },
   {
     name: 'Gra*** Bre***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Te*** RU**',
@@ -3747,7 +3747,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Font****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gab**** Cr**',
@@ -3755,7 +3755,7 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Mor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'D** Ng***',
@@ -3799,7 +3799,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ti** Wil****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Hufto******',
@@ -3811,7 +3811,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sylv**** Ch***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo*** Wa***',
@@ -3835,7 +3835,7 @@ const recentPurchasers = [
   },
   {
     name: 'CIPRIA****** ILLIA******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'De** Tsa****',
@@ -3867,11 +3867,11 @@ const recentPurchasers = [
   },
   {
     name: 'Tho*** Be**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'D** N**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bre*** Mal****',
@@ -3879,11 +3879,11 @@ const recentPurchasers = [
   },
   {
     name: 'Wes*** Brus****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Pat****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mau*** Carn****',
@@ -3899,7 +3899,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ta*** Bark*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Eo** McN****',
@@ -3911,7 +3911,7 @@ const recentPurchasers = [
   },
   {
     name: 'Om** Na***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ari*** prat****',
@@ -3927,7 +3927,7 @@ const recentPurchasers = [
   },
   {
     name: 'Rod**** Vict****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Mie***',
@@ -3939,15 +3939,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ka*** Noo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gw** He***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'B* Vi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Bela*****',
@@ -3979,7 +3979,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ka*** Pa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'KAREA***** EUR**** MOH****',
@@ -3987,7 +3987,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Pai****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cos*** Georg*****',
@@ -4003,23 +4003,23 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Mur***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tim**** Qu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pe** Abo****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ger*** Jim****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ji*** Ch**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Al** Du***',
@@ -4063,7 +4063,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cha*** F**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'sriv***** go**',
@@ -4071,7 +4071,7 @@ const recentPurchasers = [
   },
   {
     name: 'He*** Lo**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Az*** Al**',
@@ -4083,7 +4083,7 @@ const recentPurchasers = [
   },
   {
     name: 'Alex***** Neu****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ser*** Kono*****',
@@ -4123,7 +4123,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Twi****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bo*** Ilie****',
@@ -4139,7 +4139,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Pitt*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Al** Cad****',
@@ -4147,7 +4147,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma*** Wal****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sidd**** Nagab******',
@@ -4155,7 +4155,7 @@ const recentPurchasers = [
   },
   {
     name: 'PRIY**** RE*** KETHAILA********',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rac*** Hend*****',
@@ -4175,11 +4175,11 @@ const recentPurchasers = [
   },
   {
     name: 'Le** Maye*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'MINDIACH******** HS***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'L** Kre***',
@@ -4187,7 +4187,7 @@ const recentPurchasers = [
   },
   {
     name: 'I** Jac****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ry** Ant****',
@@ -4207,7 +4207,7 @@ const recentPurchasers = [
   },
   {
     name: 'Gab**** Mor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Szp****',
@@ -4215,15 +4215,15 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Ge***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bra**** Kers****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cry**** Sch****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mar*** Fra***',
@@ -4239,31 +4239,31 @@ const recentPurchasers = [
   },
   {
     name: 'Ku** Od***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bra**** Hil****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Atk***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ke*** Posi****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'S** Civi*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Wil**** Rad****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'De*** Ig**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** v** d** Do**',
@@ -4283,7 +4283,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ch** Somer*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Le**',
@@ -4291,7 +4291,7 @@ const recentPurchasers = [
   },
   {
     name: 'Car*** Pau****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Sal**** Gra***',
@@ -4315,19 +4315,19 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Eil***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'su*** pete****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Er** Men****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Ra**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Li*** Ste***',
@@ -4339,11 +4339,11 @@ const recentPurchasers = [
   },
   {
     name: 'Lau*** Lyf***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An** Gil****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Chr***',
@@ -4355,7 +4355,7 @@ const recentPurchasers = [
   },
   {
     name: 'El*** Cam***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nev**** A**',
@@ -4363,7 +4363,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Kos****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** Bres*****',
@@ -4383,7 +4383,7 @@ const recentPurchasers = [
   },
   {
     name: 'An*** Dille******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'P Khu****',
@@ -4403,7 +4403,7 @@ const recentPurchasers = [
   },
   {
     name: 'J** Ar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mat**** Au***',
@@ -4411,7 +4411,7 @@ const recentPurchasers = [
   },
   {
     name: 'J** Me***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ra** Nau****',
@@ -4439,7 +4439,7 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Po**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pi*** Wasil*****',
@@ -4451,11 +4451,11 @@ const recentPurchasers = [
   },
   {
     name: 'Da** Yat***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da** Yat***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'And*** Ri**',
@@ -4479,11 +4479,11 @@ const recentPurchasers = [
   },
   {
     name: 'Edw*** Peko****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Mow***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: '于* 彭',
@@ -4495,11 +4495,11 @@ const recentPurchasers = [
   },
   {
     name: 'Li*** As***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Bas***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sus*** Isa*** Pes**** d* Alm****',
@@ -4519,7 +4519,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Jo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Alej***** San**** Lo**',
@@ -4535,7 +4535,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ad** Ada****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cr*** New****',
@@ -4547,11 +4547,11 @@ const recentPurchasers = [
   },
   {
     name: 'br** ut***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'St*** Bax***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Ir***',
@@ -4559,7 +4559,7 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Haz****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Miri**** Bh*** Te**',
@@ -4567,7 +4567,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tho*** Ber****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fran***** Kul****',
@@ -4587,7 +4587,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Pe*** Cas***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Abhi**** Pattan*******',
@@ -4607,11 +4607,11 @@ const recentPurchasers = [
   },
   {
     name: 'Gr** Bere****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ni*** Mur****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'AAL*** AWASTH*******',
@@ -4619,7 +4619,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ni*** Mur****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ka*** How***',
@@ -4627,11 +4627,11 @@ const recentPurchasers = [
   },
   {
     name: 'Tr** Rob****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bra**** Hen***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'As*** Mon***',
@@ -4655,7 +4655,7 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Fee***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ashf**** Ma***',
@@ -4675,7 +4675,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cur**** Resi****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Leon**** Car****',
@@ -4703,7 +4703,7 @@ const recentPurchasers = [
   },
   {
     name: 'DAVIND****** GEL***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Ho**',
@@ -4719,7 +4719,7 @@ const recentPurchasers = [
   },
   {
     name: 'A** Vivi****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ri** He**',
@@ -4755,7 +4755,7 @@ const recentPurchasers = [
   },
   {
     name: 'Kar*** Dah****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nic**** Lau***',
@@ -4775,7 +4775,7 @@ const recentPurchasers = [
   },
   {
     name: 'To*** Gonz****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'P** Ilv****',
@@ -4783,7 +4783,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Sc***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bha**** M',
@@ -4795,7 +4795,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ran**** Par***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pras**** Ku***',
@@ -4803,7 +4803,7 @@ const recentPurchasers = [
   },
   {
     name: 'Em*** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Max*** VERGNAU********',
@@ -4819,7 +4819,7 @@ const recentPurchasers = [
   },
   {
     name: 'O** Ta***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Han*** Le***',
@@ -4827,7 +4827,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Sow***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lud**** v** Mie***',
@@ -4835,11 +4835,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ji** Bis***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nel*** Br**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'I** Paul*****',
@@ -4851,7 +4851,7 @@ const recentPurchasers = [
   },
   {
     name: 'Nic*** Will****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** V** Z**',
@@ -4859,7 +4859,7 @@ const recentPurchasers = [
   },
   {
     name: 'Hu** Tor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'vi*** cla****',
@@ -4867,7 +4867,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Brum****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Amar**** Ku***',
@@ -4923,7 +4923,7 @@ const recentPurchasers = [
   },
   {
     name: 'PA*** ANG***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Nat***',
@@ -4935,11 +4935,11 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Hin***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cu** Szym*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'So** Ku*** Upad****',
@@ -4951,7 +4951,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pat**** Pet****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'And**** Anh***',
@@ -4967,19 +4967,19 @@ const recentPurchasers = [
   },
   {
     name: 'B* Am**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Kue****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ho*** Lu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'On** Cre***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An*** Cec****',
@@ -4987,7 +4987,7 @@ const recentPurchasers = [
   },
   {
     name: 'M** Bard****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Nay***',
@@ -5007,7 +5007,7 @@ const recentPurchasers = [
   },
   {
     name: 'Dus*** Virg****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob*** Med***',
@@ -5023,7 +5023,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** Ben***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tan**** ya***',
@@ -5055,7 +5055,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pat**** Cur****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ima*** Is***',
@@ -5079,7 +5079,7 @@ const recentPurchasers = [
   },
   {
     name: 'I** Ga***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ga** Bris****',
@@ -5175,7 +5175,7 @@ const recentPurchasers = [
   },
   {
     name: 'Wes*** Caste******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Os*** Ab** fa***',
@@ -5215,7 +5215,7 @@ const recentPurchasers = [
   },
   {
     name: 'KY** LEAS**** EUROP*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu** Cha****',
@@ -5223,7 +5223,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** Ai***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ab** Pa***',
@@ -5235,7 +5235,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bib*** Shre****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Roon****',
@@ -5247,11 +5247,11 @@ const recentPurchasers = [
   },
   {
     name: 'Kel*** Go***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'PA*** ANG***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'At** Me***',
@@ -5275,7 +5275,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pe*** Sta****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Am** Pat***',
@@ -5287,7 +5287,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Fos***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ch*** Will****',
@@ -5295,7 +5295,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Mar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa** Ma***',
@@ -5307,7 +5307,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Si***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'N G',
@@ -5343,7 +5343,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ant**** Hor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ASH*** KAR****',
@@ -5375,7 +5375,7 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Char****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ka** Jac***',
@@ -5399,7 +5399,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ky** Mcco****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'gugy**** tghd*****',
@@ -5423,7 +5423,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Dr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aj** Pat***',
@@ -5455,7 +5455,7 @@ const recentPurchasers = [
   },
   {
     name: 'Lu*** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dhi*** Jos***',
@@ -5499,7 +5499,7 @@ const recentPurchasers = [
   },
   {
     name: 'Rob*** Ebe***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Af*** Im**',
@@ -5599,7 +5599,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ani*** Eba***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'DIMI***** Rym***',
@@ -5631,7 +5631,7 @@ const recentPurchasers = [
   },
   {
     name: 'yli*** ru** rd6***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'De*** Balach******',
@@ -5659,11 +5659,11 @@ const recentPurchasers = [
   },
   {
     name: 'J** Jac****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'mar**** hoc****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pri*** R** Ve***',
@@ -5707,7 +5707,7 @@ const recentPurchasers = [
   },
   {
     name: 'Co** Phe***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Avi**** Jo***',
@@ -5735,7 +5735,7 @@ const recentPurchasers = [
   },
   {
     name: 'fr*** kwa****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dmi*** Zer***',
@@ -5743,7 +5743,7 @@ const recentPurchasers = [
   },
   {
     name: 'Eve*** Szei*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ad** S',
@@ -5751,7 +5751,7 @@ const recentPurchasers = [
   },
   {
     name: 'G** Abb***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cris**** Mess*****',
@@ -5771,11 +5771,11 @@ const recentPurchasers = [
   },
   {
     name: 'And*** Beje****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rod**** Sal****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jer*** Sch****',
@@ -5783,11 +5783,11 @@ const recentPurchasers = [
   },
   {
     name: 'Zar*** Wh***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tho*** Sea***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'VIG**** P',
@@ -5815,7 +5815,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chri***** Audr****',
@@ -5827,7 +5827,7 @@ const recentPurchasers = [
   },
   {
     name: 'AN*** AQUI*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ahes***** Mu*** Job***',
@@ -5859,7 +5859,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Hins*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Adn**** Jaig*****',
@@ -5867,15 +5867,15 @@ const recentPurchasers = [
   },
   {
     name: 'Asad***** Sy**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ka** Eann****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ch*** Edmou*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** An***',
@@ -5887,19 +5887,19 @@ const recentPurchasers = [
   },
   {
     name: 'Has**** Mol***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Giar****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Se** Wal***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Ea***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'g z',
@@ -5907,11 +5907,11 @@ const recentPurchasers = [
   },
   {
     name: 'Gan*** Mur***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ron*** Mos***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sha**** M*',
@@ -5919,11 +5919,11 @@ const recentPurchasers = [
   },
   {
     name: 'Cur**** Resi****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'L** Obl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Hel****',
@@ -5935,7 +5935,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cath**** Ban***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T** Wal***',
@@ -6003,15 +6003,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ty*** Fete****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ty*** Fete****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Emma**** Udo****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** Plum*****',
@@ -6031,7 +6031,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Delve*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'VA*** GU***',
@@ -6043,7 +6043,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Bl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ka*** Pa***',
@@ -6051,11 +6051,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Fa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Bilo****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kle*** Fa***',
@@ -6071,7 +6071,7 @@ const recentPurchasers = [
   },
   {
     name: 'je** sta****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'G B Ra***',
@@ -6095,7 +6095,7 @@ const recentPurchasers = [
   },
   {
     name: 'W Sc*** Da***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Hen**** Ku***',
@@ -6119,7 +6119,7 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Mad***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chai***** Re*** S',
@@ -6127,7 +6127,7 @@ const recentPurchasers = [
   },
   {
     name: 'Zac**** Hersch******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ad** Ko**',
@@ -6135,7 +6135,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Por***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mu*** Si***',
@@ -6163,7 +6163,7 @@ const recentPurchasers = [
   },
   {
     name: '1** 3**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tho*** Mcta****',
@@ -6183,7 +6183,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Jac****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'So** Ku***',
@@ -6211,7 +6211,7 @@ const recentPurchasers = [
   },
   {
     name: 'Rob*** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Kh** Ton****',
@@ -6251,7 +6251,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ka*** Bor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'You*** Geo****',
@@ -6263,7 +6263,7 @@ const recentPurchasers = [
   },
   {
     name: 'You*** Alq****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'A R',
@@ -6283,15 +6283,15 @@ const recentPurchasers = [
   },
   {
     name: 'Pet*** Del***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pet*** Del***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob*** Vin*** J*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Wal*** Mag***',
@@ -6299,11 +6299,11 @@ const recentPurchasers = [
   },
   {
     name: 'Des*** Mad****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'de** sieg*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ism*** Sul****',
@@ -6311,11 +6311,11 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Gu***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Co** Shep****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Thor**** Hirschler**********',
@@ -6323,7 +6323,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Parr****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Alex**** Tod***',
@@ -6379,7 +6379,7 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** Per***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gian***** Con****',
@@ -6387,7 +6387,7 @@ const recentPurchasers = [
   },
   {
     name: 'Do*** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jona**** McAll*****',
@@ -6431,7 +6431,7 @@ const recentPurchasers = [
   },
   {
     name: 'An** We**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bo*** Vasil*****',
@@ -6455,15 +6455,15 @@ const recentPurchasers = [
   },
   {
     name: 'RICHI***** D**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'HEC*** ER***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chas**** Merr****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa*** Du***',
@@ -6471,7 +6471,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Ro**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Es*** Ind***',
@@ -6487,11 +6487,11 @@ const recentPurchasers = [
   },
   {
     name: 'We*** Goo****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'An** We**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pa*** S',
@@ -6511,11 +6511,11 @@ const recentPurchasers = [
   },
   {
     name: 'Bra**** Coo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mil*** Hun***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sh*** Cry***',
@@ -6523,7 +6523,7 @@ const recentPurchasers = [
   },
   {
     name: 'Nath***** Sm***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chri***** Br**',
@@ -6531,11 +6531,11 @@ const recentPurchasers = [
   },
   {
     name: 'Lu** g Dí** Rodr*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mo*** ri**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ke*** T**',
@@ -6563,7 +6563,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Bre****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Punda***** Bh**',
@@ -6579,7 +6579,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jul*** Ea***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T** Ba***',
@@ -6587,7 +6587,7 @@ const recentPurchasers = [
   },
   {
     name: 'Caus**** Can***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Slaw**** Se***',
@@ -6611,7 +6611,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jona**** Gje****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'San**** Nan***',
@@ -6631,11 +6631,11 @@ const recentPurchasers = [
   },
   {
     name: 'Nic*** Else*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'M** H**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chrys****** He***',
@@ -6651,7 +6651,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tan*** He***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ang*** Barse******',
@@ -6711,7 +6711,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sa*** Dieme-******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'LAS*** SPO***',
@@ -6719,7 +6719,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tho*** Ba***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Iv** Ha***',
@@ -6751,7 +6751,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ch*** Penni*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'RAPHIYUG******** SHERFUG********',
@@ -6759,7 +6759,7 @@ const recentPurchasers = [
   },
   {
     name: 'Hu** Yo** W**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'kir*** bar****',
@@ -6767,7 +6767,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cha**** OBr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tan*** Grif*****',
@@ -6787,11 +6787,11 @@ const recentPurchasers = [
   },
   {
     name: 'Do*** Kohr****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Na** Al***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Si*** Col****',
@@ -6803,7 +6803,7 @@ const recentPurchasers = [
   },
   {
     name: 'Le*** Tav****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'DANIR****** PE***',
@@ -6827,11 +6827,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jona**** Sa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Car*** Ort***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jiq**** Q*',
@@ -6847,7 +6847,7 @@ const recentPurchasers = [
   },
   {
     name: 'Yu** L**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Lumi*****',
@@ -6867,7 +6867,7 @@ const recentPurchasers = [
   },
   {
     name: 'AiB*** Shin*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jona**** Cunl****',
@@ -6907,7 +6907,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Rob****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Wal***',
@@ -6919,11 +6919,11 @@ const recentPurchasers = [
   },
   {
     name: 'Stu*** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Adoni****** Da***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gre*** Ha** Scho****',
@@ -6955,11 +6955,11 @@ const recentPurchasers = [
   },
   {
     name: 'Lal*** Mendi*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tom*** Nor***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'R** Kris****',
@@ -6995,7 +6995,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ka*** Cub****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Phil****',
@@ -7011,7 +7011,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ste**** Kenn****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'P Si***',
@@ -7027,7 +7027,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ga** Sh**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Äng****',
@@ -7035,7 +7035,7 @@ const recentPurchasers = [
   },
   {
     name: 'Se** Sa***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Anu*** Gro***',
@@ -7047,7 +7047,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ken**** Bo**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa*** Hee****',
@@ -7063,7 +7063,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Con***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Selva***** G',
@@ -7071,7 +7071,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ab** Go*** Is**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Avi*** Maju****',
@@ -7079,7 +7079,7 @@ const recentPurchasers = [
   },
   {
     name: 'CHINA***** POL***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ste**** pa***',
@@ -7087,11 +7087,11 @@ const recentPurchasers = [
   },
   {
     name: 'Er** Mi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Man**** Och****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Am** Si***',
@@ -7119,11 +7119,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ste**** Dacq*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ron*** St***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rol*** Fej***',
@@ -7167,7 +7167,7 @@ const recentPurchasers = [
   },
   {
     name: 'Nat*** Kie****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Sach****',
@@ -7183,7 +7183,7 @@ const recentPurchasers = [
   },
   {
     name: 'fra**** Pin***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pa** Sm***',
@@ -7215,7 +7215,7 @@ const recentPurchasers = [
   },
   {
     name: 'Nik*** Lakka*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rh** Bur***',
@@ -7223,7 +7223,7 @@ const recentPurchasers = [
   },
   {
     name: 'JOS*** ELLIND******',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'To*** E* ta***',
@@ -7239,7 +7239,7 @@ const recentPurchasers = [
   },
   {
     name: 'Nat*** Wi***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Canta*****',
@@ -7267,7 +7267,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Cam***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ju** Car*** Gar***',
@@ -7327,7 +7327,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ak*** Sh**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ab** Ll**',
@@ -7367,7 +7367,7 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** En*** J*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Yan*** Co***',
@@ -7387,7 +7387,7 @@ const recentPurchasers = [
   },
   {
     name: 'La*** J Bas***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cry*** Rene****',
@@ -7427,11 +7427,11 @@ const recentPurchasers = [
   },
   {
     name: 'Spe**** Mitc****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fr*** Bentk*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lug*** war****',
@@ -7439,7 +7439,7 @@ const recentPurchasers = [
   },
   {
     name: 'Vin**** Nguye*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pat**** Por***',
@@ -7451,7 +7451,7 @@ const recentPurchasers = [
   },
   {
     name: 'Re** Esca***** J*',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Job**** Joya****',
@@ -7463,7 +7463,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Bre****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pe*** Ske****',
@@ -7487,7 +7487,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tre**** Embe****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Glo*** Sal****',
@@ -7511,11 +7511,11 @@ const recentPurchasers = [
   },
   {
     name: 'Lu** M* Nie***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Dan****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jo** Fos***',
@@ -7523,7 +7523,7 @@ const recentPurchasers = [
   },
   {
     name: 'And*** Tay***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Piy*** Sa***',
@@ -7531,7 +7531,7 @@ const recentPurchasers = [
   },
   {
     name: 'Guil***** Ce***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dy** La*** Afo***',
@@ -7547,7 +7547,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Bag****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tre*** Nu***',
@@ -7591,11 +7591,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jenn**** Sokol*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Da*** Mitc****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'RASHM***** JE**',
@@ -7631,7 +7631,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ca*** Cl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'PRAS**** KU***',
@@ -7647,15 +7647,15 @@ const recentPurchasers = [
   },
   {
     name: 'De*** Lesn*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'cha**** an** ku*** da**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Edw*** Co**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mic**** Minai*****',
@@ -7671,11 +7671,11 @@ const recentPurchasers = [
   },
   {
     name: 'Er** Cas***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'se** helg****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Har****',
@@ -7687,7 +7687,7 @@ const recentPurchasers = [
   },
   {
     name: 'Har*** Lo**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ph** Macg*****',
@@ -7695,11 +7695,11 @@ const recentPurchasers = [
   },
   {
     name: 'Gr*** Ev***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dil*** Cau***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ric**** McCo****',
@@ -7711,7 +7711,7 @@ const recentPurchasers = [
   },
   {
     name: 'R** Ku***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Er*** Ali****',
@@ -7735,7 +7735,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** Tow***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Phil**** Seg***',
@@ -7751,11 +7751,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Wal***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chris****** Ther****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Hita**** Nis****',
@@ -7775,7 +7775,7 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** For****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'N Tesfa******',
@@ -7795,7 +7795,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Sh***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ja*** Ra***',
@@ -7819,7 +7819,7 @@ const recentPurchasers = [
   },
   {
     name: 'Yur*** Che***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Joh*** v** d** Be**',
@@ -7827,7 +7827,7 @@ const recentPurchasers = [
   },
   {
     name: 'Kja*** Ri***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vin**** Rie****',
@@ -7843,15 +7843,15 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Gar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jus*** Lud****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'SHI**** Has****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ad** Lo***',
@@ -7903,7 +7903,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ron*** Ha**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'da*** her*** dro***',
@@ -7919,7 +7919,7 @@ const recentPurchasers = [
   },
   {
     name: 'Sou**** Kar***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pra*** V**',
@@ -7935,7 +7935,7 @@ const recentPurchasers = [
   },
   {
     name: 'Chri***** Bat****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lawr**** Hul****',
@@ -7955,7 +7955,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ky** Jand****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ste**** Rot****',
@@ -7963,7 +7963,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Cha****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tor**** Prei*****',
@@ -7971,7 +7971,7 @@ const recentPurchasers = [
   },
   {
     name: 'Vik*** Ran****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob****',
@@ -7987,11 +7987,11 @@ const recentPurchasers = [
   },
   {
     name: 'Qui**** Sh***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'john***** oli***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'gabr**** ala***',
@@ -7999,7 +7999,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Jew***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'OGUN**** PE*** OLUWA***** BRITAI*******',
@@ -8023,7 +8023,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Cr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Mat****',
@@ -8035,11 +8035,11 @@ const recentPurchasers = [
   },
   {
     name: 'JO** TE**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cha*** Thom****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Yas**** Mih****',
@@ -8067,15 +8067,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ava*** Impe****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Fr** Par***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Domi**** Sud****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ty*** McL***',
@@ -8095,11 +8095,11 @@ const recentPurchasers = [
   },
   {
     name: 'Sam**** Pho***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Cris**** Ruva*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ra*** sd***',
@@ -8107,7 +8107,7 @@ const recentPurchasers = [
   },
   {
     name: 'Al*** VanC*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Aus****',
@@ -8135,7 +8135,7 @@ const recentPurchasers = [
   },
   {
     name: 'sd*** sd***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Able**** Ku***',
@@ -8143,7 +8143,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mars**** Mat****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ser*** Sarto*****',
@@ -8203,7 +8203,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cry**** Ha***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'SACHIN****** JAI****',
@@ -8223,7 +8223,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Hof****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tho*** Pete****',
@@ -8239,7 +8239,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** N Bis****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Chandir******** J M',
@@ -8291,11 +8291,11 @@ const recentPurchasers = [
   },
   {
     name: 'Fr*** Goer*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'for*** bra***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Alex***** PI***',
@@ -8315,7 +8315,7 @@ const recentPurchasers = [
   },
   {
     name: 'Cha**** Car****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nee*** Mak****',
@@ -8355,7 +8355,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ch** Kimm****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Je*** Esqu****',
@@ -8543,7 +8543,7 @@ const recentPurchasers = [
   },
   {
     name: 'Fra**** Ha***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'dan*** cul***',
@@ -8623,11 +8623,11 @@ const recentPurchasers = [
   },
   {
     name: 'Ca** Pete****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'al** bec***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** R**',
@@ -8643,7 +8643,7 @@ const recentPurchasers = [
   },
   {
     name: 'Haile****** Kass****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'K** X*',
@@ -8675,11 +8675,11 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Weat*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T** Do***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'AJIT***** Dagga*****',
@@ -8851,7 +8851,7 @@ const recentPurchasers = [
   },
   {
     name: 'Wen**** Bal***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Raje**** Ku***',
@@ -8863,11 +8863,11 @@ const recentPurchasers = [
   },
   {
     name: 'Eliz***** As***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Eli*** As***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Be*** Inve****',
@@ -8911,7 +8911,7 @@ const recentPurchasers = [
   },
   {
     name: 'Er** Schee*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Zhi*** Yu***',
@@ -8919,11 +8919,11 @@ const recentPurchasers = [
   },
   {
     name: 'Z Ha***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'T** Wood****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'ew** we**',
@@ -8983,7 +8983,7 @@ const recentPurchasers = [
   },
   {
     name: 'Bre**** Ro***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gra*** Kras****',
@@ -8995,7 +8995,7 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** Call****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'GOPINDIAA********** THAILANDANI***********',
@@ -9003,7 +9003,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mat**** Beu****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu** Che****',
@@ -9011,7 +9011,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ant**** Est****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Krzy***** Gend****',
@@ -9019,11 +9019,11 @@ const recentPurchasers = [
   },
   {
     name: 'B** Co***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nic**** Will****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ompr***** Guru****',
@@ -9035,7 +9035,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mar*** Pe***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jef**** D Bl***',
@@ -9059,7 +9059,7 @@ const recentPurchasers = [
   },
   {
     name: 'Al** Yelf****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'RABI**** MUKHERJ******* EUR***',
@@ -9067,7 +9067,7 @@ const recentPurchasers = [
   },
   {
     name: 'kh*** ki**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Rob*** Hrec****',
@@ -9087,11 +9087,11 @@ const recentPurchasers = [
   },
   {
     name: 'Viach***** Skry****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ak*** J**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Onl*** Kan**** Y*',
@@ -9099,15 +9099,15 @@ const recentPurchasers = [
   },
   {
     name: 'Dy*** Elc****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Bla*** Kl***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Jos*** Joh****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Vikt**** Peter*****',
@@ -9115,7 +9115,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** Lan***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'As*** Gu***',
@@ -9123,11 +9123,11 @@ const recentPurchasers = [
   },
   {
     name: 'Al*** Ni***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu** Br***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Nik**** Ge**',
@@ -9147,7 +9147,7 @@ const recentPurchasers = [
   },
   {
     name: 'Er*** Gr***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma*** Cate****',
@@ -9155,7 +9155,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ch*** Parm*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Suh*** Gan***',
@@ -9191,7 +9191,7 @@ const recentPurchasers = [
   },
   {
     name: 'je*** wri***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'gow**** k',
@@ -9223,7 +9223,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jona**** win****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'DAR**** SHETH******',
@@ -9259,7 +9259,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ha** Bal***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tab*** Per****',
@@ -9283,7 +9283,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ha*** Abuk*****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pra**** Pra***',
@@ -9335,7 +9335,7 @@ const recentPurchasers = [
   },
   {
     name: 'san**** rob***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Pra*** Agr****',
@@ -9343,15 +9343,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ch*** Gros****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aus*** Wa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Aus*** Wa**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tho*** Ho***',
@@ -9359,7 +9359,7 @@ const recentPurchasers = [
   },
   {
     name: 'Emma**** Joh****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Gr** Seg***',
@@ -9379,7 +9379,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ro*** Aga****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Say*** Sat****',
@@ -9391,11 +9391,11 @@ const recentPurchasers = [
   },
   {
     name: 'Er** Wal****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Aga****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mad*** Goe***',
@@ -9407,11 +9407,11 @@ const recentPurchasers = [
   },
   {
     name: 'te** te**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Aga****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'M** Zah***',
@@ -9423,7 +9423,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ro*** Aga****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ro*** Aga****',
@@ -9455,7 +9455,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Loo***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Mauli****** Pan****',
@@ -9467,7 +9467,7 @@ const recentPurchasers = [
   },
   {
     name: 'se*** ja*** gho****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'adr*** grocz*****',
@@ -9483,15 +9483,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Met****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Ma** Str****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Sa*** Aseb****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'asd*** as***',
@@ -9507,7 +9507,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ke** Phil****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: '',
@@ -9519,7 +9519,7 @@ const recentPurchasers = [
   },
   {
     name: 'GU*** Ale*** We***',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Dan*** Baran*****',
@@ -9567,7 +9567,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Ro**',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Tom*** Zy***',
@@ -9583,7 +9583,7 @@ const recentPurchasers = [
   },
   {
     name: 'Je** Goo****',
-    location: 'US'
+    location: 'USA'
   },
   {
     name: 'Lu** Wat***',
