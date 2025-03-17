@@ -1,7 +1,5 @@
 import type { APIRoute } from 'astro';
 
-const SECRET_TOKEN = import.meta.env.SECRET_TOKEN;
-
 const recentPurchasers = [
   {
     name: 'SAN*** JA***',
@@ -9602,22 +9600,24 @@ const recentPurchasers = [
 ];
 
 export const get: APIRoute = async ({ request }) => {
-  const url = new URL(request.url);
-  const token = url.searchParams.get('token');
-
-  // Validate the token.
-  if (token !== SECRET_TOKEN) {
-    return new Response('Forbidden', { status: 403 });
+  // Handle CORS preflight
+  if (request.method === 'OPTIONS') {
+    return new Response(null, {
+      status: 204,
+      headers: {
+        'Access-Control-Allow-Origin': '*',
+        'Access-Control-Allow-Methods': 'GET,OPTIONS',
+        'Access-Control-Allow-Headers': 'Content-Type'
+      }
+    });
   }
 
-  // Shuffle array using Fisher-Yates algorithm.
+  // Shuffle the array using the Fisher-Yates algorithm.
   const shuffled = recentPurchasers.slice();
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-
-  // Return first 10 elements.
   const shuffledData = shuffled.slice(0, 10);
 
   return new Response(JSON.stringify(shuffledData), {
@@ -9625,7 +9625,9 @@ export const get: APIRoute = async ({ request }) => {
     headers: {
       'Content-Type': 'application/json',
       'Cache-Control': 'no-cache, no-store, must-revalidate',
-      'X-Robots-Tag': 'noindex, nofollow' // Prevent indexing by search engines.
+      'X-Robots-Tag': 'noindex, nofollow',
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Methods': 'GET,OPTIONS'
     }
   });
 };

@@ -18,6 +18,18 @@ const coverTemplates = [
 ];
 
 const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
+
+let purchaserData = [];
+try {
+  // Use Astro.site if defined; otherwise, fallback to localhost.
+  const siteUrl = Astro.site || 'http://localhost:3000';
+  const apiUrl = new URL('/api/purchasers.json', siteUrl).href;
+  const response = await fetch(apiUrl);
+  purchaserData = await response.json();
+} catch (error) {
+  console.error('Error fetching purchaser data:', error);
+  purchaserData = [];
+}
 ---
 
 <div id="purchase-notification" class="purchase-notification">
@@ -38,22 +50,16 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
     displayDuration,
     x1Templates,
     coverTemplates,
-    desktopIntervals
+    desktopIntervals,
+    purchaserData
   }}
 >
   let desktopIntervalIndex = 0;
-
   const notificationDiv = document.getElementById('purchase-notification');
   const messageElement = notificationDiv.querySelector('.notification-message');
   const productImage = document.getElementById('product-image');
 
-  async function fetchPurchasers() {
-    const res = await fetch('/api/purchasers.json?token=MY_SECRET_TOKEN');
-    if (!res.ok) {
-      throw new Error(`HTTP error! status: ${res.status}`);
-    }
-    return res.json();
-  }
+  const recentPurchasers = purchaserData;
 
   function shuffleArray(array) {
     const arr = array.slice();
@@ -70,8 +76,7 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
     let ratioCounter = sessionStorage.getItem('ratioCounter');
 
     if (!sequence || index === null || ratioCounter === null) {
-      const purchasers = await fetchPurchasers();
-      const shuffled = shuffleArray(purchasers);
+      const shuffled = shuffleArray(recentPurchasers);
       sessionStorage.setItem('notificationSequence', JSON.stringify(shuffled));
       sessionStorage.setItem('notificationIndex', '0');
       sessionStorage.setItem('ratioCounter', '0');
@@ -88,8 +93,7 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
   async function getNextNotification() {
     const { sequence, index, ratioCounter } = await getNotificationSequence();
     if (index >= sequence.length) {
-      const newPurchasers = await fetchPurchasers();
-      const newSequence = shuffleArray(newPurchasers);
+      const newSequence = shuffleArray(recentPurchasers);
       sessionStorage.setItem(
         'notificationSequence',
         JSON.stringify(newSequence)
@@ -120,14 +124,11 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
   }
 
   function linkifyProducts(text) {
-    console.log('linkifyProducts IN:', text);
     text = text.replace(
       /(Cypherock X1)([!.,?])?/gi,
       '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer" style="text-decoration: underline !important; border-bottom: 1px solid #221b17 !important;">$1</a>$2'
     );
-
     text = text.replace(/(Cypherock Cover)([!.,?])?/gi, (match, p1, p2) => {
-      console.log('MATCHED Cypherock Cover:', match);
       return (
         '<a class="cypherock-link cypherock-cover-link" href="https://www.cypherock.com/blogs/cypherock-cover" target="_blank" rel="noopener noreferrer" style="text-decoration: underline !important; border-bottom: 1px solid #221b17 !important;">' +
         p1 +
@@ -135,8 +136,6 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
         (p2 || '')
       );
     });
-
-    console.log('linkifyProducts OUT:', text);
     return text;
   }
 
@@ -161,7 +160,6 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
       }
 
       notificationDiv.classList.add('show');
-
       setTimeout(() => {
         notificationDiv.classList.remove('show');
       }, displayDuration);
