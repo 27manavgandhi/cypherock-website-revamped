@@ -23,7 +23,9 @@ const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
 let purchaserData = [];
 try {
   // Use Astro.site if defined; otherwise, fallback to localhost.
-  const siteUrl = Astro.site || 'http://localhost:3000';
+  const siteUrl =
+    Astro.site ||
+    'http://cypherock-website-env.eba-f87m9q8m.ap-south-1.elasticbeanstalk.com';
   const apiUrl = new URL('/api/purchasers.json', siteUrl).href;
   const response = await fetch(apiUrl);
   purchaserData = await response.json();
