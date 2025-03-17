@@ -12,7 +12,6 @@ const x1Templates = [
   'has chosen Cypherock X1 to secure their NFTs and crypto!',
   'just bought the safest hardware wallet - Cypherock X1!'
 ];
-
 const coverTemplates = [
   'subscribed to Cypherock Cover for 2 years!',
   'subscribed to Cypherock Cover (Inheritance plan)!'
@@ -21,25 +20,15 @@ const coverTemplates = [
 const desktopIntervals = [10, 15, 20, 25, 30, 35, 40, 45];
 
 let purchaserData = [];
-let errorOccurred = false;
 try {
   // Use Astro.site if defined; otherwise, fallback to localhost.
-  const siteUrl = Astro.site || 'https://www.cypherock.com';
+  const siteUrl = Astro.site || 'http://localhost:3000';
   const apiUrl = new URL('/api/purchasers.json', siteUrl).href;
-  const response = await fetch(apiUrl, {
-    headers: {
-      Authorization: `Bearer ${import.meta.env.SECRET_TOKEN}`
-    }
-  });
+  const response = await fetch(apiUrl);
   purchaserData = await response.json();
 } catch (error) {
   console.error('Error fetching purchaser data:', error);
-  errorOccurred = true;
-}
-
-if (errorOccurred) {
-  // If an error occurs, exit early so nothing is rendered.
-  return;
+  purchaserData = [];
 }
 ---
 
@@ -70,7 +59,6 @@ if (errorOccurred) {
   const messageElement = notificationDiv.querySelector('.notification-message');
   const productImage = document.getElementById('product-image');
 
-  // Use the purchaserData fetched on the server (or an empty array)
   const recentPurchasers = purchaserData;
 
   function shuffleArray(array) {
