@@ -9602,22 +9602,16 @@ const recentPurchasers = [
 ];
 
 export const get: APIRoute = async ({ request }) => {
-  const url = new URL(request.url);
-  const token = url.searchParams.get('token');
-
-  // Validate the token.
-  if (token !== SECRET_TOKEN) {
+  const tokenHeader = request.headers.get('Authorization');
+  if (!tokenHeader || tokenHeader !== `Bearer ${SECRET_TOKEN}`) {
     return new Response('Forbidden', { status: 403 });
   }
 
-  // Shuffle array using Fisher-Yates algorithm.
   const shuffled = recentPurchasers.slice();
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-
-  // Return first 10 elements.
   const shuffledData = shuffled.slice(0, 10);
 
   return new Response(JSON.stringify(shuffledData), {
@@ -9625,7 +9619,7 @@ export const get: APIRoute = async ({ request }) => {
     headers: {
       'Content-Type': 'application/json',
       'Cache-Control': 'no-cache, no-store, must-revalidate',
-      'X-Robots-Tag': 'noindex, nofollow' // Prevent indexing by search engines.
+      'X-Robots-Tag': 'noindex, nofollow'
     }
   });
 };
