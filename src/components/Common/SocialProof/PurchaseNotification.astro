@@ -24,7 +24,7 @@ let purchaserData = [];
 let errorOccurred = false;
 try {
   // Use Astro.site if defined; otherwise, fallback to localhost.
-  const siteUrl = Astro.site || 'http://localhost:3000';
+  const siteUrl = Astro.site || 'https://www.cypherock.com';
   const apiUrl = new URL('/api/purchasers.json', siteUrl).href;
   const response = await fetch(apiUrl, {
     headers: {
