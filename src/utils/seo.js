@@ -32,8 +32,7 @@ const constructWebsiteSeo = ({ title, description, image }) => {
 
 const seo = {
   home: constructWebsiteSeo({
-    title:
-      "Cypherock - World's Safest Hardware Wallet & Cold Wallet For Storing Your Digital Assets",
+    title: 'Best Hardware Wallet To Store Your Crypto',
     description:
       "Welcome to Cypherock, where we are dedicated to building the world's safest hardware wallet to protect your crypto. Discover Cypherock X1 with cutting-edge technology and robust security features."
   }),
