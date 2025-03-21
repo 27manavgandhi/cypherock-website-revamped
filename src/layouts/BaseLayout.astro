@@ -3,6 +3,7 @@ import { URL } from 'url';
 import allSeo from '@utils/seo';
 import Analytics from '@components/Analytics.astro';
 import '@styles/global.scss';
+import PurchaseNotification from '@components/Common/SocialProof/PurchaseNotification.astro';
 
 export interface Props {
   seo?: {
@@ -34,10 +35,13 @@ if (seoFunc) {
   if (seoFunc?.title)
     seo = typeof seoFunc === 'function' ? seoFunc(url.pathname) : seoFunc;
   else
-    seo = typeof seoFunc === 'function' ? seoFunc(url.pathname) : {
-      ...seoFunc,
-      ...allSeo.home(url.pathname)
-    };
+    seo =
+      typeof seoFunc === 'function'
+        ? seoFunc(url.pathname)
+        : {
+            ...seoFunc,
+            ...allSeo.home(url.pathname)
+          };
 } else {
   seo = allSeo.home(url.pathname);
 }
@@ -58,11 +62,7 @@ if (seoFunc) {
     {!seo.noFollow && seo.noIndex && <meta name="robots" content="follow" />}
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    {
-      seo.canonical && (
-        <link rel="canonical" href={seo.canonical} />
-      )
-    }
+    {seo.canonical && <link rel="canonical" href={seo.canonical} />}
     <meta name="generator" content={Astro.generator} />
 
     <meta name="description" content={seo.description} />
@@ -104,19 +104,26 @@ if (seoFunc) {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;400;500;700&display=swap"
-      rel="stylesheet" defer
+      rel="stylesheet"
+      defer
     />
     <link
       href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet" defer
+      rel="stylesheet"
+      defer
     />
     <script src="https://hammerjs.github.io/dist/hammer.min.js"></script>
     <script>
-      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-KWPLJ84');
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-KWPLJ84');
     </script>
   </head>
   {
@@ -139,12 +146,15 @@ if (seoFunc) {
   <title>{seo.title}</title>
 
   <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript>
-    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KWPLJ84"
-                    height="0" width="0" style="display:none;visibility:hidden"></iframe>
-  </noscript>
-  <!-- End Google Tag Manager (noscript) -->
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-KWPLJ84"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <!-- <div class="announcement-banner__container">
       <a
         href="https://www.cypherock.com/products/cypherock-x1?wt_coupon=cypherock50"
@@ -156,7 +166,7 @@ if (seoFunc) {
     </div> !-->
 
     <slot />
-
+    <PurchaseNotification client:idle />
     <Analytics />
     <style>
       .announcement-banner__container {
