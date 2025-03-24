@@ -13,6 +13,7 @@ const getCoinData = async (coin = 'bitcoin') => {
     );
     console.log(res.data);
     return res.data;
+    p;
   } catch (err) {
     console.error(
       `Error fetching data for ${coin}:`,
