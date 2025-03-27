@@ -114,7 +114,7 @@ const seo = {
 
   coinSupport: constructWebsiteSeo({
     title:
-      'Cypherock Wallet Coin Support - 9000+ Cryptocurrency tokens Compatibility',
+      'Cypherock Wallet Coin Support - 18000+ Cryptocurrency tokens Compatibility',
     description:
       'At Cypherock, we believe in inclusivity and security. Our hardware wallet supports over 3000 cryptocurrencies, allowing you to store and manage your diverse crypto portfolio. Learn more about our comprehensive coin support.'
   }),
