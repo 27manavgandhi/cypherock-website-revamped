@@ -874,7 +874,7 @@ export default function Tutorial() {
                   Congratulations on getting your new <span>Cypherock X1</span>
                 </h1>
                 <p className="gs__hero-subtitle">
-                  Download the cySync desktop app to get started
+                  Download the cySync app to get started
                 </p>
                 <div className="gs__downloading-instruction-container">
                   {getDownloadBtn()}

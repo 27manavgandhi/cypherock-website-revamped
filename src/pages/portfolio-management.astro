@@ -11,6 +11,7 @@ import Testimonial from '@components/Common/Testimonial/index.astro';
 import AUM from '@components/Common/AUM/index.astro';
 import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
 import DownloadCySync from '@components/Common/DownloadCySync/index.astro';
+import DownloadCysyncMobile from '@components/Common/DownloadCysyncMobile/index.astro';
 import InNews from '@components/Common/InNews/index.astro';
 import BuyNow from '@components/Common/BuyNow/index.astro';
 import Hero from '@components/PortfolioManagement/Hero.astro';
@@ -18,7 +19,9 @@ import HowItWorks from '@components/PortfolioManagement/HowItWorks/index.astro';
 import WalletsSupported from '@components/PortfolioManagement/WalletsSupported/index.astro';
 import OpenSource from '@components/PortfolioManagement/OpenSource/index.astro';
 import WalletTransactions from '@components/PortfolioManagement/WalletTransactions/index.astro';
+import WalletTransaction from '@components/Common/WalletTransaction/index.astro';
 import Stripe from '@components/Common/Stripe/index.astro';
+
 const usecases = [
   {
     name: 'Hardware Wallet',
@@ -59,8 +62,62 @@ const icons = [
   <WalletsSupported />
   <OpenSource />
   <HowItWorks />
-  <DownloadCySync />
-  <WalletTransactions />
+
+  <!-- Download Component -->
+  <!-- Desktop version: Show when viewport is 745px or wider -->
+  <div class="desktop-download">
+    <DownloadCySync />
+  </div>
+
+  <!-- Mobile version: Show when viewport is less than 745px -->
+  <div class="mobile-download">
+    <DownloadCysyncMobile />
+  </div>
+
+  <!-- Wallet Transaction Component -->
+  <!-- Desktop version: Show when viewport is 745px or wider -->
+  <div class="desktop-wallet-transactions">
+    <WalletTransactions />
+  </div>
+
+  <!-- Mobile version: Show when viewport is less than 745px -->
+  <div class="mobile-wallet-transaction">
+    <WalletTransaction />
+  </div>
+
   <Testimonial id="second-carousel" testimonials={testimonials2} />
   <BuyNow />
 </Layout>
+
+<style lang="scss">
+  .desktop-download {
+    display: block;
+  }
+
+  .mobile-download {
+    display: none;
+  }
+
+  .desktop-wallet-transactions {
+    display: block;
+  }
+
+  .mobile-wallet-transaction {
+    display: none;
+  }
+
+  @media (max-width: 744px) {
+    .desktop-download {
+      display: none;
+    }
+    .mobile-download {
+      display: block;
+    }
+    .desktop-wallet-transactions {
+      display: none;
+    }
+    .mobile-wallet-transaction {
+      display: block;
+    }
+  }
+</style>
