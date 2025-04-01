@@ -18,7 +18,7 @@ import HowItWorks from '@components/PortfolioManagement/HowItWorks/index.astro';
 import WalletsSupported from '@components/PortfolioManagement/WalletsSupported/index.astro';
 import OpenSource from '@components/PortfolioManagement/OpenSource/index.astro';
 import WalletTransactions from '@components/PortfolioManagement/WalletTransactions/index.astro';
-
+import Stripe from '@components/Common/Stripe/index.astro';
 const usecases = [
   {
     name: 'Hardware Wallet',
@@ -29,6 +29,25 @@ const usecases = [
     link: '/wallet-backup'
   }
 ];
+
+const icons = [
+  {
+    image: '/assets/icons/hodler/coinbase-logo.svg',
+    name: 'Coinbase'
+  },
+  {
+    image: '/assets/icons/hodler/binance-logo.svg',
+    name: 'Binance'
+  },
+  {
+    image: '/assets/icons/hodler/google-logo.svg',
+    name: 'Google'
+  },
+  {
+    image: '/assets/icons/hodler/thirdweb-logo.svg',
+    name: 'Thirdweb'
+  }
+];
 ---
 
 <Layout usecases={usecases} hideOtherLinks={true}>
@@ -36,6 +55,7 @@ const usecases = [
   <InNews />
   <SecurityAudit />
   <Testimonial id="first-carousel" testimonials={testimonials1} />
+  <Stripe title="USED BY HODLERS AT" items={icons} />
   <WalletsSupported />
   <OpenSource />
   <HowItWorks />

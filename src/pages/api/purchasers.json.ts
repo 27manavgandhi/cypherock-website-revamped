@@ -3,15 +3,15 @@ import type { APIRoute } from 'astro';
 const recentPurchasers = [
   {
     name: 'SAN*** JA***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'V** Zivk****',
-    location: 'UAE'
+    location: 'Singapore'
   },
   {
     name: 'V** Zivk****',
-    location: 'UAE'
+    location: 'USA'
   },
   {
     name: 'Ray**** Bis****',
@@ -19,43 +19,43 @@ const recentPurchasers = [
   },
   {
     name: 'Ra** She****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ra** She****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Hec*** Mele****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ghis**** Cun***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Sc*** Sta****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ko** Thru****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Joa*** Bang****',
-    location: 'NORWAY'
+    location: 'USA'
   },
   {
     name: 'J** Luost******',
-    location: 'FI'
+    location: 'USA'
   },
   {
     name: 'R* R*',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'Jah**** Ha*** Ma***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'Mar**** Monk*****',
@@ -63,91 +63,91 @@ const recentPurchasers = [
   },
   {
     name: 'Char**** Rog***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Wa**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lu** Eat***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Lu*** Fro****',
-    location: 'AT'
+    location: 'U.K'
   },
   {
     name: 'Oli*** Camp****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'pri*** pa***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'San*** Ta***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Jus*** Mar***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Har*** Schwi*****',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'Jus*** May****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'San*** Ta***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Tob*** Bött*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Den*** Ko**',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ry** V** Leu***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jus*** Swa****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Sc*** Ga***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'B** Bu***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Si*** All****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Dan*** Scha*****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Nich**** Sim***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Al** Yo***',
     location: 'USA'
   },
   {
+    name: 'Si*** All****',
+    location: 'USA'
+  },
+  {
+    name: 'Dan*** Scha*****',
+    location: 'Italy'
+  },
+  {
+    name: 'Nich**** Sim***',
+    location: 'USA'
+  },
+  {
+    name: 'Al** Yo***',
+    location: 'Italy'
+  },
+  {
     name: 'Jona**** Pitc*****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'J** Pet***',
@@ -155,43 +155,43 @@ const recentPurchasers = [
   },
   {
     name: 'And**** Ot**',
-    location: 'GERMANY'
+    location: 'Germany'
   },
   {
     name: 'Chris****** Gra****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Kat*** Ak***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Faz**** Dje****',
-    location: 'AL'
+    location: 'U.K'
   },
   {
     name: 'Ki*** Vaa****',
-    location: 'FI'
+    location: 'USA'
   },
   {
     name: 'Tor**** Noh***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Jul*** Hi**',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ade**** Bas****',
-    location: 'NG'
+    location: 'USA'
   },
   {
     name: 'Krzy***** Olsz*****',
-    location: 'PL'
+    location: 'Canada'
   },
   {
     name: 'Kat*** Ak***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'T** Wolfofb*******',
@@ -199,27 +199,27 @@ const recentPurchasers = [
   },
   {
     name: 'Inve***** Cen***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ti** R**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Nel***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Vi*** L**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Sa** Ta**',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Sa** Ta**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Li** Gr***',
@@ -231,15 +231,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Je**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Su*** Jeth****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Wille***** Stie*****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'jo** ma***',
@@ -247,7 +247,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mar*** Mittel******',
-    location: 'IT'
+    location: 'Canada'
   },
   {
     name: 'Ru** Val***',
@@ -255,23 +255,23 @@ const recentPurchasers = [
   },
   {
     name: 'leo**** tamb****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Thom****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Mic**** Le***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Wal**** Sty***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'R** N Lit***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gor*** Holm*****',
@@ -279,27 +279,27 @@ const recentPurchasers = [
   },
   {
     name: 'Ren*** Mada****',
-    location: 'PH'
+    location: 'USA'
   },
   {
     name: 'mo*** Alsha*****',
-    location: 'SA'
+    location: 'USA'
   },
   {
     name: 'Jil*** Dou***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'sha*** ve***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Tob*** Trau*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Wik*** Wach*****',
-    location: 'PL'
+    location: 'U.K'
   },
   {
     name: 'Sky*** Cha***',
@@ -307,47 +307,47 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Jo***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Jav*** Ber****',
-    location: 'ES'
+    location: 'Singapore'
   },
   {
     name: 'Ot** Dic****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Su*** ku*** Ba**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Zac**** Men****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'St*** Giang*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'A** Nak****',
-    location: 'GE'
+    location: 'Canada'
   },
   {
     name: 'JOS*** GRAMM*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Kha***',
-    location: 'QA'
+    location: 'USA'
   },
   {
     name: 'Jo** Hig***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Gr*** Riz****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Li** Gib***',
@@ -355,11 +355,11 @@ const recentPurchasers = [
   },
   {
     name: 'R** Mir****',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Fah*** Ma***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Jus*** Pel***',
@@ -367,19 +367,19 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Ru***',
-    location: 'ES'
+    location: 'Italy'
   },
   {
     name: 'Su*** Met***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'B** Noss****',
-    location: 'NZ'
+    location: 'Canada'
   },
   {
     name: 'Domi***** Antersij********',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Seba***** Me***',
@@ -387,15 +387,15 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Is***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Eu*** Mou***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Shel**** Re***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Je** Vand*****',
@@ -403,11 +403,11 @@ const recentPurchasers = [
   },
   {
     name: 'Kotha****** Vijaya*******',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Ch** Dell*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Tre**** Nor***',
@@ -415,19 +415,19 @@ const recentPurchasers = [
   },
   {
     name: 'S** Con***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Za** Jo***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Eu*** Schn*****',
-    location: 'MT'
+    location: 'U.K'
   },
   {
     name: 'no** jim****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Tif**** Kni***',
@@ -435,11 +435,11 @@ const recentPurchasers = [
   },
   {
     name: 'Tra*** Shep****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ro*** Gaud**** Mo***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Emi*** Bel****',
@@ -447,35 +447,35 @@ const recentPurchasers = [
   },
   {
     name: 'Hars**** A C',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Gre**** Hy***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Mat**** Mou***',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Aks*** cha****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Rob**** Fli***',
-    location: 'NL'
-  },
-  {
-    name: 'Co** Bord*****',
     location: 'USA'
   },
   {
+    name: 'Rob**** Fli***',
+    location: 'Canada'
+  },
+  {
+    name: 'Co** Bord*****',
+    location: 'U.K'
+  },
+  {
     name: 'te** purc****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Te** Cyph*****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'St*** Jaco****',
@@ -487,79 +487,79 @@ const recentPurchasers = [
   },
   {
     name: 'Fr*** Musa*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'To** Sylv*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Art**** Klim****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Pri**** Dhi****',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Yei*** Lo***',
-    location: 'CO'
+    location: 'Canada'
   },
   {
     name: 'Dar*** Kw***',
-    location: 'CANADA'
+    location: 'Germany'
   },
   {
     name: 'Nis**** Tir***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'ja*** gib***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Aris***** Bo**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ha*** Schn*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'TRA*** TRAUSTRA*********',
-    location: 'SINGAPORE'
+    location: 'Germany'
   },
   {
     name: 'Ob** Ro***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jer*** Wil***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Liud**** Kuzne*****',
-    location: 'RU'
+    location: 'Canada'
   },
   {
     name: 'Pa** McM****',
-    location: 'LK'
+    location: 'Canada'
   },
   {
     name: 'Je*** Hav***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Br*** Will****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ma*** Mill****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'LO** BUSH****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'MIL**** VILL*****',
@@ -567,7 +567,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tus*** Mah****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Gapi****',
@@ -575,15 +575,15 @@ const recentPurchasers = [
   },
   {
     name: 'Om*** Sy**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dan*** Sh***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ron*** Cal****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'To** Tod***',
@@ -591,27 +591,27 @@ const recentPurchasers = [
   },
   {
     name: 'Mel*** Ca**',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Dus*** McCo*****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'G Ku***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Pa** Mul***',
-    location: 'MEXICO'
+    location: 'Singapore'
   },
   {
     name: 'G** Narc****',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'net**** davi****',
-    location: 'IL'
+    location: 'USA'
   },
   {
     name: 'Sha*** St***',
@@ -623,35 +623,35 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Nel***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Ba*** Wh***',
-    location: 'HONG KONG'
+    location: 'USA'
   },
   {
     name: 'P** Sl***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Mic**** Bi**',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ju*** Lehti*****',
-    location: 'FI'
+    location: 'U.K'
   },
   {
     name: 'Jef**** Co***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'R** Ja***',
-    location: 'AUSTRALIA'
+    location: 'Germany'
   },
   {
     name: 'em*** V** d* coev*****',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'Spe**** Ken***',
@@ -659,51 +659,51 @@ const recentPurchasers = [
   },
   {
     name: 'Ham*** Gil***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Da** Pa***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'vic*** bod***',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Jeff***** O**',
-    location: 'PH'
+    location: 'Canada'
   },
   {
     name: 'Emma**** Dar****',
-    location: 'AUSTRALIA'
+    location: 'Australia'
   },
   {
     name: 'Mar*** Du**',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'sa*** zalt****',
-    location: 'MEXICO'
+    location: 'Canada'
   },
   {
     name: 'Ig** Gol****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Aus*** Ba**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Two*** .',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'حم** بی**',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'At** Ge**',
-    location: 'SINGAPORE'
+    location: 'Australia'
   },
   {
     name: 'Br*** Go**',
@@ -711,43 +711,43 @@ const recentPurchasers = [
   },
   {
     name: 'Emma**** Spe***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Moha**** Jea***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Manj***** Si***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Mat**** Pot****',
-    location: 'KY'
+    location: 'Canada'
   },
   {
     name: 'Stu*** Shige*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'fr*** mend****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Ric**** Eg**',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ch*** Doug*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ma*** Ha***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Le** Jaco****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Ry** Boo***',
@@ -755,27 +755,27 @@ const recentPurchasers = [
   },
   {
     name: 'Joaq**** Man***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'No** Voi***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'L** Wa***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'to*** r**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Moha**** Ir*** Kh**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Cha*** Br***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jo** How***',
@@ -783,47 +783,47 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** Quí*** Fan***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Pa** Qu***',
-    location: 'GREAT BRITAIN'
+    location: 'Germany'
   },
   {
     name: 'Jö** Kü**',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ric**** Fl***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Nat*** Seldo******',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Don*** Reyn****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ru*** Riv*** Clem**** J*',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Ur*** Sch****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Stä***',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'HU*** V** TRU***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Al** Yelf****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Bils***** Mar***',
@@ -831,107 +831,107 @@ const recentPurchasers = [
   },
   {
     name: 'iL*** R Rex***',
-    location: 'PR'
+    location: 'Canada'
   },
   {
     name: 'Hn** N** S**',
-    location: 'MM'
+    location: 'U.K'
   },
   {
     name: 'Rak*** Ve***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Bra**** Ba**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'M** We***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Di*** Bra****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'F** Ya**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'YUN*** ZH**',
-    location: 'CN'
+    location: 'USA'
   },
   {
     name: 'Raf*** Fa***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mat*** Mon***',
-    location: 'AUSTRALIA'
+    location: 'Germany'
   },
   {
     name: 'Dam*** Hor***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Fr*** Wag***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Bra**** Geo***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Joa**** Ju**',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Se** Car****',
-    location: 'AUSTRALIA'
+    location: 'Singapore'
   },
   {
     name: 'Je** Se***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ir*** Kh**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ma** Hreh*****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Jos*** Mc***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ni*** Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Te*** Ah***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'R** R**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Raz*** flo*** Co***',
-    location: 'RO'
+    location: 'Canada'
   },
   {
     name: 'Wil**** Bea***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Che**** Acke****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'T** Anv****',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Mon*** Mazzuc******',
@@ -939,11 +939,11 @@ const recentPurchasers = [
   },
   {
     name: 'Nay*** Rez***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'La** Bl***',
-    location: 'CANADA'
+    location: 'Australia'
   },
   {
     name: 'Os*** Mats*****',
@@ -951,11 +951,11 @@ const recentPurchasers = [
   },
   {
     name: 'Vict**** Se***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mat**** Kone*****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Mic**** Ts***',
@@ -963,79 +963,79 @@ const recentPurchasers = [
   },
   {
     name: 'Art*** Ba***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Cyn**** Wi***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ad** Edw****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ant**** Geo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Flo**** Buhr****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Os*** Mats*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'La*** Luk***',
-    location: 'HU'
+    location: 'Canada'
   },
   {
     name: 'Ali*** Has****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ma** McCu*****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Ja*** Bull****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Ma*** Fi**',
-    location: 'SI'
+    location: 'Canada'
   },
   {
     name: 'Sc*** Per***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jus*** Sema****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ni*** Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Don*** Le**',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Alf**** Ar***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'An*** Na***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Rob*** Moe****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ma** Mi**',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Mat**** Rod****',
@@ -1043,31 +1043,31 @@ const recentPurchasers = [
   },
   {
     name: 'Ca** Whit****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Lio*** S**',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'DIMI***** MANORW******',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'En*** Zul****',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'gab**** boa***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Rus**** Han***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gr*** Su**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lu** Guait*****',
@@ -1075,19 +1075,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ste**** Ly**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Stép**** Lac****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ha** Palcu******',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'John***** Ech***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'eliz***** mun***',
@@ -1095,43 +1095,43 @@ const recentPurchasers = [
   },
   {
     name: 'St*** Gr***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Kac*** Ma***',
-    location: 'NZ'
+    location: 'U.K'
   },
   {
     name: 'Sher**** Wal***',
-    location: 'NZ'
+    location: 'Canada'
   },
   {
     name: 'Ke** Turn*****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Jo*** Nik****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ch*** Eck***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lu*** Moti*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Sant**** D* l* to***',
-    location: 'MEXICO'
+    location: 'U.K'
   },
   {
     name: 'Ke*** Gor***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jo** J* Gar*** I*',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Wil**** Lau***',
@@ -1139,35 +1139,35 @@ const recentPurchasers = [
   },
   {
     name: 'Sa*** Ste***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Jef**** S* C**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Vri*** Di***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ma** Gu***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Bur***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Tr*** DeR***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Syl*** Westen******',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: '03266****** Jan*** Kh**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Ron*** Wa***',
@@ -1175,31 +1175,31 @@ const recentPurchasers = [
   },
   {
     name: 'Edm*** Che***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'A** Om***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Day*** Igu**** Corr****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Iv** Pav***',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Be*** Fre****',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'Tay*** Gren****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'RE*** rem****',
-    location: 'ET'
+    location: 'Canada'
   },
   {
     name: 'Mat**** We**',
@@ -1211,19 +1211,19 @@ const recentPurchasers = [
   },
   {
     name: 'Vi*** Greed*****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Chris****** Ri***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Kie*** Le***',
-    location: 'CZ'
+    location: 'Canada'
   },
   {
     name: 'Ant**** Bel****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Sam*** Jos*** I**',
@@ -1231,15 +1231,15 @@ const recentPurchasers = [
   },
   {
     name: 'Krish***** Chakr******',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Gr*** Whe****',
-    location: 'NZ'
+    location: 'USA'
   },
   {
     name: 'Jo** Gue****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Za** We***',
@@ -1247,7 +1247,7 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Ro**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Kath**** Rei***',
@@ -1259,27 +1259,27 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** L*',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Te*** Wil****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'AN*** MORC**** BEL***',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Ry** Kn**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Col****',
-    location: 'NZ'
+    location: 'Canada'
   },
   {
     name: 'Ni** Me**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Cro***',
@@ -1287,15 +1287,15 @@ const recentPurchasers = [
   },
   {
     name: 'Mi** Fis***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Salv**** Del**** Fern*****',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Tho*** Molde******',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Br*** St***',
@@ -1303,7 +1303,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jo** C**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Bra**** Jac****',
@@ -1311,7 +1311,7 @@ const recentPurchasers = [
   },
   {
     name: 'Budd***** P**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ric**** Litt****',
@@ -1319,7 +1319,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ar*** Pa***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Je** Kum***',
@@ -1327,15 +1327,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** For***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jul*** Dua***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Raf*** Lo***',
-    location: 'CANADA'
+    location: 'Italy'
   },
   {
     name: 'Za** Cipr****',
@@ -1351,59 +1351,59 @@ const recentPurchasers = [
   },
   {
     name: 'Mar*** Te***',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'Arm**** Ela***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Tr*** Cl***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'cv*** d**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'J** Kra***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Mig*** Zav***',
-    location: 'MEXICO'
+    location: 'Italy'
   },
   {
     name: 'TIMOTH******* ODON****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** L**',
-    location: 'PH'
+    location: 'U.K'
   },
   {
     name: 'Mea*** Ma***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Ste*** Lawr****',
-    location: 'CANADA'
+    location: 'Germany'
   },
   {
     name: 'Ju*** Ro***',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Tim**** Hutch*****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Mic**** Ho**',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'T Gi**',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Sc*** Gra****',
@@ -1411,15 +1411,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ste*** Lot****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ad** Fa**',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Bry*** Wal****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Br*** L**',
@@ -1431,11 +1431,11 @@ const recentPurchasers = [
   },
   {
     name: 'Sc*** Gra****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Pas*** MART*****',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Ma** Rho****',
@@ -1443,47 +1443,47 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Sung*****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Bha*** bh***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'JO*** CANADA******',
-    location: 'PT'
+    location: 'USA'
   },
   {
     name: 'Nat*** Vro****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Meta****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ars*** A**',
-    location: 'PAKISTAN'
-  },
-  {
-    name: 'Ma*** Pet***',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Jav*** Alc**** Gar***',
-    location: 'ES'
-  },
-  {
-    name: 'Dan*** Pete****',
     location: 'USA'
   },
   {
+    name: 'Ma*** Pet***',
+    location: 'Australia'
+  },
+  {
+    name: 'Jav*** Alc**** Gar***',
+    location: 'Italy'
+  },
+  {
+    name: 'Dan*** Pete****',
+    location: 'Canada'
+  },
+  {
     name: 'sidd***** sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Geo*** And****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Wil**** Sny***',
@@ -1495,19 +1495,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ea*** Ah*** Bismil******* Sha***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Mic**** Si**',
     location: 'USA'
   },
   {
+    name: 'Mic**** Si**',
+    location: 'U.K'
+  },
+  {
     name: 'Gou*** Hal***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'MANO***** KU***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Dan*** She****',
@@ -1515,43 +1515,43 @@ const recentPurchasers = [
   },
   {
     name: 'Kry**** Da***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Rei***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'ka** jac***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ant**** Guer*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Jer*** McDa****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Fran***** Le***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'L** Nei***',
-    location: 'GREAT BRITAIN'
+    location: 'Australia'
   },
   {
     name: 'mar*** rouf****',
-    location: 'GE'
+    location: 'Canada'
   },
   {
     name: 'Tray***** Pa***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Dan*** Pet***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Da*** Conce*****',
@@ -1559,23 +1559,23 @@ const recentPurchasers = [
   },
   {
     name: 'Ray**** L**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Kam**** Pu***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Mar*** Schmidt*******',
-    location: 'AT'
+    location: 'Italy'
   },
   {
     name: 'OKECHI****** OKA***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Da** Mart****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Chris****** Jeff****',
@@ -1587,7 +1587,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ar** Hik*** Aci****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Jo** Bea****',
@@ -1595,31 +1595,31 @@ const recentPurchasers = [
   },
   {
     name: 'Ale*** Belf****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Jo** Pa***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ell*** Tip***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Fla**** chaus******',
-    location: 'HONG KONG'
+    location: 'Italy'
   },
   {
     name: 'Ja*** McCr*****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Ell*** Tip***',
     location: 'USA'
   },
   {
+    name: 'Ell*** Tip***',
+    location: 'U.K'
+  },
+  {
     name: 'Fe*** Aci****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Os*** Domi*****',
@@ -1627,43 +1627,43 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Sm***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'H G',
-    location: 'RU'
+    location: 'Canada'
   },
   {
     name: 'Da*** Sive****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Vict**** LaF****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'J* Schw****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Sua*** Ah***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Jac**** Tas***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Br** Ba***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Nor*** Cry***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Dea*** Mad****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sam*** McDo****',
@@ -1671,47 +1671,47 @@ const recentPurchasers = [
   },
   {
     name: 'Ale**** Kel***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'T** Wal***',
-    location: 'NZ'
+    location: 'USA'
   },
   {
     name: 'Ed*** Wh***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jer*** Gon***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Fel*** Ka***',
-    location: 'JAPAN'
+    location: 'USA'
   },
   {
     name: 'Nic**** Mong****',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Br*** Car****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Kha*** Os***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Ir**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Pra*** Ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ko** Sche****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'jenn**** ur***',
@@ -1723,47 +1723,47 @@ const recentPurchasers = [
   },
   {
     name: 'Al** Jac***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'YUS*** KU**',
-    location: 'JAPAN'
+    location: 'U.K'
   },
   {
     name: 'Mi*** Kar****',
-    location: 'RS'
+    location: 'U.K'
   },
   {
     name: 'Ga** Chi***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Kimb**** Yo***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Osv**** Gar***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Pa** My**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Alex***** Rog***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Ro*** D**',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Mic**** OBe***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ma*** Álv**** Álv****',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Jus*** Haw****',
@@ -1771,23 +1771,23 @@ const recentPurchasers = [
   },
   {
     name: 'Lorr**** Bro****',
-    location: 'CANADA'
+    location: 'Italy'
   },
   {
     name: 'M** We***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Da*** Agr***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jos**** Go***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Iv** Mil***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Rod*** Hude****',
@@ -1795,11 +1795,11 @@ const recentPurchasers = [
   },
   {
     name: 'Mar**** Koor*****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Wil*** Weath******',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Edw*** Gla****',
@@ -1807,15 +1807,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ken**** Pel***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Cry*** T* Hay***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'T* Fle****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Tam*** Rod***',
@@ -1823,95 +1823,95 @@ const recentPurchasers = [
   },
   {
     name: 'Lu*** Ma***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Nor*** Ti***',
-    location: 'PH'
+    location: 'USA'
   },
   {
     name: "Der*** O'B****",
-    location: 'IRELAND'
+    location: 'Canada'
   },
   {
     name: 'Moi*** Conce*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Ma*** Bur**** Di***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Bern**** Fie****',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Rob*** Ly*** I*',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'L** Mars****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ste**** Doo***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'DAVIND****** CHIN*****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ang*** Ho**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dan*** Pa***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Joa**** Kubi****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Di** And***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Da*** Cha****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Chris****** L*',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'L** Mars****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Co**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'An*** Ham***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'An*** Vi*** Rampa*****',
-    location: 'EASTERN EUROPE'
+    location: 'Italy'
   },
   {
     name: 'Si*** Ij**',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Har*** Sl***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Rob*** Man****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ed*** Ped****',
@@ -1919,11 +1919,11 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Hew***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Ma*** Bur**** Di***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Je** McS****',
@@ -1935,63 +1935,63 @@ const recentPurchasers = [
   },
   {
     name: 'Arn*** Pira****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Guil**** Ez***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Iek**** Bla*** Bla***',
-    location: 'SOUTH AFRICANADA'
+    location: 'USA'
   },
   {
     name: 'Gr** Tho***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Mi** Dann****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Da*** Nwi***',
-    location: 'GH'
+    location: 'USA'
   },
   {
     name: 'JU** IGN**** Cla**** Ab***',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Br** Bar***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'BRUN***** DUA***',
-    location: 'BR'
+    location: 'U.K'
   },
   {
     name: 'Tomi**** Mislj******',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Mar*** Pete*****',
-    location: 'MT'
-  },
-  {
-    name: 'To** Sei****',
     location: 'USA'
   },
   {
+    name: 'To** Sei****',
+    location: 'Canada'
+  },
+  {
     name: 'Chri***** Mor***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Lu** G Aze****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'ANI*** SIND****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Han*** Ma**',
@@ -1999,11 +1999,11 @@ const recentPurchasers = [
   },
   {
     name: 'As*** Mon***',
-    location: 'Bangladesh'
+    location: 'Germany'
   },
   {
     name: 'Ré** Bar***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Ke*** Re**',
@@ -2015,31 +2015,31 @@ const recentPurchasers = [
   },
   {
     name: 'O R',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Ge** Krae****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Jo** Fer***',
-    location: 'PT'
-  },
-  {
-    name: 'Ani*** Dh***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Lu** Ham****',
     location: 'USA'
   },
   {
+    name: 'Ani*** Dh***',
+    location: 'USA'
+  },
+  {
+    name: 'Lu** Ham****',
+    location: 'Canada'
+  },
+  {
     name: 'San**** Sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Den*** Mat****',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'Li*** Alva****',
@@ -2047,19 +2047,19 @@ const recentPurchasers = [
   },
   {
     name: 'Leet**** Su***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'An*** Rant****',
-    location: 'FI'
+    location: 'U.K'
   },
   {
     name: 'Mic**** Web***',
-    location: 'THAILAND'
+    location: 'Canada'
   },
   {
     name: 'Ji*** Lumb****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ry** Sch***',
@@ -2067,51 +2067,51 @@ const recentPurchasers = [
   },
   {
     name: 'B** Ste****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ma** Jaco****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Rob*** Cla***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ty*** Al***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Leon**** Gi***',
-    location: 'GERMANY'
+    location: 'Singapore'
   },
   {
     name: 'Mic**** Ams****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'San**** Jali**** Sap***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Al** Hami****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Bl***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'SOUND***** PRA*** SHA****',
-    location: 'INDIA'
-  },
-  {
-    name: 'ROB*** PH**',
     location: 'USA'
   },
   {
+    name: 'ROB*** PH**',
+    location: 'Singapore'
+  },
+  {
     name: 'Mat**** Iva***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Al*** Tay***',
@@ -2119,11 +2119,11 @@ const recentPurchasers = [
   },
   {
     name: 'Salv**** Gonz****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jer*** Fr***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mel**** Ver****',
@@ -2131,19 +2131,19 @@ const recentPurchasers = [
   },
   {
     name: 'Mel**** Ver****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Sha*** Chamb*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'San**** Sh**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Da** Gr**',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Wen**** Kr***',
@@ -2151,31 +2151,31 @@ const recentPurchasers = [
   },
   {
     name: 'So** Mi***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Mic**** Br***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ara**** Chandra*******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ha*** Ud***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Be*** Al*** Aw*** Ra***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Fai*** Moh****',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Jav*** Con***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'L** Mul****',
@@ -2183,15 +2183,15 @@ const recentPurchasers = [
   },
   {
     name: 'Pa*** Kuz****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Je** Fleur*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Bra**** Spi***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jus*** Fa**',
@@ -2199,7 +2199,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Sc***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Da*** Prin****',
@@ -2207,11 +2207,11 @@ const recentPurchasers = [
   },
   {
     name: 'Jes**** Sm***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sidd***** Sem***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'And*** San***',
@@ -2219,39 +2219,39 @@ const recentPurchasers = [
   },
   {
     name: 'C* A*',
-    location: 'MALAYSIA'
+    location: 'Canada'
   },
   {
     name: 'Alex***** Singu*****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Agu*** Loz***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'vir**** Loz***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ra** Chou*****',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Ja*** Ge**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ra*** Mit***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Af*** im**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ja*** Bel****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ge** Mon***',
@@ -2259,27 +2259,27 @@ const recentPurchasers = [
   },
   {
     name: 'Bj*** Fran****',
-    location: 'NORWAY'
+    location: 'USA'
   },
   {
     name: 'Th*** Weg****',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'amitan*******',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Bra**** Mil***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'S* Poub**** Subra******',
-    location: 'MALAYSIA'
+    location: 'Canada'
   },
   {
     name: 'Dar*** Ryk***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Cu***',
@@ -2287,35 +2287,35 @@ const recentPurchasers = [
   },
   {
     name: 'Jür*** Sch***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ch** Si*** T**',
-    location: 'SINGAPORE'
+    location: 'Singapore'
   },
   {
     name: 'Ma** McG****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dar*** Ow**',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ger*** Har***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Yoc*** Zo***',
-    location: 'GREAT BRITAIN'
+    location: 'Germany'
   },
   {
     name: 'Przem***** Terl****',
-    location: 'PL'
+    location: 'Canada'
   },
   {
     name: 'Des**** Mi***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Em*** Sch****',
@@ -2323,15 +2323,15 @@ const recentPurchasers = [
   },
   {
     name: 'Er** Wa**',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Da*** La***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'sam*** yo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mil**** For***',
@@ -2339,11 +2339,11 @@ const recentPurchasers = [
   },
   {
     name: 'Os*** Sald****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'As** Chou*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Jef**** Da***',
@@ -2351,35 +2351,35 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Smel****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ky** Sw***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'sam*** yo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mi*** ol*** Ba** lask****',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Jo** Mig*** G**',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Mar**** Mar****',
-    location: 'PT'
+    location: 'Canada'
   },
   {
     name: 'Bra**** Nab***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Men*** d* co***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Tho*** Mar****',
@@ -2391,31 +2391,31 @@ const recentPurchasers = [
   },
   {
     name: 'Ric**** Br***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Jus*** Niern******',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'S Fra**** Be**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Gou*** Hal***',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'Moh**** Fai***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Dor**** For****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gre**** Kin****',
-    location: 'THAILAND'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Niede******',
@@ -2427,83 +2427,83 @@ const recentPurchasers = [
   },
   {
     name: 'Cl*** Br***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'An** Ch**',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Mich**** Col****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Lu*** Juozap*******',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Muj**** Shu***',
-    location: 'NG'
+    location: 'U.K'
   },
   {
     name: 'Ma*** Nii***',
-    location: 'FI'
+    location: 'USA'
   },
   {
     name: 'Jy*** Dah***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Ma** Athe****',
-    location: 'NZ'
+    location: 'U.K'
   },
   {
     name: 'Elis***** Sch***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Mat**** Fel****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jan-**** Har***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Tim**** Bel****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Chris****** Kol***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Kri**** Kol****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Mar*** Gonz****',
-    location: 'ES'
+    location: 'Australia'
   },
   {
     name: 'Mik*** Hell*****',
-    location: 'FI'
+    location: 'U.K'
   },
   {
     name: 'Mar*** Ki**',
-    location: 'EASTERN EUROPE'
+    location: 'USA'
   },
   {
     name: 'Pun*** Me***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'C** For***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ja*** O**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jos*** L**',
@@ -2511,43 +2511,43 @@ const recentPurchasers = [
   },
   {
     name: 'Vict**** Wi**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'To*** Abra****',
-    location: 'LITHUANIA'
+    location: 'U.K'
   },
   {
     name: 'WAL**** MCKN**** I**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Nor*** Nov***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'To** McCl****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Mat**** Hoffe*****',
-    location: 'AUSTRALIA'
+    location: 'Australia'
   },
   {
     name: 'Dan*** Jo***',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Fav*** Adep****',
-    location: 'NG'
+    location: 'U.K'
   },
   {
     name: 'T** sull****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'D* Lis**** A Manz****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'E** Mon***',
@@ -2555,11 +2555,11 @@ const recentPurchasers = [
   },
   {
     name: 'ale*** ro***',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Ant**** Thur****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ke*** Castl******',
@@ -2567,19 +2567,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ga** Fa**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Sa*** Cri***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'P** Y* Ch**',
-    location: 'TAIWAN'
+    location: 'USA'
   },
   {
     name: 'Pa** Lama****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ma** Ch***',
@@ -2591,95 +2591,95 @@ const recentPurchasers = [
   },
   {
     name: 'Cas*** St***',
-    location: 'GREAT BRITAIN'
+    location: 'Singapore'
   },
   {
     name: 'Mik**** Chu****',
-    location: 'BY'
+    location: 'USA'
   },
   {
     name: 'Bri**** Padf****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ma** Po***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ma** Sch****',
-    location: 'ME'
+    location: 'Canada'
   },
   {
     name: 'Ne** Hemp*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'JO** CANADASTE**********',
-    location: 'MEXICO'
+    location: 'USA'
   },
   {
     name: 'Matt**** Ao**',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'al** bro***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Den*** Schwa*****',
-    location: 'UAE'
+    location: 'Canada'
   },
   {
     name: 'Ric**** Hut***',
-    location: 'SK'
+    location: 'Canada'
   },
   {
     name: 'Rein**** Go***',
-    location: 'CL'
+    location: 'U.K'
   },
   {
     name: 'Joha**** Sch****',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Sab*** Cla**** Lamp*****',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Br*** Dy**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Kru****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Oli*** Mel***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ma*** Ale*** Lab****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Ya** Jolis*****',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Rüd**** Wil***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Ro*** Ma***',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'Ma** Ren***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Emidj***** Sem***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Don*** Tru****',
@@ -2687,11 +2687,11 @@ const recentPurchasers = [
   },
   {
     name: 'gur**** si***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'gur**** si***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ch*** Kni***',
@@ -2699,67 +2699,67 @@ const recentPurchasers = [
   },
   {
     name: 'Tob*** Malh*****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Dr** Bec***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Mic**** kard****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ste*** La***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Chris****** Lo***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Go** Kak****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Ke*** Sim***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'ke** jun***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ni*** Wilk*****',
-    location: 'THAILAND'
+    location: 'USA'
   },
   {
     name: 'HINDONESI********* NI***',
-    location: 'JAPAN'
+    location: 'USA'
   },
   {
     name: 'Mas**** Del****',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Gil**** Hei****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Mat**** St***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'De*** Str****',
-    location: 'IT'
+    location: 'U.K'
   },
   {
     name: 's** che****',
-    location: 'CN'
+    location: 'Singapore'
   },
   {
     name: 'Kath**** V** d* Voo***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Mon*** Ku**',
@@ -2771,75 +2771,75 @@ const recentPurchasers = [
   },
   {
     name: 'Mi** Ro**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Wei*** T**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Ke*** He***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Pa*** Kap***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'R** Pe***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'car*** oj***',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Mac****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Rus*** Warr*****',
-    location: 'IM'
+    location: 'USA'
   },
   {
     name: 'Fa** V*',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'De*** Good****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ibra**** Mug***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Lau*** Ma**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ste**** Da**',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'R** Zsi***',
-    location: 'HU'
+    location: 'USA'
   },
   {
     name: 'Bra**** Ams****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'SOUND***** PRA*** SHA****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Bl** Marti*****',
-    location: 'SI'
+    location: 'U.K'
   },
   {
     name: 'S K',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Rob*** Sm***',
@@ -2847,43 +2847,43 @@ const recentPurchasers = [
   },
   {
     name: 'VIC*** JIM**** SIREL******',
-    location: 'PR'
+    location: 'Germany'
   },
   {
     name: 'eliz***** zie****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ste**** Cam***',
-    location: 'IT'
+    location: 'Australia'
   },
   {
     name: 'Phu*** Ngu***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Kar**** Thom****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Ol** Niemi-P*******',
-    location: 'FI'
-  },
-  {
-    name: 'Cha**** Tay***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Jens-****** He**',
-    location: 'GERMANY'
-  },
-  {
-    name: 'T** Ngu***',
     location: 'USA'
   },
   {
+    name: 'Ol** Niemi-P*******',
+    location: 'USA'
+  },
+  {
+    name: 'Cha**** Tay***',
+    location: 'U.K'
+  },
+  {
+    name: 'Jens-****** He**',
+    location: 'U.K'
+  },
+  {
+    name: 'T** Ngu***',
+    location: 'Canada'
+  },
+  {
     name: 'Da*** Rol*** So***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'And*** Ka**',
@@ -2891,7 +2891,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** Sch****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ric**** Ha**',
@@ -2899,11 +2899,11 @@ const recentPurchasers = [
   },
   {
     name: 'Bry*** Gar***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Ar*** Paul*****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Sco*** Mai***',
@@ -2915,11 +2915,11 @@ const recentPurchasers = [
   },
   {
     name: 'vipu***** Go***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Fah*** Fah***',
-    location: 'INDONESIA'
+    location: 'U.K'
   },
   {
     name: 'Sc*** Pon****',
@@ -2927,23 +2927,23 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Lac****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Cha**** Mi***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sam*** Po**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ja*** St***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Tr** Pal***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'To** Shep****',
@@ -2951,7 +2951,7 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Ho**',
-    location: 'AUSTRALIA'
+    location: 'Germany'
   },
   {
     name: 'Ja** Bar****',
@@ -2959,15 +2959,15 @@ const recentPurchasers = [
   },
   {
     name: 'ste*** marr****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Vin**** i** T**',
-    location: 'QA'
+    location: 'U.K'
   },
   {
     name: 'LO*** PERRI*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Camp****',
@@ -2975,35 +2975,35 @@ const recentPurchasers = [
   },
   {
     name: 'Ry** Whea****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Camp****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Phi**** Do***',
-    location: 'AUSTRALIA'
+    location: 'Italy'
   },
   {
     name: 'Da*** Jo***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Sv** Jõe****',
-    location: 'EASTERN EUROPE'
+    location: 'USA'
   },
   {
     name: 'Marg***** Lant*****',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Den*** NIki*****',
-    location: 'EASTERN EUROPE'
+    location: 'U.K'
   },
   {
     name: 'Ke*** Go***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Lo*** Donn****',
@@ -3011,27 +3011,27 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Mar***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Ch*** Ram***',
-    location: 'AUSTRALIA'
+    location: 'Singapore'
   },
   {
     name: 'Spe**** Ch***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ju*** Came*****',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'Da** St***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Gr** Ur***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Den*** Loug*****',
@@ -3039,43 +3039,43 @@ const recentPurchasers = [
   },
   {
     name: 'Mon*** Cou****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'St*** Da**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Her**** Ahr***',
-    location: 'GERMANY'
+    location: 'Singapore'
   },
   {
     name: 'Z** M**',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Kil*** Hik*** Scheut******',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Tr*** Eck***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ne** Sh**',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: "Jam**** O'G****",
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ma*** Pe***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Tri**** Nich****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Dan*** Camp****',
@@ -3083,11 +3083,11 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Kitc*****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ho*** De**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'T** Ngu***',
@@ -3095,11 +3095,11 @@ const recentPurchasers = [
   },
   {
     name: 'JO** CANADA******',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'B Kh**',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Pa** Liw****',
@@ -3107,11 +3107,11 @@ const recentPurchasers = [
   },
   {
     name: 'Man*** Pra***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'To** McCl****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Pe*** Wi**',
@@ -3123,19 +3123,19 @@ const recentPurchasers = [
   },
   {
     name: 'Za** Do***',
-    location: 'IRELAND'
+    location: 'Italy'
   },
   {
     name: 'Ser*** Matvei******',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'De*** To**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Si*** whap****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'La*** Bache*****',
@@ -3143,31 +3143,31 @@ const recentPurchasers = [
   },
   {
     name: 'Eu*** Av***',
-    location: 'RO'
+    location: 'Australia'
   },
   {
     name: 'Ja*** Ly**',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Si*** Bo**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Man*** Ne**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Mi** Wi**',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Nat**** Sen***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'jo** st***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ble**** Wa**',
@@ -3175,11 +3175,11 @@ const recentPurchasers = [
   },
   {
     name: 'Br*** Hea****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Laa*** Cra***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dar*** Ba***',
@@ -3187,15 +3187,15 @@ const recentPurchasers = [
   },
   {
     name: 'Fab*** Cu***',
-    location: 'FRANCE'
+    location: 'Australia'
   },
   {
     name: 'Jó*** Tav****',
-    location: 'PT'
+    location: 'Canada'
   },
   {
     name: 'Jo** Gre***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Kar*** Buc****',
@@ -3203,51 +3203,51 @@ const recentPurchasers = [
   },
   {
     name: 'Cla*** Kley*****',
-    location: 'AUSTRALIA'
+    location: 'Germany'
   },
   {
     name: 'Io*** po***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dou**** Broo****',
-    location: 'AUSTRALIA'
+    location: 'Italy'
   },
   {
     name: 'Ken*** Clam****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'La** Pant*****',
-    location: 'LV'
+    location: 'U.K'
   },
   {
     name: 'Gl** Gan****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Le*** Wi***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'ALESS***** GRA***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'De*** Sch****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ad** A**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'HEM**** KU*** GH***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Je** Khayr*****',
-    location: 'TAIWAN'
+    location: 'USA'
   },
   {
     name: 'Att*** Hev***',
@@ -3255,7 +3255,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ki** Ell****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ma** Bec***',
@@ -3263,7 +3263,7 @@ const recentPurchasers = [
   },
   {
     name: 'Ste**** La**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Aa*** Char****',
@@ -3271,11 +3271,11 @@ const recentPurchasers = [
   },
   {
     name: 'Nic**** Fra*** Hid****',
-    location: 'AR'
+    location: 'Singapore'
   },
   {
     name: 'Da*** R**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jenn**** Far***',
@@ -3283,75 +3283,75 @@ const recentPurchasers = [
   },
   {
     name: 'B** Jan***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Ja*** Sm***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Yu** Ka***',
-    location: 'GREAT BRITAIN'
+    location: 'Australia'
   },
   {
     name: 'Sab*** Jage****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'AD** STRULOV*******',
-    location: 'CANADA'
+    location: 'Singapore'
   },
   {
     name: 'Pe*** Pol****',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Step***** Hat***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ho*** Kilk****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ma** Kis****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ga** Mis***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Tho*** Möl***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'f* b**',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'ash**** ku***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'La** Har***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Da*** Mac****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Agu**** Rum****',
-    location: 'MEXICO'
+    location: 'USA'
   },
   {
     name: 'C Stav*****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Cam**** Neih*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'j** sch****',
@@ -3359,27 +3359,27 @@ const recentPurchasers = [
   },
   {
     name: 'Math**** Ba***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'Dan*** Asti*****',
-    location: 'FRANCE'
-  },
-  {
-    name: 'An** Li** Kimm****',
-    location: 'CHINA'
-  },
-  {
-    name: 'Er** Lifs****',
-    location: 'IL'
-  },
-  {
-    name: 'Jus*** Br***',
     location: 'USA'
   },
   {
+    name: 'An** Li** Kimm****',
+    location: 'Canada'
+  },
+  {
+    name: 'Er** Lifs****',
+    location: 'USA'
+  },
+  {
+    name: 'Jus*** Br***',
+    location: 'Canada'
+  },
+  {
     name: 'Shm*** Schn*****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Chri***** Gor***',
@@ -3391,35 +3391,35 @@ const recentPurchasers = [
   },
   {
     name: 'Jan*** Hug***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Edw*** Roo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'X* Ch**',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Emi*** Laza*****',
-    location: 'IRELAND'
+    location: 'Canada'
   },
   {
     name: 'An** Grig*****',
-    location: 'DK'
+    location: 'Canada'
   },
   {
     name: 'Ja*** fern*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Vin**** Mer****',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Art*** Deslande*********',
-    location: 'PT'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Culp*****',
@@ -3427,47 +3427,47 @@ const recentPurchasers = [
   },
   {
     name: 'leon**** con****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Yo** SCHINA*******',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'Hans-***** Bec***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Irt*** u* Reh***',
-    location: 'PAKISTAN'
+    location: 'USA'
   },
   {
     name: 'Cha**** Matt****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Myu**** Kw**',
-    location: 'KR'
+    location: 'USA'
   },
   {
     name: 'Thor**** Oss****',
-    location: 'LU'
+    location: 'USA'
   },
   {
     name: 'Chris***** v** Hei***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Z** vonH****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ad** Ba***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'GIB*** D* WASHIN*******',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ma** Ande****',
@@ -3475,7 +3475,7 @@ const recentPurchasers = [
   },
   {
     name: 'And**** Ha**',
-    location: 'GERMANY'
+    location: 'Singapore'
   },
   {
     name: 'Cyn**** Tad***',
@@ -3483,27 +3483,27 @@ const recentPurchasers = [
   },
   {
     name: 'har*** spe****',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'Han*** Mo**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Raff**** Li**',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'She**** Be***',
+    location: 'Canada'
+  },
+  {
+    name: 'Ju** Casa**** Gar***',
     location: 'USA'
   },
   {
     name: 'Ju** Casa**** Gar***',
-    location: 'ES'
-  },
-  {
-    name: 'Ju** Casa**** Gar***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Bra**** Sm***',
@@ -3511,35 +3511,35 @@ const recentPurchasers = [
   },
   {
     name: 'And**** Fr***',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Kon*** Sp**',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Jür*** Unte*****',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'Am** Tan***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Dal*** Re***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Al** Will****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Kat**** Ben***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Che*** God***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Aleks***** Pelli*****',
@@ -3547,43 +3547,43 @@ const recentPurchasers = [
   },
   {
     name: 'Wil**** Craw****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'gil*** m** nug****',
-    location: 'INDONESIA'
+    location: 'USA'
   },
   {
     name: 'Jes**** Con***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ode*** Sab****',
-    location: 'IT'
+    location: 'Singapore'
   },
   {
     name: 'Ste**** Ri***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'An*** Spr****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Jord**** Pe***',
-    location: 'ES'
-  },
-  {
-    name: 'Al** Crut****',
     location: 'USA'
   },
   {
+    name: 'Jord**** Pe***',
+    location: 'USA'
+  },
+  {
+    name: 'Al** Crut****',
+    location: 'Germany'
+  },
+  {
     name: 'Ju** Car*** So**',
-    location: 'CL'
+    location: 'USA'
   },
   {
     name: 'Pa*** Carn****',
-    location: 'PT'
+    location: 'USA'
   },
   {
     name: 'We*** Ha***',
@@ -3591,31 +3591,31 @@ const recentPurchasers = [
   },
   {
     name: 'Dar**** Zura****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Cr*** L**',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'E T**',
-    location: 'HONG KONG'
-  },
-  {
-    name: 'Ay*** Mi***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Bor*** Shi****',
-    location: 'FRANCE'
-  },
-  {
-    name: 'Sc*** Mil***',
     location: 'USA'
   },
   {
+    name: 'Ay*** Mi***',
+    location: 'Canada'
+  },
+  {
+    name: 'Bor*** Shi****',
+    location: 'U.K'
+  },
+  {
+    name: 'Sc*** Mil***',
+    location: 'Canada'
+  },
+  {
     name: 'Jona**** Bar****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'MICHI****** TIRTA*****',
@@ -3623,47 +3623,47 @@ const recentPurchasers = [
   },
   {
     name: 'Tho*** Wack****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ra*** Gru****',
-    location: 'PL'
+    location: 'U.K'
   },
   {
     name: 'Cec**** H*',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Kat**** Ram***',
-    location: 'JAPAN'
+    location: 'USA'
   },
   {
     name: 'Ja*** Faw****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Agu**** Rum****',
-    location: 'MEXICO'
+    location: 'Italy'
   },
   {
     name: 'Qui**** Di***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'I Ha***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'San**** Ra**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Gia**** Bost****',
-    location: 'IT'
+    location: 'Canada'
   },
   {
     name: 'J** Erik****',
-    location: 'SE'
+    location: 'USA'
   },
   {
     name: 'Co** Nem****',
@@ -3671,23 +3671,23 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Waller*******',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Mic**** Dev***',
-    location: 'IT'
+    location: 'Canada'
   },
   {
     name: 'Ger*** Dec****',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Oluwab****** Sob**** Am**',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Da*** Mac****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Patr**** Camp****',
@@ -3695,23 +3695,23 @@ const recentPurchasers = [
   },
   {
     name: 'Sho*** Sh**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Alex***** Cout****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Nik*** Milo*****',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Hel*** Aze***',
-    location: 'PT'
+    location: 'USA'
   },
   {
     name: 'Ya*** Bar***',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Ky*** Scha****',
@@ -3719,39 +3719,39 @@ const recentPurchasers = [
   },
   {
     name: 'Ra*** Fryd****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Sha*** For****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Shun**** Ha**',
-    location: 'JAPAN'
+    location: 'Canada'
   },
   {
     name: 'Alex***** Lu***',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Dan*** Har****',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'Gra*** Bre***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Te*** RU**',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Font****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gab**** Cr**',
-    location: 'MEXICO'
+    location: 'U.K'
   },
   {
     name: 'Chris****** Mor***',
@@ -3759,43 +3759,43 @@ const recentPurchasers = [
   },
   {
     name: 'D** Ng***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'MICHI****** WA***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ja*** Sn***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Sudo*****',
-    location: 'IL'
+    location: 'Canada'
   },
   {
     name: 'je** Mah****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Nich**** Wa***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'J** Kep****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ca*** PU**',
-    location: 'LU'
+    location: 'Canada'
   },
   {
     name: 'Gou*** Hal***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'A** Sant**** sal****',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Ti** Wil****',
@@ -3803,11 +3803,11 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Hufto******',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Sac*** Sh**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Sylv**** Ch***',
@@ -3815,59 +3815,59 @@ const recentPurchasers = [
   },
   {
     name: 'Jo*** Wa***',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'JO** MELV****',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Cal*** K**',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Mar*** Lum****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'RAMAMURT******** APPASAM*******',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'CIPRIA****** ILLIA******',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'De** Tsa****',
-    location: 'IL'
+    location: 'Canada'
   },
   {
     name: 'Nat**** Du***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'd** mcq****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Mel**** Be**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'G* B*',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Sha**** L**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Gin*** Ba***',
-    location: 'GREAT BRITAIN'
+    location: 'Australia'
   },
   {
     name: 'Tho*** Be**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'D** N**',
@@ -3875,27 +3875,27 @@ const recentPurchasers = [
   },
   {
     name: 'Bre*** Mal****',
-    location: 'CANADA'
+    location: 'Italy'
   },
   {
     name: 'Wes*** Brus****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Pat****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Mau*** Carn****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Su*** Padf****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Bhoop***** Ku*** Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ta*** Bark*****',
@@ -3903,11 +3903,11 @@ const recentPurchasers = [
   },
   {
     name: 'Eo** McN****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Xi** Li***',
-    location: 'CN'
+    location: 'U.K'
   },
   {
     name: 'Om** Na***',
@@ -3915,67 +3915,67 @@ const recentPurchasers = [
   },
   {
     name: 'ari*** prat****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'MOHA**** FAREA***** EUR**** AH***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Mic**** Morr*****',
-    location: 'CANADA'
+    location: 'Singapore'
   },
   {
     name: 'Rod**** Vict****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Mie***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Mar*** Fen***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ka*** Noo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gw** He***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'B* Vi***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Jo** Bela*****',
-    location: 'PH'
+    location: 'Italy'
   },
   {
     name: 'Do*** Bom***',
-    location: 'RO'
+    location: 'Canada'
   },
   {
     name: 'Che*** An*** Mil***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Al*** Roman******',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Br*** Thie****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'He** Mul***',
-    location: 'NL'
+    location: 'Singapore'
   },
   {
     name: 'Kyö*** Ylima*****',
-    location: 'FI'
+    location: 'USA'
   },
   {
     name: 'Ka*** Pa***',
@@ -3983,31 +3983,31 @@ const recentPurchasers = [
   },
   {
     name: 'KAREA***** EUR**** MOH****',
-    location: 'EG'
+    location: 'USA'
   },
   {
     name: 'Pa** Pai****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Cos*** Georg*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ch*** Kil***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Mur*** Bes***',
-    location: 'SOUTH AFRICANADA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Mur***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Tim**** Qu***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Pe** Abo****',
@@ -4019,47 +4019,47 @@ const recentPurchasers = [
   },
   {
     name: 'Ji*** Ch**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Al** Du***',
-    location: 'UAE'
+    location: 'Canada'
   },
   {
     name: 'VAITHAILAND*********** J',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Alej***** Mil***',
-    location: 'NORWAY'
+    location: 'Canada'
   },
   {
     name: 'Cas*** Woor****',
-    location: 'NL'
+    location: 'Singapore'
   },
   {
     name: 'Alex***** Hor***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Ro*** Ive****',
-    location: 'THAILAND'
+    location: 'Canada'
   },
   {
     name: 'Gius**** Giudi*****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Su*** Sax***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Da*** d* l* Cr**',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'onc**** rac***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Cha*** F**',
@@ -4067,7 +4067,7 @@ const recentPurchasers = [
   },
   {
     name: 'sriv***** go**',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'He*** Lo**',
@@ -4075,11 +4075,11 @@ const recentPurchasers = [
   },
   {
     name: 'Az*** Al**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Tob*** Dane****',
-    location: 'GERMANY'
+    location: 'Singapore'
   },
   {
     name: 'Alex***** Neu****',
@@ -4087,39 +4087,39 @@ const recentPurchasers = [
   },
   {
     name: 'Ser*** Kono*****',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Crypto*******',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jay*** Kat****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Pe*** Flor****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'GOWTHA******* P',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Ma*** Sa*** So**',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Mic**** Ande****',
-    location: 'DK'
+    location: 'Australia'
   },
   {
     name: 'Pat**** Bje****',
-    location: 'NORWAY'
+    location: 'Canada'
   },
   {
     name: 'Ser*** Leb****',
-    location: 'UAE'
+    location: 'Italy'
   },
   {
     name: 'Jo** Twi****',
@@ -4127,99 +4127,99 @@ const recentPurchasers = [
   },
   {
     name: 'Bo*** Ilie****',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Gab**** Gir***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Bhai***** Gan****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Jo** Pitt*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Al** Cad****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ma*** Wal****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sidd**** Nagab******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'PRIY**** RE*** KETHAILA********',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Rac*** Hend*****',
-    location: 'IRELAND'
+    location: 'U.K'
   },
   {
     name: 'Li*** Baren*****',
-    location: 'IL'
+    location: 'USA'
   },
   {
     name: 'Ju** Ant**** Dob**** Domi*****',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Es***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Le** Maye*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'MINDIACH******** HS***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'L** Kre***',
-    location: 'LU'
+    location: 'Canada'
   },
   {
     name: 'I** Jac****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ry** Ant****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'O R',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'S** Nav***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'And*** Squ****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Gab**** Mor***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Szp****',
-    location: 'PL'
+    location: 'U.K'
   },
   {
     name: 'Mic**** Ge***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Bra**** Kers****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Cry**** Sch****',
@@ -4227,15 +4227,15 @@ const recentPurchasers = [
   },
   {
     name: 'Mar*** Fra***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Jo*** Böh***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Soft**** Testi******',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ku** Od***',
@@ -4247,19 +4247,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ro*** Atk***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ke*** Posi****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'S** Civi*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Wil**** Rad****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'De*** Ig**',
@@ -4267,27 +4267,27 @@ const recentPurchasers = [
   },
   {
     name: 'Ma*** v** d** Do**',
-    location: 'NL'
-  },
-  {
-    name: 'Chri***** Herrn******',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Rac*** Ishe*****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'An*** Zomme******',
-    location: 'CHINA'
-  },
-  {
-    name: 'Ch** Somer*****',
     location: 'USA'
   },
   {
+    name: 'Chri***** Herrn******',
+    location: 'U.K'
+  },
+  {
+    name: 'Rac*** Ishe*****',
+    location: 'USA'
+  },
+  {
+    name: 'An*** Zomme******',
+    location: 'Italy'
+  },
+  {
+    name: 'Ch** Somer*****',
+    location: 'Canada'
+  },
+  {
     name: 'Dan*** Le**',
-    location: 'THAILAND'
+    location: 'USA'
   },
   {
     name: 'Car*** Pau****',
@@ -4295,23 +4295,23 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Sal**** Gra***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Za** Bu**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Kl*** Me***',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Vys*** Dev****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Lo** Scu****',
-    location: 'FRANCE'
+    location: 'Germany'
   },
   {
     name: 'Dan*** Eil***',
@@ -4319,27 +4319,27 @@ const recentPurchasers = [
   },
   {
     name: 'su*** pete****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Er** Men****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Chris****** Ra**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Li*** Ste***',
-    location: 'CZ'
+    location: 'USA'
   },
   {
     name: 'Mar****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lau*** Lyf***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'An** Gil****',
@@ -4347,11 +4347,11 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Chr***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Je*** Cue*** Lue***',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'El*** Cam***',
@@ -4359,27 +4359,27 @@ const recentPurchasers = [
   },
   {
     name: 'Nev**** A**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Kos****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mat**** Bres*****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Gijs**** v** d** Ho***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Geo*** Par***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'An*** Wongb******',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'An*** Dille******',
@@ -4387,27 +4387,27 @@ const recentPurchasers = [
   },
   {
     name: 'P Khu****',
-    location: 'IRELAND'
+    location: 'Canada'
   },
   {
     name: 'B** Bu***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Sha**** Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vij*** Cha**** Kani*****',
-    location: 'INDIA'
-  },
-  {
-    name: 'J** Ar***',
     location: 'USA'
   },
   {
+    name: 'J** Ar***',
+    location: 'Canada'
+  },
+  {
     name: 'Mat**** Au***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'J** Me***',
@@ -4415,39 +4415,39 @@ const recentPurchasers = [
   },
   {
     name: 'Ra** Nau****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'SHAUSTR******* VASH****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Mic**** Üb**',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Pe*** Teck*****',
-    location: 'AUSTRALIA'
-  },
-  {
-    name: 'Ju*** Lefe****',
-    location: 'FRANCE'
-  },
-  {
-    name: 'Mel**** Che*** Kru****',
-    location: 'LU'
-  },
-  {
-    name: 'Br*** Po**',
     location: 'USA'
   },
   {
+    name: 'SHAUSTR******* VASH****',
+    location: 'Canada'
+  },
+  {
+    name: 'Mic**** Üb**',
+    location: 'Italy'
+  },
+  {
+    name: 'Pe*** Teck*****',
+    location: 'Canada'
+  },
+  {
+    name: 'Ju*** Lefe****',
+    location: 'USA'
+  },
+  {
+    name: 'Mel**** Che*** Kru****',
+    location: 'Italy'
+  },
+  {
+    name: 'Br*** Po**',
+    location: 'U.K'
+  },
+  {
     name: 'Pi*** Wasil*****',
-    location: 'GREAT BRITAIN'
+    location: 'Germany'
   },
   {
     name: 'Lac**** Haw***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Da** Yat***',
@@ -4459,39 +4459,39 @@ const recentPurchasers = [
   },
   {
     name: 'And*** Ri**',
-    location: 'AUSTRALIA'
+    location: 'Italy'
   },
   {
     name: 'Pra**** Jyot*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'L* L*',
-    location: 'CN'
+    location: 'Canada'
   },
   {
     name: 'Aleks***** Smilj*****',
-    location: 'RS'
+    location: 'USA'
   },
   {
     name: 'RA** Te**',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Edw*** Peko****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Mow***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: '于* 彭',
-    location: 'CN'
+    location: 'USA'
   },
   {
     name: 'An*** Alex***** P**',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Li*** As***',
@@ -4499,39 +4499,39 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Bas***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Sus*** Isa*** Pes**** d* Alm****',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Pa*** Khia****',
-    location: 'THAILAND'
+    location: 'U.K'
   },
   {
     name: 'Stu*** Art*** Mart**** Mur****',
-    location: 'MEXICO'
-  },
-  {
-    name: 'A R',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Mic**** Jo***',
     location: 'USA'
   },
   {
+    name: 'A R',
+    location: 'Germany'
+  },
+  {
+    name: 'Mic**** Jo***',
+    location: 'U.K'
+  },
+  {
     name: 'Alej***** San**** Lo**',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'A R',
-    location: 'GREAT BRITAIN'
+    location: 'Singapore'
   },
   {
     name: 'Ste**** Bou***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Ad** Ada****',
@@ -4539,15 +4539,15 @@ const recentPurchasers = [
   },
   {
     name: 'Cr*** New****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Oua*** OUA***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'br** ut***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'St*** Bax***',
@@ -4555,7 +4555,7 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Ir***',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Dan*** Haz****',
@@ -4563,27 +4563,27 @@ const recentPurchasers = [
   },
   {
     name: 'Miri**** Bh*** Te**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Tho*** Ber****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Fran***** Kul****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Wilf**** Be***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Va*** Ban***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ro** T',
-    location: 'NL'
+    location: 'Germany'
   },
   {
     name: 'Jo** Pe*** Cas***',
@@ -4591,43 +4591,43 @@ const recentPurchasers = [
   },
   {
     name: 'Abhi**** Pattan*******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ry** Will****',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'swa**** amam****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Car**** L**',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Gr** Bere****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ni*** Mur****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'AAL*** AWASTH*******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ni*** Mur****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'ka*** How***',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Tr** Rob****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Bra**** Hen***',
@@ -4635,43 +4635,43 @@ const recentPurchasers = [
   },
   {
     name: 'As*** Mon***',
-    location: 'Bangladesh'
+    location: 'Italy'
   },
   {
     name: 'J** Osw***',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Lau**** Heno****',
-    location: 'FRANCE'
-  },
-  {
-    name: 'Ni** Elle*****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Mar*** Stra****',
-    location: 'AT'
-  },
-  {
-    name: 'Chris****** Fee***',
     location: 'USA'
   },
   {
+    name: 'Lau**** Heno****',
+    location: 'U.K'
+  },
+  {
+    name: 'Ni** Elle*****',
+    location: 'USA'
+  },
+  {
+    name: 'Mar*** Stra****',
+    location: 'Canada'
+  },
+  {
+    name: 'Chris****** Fee***',
+    location: 'Canada'
+  },
+  {
     name: 'Ashf**** Ma***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Be*** Korn*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Mat**** R**',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'Pa** Rho***',
-    location: 'PT'
+    location: 'Canada'
   },
   {
     name: 'Cur**** Resi****',
@@ -4679,27 +4679,27 @@ const recentPurchasers = [
   },
   {
     name: 'Leon**** Car****',
-    location: 'IT'
+    location: 'USA'
   },
   {
     name: 'De*** T**',
-    location: 'INDONESIA'
+    location: 'Australia'
   },
   {
     name: 'Fab*** Bar***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Jel*** Ma***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Sc*** Cl***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ud** Seh***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'DAVIND****** GEL***',
@@ -4707,91 +4707,91 @@ const recentPurchasers = [
   },
   {
     name: 'Ro*** Ho**',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'dar*** ha***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Mar**** Bec****',
-    location: 'BG'
+    location: 'Canada'
   },
   {
     name: 'A** Vivi****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ri** He**',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Pa** Ferg****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Br*** O Shaug******',
-    location: 'IRELAND'
+    location: 'Singapore'
   },
   {
     name: 'D* Gau*** Bho***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Wa*** Af**',
-    location: 'VU'
+    location: 'USA'
   },
   {
     name: 'Flo*** Do**',
-    location: 'GREAT BRITAIN'
+    location: 'Germany'
   },
   {
     name: 'Am** Tha***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'mic**** heim****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Kar*** Dah****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Nic**** Lau***',
-    location: 'AR'
+    location: 'Canada'
   },
   {
     name: 'sre*** breza*****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Nic**** Lau***',
-    location: 'AR'
+    location: 'Canada'
   },
   {
     name: 'Ste**** m Bar****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'To*** Gonz****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'P** Ilv****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Jos*** Sc***',
     location: 'USA'
   },
   {
+    name: 'Jos*** Sc***',
+    location: 'Canada'
+  },
+  {
     name: 'Bha**** M',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Alb**** Vald****',
-    location: 'PH'
+    location: 'U.K'
   },
   {
     name: 'Ran**** Par***',
@@ -4799,7 +4799,7 @@ const recentPurchasers = [
   },
   {
     name: 'Pras**** Ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Em*** Br***',
@@ -4807,47 +4807,47 @@ const recentPurchasers = [
   },
   {
     name: 'Max*** VERGNAU********',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Raz*** Ka***',
-    location: 'Bangladesh'
+    location: 'Singapore'
   },
   {
     name: 'Mar*** Jan****',
-    location: 'FI'
+    location: 'U.K'
   },
   {
     name: 'O** Ta***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Han*** Le***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Ke*** Sow***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lud**** v** Mie***',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'Ji** Bis***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Nel*** Br**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'I** Paul*****',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Cy*** Pah****',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Nic*** Will****',
@@ -4855,15 +4855,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** V** Z**',
-    location: 'SOUTH AFRICANADA'
+    location: 'Canada'
   },
   {
     name: 'Hu** Tor***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'vi*** cla****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Brum****',
@@ -4871,67 +4871,67 @@ const recentPurchasers = [
   },
   {
     name: 'Amar**** Ku***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Jo** Rodr***** Czech******',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Ken**** Si*** Than****',
-    location: 'INDIA'
-  },
-  {
-    name: 'En*** Gü***',
-    location: 'TR'
-  },
-  {
-    name: 'G Edw****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Ste**** Bali****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Mic**** Män***',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Nat*** Br***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Moha**** Ra***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Dmi*** Vov****',
-    location: 'IL'
-  },
-  {
-    name: 'ANTO**** VLACH*****',
-    location: 'GR'
-  },
-  {
-    name: 'Lo*** Vas***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Le*** Stra****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'PA*** ANG***',
     location: 'USA'
   },
   {
+    name: 'Ken**** Si*** Than****',
+    location: 'USA'
+  },
+  {
+    name: 'En*** Gü***',
+    location: 'U.K'
+  },
+  {
+    name: 'G Edw****',
+    location: 'USA'
+  },
+  {
+    name: 'Ste**** Bali****',
+    location: 'Australia'
+  },
+  {
+    name: 'Mic**** Män***',
+    location: 'Canada'
+  },
+  {
+    name: 'Nat*** Br***',
+    location: 'USA'
+  },
+  {
+    name: 'Moha**** Ra***',
+    location: 'U.K'
+  },
+  {
+    name: 'Dmi*** Vov****',
+    location: 'Italy'
+  },
+  {
+    name: 'ANTO**** VLACH*****',
+    location: 'Canada'
+  },
+  {
+    name: 'Lo*** Vas***',
+    location: 'Canada'
+  },
+  {
+    name: 'Le*** Stra****',
+    location: 'Canada'
+  },
+  {
+    name: 'PA*** ANG***',
+    location: 'Canada'
+  },
+  {
     name: 'Jos*** Nat***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ya*** Gro***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Chris****** Hin***',
@@ -4939,15 +4939,15 @@ const recentPurchasers = [
   },
   {
     name: 'Cu** Szym*****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'So** Ku*** Upad****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Z M*',
-    location: 'EG'
+    location: 'U.K'
   },
   {
     name: 'Pat**** Pet****',
@@ -4955,15 +4955,15 @@ const recentPurchasers = [
   },
   {
     name: 'And**** Anh***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Am** R**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'J** PA***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'B* Am**',
@@ -4971,55 +4971,55 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Kue****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ho*** Lu***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'On** Cre***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'An*** Cec****',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'M** Bard****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Jos*** Nay***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'vik*** ku***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Bik*** Ku***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'E* Spo***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Dus*** Virg****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Rob*** Med***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Trü****',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Nir*** Geo***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ry** Ben***',
@@ -5027,55 +5027,55 @@ const recentPurchasers = [
   },
   {
     name: 'Tan**** ya***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Saa*** Tha***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Dilu***** Gunas******',
-    location: 'UAE'
-  },
-  {
-    name: 'San**** Mah****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Ra*** Kh**',
-    location: 'INDIA'
-  },
-  {
-    name: 'Suc**** Uwa***',
-    location: 'NG'
-  },
-  {
-    name: 'Al** Kacz*****',
-    location: 'AUSTRALIA'
-  },
-  {
-    name: 'Pat**** Cur****',
     location: 'USA'
   },
   {
-    name: 'Ima*** Is***',
-    location: 'INDIA'
+    name: 'Saa*** Tha***',
+    location: 'U.K'
+  },
+  {
+    name: 'Dilu***** Gunas******',
+    location: 'Canada'
+  },
+  {
+    name: 'San**** Mah****',
+    location: 'Germany'
+  },
+  {
+    name: 'Ra*** Kh**',
+    location: 'USA'
   },
   {
     name: 'Suc**** Uwa***',
-    location: 'NG'
+    location: 'Canada'
+  },
+  {
+    name: 'Al** Kacz*****',
+    location: 'Singapore'
+  },
+  {
+    name: 'Pat**** Cur****',
+    location: 'Canada'
+  },
+  {
+    name: 'Ima*** Is***',
+    location: 'USA'
+  },
+  {
+    name: 'Suc**** Uwa***',
+    location: 'USA'
   },
   {
     name: 'Ka*** McC****',
-    location: 'HONG KONG'
+    location: 'Canada'
   },
   {
     name: 'st*** Evi***',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'Li** Ch**',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'I** Ga***',
@@ -5083,95 +5083,95 @@ const recentPurchasers = [
   },
   {
     name: 'Ga** Bris****',
-    location: 'AUSTRALIA'
-  },
-  {
-    name: 'Ra*** Kh**',
-    location: 'INDIA'
-  },
-  {
-    name: 'L* v** Vi**',
-    location: 'SINGAPORE'
-  },
-  {
-    name: 'L* VIRE*****',
-    location: 'KR'
-  },
-  {
-    name: 'Kau**** Sa***',
-    location: 'INDIA'
-  },
-  {
-    name: 'ewuj***** wejbf******',
-    location: 'INDIA'
-  },
-  {
-    name: 'ths*** tr***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Sa*** Ma***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Sne*** Pa***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Ka** Khur****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Si** Ga***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Tho*** Dad****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Ru** Ra***',
     location: 'USA'
   },
   {
+    name: 'Ra*** Kh**',
+    location: 'Canada'
+  },
+  {
+    name: 'L* v** Vi**',
+    location: 'Canada'
+  },
+  {
+    name: 'L* VIRE*****',
+    location: 'Canada'
+  },
+  {
+    name: 'Kau**** Sa***',
+    location: 'Australia'
+  },
+  {
+    name: 'ewuj***** wejbf******',
+    location: 'Canada'
+  },
+  {
+    name: 'ths*** tr***',
+    location: 'Canada'
+  },
+  {
+    name: 'Sa*** Ma***',
+    location: 'Singapore'
+  },
+  {
+    name: 'Sne*** Pa***',
+    location: 'USA'
+  },
+  {
+    name: 'Ka** Khur****',
+    location: 'USA'
+  },
+  {
+    name: 'Si** Ga***',
+    location: 'Singapore'
+  },
+  {
+    name: 'Tho*** Dad****',
+    location: 'Canada'
+  },
+  {
+    name: 'Ru** Ra***',
+    location: 'Canada'
+  },
+  {
     name: 'Pa** Gle****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Fr*** B**',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'Muk*** Chou*****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Pra**** Ku***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Man*** Si***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ma*** Aha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Za** Wal***',
-    location: 'NZ'
+    location: 'Canada'
   },
   {
     name: 'e e',
-    location: 'AR'
+    location: 'U.K'
   },
   {
     name: 'Vi*** Jo**',
-    location: 'INDONESIA'
+    location: 'Italy'
   },
   {
     name: 'Dha**** R',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Wes*** Caste******',
@@ -5179,131 +5179,131 @@ const recentPurchasers = [
   },
   {
     name: 'Os*** Ab** fa***',
-    location: 'ET'
+    location: 'USA'
   },
   {
     name: 'Prad**** Chakr******',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Prad**** Chakr******',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Ha*** H**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Prad**** Chakr******',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Jean-f******* Perr****',
-    location: 'UAE'
+    location: 'Canada'
   },
   {
     name: 'RAF**** LO***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'e* qwaesd******',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ya*** Bour****',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'KY** LEAS**** EUROP*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lu** Cha****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Ric**** Ai***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ab** Pa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'VIS**** LATHAI******',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Bib*** Shre****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Ma*** Roon****',
-    location: 'THAILAND'
+    location: 'Australia'
   },
   {
     name: 'Tha**** Chris******',
-    location: 'SOUTH AFRICANADA'
+    location: 'Italy'
   },
   {
     name: 'Kel*** Go***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'PA*** ANG***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'At** Me***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Mich**** Robi****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Co*** Thom****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'ja*** kh**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Dharm***** Ku***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Pe*** Sta****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Am** Pat***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Fe*** Tau****',
-    location: 'GR'
+    location: 'U.K'
   },
   {
     name: 'Jo** Fos***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ch*** Will****',
-    location: 'TAIWAN'
+    location: 'Canada'
   },
   {
     name: 'Da*** Mar***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sa** Ma***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Tou*** Kh**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ma** Si***',
@@ -5311,115 +5311,115 @@ const recentPurchasers = [
   },
   {
     name: 'N G',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'sho*** ah***',
-    location: 'Bangladesh'
+    location: 'USA'
   },
   {
     name: 'Bhu**** Chau*****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Hehs**** Hshd*****',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Su*** Bhar****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ha** Kris****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Bal*** Maha*****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ho*** Roe***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ant**** Hor***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'ASH*** KAR****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'su*** sh**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Cai**** Mil***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Kacha***** Naga****',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Divy**** Ja**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'prab**** ka**',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Dhi*** Chhawc******',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Br*** Char****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ka** Jac***',
-    location: 'THAILAND'
+    location: 'U.K'
   },
   {
     name: 'PRAB**** ME***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ak*** Ku***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ei*** sa*** Kh**',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'Deep***** Ghil*****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ky** Mcco****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'gugy**** tghd*****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Mo*** Ku***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Cry*** Pha****',
     location: 'USA'
   },
   {
+    name: 'Cry*** Pha****',
+    location: 'Canada'
+  },
+  {
     name: 'Ko*** Kan***',
-    location: 'JAPAN'
+    location: 'Australia'
   },
   {
     name: 'Dom**** Hu**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ke*** Dr***',
@@ -5427,31 +5427,31 @@ const recentPurchasers = [
   },
   {
     name: 'Aj** Pat***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'R** Gu***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Roh*** Na**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Toy*** San***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Kai**** Praj****',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Ro*** Na**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'J* N*',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Lu*** Sm***',
@@ -5459,175 +5459,175 @@ const recentPurchasers = [
   },
   {
     name: 'Dhi*** Jos***',
-    location: 'HONG KONG'
+    location: 'U.K'
   },
   {
     name: 'Bas**** Bon***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Ma*** La**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ma*** La**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Is*** Man****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Nav**** Sriva*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Abh**** So**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'NI*** ME***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Gau*** Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Fi*** La**',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Rob*** Ebe***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Af*** Im**',
-    location: 'INDIA'
-  },
-  {
-    name: 'As** Mu***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Co*** Ly***',
-    location: 'AUSTRALIA'
-  },
-  {
-    name: 'pee**** Ka***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Vi** Dad****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Ka*** Se***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Kimb**** Can***',
-    location: 'SINGAPORE'
-  },
-  {
-    name: 'Rik*** Samue*****',
-    location: 'SE'
-  },
-  {
-    name: 'is*** man****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Raj*** Muktha******',
-    location: 'INDIA'
-  },
-  {
-    name: 'Jo** Ke***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Sa*** Sidd****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Ab*** Sh**',
-    location: 'INDIA'
-  },
-  {
-    name: 'Benj**** Rie***',
-    location: 'BE'
-  },
-  {
-    name: 'Pe*** Schn*****',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Kar*** Duh***',
-    location: 'SINGAPORE'
-  },
-  {
-    name: 'Sidd***** Sha****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Pa** Laker******',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Ma*** Pe*** Ar***',
-    location: 'ES'
-  },
-  {
-    name: 'Mur*** Do***',
-    location: 'AUSTRALIA'
-  },
-  {
-    name: 'Ro*** Chau*****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Ma*** Sh***',
-    location: 'EASTERN EUROPE'
-  },
-  {
-    name: 'vik*** Sha***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Lu** Je*** P**',
-    location: 'ES'
-  },
-  {
-    name: 'Ani*** Eba***',
     location: 'USA'
   },
   {
+    name: 'As** Mu***',
+    location: 'USA'
+  },
+  {
+    name: 'Co*** Ly***',
+    location: 'Canada'
+  },
+  {
+    name: 'pee**** Ka***',
+    location: 'Germany'
+  },
+  {
+    name: 'Vi** Dad****',
+    location: 'USA'
+  },
+  {
+    name: 'Ka*** Se***',
+    location: 'Canada'
+  },
+  {
+    name: 'Kimb**** Can***',
+    location: 'Canada'
+  },
+  {
+    name: 'Rik*** Samue*****',
+    location: 'Canada'
+  },
+  {
+    name: 'is*** man****',
+    location: 'Germany'
+  },
+  {
+    name: 'Raj*** Muktha******',
+    location: 'USA'
+  },
+  {
+    name: 'Jo** Ke***',
+    location: 'Canada'
+  },
+  {
+    name: 'Sa*** Sidd****',
+    location: 'Germany'
+  },
+  {
+    name: 'Ab*** Sh**',
+    location: 'Canada'
+  },
+  {
+    name: 'Benj**** Rie***',
+    location: 'U.K'
+  },
+  {
+    name: 'Pe*** Schn*****',
+    location: 'USA'
+  },
+  {
+    name: 'Kar*** Duh***',
+    location: 'USA'
+  },
+  {
+    name: 'Sidd***** Sha****',
+    location: 'Canada'
+  },
+  {
+    name: 'Pa** Laker******',
+    location: 'Italy'
+  },
+  {
+    name: 'Ma*** Pe*** Ar***',
+    location: 'Singapore'
+  },
+  {
+    name: 'Mur*** Do***',
+    location: 'Canada'
+  },
+  {
+    name: 'Ro*** Chau*****',
+    location: 'Italy'
+  },
+  {
+    name: 'Ma*** Sh***',
+    location: 'USA'
+  },
+  {
+    name: 'vik*** Sha***',
+    location: 'Canada'
+  },
+  {
+    name: 'Lu** Je*** P**',
+    location: 'USA'
+  },
+  {
+    name: 'Ani*** Eba***',
+    location: 'U.K'
+  },
+  {
     name: 'DIMI***** Rym***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'mi*** ta**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Chris****** Will****',
-    location: 'TAIWAN'
+    location: 'USA'
   },
   {
     name: 'Abhi**** Ha**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Avi**** Jo***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'مح** غب**',
-    location: 'YE'
+    location: 'USA'
   },
   {
     name: 'R** Wa**',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'yli*** ru** rd6***',
@@ -5635,31 +5635,31 @@ const recentPurchasers = [
   },
   {
     name: 'De*** Balach******',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Yas*** R*',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vik*** Sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'And*** Ma***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Te** Tes****',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Ha*** Sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'J** Jac****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'mar**** hoc****',
@@ -5667,43 +5667,43 @@ const recentPurchasers = [
   },
   {
     name: 'Pri*** R** Ve***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Abhi**** Ha**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Pan*** Asta****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'AT** UPAD****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'D* VIND**** VAS***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'DIGV**** SIND****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Am*** Mi***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Dha*** Ma**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Mo*** Bal***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Je** W',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'Co** Phe***',
@@ -5711,27 +5711,27 @@ const recentPurchasers = [
   },
   {
     name: 'Avi**** Jo***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'As** Sa**',
-    location: 'UAE'
+    location: 'USA'
   },
   {
     name: 'Dha*** So**',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Rob*** Wos***',
-    location: 'PL'
+    location: 'USA'
   },
   {
     name: 'Gan*** G',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Michel****** Rub***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'fr*** kwa****',
@@ -5739,15 +5739,15 @@ const recentPurchasers = [
   },
   {
     name: 'Dmi*** Zer***',
-    location: 'SE'
-  },
-  {
-    name: 'Eve*** Szei*****',
     location: 'USA'
   },
   {
+    name: 'Eve*** Szei*****',
+    location: 'U.K'
+  },
+  {
     name: 'Ad** S',
-    location: 'THAILAND'
+    location: 'USA'
   },
   {
     name: 'G** Abb***',
@@ -5755,19 +5755,19 @@ const recentPurchasers = [
   },
   {
     name: 'Cris**** Mess*****',
-    location: 'THAILAND'
+    location: 'USA'
   },
   {
     name: 'Jo*** Albrec*******',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'g z',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'U Pat****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'And*** Beje****',
@@ -5779,51 +5779,51 @@ const recentPurchasers = [
   },
   {
     name: 'Jer*** Sch****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Zar*** Wh***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Tho*** Sea***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'VIG**** P',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Les*** Chis****',
-    location: 'NZ'
+    location: 'Canada'
   },
   {
     name: 'Em** Raz***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'VIT**** Ren***',
-    location: 'FRANCE'
-  },
-  {
-    name: 'Ve*** Vlad****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Sh*** Bhar*****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Ric**** L**',
     location: 'USA'
   },
   {
+    name: 'Ve*** Vlad****',
+    location: 'USA'
+  },
+  {
+    name: 'Sh*** Bhar*****',
+    location: 'USA'
+  },
+  {
+    name: 'Ric**** L**',
+    location: 'Canada'
+  },
+  {
     name: 'Chri***** Audr****',
-    location: 'FRANCE'
+    location: 'Germany'
   },
   {
     name: 'Mat*** Mar***',
-    location: 'IT'
+    location: 'USA'
   },
   {
     name: 'AN*** AQUI*****',
@@ -5831,15 +5831,15 @@ const recentPurchasers = [
   },
   {
     name: 'ahes***** Mu*** Job***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'Stu*** Har***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ta*** v** Eij***',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Gal*** Dru****',
@@ -5847,23 +5847,23 @@ const recentPurchasers = [
   },
   {
     name: 'te** te**',
-    location: 'LB'
+    location: 'U.K'
   },
   {
     name: 'Me*** Dell****',
-    location: 'BE'
-  },
-  {
-    name: 'She*** Alqa*****',
-    location: 'UAE'
-  },
-  {
-    name: 'Ja*** Hins*****',
     location: 'USA'
   },
   {
+    name: 'She*** Alqa*****',
+    location: 'Italy'
+  },
+  {
+    name: 'Ja*** Hins*****',
+    location: 'Italy'
+  },
+  {
     name: 'Adn**** Jaig*****',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Asad***** Sy**',
@@ -5875,51 +5875,51 @@ const recentPurchasers = [
   },
   {
     name: 'Ch*** Edmou*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Da*** An***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'And*** Be***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Has**** Mol***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Giar****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Se** Wal***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Ea***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'g z',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Gan*** Mur***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ron*** Mos***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sha**** M*',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Cur**** Resi****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'L** Obl***',
@@ -5927,127 +5927,127 @@ const recentPurchasers = [
   },
   {
     name: 'Ja*** Hel****',
-    location: 'NORWAY'
+    location: 'Canada'
   },
   {
     name: 'Chris***** Jou***',
-    location: 'TR'
+    location: 'USA'
   },
   {
     name: 'Cath**** Ban***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'T** Wal***',
-    location: 'NZ'
+    location: 'USA'
   },
   {
     name: 'Nik*** Ma***',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Ol** Ore****',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Va*** Gu***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Dan*** LeB****',
-    location: 'CANADA'
+    location: 'Australia'
   },
   {
     name: 'Adv**** Sa**',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Bo*** Ije***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Pra**** Ra***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'na*** Mak***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Da*** B',
-    location: 'NG'
+    location: 'U.K'
   },
   {
     name: 'Ray**** Sten****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ja*** Ru**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Im** Az***',
-    location: 'IR'
+    location: 'Australia'
   },
   {
     name: 'Yu** Ti**',
-    location: 'TAIWAN'
+    location: 'USA'
   },
   {
     name: 'Ta*** Jun***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Nare**** Pur****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ty*** Fete****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ty*** Fete****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Emma**** Udo****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Ste**** Plum*****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ch*** Offe*****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Er** Lifs****',
-    location: 'IL'
+    location: 'U.K'
   },
   {
     name: 'A** Wal***',
-    location: 'NZ'
+    location: 'U.K'
   },
   {
     name: 'Pa** Delve*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'VA*** GU***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Pat**** Fra****',
-    location: 'CHINA'
-  },
-  {
-    name: 'Ke*** Bl***',
     location: 'USA'
   },
   {
+    name: 'Pat**** Fra****',
+    location: 'USA'
+  },
+  {
+    name: 'Ke*** Bl***',
+    location: 'Canada'
+  },
+  {
     name: 'Ka*** Pa***',
-    location: 'IS'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Fa***',
@@ -6055,67 +6055,67 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Bilo****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Kle*** Fa***',
-    location: 'IT'
+    location: 'USA'
   },
   {
     name: 'DAVIND****** MCB****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'cv*** d**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'je** sta****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'G B Ra***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'v* v*',
-    location: 'INDIA'
-  },
-  {
-    name: 'Mat**** Aus***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Chri***** Bö***',
-    location: 'TR'
-  },
-  {
-    name: 'Bi*** P',
-    location: 'INDIA'
-  },
-  {
-    name: 'W Sc*** Da***',
     location: 'USA'
   },
   {
+    name: 'Mat**** Aus***',
+    location: 'Canada'
+  },
+  {
+    name: 'Chri***** Bö***',
+    location: 'Canada'
+  },
+  {
+    name: 'Bi*** P',
+    location: 'USA'
+  },
+  {
+    name: 'W Sc*** Da***',
+    location: 'Canada'
+  },
+  {
     name: 'Hen**** Ku***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'Ta*** Fa***',
-    location: 'UAE'
+    location: 'Canada'
   },
   {
     name: 'U** Frab****',
-    location: 'MEXICO'
+    location: 'Singapore'
   },
   {
     name: 'K** Ar***',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Jo** Gil****',
-    location: 'PT'
+    location: 'USA'
   },
   {
     name: 'Chris****** Mad***',
@@ -6123,15 +6123,15 @@ const recentPurchasers = [
   },
   {
     name: 'Chai***** Re*** S',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Zac**** Hersch******',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ad** Ko**',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Por***',
@@ -6139,91 +6139,91 @@ const recentPurchasers = [
   },
   {
     name: 'Mu*** Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ju*** Gonz**** Mart****',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Su*** Chou*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Oli*** Thom****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ric**** Har***',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'da*** eki***',
-    location: 'FRANCE'
+    location: 'Singapore'
   },
   {
     name: '1** 3**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Tho*** Mcta****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'ja*** wh***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ro*** Go***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ja** McCal******',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Jo** Jac****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'So** Ku***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Je** Bo**',
-    location: 'SINGAPORE'
-  },
-  {
-    name: 'Am** Sip***',
-    location: 'INDIA'
-  },
-  {
-    name: 'dTbPum****** Ver***',
-    location: 'CHINA'
-  },
-  {
-    name: 'Ka*** Vunna******',
-    location: 'INDIA'
-  },
-  {
-    name: 'Va*** Mont****',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Rob*** Br***',
     location: 'USA'
   },
   {
+    name: 'Je** Bo**',
+    location: 'Canada'
+  },
+  {
+    name: 'Am** Sip***',
+    location: 'Italy'
+  },
+  {
+    name: 'dTbPum****** Ver***',
+    location: 'U.K'
+  },
+  {
+    name: 'Ka*** Vunna******',
+    location: 'USA'
+  },
+  {
+    name: 'Va*** Mont****',
+    location: 'USA'
+  },
+  {
+    name: 'Rob*** Br***',
+    location: 'Canada'
+  },
+  {
     name: 'Kh** Ton****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'R** Kri***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Geeth****** Bal***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Co** Bur***',
@@ -6235,55 +6235,55 @@ const recentPurchasers = [
   },
   {
     name: 'Ju*** D* L* Ca**',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Har***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'War*** Sti****',
-    location: 'GERMANY'
+    location: 'Australia'
   },
   {
     name: 'Hima**** Sa***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Bor***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'You*** Geo****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Man*** Ta**',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'You*** Alq****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'A R',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Ma*** Bi***',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'Vic**** Vic***',
-    location: 'ES'
+    location: 'Italy'
   },
   {
     name: 'Tim**** Robi****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Pet*** Del***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Pet*** Del***',
@@ -6291,15 +6291,15 @@ const recentPurchasers = [
   },
   {
     name: 'Rob*** Vin*** J*',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Wal*** Mag***',
-    location: 'CANADA'
+    location: 'Italy'
   },
   {
     name: 'Des*** Mad****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'de** sieg*****',
@@ -6307,75 +6307,75 @@ const recentPurchasers = [
   },
   {
     name: 'Ism*** Sul****',
-    location: 'SOUTH AFRICANADA'
+    location: 'Italy'
   },
   {
     name: 'Dan*** Gu***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Co** Shep****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Thor**** Hirschler**********',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Sc*** Parr****',
     location: 'USA'
   },
   {
+    name: 'Sc*** Parr****',
+    location: 'Canada'
+  },
+  {
     name: 'Alex**** Tod***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Su*** Ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Cz*** Ha**',
-    location: 'PL'
+    location: 'Canada'
   },
   {
     name: 'Bo** Wh***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Tra*** Teix****',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'AHA*** Aha***',
-    location: 'INDONESIA'
+    location: 'U.K'
   },
   {
     name: 'Den*** Kie***',
-    location: 'MT'
+    location: 'Italy'
   },
   {
     name: 'De** Tur***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ni** To**',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ni*** Mah***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'Ra*** Ku*** Du***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Krys**** Kowa*****',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Sab*** De***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Wil**** Per***',
@@ -6383,59 +6383,59 @@ const recentPurchasers = [
   },
   {
     name: 'Gian***** Con****',
-    location: 'IT'
+    location: 'USA'
   },
   {
     name: 'Do*** L**',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Jona**** McAll*****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Nik**** Nik****',
-    location: 'BG'
+    location: 'USA'
   },
   {
     name: 'Chri***** Bö***',
-    location: 'TR'
+    location: 'Australia'
   },
   {
     name: 'Ro*** Ma***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Luc*** Ba***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Clot**** Mig***',
-    location: 'FRANCE'
+    location: 'Australia'
   },
   {
     name: 'Pat**** Weil*****',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Ra*** Suta****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Edw*** F*',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Nic**** Par***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'An** We**',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Bo*** Vasil*****',
-    location: 'AT'
+    location: 'Italy'
   },
   {
     name: '',
@@ -6443,23 +6443,23 @@ const recentPurchasers = [
   },
   {
     name: 'Ab*** Ma***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Chri***** Lüd***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'S* Meh**** Rah***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'RICHI***** D**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'HEC*** ER***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Chas**** Merr****',
@@ -6467,23 +6467,23 @@ const recentPurchasers = [
   },
   {
     name: 'Sa*** Du***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Ro**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Es*** Ind***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ric**** Cla***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Man*** Manj*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'We*** Goo****',
@@ -6491,47 +6491,47 @@ const recentPurchasers = [
   },
   {
     name: 'An** We**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Pa*** S',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Pie*** Sch****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ky*** Bat***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Han*** Bur***',
-    location: 'SOUTH AFRICANADA'
+    location: 'Canada'
   },
   {
     name: 'Bra**** Coo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mil*** Hun***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sh*** Cry***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Nath***** Sm***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Chri***** Br**',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Lu** g Dí** Rodr*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Mo*** ri**',
@@ -6539,27 +6539,27 @@ const recentPurchasers = [
   },
   {
     name: 'Ke*** T**',
-    location: 'MALAYSIA'
+    location: 'USA'
   },
   {
     name: 'chan**** s**',
-    location: 'PH'
+    location: 'Germany'
   },
   {
     name: 'Nat*** Wi***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Soa*** Paras******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Sh*** Balasub********',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'Mumi**** Be***',
-    location: 'NG'
+    location: 'Canada'
   },
   {
     name: 'Da*** Bre****',
@@ -6567,15 +6567,15 @@ const recentPurchasers = [
   },
   {
     name: 'Punda***** Bh**',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'v* f*',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'M N',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Jul*** Ea***',
@@ -6583,31 +6583,31 @@ const recentPurchasers = [
   },
   {
     name: 'T** Ba***',
-    location: 'SI'
+    location: 'Canada'
   },
   {
     name: 'Caus**** Can***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Slaw**** Se***',
-    location: 'PL'
+    location: 'USA'
   },
   {
     name: 'Cue**** Den****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ramak****** Pra****',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Ra** J*',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Af*** Ah***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jona**** Gje****',
@@ -6615,23 +6615,23 @@ const recentPurchasers = [
   },
   {
     name: 'San**** Nan***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'San**** Nan***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'nav**** son***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ha*** Sar***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Nic*** Else*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'M** H**',
@@ -6639,79 +6639,79 @@ const recentPurchasers = [
   },
   {
     name: 'Chrys****** He***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Sav*** Theo*****',
-    location: 'CY'
+    location: 'Canada'
   },
   {
     name: 'Kis*** Lunag*****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Tan*** He***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ang*** Barse******',
-    location: 'IT'
+    location: 'USA'
   },
   {
     name: 'Geo*** Ya**',
-    location: 'HONG KONG'
+    location: 'USA'
   },
   {
     name: 'Fr*** Kleinhe*******',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Harsha******* M',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'ray**** henn****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ak*** Bis***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Chri***** Bar****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ni*** Pat***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Les*** Make****',
-    location: 'LS'
+    location: 'USA'
   },
   {
     name: 'Nik*** She****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'J** Pa***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'J** Pa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ma*** Ku***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Alex***** Ga***',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Sa*** Dieme-******',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'LAS*** SPO***',
@@ -6719,55 +6719,55 @@ const recentPurchasers = [
   },
   {
     name: 'Tho*** Ba***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Iv** Ha***',
-    location: 'CANADA'
+    location: 'Australia'
   },
   {
     name: 'Oli**** Po**',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Fran**** Jac****',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Ne*** Ab*** Rah***',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'Pre**** Sin****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Pre**** Sin****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ah*** Kh**',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ch*** Penni*****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'RAPHIYUG******** SHERFUG********',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Hu** Yo** W**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'kir*** bar****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Cha**** OBr***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Tan*** Grif*****',
@@ -6775,15 +6775,15 @@ const recentPurchasers = [
   },
   {
     name: 'Je** Den**** Espi****',
-    location: 'PH'
+    location: 'Canada'
   },
   {
     name: 'Ágo**** Ser****',
-    location: 'HU'
+    location: 'USA'
   },
   {
     name: 'J** By***',
-    location: 'HONG KONG'
+    location: 'Italy'
   },
   {
     name: 'Do*** Kohr****',
@@ -6791,59 +6791,59 @@ const recentPurchasers = [
   },
   {
     name: 'Na** Al***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Si*** Col****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Lars-****** Hel****',
-    location: 'NORWAY'
+    location: 'Italy'
   },
   {
     name: 'Le*** Tav****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'DANIR****** PE***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Di** Rave*****',
-    location: 'NL'
+    location: 'Singapore'
   },
   {
     name: 'Anir***** Sha****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Co*** Klin****',
-    location: 'MC'
+    location: 'USA'
   },
   {
     name: 'Da** L*',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Jona**** Sa**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Car*** Ort***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jiq**** Q*',
-    location: 'JAPAN'
+    location: 'Canada'
   },
   {
     name: 'Daf*** Mo***',
-    location: 'GREAT BRITAIN'
+    location: 'Australia'
   },
   {
     name: 'Si*** Ang***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Yu** L**',
@@ -6851,59 +6851,59 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Lumi*****',
-    location: 'INDONESIA'
-  },
-  {
-    name: 'Anne**** Jold*****',
-    location: 'NL'
-  },
-  {
-    name: 'Mat**** Sm***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'Aku*** Aha***',
-    location: 'NL'
-  },
-  {
-    name: 'AiB*** Shin*****',
     location: 'USA'
   },
   {
+    name: 'Anne**** Jold*****',
+    location: 'Italy'
+  },
+  {
+    name: 'Mat**** Sm***',
+    location: 'Canada'
+  },
+  {
+    name: 'Aku*** Aha***',
+    location: 'U.K'
+  },
+  {
+    name: 'AiB*** Shin*****',
+    location: 'Germany'
+  },
+  {
     name: 'Jona**** Cunl****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Tob*** Sti***',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'Fa** Or***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Le*** Cham****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ar** N',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Gur**** So***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ja*** Bol***',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'aw*** mam****',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'Th*** Böhm****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Pa** Rob****',
@@ -6911,11 +6911,11 @@ const recentPurchasers = [
   },
   {
     name: 'Da*** Wal***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Fa*** Edo***',
-    location: 'GERMANY'
+    location: 'Germany'
   },
   {
     name: 'Stu*** Br***',
@@ -6923,75 +6923,75 @@ const recentPurchasers = [
   },
   {
     name: 'Adoni****** Da***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gre*** Ha** Scho****',
-    location: 'HONG KONG'
+    location: 'U.K'
   },
   {
     name: 'Dar*** Hoo***',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'P* Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Sm** Pa***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Vlad***** Adam****',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Hima**** Sa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Jul*** Doum*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Lal*** Mendi*****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Tom*** Nor***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'R** Kris****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Da*** Balk****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Irs*** akj***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Nich**** We***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Irs*** as**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Cy*** THAILA******',
-    location: 'FRANCE'
+    location: 'Australia'
   },
   {
     name: 'An** Guj***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Joh*** Po**',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Cub****',
@@ -6999,75 +6999,75 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Phil****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'R** Kris****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ch*** Pri****',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Ste**** Kenn****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'P Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'P Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Pra**** Ku*** Konda*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ga** Sh**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Äng****',
-    location: 'SE'
+    location: 'Australia'
   },
   {
     name: 'Se** Sa***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Anu*** Gro***',
-    location: 'AUSTRALIA'
+    location: 'Singapore'
   },
   {
     name: 'Ah*** You***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Ken**** Bo**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sa*** Hee****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Sa*** Hee****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'El** Pell****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Jos*** Con***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Selva***** G',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ab** Go*** Is**',
@@ -7075,35 +7075,35 @@ const recentPurchasers = [
   },
   {
     name: 'Avi*** Maju****',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'CHINA***** POL***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'ste**** pa***',
-    location: 'CY'
+    location: 'U.K'
   },
   {
     name: 'Er** Mi***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Man**** Och****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Am** Si***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Cha**** Re**',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: '2025-05-0**********',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Crac**** Cryptoc*******',
@@ -7111,15 +7111,15 @@ const recentPurchasers = [
   },
   {
     name: 'Ra*** Tan***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Abdu**** Ka**',
-    location: 'TR'
+    location: 'Canada'
   },
   {
     name: 'Ste**** Dacq*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ron*** St***',
@@ -7127,43 +7127,43 @@ const recentPurchasers = [
   },
   {
     name: 'Rol*** Fej***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Lak**** Sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'vay**** varg****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Gre*** Ha** Scho****',
-    location: 'HONG KONG'
-  },
-  {
-    name: 'Hs*** Bak***',
-    location: 'TR'
-  },
-  {
-    name: 'al** ts***',
-    location: 'GREAT BRITAIN'
-  },
-  {
-    name: 'D** Woo***',
     location: 'USA'
   },
   {
+    name: 'Gre*** Ha** Scho****',
+    location: 'Singapore'
+  },
+  {
+    name: 'Hs*** Bak***',
+    location: 'Canada'
+  },
+  {
+    name: 'al** ts***',
+    location: 'USA'
+  },
+  {
+    name: 'D** Woo***',
+    location: 'Singapore'
+  },
+  {
     name: 'G Dac****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Wes*** Gib***',
-    location: 'PR'
+    location: 'USA'
   },
   {
     name: 'W** Ki** Wo**',
-    location: 'MALAYSIA'
+    location: 'Canada'
   },
   {
     name: 'Nat*** Kie****',
@@ -7171,283 +7171,283 @@ const recentPurchasers = [
   },
   {
     name: 'Ma*** Sach****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ke*** Lo**',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'If*** Fal***',
-    location: 'UAE'
+    location: 'Singapore'
   },
   {
     name: 'fra**** Pin***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Pa** Sm***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Wen*** La***',
-    location: 'AT'
+    location: 'USA'
   },
   {
     name: 'ASHU**** MIT***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'And*** McCr*****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Moha**** Ri***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ew** MacG*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ma*** Vir****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Nik*** Lakka*****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Rh** Bur***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'JOS*** ELLIND******',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'To*** E* ta***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Cal*** K**',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Y* LI**',
-    location: 'FRANCE'
+    location: 'Italy'
   },
   {
     name: 'Nat*** Wi***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Canta*****',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'J** Y*',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Sh*** Car***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Capt.****** P Si***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Sric***** Surap*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ca** Dare*****',
-    location: 'SE'
+    location: 'USA'
   },
   {
     name: 'Sc*** Cam***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ju** Car*** Gar***',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'M* Ha*** Chow*****',
-    location: 'Bangladesh'
+    location: 'Italy'
   },
   {
     name: 'RAK*** PER****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ma** Sch****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'sa** n**',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Mar*** Ro**',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'En** Açı****',
-    location: 'TR'
+    location: 'USA'
   },
   {
     name: 'Piy*** Ta**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'And*** Jen***',
-    location: 'GR'
+    location: 'Canada'
   },
   {
     name: 'M* Ra*** Hos****',
-    location: 'Bangladesh'
+    location: 'USA'
   },
   {
     name: 'VIS*** BA** VARG****',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'T** Ash***',
-    location: 'GERMANY'
+    location: 'Australia'
   },
   {
     name: 'Sam*** Na**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'HAI*** L**',
-    location: 'ES'
+    location: 'U.K'
   },
   {
     name: 'Ak*** Sh**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ab** Ll**',
-    location: 'Bangladesh'
+    location: 'Canada'
   },
   {
     name: 'Rob*** Po***',
-    location: 'IRELAND'
+    location: 'Australia'
   },
   {
     name: 'Us*** B**',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'Ya** Man***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'da*** say***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Jo** Rob****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Rob****',
-    location: 'AUSTRALIA'
+    location: 'Italy'
   },
   {
     name: 'Us*** B**',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Adr*** Mar*** Te***',
-    location: 'AR'
+    location: 'Australia'
   },
   {
     name: 'Wil**** En*** J*',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Yan*** Co***',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'Lil*** T**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'To** McCul*****',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Ork*** Huse****',
-    location: 'KR'
+    location: 'U.K'
   },
   {
     name: 'La*** J Bas***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Cry*** Rene****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'SH*** NAR****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ad** Nasser******',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ad** Nasser******',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Ra** Hoe***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Moh**** Sub***',
-    location: 'UAE'
+    location: 'USA'
   },
   {
     name: 'Jo** Bi***',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'SH*** NAR****',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Yv** Mén***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Spe**** Mitc****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Fr*** Bentk*****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Lug*** war****',
-    location: 'SE'
-  },
-  {
-    name: 'Vin**** Nguye*****',
     location: 'USA'
   },
   {
+    name: 'Vin**** Nguye*****',
+    location: 'Australia'
+  },
+  {
     name: 'Pat**** Por***',
-    location: 'SE'
+    location: 'USA'
   },
   {
     name: 'Zei**** Ab***',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Re** Esca***** J*',
@@ -7455,79 +7455,79 @@ const recentPurchasers = [
   },
   {
     name: 'Job**** Joya****',
-    location: 'MALAYSIA'
+    location: 'Singapore'
   },
   {
     name: 'Na*** Sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Da*** Bre****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Pe*** Ske****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Pat**** Pas***',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'And*** Jen***',
-    location: 'GR'
+    location: 'Singapore'
   },
   {
     name: 'Dan*** Saeu*****',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'Su*** K',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Tre**** Embe****',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Glo*** Sal****',
-    location: 'PH'
+    location: 'USA'
   },
   {
     name: 'Sa*** Pesh*****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Al** E**',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Pa*** Pat***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'S** Pe**',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Lu** M* Nie***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ja*** Dan****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Fos***',
-    location: 'AUSTRALIA'
-  },
-  {
-    name: 'And*** Tay***',
     location: 'USA'
   },
   {
+    name: 'And*** Tay***',
+    location: 'Singapore'
+  },
+  {
     name: 'Piy*** Sa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Guil***** Ce***',
@@ -7535,15 +7535,15 @@ const recentPurchasers = [
   },
   {
     name: 'Dy** La*** Afo***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Glo*** Sal****',
-    location: 'PH'
+    location: 'Singapore'
   },
   {
     name: 'CHINAUN******* YO**',
-    location: 'NZ'
+    location: 'USA'
   },
   {
     name: 'Jos*** Bag****',
@@ -7551,47 +7551,47 @@ const recentPurchasers = [
   },
   {
     name: 'Tre*** Nu***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Rajas***** Re***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'moha**** hos*** golpa******',
-    location: 'GE'
+    location: 'Canada'
   },
   {
     name: 'Sha*** Col****',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Sus**** v** Nieuw******',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Br*** Gera****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Ku** Ade****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Pi*** Si***',
-    location: 'DK'
+    location: 'Canada'
   },
   {
     name: 'Zap**** Zap****',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Mic**** Lun***',
-    location: 'JAPAN'
+    location: 'USA'
   },
   {
     name: 'Jenn**** Sokol*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Da*** Mitc****',
@@ -7599,51 +7599,51 @@ const recentPurchasers = [
   },
   {
     name: 'RASHM***** JE**',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Sou**** Kar***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Da*** Bri****',
-    location: 'AUSTRALIA'
+    location: 'Germany'
   },
   {
     name: 'Ste**** Li**',
-    location: 'HONG KONG'
-  },
-  {
-    name: 'Gau*** To***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Pri*** Anu****',
-    location: 'INDIA'
-  },
-  {
-    name: 'a** c**',
-    location: 'CANADA'
-  },
-  {
-    name: 'Ker**** Lun*** Logd****',
-    location: 'NORWAY'
-  },
-  {
-    name: 'Ca*** Cl***',
     location: 'USA'
   },
   {
+    name: 'Gau*** To***',
+    location: 'Canada'
+  },
+  {
+    name: 'Pri*** Anu****',
+    location: 'Australia'
+  },
+  {
+    name: 'a** c**',
+    location: 'USA'
+  },
+  {
+    name: 'Ker**** Lun*** Logd****',
+    location: 'Canada'
+  },
+  {
+    name: 'Ca*** Cl***',
+    location: 'U.K'
+  },
+  {
     name: 'PRAS**** KU***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Edu**** Nu***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Edu**** Nu***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'De*** Lesn*****',
@@ -7651,7 +7651,7 @@ const recentPurchasers = [
   },
   {
     name: 'cha**** an** ku*** da**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Edw*** Co**',
@@ -7659,19 +7659,19 @@ const recentPurchasers = [
   },
   {
     name: 'Mic**** Minai*****',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Je** Mah***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Se*** Bosnj******',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Er** Cas***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'se** helg****',
@@ -7679,79 +7679,79 @@ const recentPurchasers = [
   },
   {
     name: 'Chris****** Har****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Fil*** Are***',
-    location: 'PT'
+    location: 'Canada'
   },
   {
     name: 'Har*** Lo**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ph** Macg*****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Gr*** Ev***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dil*** Cau***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ric**** McCo****',
-    location: 'NORWAY'
+    location: 'USA'
   },
   {
     name: 'Br** D* Lu**',
-    location: 'BE'
+    location: 'USA'
   },
   {
     name: 'R** Ku***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Er*** Ali****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Pras**** Ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Tan*** Ça***',
-    location: 'TR'
+    location: 'USA'
   },
   {
     name: 'Faz**** Öz*** Ça***',
-    location: 'TR'
+    location: 'Canada'
   },
   {
     name: 'Pra**** Re***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ry** Tow***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Phil**** Seg***',
-    location: 'CZ'
+    location: 'USA'
   },
   {
     name: 'Br** New***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ch*** v** d** Ve***',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Jo** Wal***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Chris****** Ther****',
@@ -7759,87 +7759,87 @@ const recentPurchasers = [
   },
   {
     name: 'Hita**** Nis****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'D H',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Ma*** Ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Giova****** Br***',
-    location: 'FRANCE'
+    location: 'USA'
   },
   {
     name: 'Wil**** For****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'N Tesfa******',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Seba***** Lö***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Fab*** Buch****',
-    location: 'AR'
+    location: 'Canada'
   },
   {
     name: 'Ma** Pos****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Ja*** Sh***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ja*** Ra***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Ing*** Büh***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: 'ar*** bu***',
-    location: 'CO'
+    location: 'U.K'
   },
   {
     name: 'Mi** Gee****',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'St*** Kata*****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Yur*** Che***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Joh*** v** d** Be**',
-    location: 'SOUTH AFRICANADA'
+    location: 'U.K'
   },
   {
     name: 'Kja*** Ri***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Vin**** Rie****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'Ke*** Kd***',
-    location: 'SE'
+    location: 'U.K'
   },
   {
     name: 'LI** ALITHU******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Da*** Gar***',
@@ -7847,7 +7847,7 @@ const recentPurchasers = [
   },
   {
     name: 'Jus*** Lud****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'SHI**** Has****',
@@ -7855,107 +7855,107 @@ const recentPurchasers = [
   },
   {
     name: 'Ad** Lo***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Jo*** Ar*** Ser****',
-    location: 'ES'
+    location: 'Canada'
   },
   {
     name: 'Pa** Ham****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'OSCA***** SEG***',
-    location: 'MEXICO'
+    location: 'Italy'
   },
   {
     name: 'OSCA***** SEG***',
-    location: 'MEXICO'
+    location: 'Canada'
   },
   {
     name: 'Ku*** Chh****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'f** ft**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Ku*** Chh****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Mo** Agh***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vic*** Iv** Bec****',
-    location: 'AR'
+    location: 'Canada'
   },
   {
     name: 'Moh**** Laa***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'To*** Kh**',
-    location: 'Bangladesh'
+    location: 'Canada'
   },
   {
     name: 'Ron*** Ha**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'da*** her*** dro***',
-    location: 'AR'
+    location: 'Canada'
   },
   {
     name: 'Ry** C',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Mil*** Si***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Sou**** Kar***',
-    location: 'USA'
+    location: 'Australia'
   },
   {
     name: 'Pra*** V**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Na*** Is***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'SU*** KU*** K',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Chri***** Bat****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Lawr**** Hul****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Jo** Jo**',
-    location: 'UAE'
+    location: 'USA'
   },
   {
     name: 'مهر*** گلس****',
-    location: 'IR'
+    location: 'U.K'
   },
   {
     name: 'May*** Khar****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ky** Jand****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ste**** Rot****',
@@ -7967,7 +7967,7 @@ const recentPurchasers = [
   },
   {
     name: 'Tor**** Prei*****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Vik*** Ran****',
@@ -7983,19 +7983,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ju** Nuv****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Qui**** Sh***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'john***** oli***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'gabr**** ala***',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Da*** Jew***',
@@ -8003,23 +8003,23 @@ const recentPurchasers = [
   },
   {
     name: 'OGUN**** PE*** OLUWA***** BRITAI*******',
-    location: 'NG'
+    location: 'USA'
   },
   {
     name: 'Pe*** Bor****',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Da** Cat****',
-    location: 'FRANCE'
+    location: 'U.K'
   },
   {
     name: 'Ola**** Ola****',
-    location: 'NG'
+    location: 'U.K'
   },
   {
     name: 'Ola**** Ola****',
-    location: 'NG'
+    location: 'USA'
   },
   {
     name: 'Jo** Cr***',
@@ -8027,43 +8027,43 @@ const recentPurchasers = [
   },
   {
     name: 'Dan*** Mat****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'ste**** pa***',
-    location: 'CY'
+    location: 'Germany'
   },
   {
     name: 'JO** TE**',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Cha*** Thom****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Yas**** Mih****',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Omob***** Ade****',
-    location: 'NG'
+    location: 'Canada'
   },
   {
     name: 'Ofo**** Chim****',
-    location: 'NG'
+    location: 'USA'
   },
   {
     name: 'Ste*** Yay***',
-    location: 'NG'
+    location: 'Italy'
   },
   {
     name: 'Ste*** Yay***',
-    location: 'NG'
+    location: 'Canada'
   },
   {
     name: 'Pa** night******',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Ava*** Impe****',
@@ -8071,23 +8071,23 @@ const recentPurchasers = [
   },
   {
     name: 'Fr** Par***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Domi**** Sud****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Ty*** McL***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Mic*** Oliv****',
-    location: 'CANADA'
+    location: 'Germany'
   },
   {
     name: 'Ant**** Sas****',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Ra** Sha****',
@@ -8095,51 +8095,51 @@ const recentPurchasers = [
   },
   {
     name: 'Sam**** Pho***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Cris**** Ruva*****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'ra*** sd***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Al*** VanC*****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Dan*** Aus****',
-    location: 'NG'
-  },
-  {
-    name: 'Be** Hin***',
-    location: 'GERMANY'
-  },
-  {
-    name: 'Ab*** Abi****',
-    location: 'NG'
-  },
-  {
-    name: 'i** mal****',
-    location: 'CANADA'
-  },
-  {
-    name: 'Kl*** Lie****',
-    location: 'CHINA'
-  },
-  {
-    name: 'Cyr*** Rot****',
-    location: 'CHINA'
-  },
-  {
-    name: 'sd*** sd***',
     location: 'USA'
   },
   {
+    name: 'Be** Hin***',
+    location: 'USA'
+  },
+  {
+    name: 'Ab*** Abi****',
+    location: 'Singapore'
+  },
+  {
+    name: 'i** mal****',
+    location: 'U.K'
+  },
+  {
+    name: 'Kl*** Lie****',
+    location: 'Canada'
+  },
+  {
+    name: 'Cyr*** Rot****',
+    location: 'Germany'
+  },
+  {
+    name: 'sd*** sd***',
+    location: 'Canada'
+  },
+  {
     name: 'Able**** Ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Mars**** Mat****',
@@ -8147,151 +8147,151 @@ const recentPurchasers = [
   },
   {
     name: 'Ser*** Sarto*****',
-    location: 'IT'
+    location: 'Canada'
   },
   {
     name: 'Les*** Dcu***',
-    location: 'NORWAY'
+    location: 'U.K'
   },
   {
     name: 'Am** J**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Am** J**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ray**** Ch**',
-    location: 'HONG KONG'
+    location: 'Canada'
   },
   {
     name: 'ASH*** K GAUST******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ray**** Ch**',
-    location: 'HONG KONG'
+    location: 'USA'
   },
   {
     name: 'Pie*** Thib*****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Mar*** Hö***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ni*** Mar****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ma** Bur***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Mar**** Men***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'f** f*',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Geo*** Fa***',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Cry**** Ha***',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'SACHIN****** JAI****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Kyl*** GAR***',
-    location: 'PF'
+    location: 'Canada'
   },
   {
     name: 'T** Bel****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Pa** Ande****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Da*** Hof****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Tho*** Pete****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Riz*** Sh***',
-    location: 'UAE'
+    location: 'USA'
   },
   {
     name: 'rh** wal***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Jo** N Bis****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Chandir******** J M',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Fede**** Magl****',
-    location: 'IT'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Dav***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Nis*** Vi***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Ad** Kol***',
-    location: 'PL'
+    location: 'USA'
   },
   {
     name: 'Kis*** Lunag*****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'AH*** Z*',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Hita**** Nis****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'An*** Na**',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Ju*** Beaur*****',
-    location: 'PA'
+    location: 'Italy'
   },
   {
     name: 'Hima**** Tut***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Masa**** Kane*****',
-    location: 'JAPAN'
+    location: 'USA'
   },
   {
     name: 'Fr*** Goer*****',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'for*** bra***',
@@ -8299,347 +8299,347 @@ const recentPurchasers = [
   },
   {
     name: 'Alex***** PI***',
-    location: 'FRANCE'
+    location: 'Canada'
   },
   {
     name: 'Yu** Ti**',
-    location: 'TAIWAN'
+    location: 'Italy'
   },
   {
     name: 'Pe*** Wan****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'An*** gu***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Cha**** Car****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Nee*** Mak****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'ar*** ber***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Va*** Bhav****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'yog*** sh***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ra** D*',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Raj*** Gh**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Aj*** Si*** Gi**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vis*** Ja***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'S SIVAN******',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ch** Kimm****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Je*** Esqu****',
-    location: 'MEXICO'
+    location: 'Canada'
   },
   {
     name: 'AM** KU*** MEAS**** EURO****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Am*** R** Sha***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Adi*** Chatt*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Triv***** Tar***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Neelak******* Bav***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Am*** R** Sha***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'San*** R**',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Rob**** Bot****',
-    location: 'IT'
+    location: 'U.K'
   },
   {
     name: 'Su*** She***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ya** Par****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Sh*** Tab***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'AJ** Bai***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Priy***** Ja**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Chakr***** Si*** kach****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Prem***** G',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'MAH*** BH***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ani**** Chow*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ya** Pa***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Yash***** Pa***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Gor**** R**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Edu**** Kondr******',
-    location: 'NORWAY'
+    location: 'Italy'
   },
   {
     name: 'tu*** r** ma**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Da*** Pr***',
-    location: 'GREAT BRITAIN'
+    location: 'USA'
   },
   {
     name: 'Vis*** Mot****',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'BAS**** V',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'O* Pra**** Pa***',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Ma*** M**',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ya** Pa***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Cry*** Tam****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Adv***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'l** char****',
-    location: 'GREAT BRITAIN'
+    location: 'Germany'
   },
   {
     name: 'Chinn***** T',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Sapt***** R**',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ya** Pa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Hem**** ku***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Li** Ji** J**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Din*** Jo***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Ma** Ja***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Mac*** Wyroz*****',
-    location: 'PL'
+    location: 'Canada'
   },
   {
     name: 'Lu*** Tas****',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Sat*** Ku***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Cry*** Ma** raj*** an***',
-    location: 'USA'
+    location: 'Singapore'
   },
   {
     name: 'Jit*** Gab***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vvin**** Pans****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'M* Foi*** Ib** Fa***',
-    location: 'Bangladesh'
+    location: 'Canada'
   },
   {
     name: 'Fra**** Ha***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'dan*** cul***',
-    location: 'HR'
+    location: 'USA'
   },
   {
     name: 'MANJE****** EUR**** SO**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'JUGERMAN********',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ric**** Mor****',
-    location: 'AUSTRALIA'
+    location: 'Australia'
   },
   {
     name: 'M* Jun****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'An** Kum***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Nir**** Jun***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Piy*** Sa***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Cl*** Old***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Ole**** Arse****',
-    location: 'UA'
+    location: 'USA'
   },
   {
     name: 'Aas*** Da**',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'P Si***',
-    location: 'SINGAPORE'
+    location: 'Germany'
   },
   {
     name: 'Nir*** A*',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ni** Schl****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Ar***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'HUAE***** SOLU****',
-    location: 'KR'
+    location: 'USA'
   },
   {
     name: 'Dar*** Sl***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Ol** Oli***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'J** Ma*** Oesc****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ca** Pete****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'al** bec***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ro*** R**',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ashu**** Tiw***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Nou**** Kh**',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Haile****** Kass****',
@@ -8647,35 +8647,35 @@ const recentPurchasers = [
   },
   {
     name: 'K** X*',
-    location: 'NL'
+    location: 'U.K'
   },
   {
     name: 'Jo*** Langew******',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Li** Ji** J**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Vin**** D* Bo**',
-    location: 'BE'
+    location: 'USA'
   },
   {
     name: 'Ra*** Schar*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Enr*** Br***',
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'Nav*** M',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Da*** Weat*****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'T** Do***',
@@ -8683,171 +8683,171 @@ const recentPurchasers = [
   },
   {
     name: 'AJIT***** Dagga*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'PR*** Ramach******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Magd***** Stasi*****',
-    location: 'PL'
+    location: 'U.K'
   },
   {
     name: 'Jo** Chris******',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'ANI**** ADITHA******* B S',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'HAR**** AI***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'An** D**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vaij***** H',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'An*** Al***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ra*** Kwa***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Riz*** Kh**',
-    location: 'QA'
+    location: 'Germany'
   },
   {
     name: 'Fran***** Val****',
-    location: 'PT'
+    location: 'U.K'
   },
   {
     name: 'Wer*** Ritzb*****',
-    location: 'AT'
+    location: 'U.K'
   },
   {
     name: 'He*** Jab***',
-    location: 'BE'
+    location: 'USA'
   },
   {
     name: 'Muk*** Ku***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'lo** se**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Pat**** MacCo*****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Jey**** A',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Al** Ku*** Je**',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'VIND**** KU***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'DA*** KU***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ka*** Sha***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Pra*** Che****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ric**** Be**',
-    location: 'SE'
+    location: 'Canada'
   },
   {
     name: 'Ar*** .',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'sol**** Jay****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Om** Bal****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'as** as**',
-    location: 'SINGAPORE'
+    location: 'Italy'
   },
   {
     name: 'as** sa**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'sa** as**',
-    location: 'SINGAPORE'
+    location: 'Germany'
   },
   {
     name: 'Ne** Ju***',
-    location: 'PH'
+    location: 'Italy'
   },
   {
     name: 'Jo*** Jo***',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'kris**** g',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Fe*** Tr**',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Rev**** R',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Seeni***** Ratn****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'MUR**** M** NA***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Bhu*** Pa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ben*** Jad****',
-    location: 'BE'
+    location: 'Canada'
   },
   {
     name: 'RAG**** PIL*** M',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Jai*** Bad***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'UM*** KU***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Wen**** Bal***',
@@ -8855,11 +8855,11 @@ const recentPurchasers = [
   },
   {
     name: 'Raje**** Ku***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Vasa***** Athim*****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Eliz***** As***',
@@ -8867,47 +8867,47 @@ const recentPurchasers = [
   },
   {
     name: 'Eli*** As***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Be*** Inve****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Vik***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'As*** Pol***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'As*** Pol***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'RAYA***** SHA***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'Nav**** Si*** Gi**',
-    location: 'AUSTRALIA'
+    location: 'USA'
   },
   {
     name: 'Nik**** Na**',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Pun*** Rus****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Emma**** Mo***',
-    location: 'SL'
+    location: 'U.K'
   },
   {
     name: 'Bar**** Lo***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'Er** Schee*****',
@@ -8915,31 +8915,31 @@ const recentPurchasers = [
   },
   {
     name: 'Zhi*** Yu***',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Z Ha***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'T** Wood****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'ew** we**',
-    location: 'SINGAPORE'
+    location: 'U.K'
   },
   {
     name: 'Le** Pau***',
-    location: 'AUSTRALIA'
+    location: 'U.K'
   },
   {
     name: 'Benj**** Mül***',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'Rits***** Pfaff*****',
-    location: 'GERMANY'
+    location: 'Singapore'
   },
   {
     name: 'Jo** Wag*** Br*** d* Mac***',
@@ -8947,147 +8947,147 @@ const recentPurchasers = [
   },
   {
     name: 'Pa** Rod****',
-    location: 'JE'
+    location: 'Germany'
   },
   {
     name: 'Mar*** Pfei****',
-    location: 'CHINA'
+    location: 'Canada'
   },
   {
     name: 'An*** Br***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Mi** Bo***',
-    location: 'NZ'
+    location: 'USA'
   },
   {
     name: 'San**** Di***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Rob*** Vale*****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Tai**** Tani****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Grze**** Mroz*****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Na*** Ghi***',
-    location: 'AT'
+    location: 'Canada'
   },
   {
     name: 'Bre**** Ro***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Gra*** Kras****',
-    location: 'CHINA'
+    location: 'U.K'
   },
   {
     name: 'Sta**** Pa***',
-    location: 'GREAT BRITAIN'
+    location: 'Italy'
   },
   {
     name: 'Wil**** Call****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'GOPINDIAA********** THAILANDANI***********',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Mat**** Beu****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Lu** Che****',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Ant**** Est****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Krzy***** Gend****',
-    location: 'MT'
+    location: 'Germany'
   },
   {
     name: 'B** Co***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Nic**** Will****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Ompr***** Guru****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Gar*** Le***',
-    location: 'AUSTRALIA'
+    location: 'Canada'
   },
   {
     name: 'Mar*** Pe***',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Jef**** D Bl***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'Yo** Go***',
-    location: 'CANADA'
+    location: 'U.K'
   },
   {
     name: 'Vik*** Kalin*****',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'La** Ren****',
-    location: 'NL'
+    location: 'Canada'
   },
   {
     name: 'el** fer****',
-    location: 'JAPAN'
+    location: 'USA'
   },
   {
     name: 'Al** Yelf****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'RABI**** MUKHERJ******* EUR***',
-    location: 'SA'
+    location: 'USA'
   },
   {
     name: 'kh*** ki**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Rob*** Hrec****',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'gg*** Df**',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'b** wol***',
-    location: 'SINGAPORE'
+    location: 'USA'
   },
   {
     name: 'A H NA***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Viach***** Skry****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ak*** J**',
@@ -9095,11 +9095,11 @@ const recentPurchasers = [
   },
   {
     name: 'Onl*** Kan**** Y*',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Dy*** Elc****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Bla*** Kl***',
@@ -9107,19 +9107,19 @@ const recentPurchasers = [
   },
   {
     name: 'Jos*** Joh****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Vikt**** Peter*****',
-    location: 'LITHUANIA'
+    location: 'U.K'
   },
   {
     name: 'Ric**** Lan***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'As*** Gu***',
-    location: 'UAE'
+    location: 'U.K'
   },
   {
     name: 'Al*** Ni***',
@@ -9131,19 +9131,19 @@ const recentPurchasers = [
   },
   {
     name: 'Nik**** Ge**',
-    location: 'GERMANY'
+    location: 'Germany'
   },
   {
     name: 'Vis*** An***',
-    location: 'INDIA'
+    location: 'Germany'
   },
   {
     name: 'Sve*** Thu***',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'FA** KH**',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Er*** Gr***',
@@ -9151,43 +9151,43 @@ const recentPurchasers = [
   },
   {
     name: 'Ma*** Cate****',
-    location: 'IT'
+    location: 'Canada'
   },
   {
     name: 'Ch*** Parm*****',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Suh*** Gan***',
-    location: 'CANADA'
+    location: 'Italy'
   },
   {
     name: 'W* C** Vi*** Jad***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'KES*** VINDI***** J**',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Jaga**** Kis***',
-    location: 'INDIA'
+    location: 'Australia'
   },
   {
     name: 'Prath***** Sa***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Raj*** Sha***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Kat*** Tu***',
     location: 'USA'
   },
   {
+    name: 'Raj*** Sha***',
+    location: 'Singapore'
+  },
+  {
+    name: 'Kat*** Tu***',
+    location: 'Germany'
+  },
+  {
     name: 'M** Ria*** Ha***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'je*** wri***',
@@ -9195,91 +9195,91 @@ const recentPurchasers = [
   },
   {
     name: 'gow**** k',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Vijay***** Pa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Jo** Rodr*****',
-    location: 'PR'
+    location: 'USA'
   },
   {
     name: 'Ke*** Praj*****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ste*** Moe***',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Ar*** Fat***',
-    location: 'PAKISTAN'
+    location: 'USA'
   },
   {
     name: 'An** ku***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Jona**** win****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'DAR**** SHETH******',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'AR** A** SINDONE********',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Chri***** d* Ett****',
-    location: 'GERMANY'
+    location: 'U.K'
   },
   {
     name: 'shah**** ah*** sou***',
-    location: 'Bangladesh'
+    location: 'U.K'
   },
   {
     name: 'KE*** PA***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'GEAS**** EURO**** TEO***',
-    location: 'INDIA'
-  },
-  {
-    name: 'Kha*** Ad**',
-    location: 'NG'
-  },
-  {
-    name: "Ma*** d'Et*****",
-    location: 'GERMANY'
-  },
-  {
-    name: 'Ha** Bal***',
     location: 'USA'
   },
   {
+    name: 'Kha*** Ad**',
+    location: 'Italy'
+  },
+  {
+    name: "Ma*** d'Et*****",
+    location: 'USA'
+  },
+  {
+    name: 'Ha** Bal***',
+    location: 'Canada'
+  },
+  {
     name: 'Tab*** Per****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: '',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'INDIA****** KHA***',
-    location: 'IL'
+    location: 'U.K'
   },
   {
     name: 'jo** berg****',
-    location: 'PT'
+    location: 'U.K'
   },
   {
     name: 'Ra** Obend*****',
-    location: 'GERMANY'
+    location: 'USA'
   },
   {
     name: 'Ha*** Abuk*****',
@@ -9287,63 +9287,63 @@ const recentPurchasers = [
   },
   {
     name: 'Pra**** Pra***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'ka*** raj***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Nir**** Gu***',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Gan*** Yogan*****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'HAR**** AI***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Sa*** Pab***',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Pa*** Agga****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Kha*** Ad**',
-    location: 'NG'
+    location: 'Canada'
   },
   {
     name: 'An*** Para****',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Ompr***** Guru****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Tob*** Kon***',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'VIKT**** PETER*****',
-    location: 'LITHUANIA'
+    location: 'Italy'
   },
   {
     name: 'san**** rob***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Pra*** Agr****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ch*** Gros****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Aus*** Wa**',
@@ -9351,11 +9351,11 @@ const recentPurchasers = [
   },
   {
     name: 'Aus*** Wa**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Tho*** Ho***',
-    location: 'IT'
+    location: 'U.K'
   },
   {
     name: 'Emma**** Joh****',
@@ -9363,35 +9363,35 @@ const recentPurchasers = [
   },
   {
     name: 'Gr** Seg***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Aks*** G',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'J P',
-    location: 'INDIA'
+    location: 'Singapore'
   },
   {
     name: 'Jus*** Ald***',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ro*** Aga****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Say*** Sat****',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ris**** Ba***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Er** Wal****',
-    location: 'USA'
+    location: 'Italy'
   },
   {
     name: 'Ro*** Aga****',
@@ -9399,15 +9399,15 @@ const recentPurchasers = [
   },
   {
     name: 'Mad*** Goe***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Nay*** Rez***',
-    location: 'Bangladesh'
+    location: 'Canada'
   },
   {
     name: 'te** te**',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Aga****',
@@ -9415,11 +9415,11 @@ const recentPurchasers = [
   },
   {
     name: 'M** Zah***',
-    location: 'GREAT BRITAIN'
+    location: 'U.K'
   },
   {
     name: 'Tot**** Pa***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Ro*** Aga****',
@@ -9427,59 +9427,59 @@ const recentPurchasers = [
   },
   {
     name: 'Ro*** Aga****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Su*** Tiw***',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'Ro*** Aga****',
-    location: 'INDIA'
+    location: 'U.K'
   },
   {
     name: 'Sv** I**',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Dig*** Bhu****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: 'La*** Gior****',
-    location: 'IT'
+    location: 'USA'
   },
   {
     name: 'Kel*** S**',
-    location: 'SINGAPORE'
+    location: 'Canada'
   },
   {
     name: 'Jo** Loo***',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Mauli****** Pan****',
-    location: 'INDIA'
+    location: 'Italy'
   },
   {
     name: 'Ar*** D* Vis***',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'se*** ja*** gho****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'adr*** grocz*****',
-    location: 'ES'
+    location: 'USA'
   },
   {
     name: 'Ja*** Devi****',
-    location: 'CANADA'
+    location: 'Canada'
   },
   {
     name: 'Je** Sn**',
-    location: 'CANADA'
+    location: 'USA'
   },
   {
     name: 'Ma** Met****',
@@ -9487,19 +9487,19 @@ const recentPurchasers = [
   },
   {
     name: 'Ma** Str****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: 'Sa*** Aseb****',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'asd*** as***',
-    location: 'AR'
+    location: 'Canada'
   },
   {
     name: 'Sa*** Bhi****',
-    location: 'INDIA'
+    location: 'USA'
   },
   {
     name: '',
@@ -9507,79 +9507,79 @@ const recentPurchasers = [
   },
   {
     name: 'Ke** Phil****',
-    location: 'USA'
+    location: 'Canada'
   },
   {
     name: '',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Tor*** Mack****',
-    location: 'CHINA'
+    location: 'USA'
   },
   {
     name: 'GU*** Ale*** We***',
-    location: 'USA'
+    location: 'Germany'
   },
   {
     name: 'Dan*** Baran*****',
-    location: 'PL'
+    location: 'U.K'
   },
   {
     name: 'Mat*** Bar****',
-    location: 'CL'
+    location: 'U.K'
   },
   {
     name: 'Ha** D',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Al*** Gar*** Deg****',
-    location: 'GREAT BRITAIN'
+    location: 'Canada'
   },
   {
     name: 'Deb**** Ko***',
-    location: 'INDIA'
+    location: 'Canada'
   },
   {
     name: 'Sa** Ba***',
-    location: 'GREAT BRITAIN'
+    location: 'Australia'
   },
   {
     name: 'Joh*** Ti**',
-    location: 'USA'
+    location: 'U.K'
   },
   {
     name: 'Lio*** Li***',
-    location: 'GP'
+    location: 'U.K'
   },
   {
     name: 'Dan**** Gue***',
-    location: 'IT'
-  },
-  {
-    name: 'Irs*** Ans***',
-    location: 'INDIA'
-  },
-  {
-    name: 'pra**** chou*****',
-    location: 'INDIA'
-  },
-  {
-    name: 'Mic**** Ro**',
     location: 'USA'
   },
   {
+    name: 'Irs*** Ans***',
+    location: 'USA'
+  },
+  {
+    name: 'pra**** chou*****',
+    location: 'USA'
+  },
+  {
+    name: 'Mic**** Ro**',
+    location: 'Canada'
+  },
+  {
     name: 'Tom*** Zy***',
-    location: 'GERMANY'
+    location: 'Italy'
   },
   {
     name: "Ja*** O'Ma****",
-    location: 'NL'
+    location: 'USA'
   },
   {
     name: 'a** a**',
-    location: 'GERMANY'
+    location: 'Canada'
   },
   {
     name: 'Je** Goo****',
@@ -9587,15 +9587,15 @@ const recentPurchasers = [
   },
   {
     name: 'Lu** Wat***',
-    location: 'HONG KONG'
+    location: 'Canada'
   },
   {
     name: 'Ubaid***** Shu***',
-    location: 'SA'
+    location: 'Italy'
   },
   {
     name: 'Pe*** Augu****',
-    location: 'AT'
+    location: 'USA'
   }
 ];
 
