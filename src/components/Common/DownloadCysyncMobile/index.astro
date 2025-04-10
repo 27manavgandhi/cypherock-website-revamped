@@ -2,18 +2,41 @@
 import '@styles/common/downloadCysync.scss';
 ---
 
-<section class="download-cysync__wrapper">
+<section class="download-cysync__wrapper" id="download-mobile-app">
   <div class="download-cysync__container">
     <div class="download-cysync__title">Download the cySync Mobile App</div>
     <div class="download-cysync__content">
       <img
-        src="/assets/images/portfolio-management/cysync.png"
-        alt="cysync app"
+        src="/assets/images/portfolio-management/cysync2.png"
+        alt="Screenshot of cySync app"
         class="download-cysync__image w-full"
       />
-      <a class="cy-btn cy-btn-primary hero-features__action" href="/get-started"
-        >Download</a
-      >
+
+      <!-- Replace the single button with store badges -->
+      <div class="download-cysync__store-links">
+        <a
+          href="https://play.google.com/store/apps/details?id=com.cypherock.cysync"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/assets/images/google-play-badge.png"
+            alt="Get it on Google Play"
+            class="download-cysync__store-badge"
+          />
+        </a>
+        <a
+          href="https://apps.apple.com/in/app/cypherock-cysync-crypto-wallet/id6743165054"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/assets/images/app-store-badge.png"
+            alt="Download on the App Store"
+            class="download-cysync__store-badge"
+          />
+        </a>
+      </div>
     </div>
   </div>
 </section>
