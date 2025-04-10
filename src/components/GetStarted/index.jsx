@@ -1,12 +1,11 @@
 import React, { useState } from 'react';
-
 import yaml from 'js-yaml';
 import GetStartedHide from './GetStartedHide.jsx';
 
 import DarkExpand from '@assets/icons/darkexpand';
 import DarkCollapse from '@assets/icons/darkcollapse';
-
-// Material UI Imports
+import androidIcon from '@assets/icons/android.svg';
+import appleIcon from '@assets/icons/apple.svg';
 import MuiAccordion from '@mui/material/Accordion';
 import MuiAccordionSummary from '@mui/material/AccordionSummary';
 import MuiAccordionDetails from '@mui/material/AccordionDetails';
@@ -75,9 +74,7 @@ const platformPrefix = {
 
 export const downloadFile = async url => {
   const response = await fetch(url);
-
   const buffer = await response.arrayBuffer();
-
   const enc = new TextDecoder('utf-8');
   return enc.decode(new Uint8Array(buffer));
 };
@@ -707,26 +704,22 @@ export default function Tutorial() {
   const [currentTutorialVideo, setCurrentTutorialVideo] = useState(0);
 
   const fetchDownloadLink = async () => {
-    const platform =
+    const detectedPlatform =
       getPlatformName(navigator?.userAgentData?.platform) ??
       getPlatformName(navigator?.platform) ??
       'other';
-
-    setPlatform(platform);
+    setPlatform(detectedPlatform);
     try {
       const versionFile = await downloadFile(CHANNEL_LINK);
       const decodedFile = yaml.load(versionFile);
       if (decodedFile.version) {
         setVersion(decodedFile.version);
       } else {
-        console.error('No version found in channel link');
-        console.error(decodedFile);
+        console.error('No version found in channel link', decodedFile);
       }
     } catch (error) {
-      console.error(error);
-      console.error('Failed to fetch latest version');
+      console.error('Failed to fetch latest version', error);
     }
-
     setLoading(false);
   };
 
@@ -735,22 +728,25 @@ export default function Tutorial() {
   }, []);
 
   /**
-   * Get the download link for platform
+   * Get the download link for a desktop platform.
    *
-   * @param {('win'|'mac'|'linux')} _platform - Platform
-   * @returns {string|undefined} - Download link
+   * @param {('win'|'mac'|'linux')} _platform
+   * @returns {string}
    */
   const getDownloadLink = _platform => {
     return `https://updater.cypherock.com/cysync-desktop/cypherock-cysync-${version}-${platformPrefix[_platform]}`;
   };
 
+  /**
+   * Render alternative download links for desktop platforms and include mobile links.
+   *
+   * @param {string} currentPlatform - The currently active desktop platform.
+   */
   const getOtherDownloadText = currentPlatform => {
     const allPlatforms = ['win', 'mac', 'linux'];
-
     const allSpans = [];
     for (const plat of allPlatforms) {
       if (plat === currentPlatform) continue;
-
       switch (plat) {
         case 'win':
           allSpans.push({
@@ -782,18 +778,84 @@ export default function Tutorial() {
             id: 'linux'
           });
           break;
+        default:
+          break;
       }
     }
     return (
-      <p>
-        Not your OS? Download for{' '}
-        {allSpans.map((sp, index) => {
-          if (index === allSpans.length - 1) {
-            return <span key={sp.id}>{sp.component}</span>;
-          }
-          return <span key={sp.id}>{sp.component}, </span>;
-        })}
-      </p>
+      <>
+        <p>
+          Not your OS? Download for{' '}
+          {allSpans.map((sp, index) => {
+            return (
+              <span key={sp.id}>
+                {sp.component}
+                {index !== allSpans.length - 1 && ', '}
+              </span>
+            );
+          })}
+        </p>
+        {/* Mobile download links*/}
+        <div
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            fontSize: '14px',
+            marginTop: '1rem',
+            whiteSpace: 'nowrap',
+            gap: '8px'
+          }}
+        >
+          <span style={{ color: '#8B8682' }}>Also available on</span>
+          <a
+            href="https://play.google.com/store/apps/details?id=com.cypherock.cysync"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              textDecoration: 'none',
+              gap: '4px'
+            }}
+          >
+            <img src={androidIcon} alt="Android" style={{ height: '16px' }} />
+            <span
+              style={{
+                background: 'linear-gradient(90deg, #e0b36a, #aa813e)',
+                WebkitBackgroundClip: 'text',
+                color: 'transparent'
+              }}
+            >
+              Android
+            </span>
+          </a>
+          {/* "and" in white */}
+          <span style={{ color: '#FFFFFF' }}>, and</span>
+          {/* iOS link with icon and gradient text */}
+          <a
+            href="https://apps.apple.com/in/app/cypherock-cysync-crypto-wallet/id6743165054"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              textDecoration: 'none',
+              gap: '4px'
+            }}
+          >
+            <img src={appleIcon} alt="iOS" style={{ height: '16px' }} />
+            <span
+              style={{
+                background: 'linear-gradient(90deg, #e0b36a, #aa813e)',
+                WebkitBackgroundClip: 'text',
+                color: 'transparent'
+              }}
+            >
+              iOS
+            </span>
+          </a>
+        </div>
+      </>
     );
   };
 
@@ -874,7 +936,7 @@ export default function Tutorial() {
                   Congratulations on getting your new <span>Cypherock X1</span>
                 </h1>
                 <p className="gs__hero-subtitle">
-                  Download the cySync desktop app to get started
+                  Download the cySync app to get started
                 </p>
                 <div className="gs__downloading-instruction-container">
                   {getDownloadBtn()}
@@ -1045,8 +1107,6 @@ export default function Tutorial() {
                   </div>
                 </div>
               ) : null}
-
-              {/* Added "Learn More" CTA Button Below Device Specifications */}
               {platform !== 'mac' && (
                 <div
                   className="gs__learn-more-container"
@@ -1095,7 +1155,7 @@ export default function Tutorial() {
                 ))}
               </div>
               <a
-                href={`https://www.cypherock.com/faq`}
+                href="https://www.cypherock.com/faq"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cy-btn cy-btn-secondary gs__more-faq-btn"

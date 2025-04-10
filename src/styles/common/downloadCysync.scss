@@ -25,6 +25,16 @@
           @apply rounded-md overflow-hidden;
           @apply max-w-[800px];
         }
+
+        /* New store-links container */
+        .download-cysync__store-links {
+          @apply flex flex-row justify-center items-center gap-[24px];
+          
+          .download-cysync__store-badge {
+            /* You can tweak these to fit your design */
+            @apply h-[50px] w-auto;
+          }
+        }
       }
     }
   }
