@@ -4,7 +4,7 @@ import allSeo from '@utils/seo';
 import Analytics from '@components/Analytics.astro';
 import '@styles/global.scss';
 import PurchaseNotification from '@components/Common/SocialProof/PurchaseNotification.astro';
-import SpinWheelTrigger from '../components/SpinWheelTrigger.astro';
+// import SpinWheelTrigger from '../components/SpinWheelTrigger.astro';
 export interface Props {
   seo?: {
     title: string;
@@ -167,7 +167,7 @@ if (seoFunc) {
 
     <slot />
     <PurchaseNotification client:idle />
-    <SpinWheelTrigger />
+    <!-- <SpinWheelTrigger /> -->
 
     <Analytics />
     <style>
