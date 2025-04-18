@@ -29,6 +29,15 @@ import BackedBy from '@components/Common/BackedBy/index.astro';
 import MadeInIndia from '@components/Home/MadeInIndia';
 import Comparison from '@components/Home/Comparison.astro';
 
+export const head = {
+  link: [
+    {
+      rel: 'canonical',
+      href: 'https://www.cypherock.com'
+    }
+  ]
+};
+
 const icons = [
   {
     image: '/assets/icons/hodler/coinbase-logo.svg',
