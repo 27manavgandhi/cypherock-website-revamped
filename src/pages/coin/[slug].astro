@@ -1,11 +1,12 @@
 ---
 import '@styles/coin/index.scss';
 import Layout from '@layouts/DefaultLayout.astro';
-import Coin from '@components/Coin';
 import BuyNow from '@components/Common/BuyNow/index.astro';
+import Coin from '@components/Coin';
 import getCoinData from '@utils/getCoinData';
 
 const { slug } = Astro.params;
+
 const allowedPlatforms = [
   'binance-smart-chain',
   'solana',
@@ -37,45 +38,34 @@ const allowedNullCoins = [
   'fantom'
 ];
 
-let coinData = null;
-let fetchError = false;
-
+let coin;
 try {
-  const res = await getCoinData(slug);
-  if (
-    res &&
-    (allowedPlatforms.includes(res.asset_platform_id) ||
-      (res.asset_platform_id === null && allowedNullCoins.includes(res.id)))
-  ) {
-    coinData = res;
-  } else {
-    fetchError = true;
-    console.warn(`Coin data for slug "${slug}" not found or not supported.`);
-  }
-} catch (error) {
-  console.error(`Error fetching coin data for slug "${slug}":`, error);
-  fetchError = true;
-}
-if (fetchError || !coinData) {
-  return Astro.redirect('/404');
+  coin = await getCoinData(slug);
+} catch {
+  coin = null;
 }
 
-const pageTitle = `Best Wallet for ${coinData.name} | Cypherock X1`;
-const pageDescription = `Discover ${
-  coinData.name
-} (${coinData.symbol?.toUpperCase()}) and learn why Cypherock X1 is the best secure hardware wallet. Eliminate seed phrase backups and store ${
-  coinData.name
-} with multi-layered security.`;
-const canonicalUrl = `https://www.cypherock.com/coin/${slug}`;
+const invalid =
+  !coin ||
+  !(
+    allowedPlatforms.includes(coin.asset_platform_id) ||
+    (coin.asset_platform_id === null && allowedNullCoins.includes(coin.id))
+  );
+
+if (invalid) {
+  /* send the visitor to your standard 404 page */
+  return new Response(null, {
+    status: 302,
+    headers: { Location: '/404' }
+  });
+}
+
+const title = `Best ${coin.name} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank‑Grade Security`;
+const description = `Secure your ${coin.name.toUpperCase()} with Cypherock X1 – the first hardware wallet without seed‑phrase vulnerabilities. Enjoy decentralised key storage, bank‑grade security, and easy management.`;
+const canonical = `https://www.cypherock.com/coin/${slug}`;
 ---
 
-<Layout
-  seo={{
-    title: pageTitle,
-    description: pageDescription,
-    canonical: canonicalUrl
-  }}
->
-  <Coin slug={slug} coinData={coinData} client:idle />
+<Layout seo={{ title, description, canonical }}>
+  <Coin coinData={coin} client:visible />
   <BuyNow />
 </Layout>
