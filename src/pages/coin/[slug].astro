@@ -1,41 +1,81 @@
 ---
-import Layout from '@layouts/DefaultLayout.astro';
 import '@styles/coin/index.scss';
+import Layout from '@layouts/DefaultLayout.astro';
 import Coin from '@components/Coin';
 import BuyNow from '@components/Common/BuyNow/index.astro';
 import getCoinData from '@utils/getCoinData';
 
 const { slug } = Astro.params;
+const allowedPlatforms = [
+  'binance-smart-chain',
+  'solana',
+  'arbitrum-one',
+  'litecoin',
+  'xrp',
+  'dash',
+  'polygon',
+  'optimism',
+  'tron',
+  'starknet',
+  'optimistic-ethereum',
+  'ethereum',
+  'polygon-pos',
+  'dogecoin',
+  'avalanche'
+];
+const allowedNullCoins = [
+  'bitcoin',
+  'solana',
+  'ethereum',
+  'litecoin',
+  'dogecoin',
+  'dash',
+  'avalanche-2',
+  'avalanche',
+  'optimism',
+  'polygon',
+  'fantom'
+];
+
 let coinData = null;
+let fetchError = false;
+
 try {
-  coinData = await getCoinData(slug);
-} catch (e) {
-  // if coin not found or API error, render 404
-  throw Astro.redirect(404, '/404');
+  const res = await getCoinData(slug);
+  if (
+    res &&
+    (allowedPlatforms.includes(res.asset_platform_id) ||
+      (res.asset_platform_id === null && allowedNullCoins.includes(res.id)))
+  ) {
+    coinData = res;
+  } else {
+    fetchError = true;
+    console.warn(`Coin data for slug "${slug}" not found or not supported.`);
+  }
+} catch (error) {
+  console.error(`Error fetching coin data for slug "${slug}":`, error);
+  fetchError = true;
+}
+if (fetchError || !coinData) {
+  return Astro.redirect('/404');
 }
 
-if (!coinData) {
-  throw Astro.redirect(404, '/404');
-}
-
-const title = `Best ${coinData.name} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank-Grade Security`;
-const description = `Secure your ${coinData.name.toUpperCase()} with Cypherock X1 – the first hardware wallet without seed phrase vulnerabilities. Enjoy decentralized key storage, bank-grade security, and easy management.`;
-const canonical = `https://www.cypherock.com/coin/${slug}`;
+const pageTitle = `Best Wallet for ${coinData.name} | Cypherock X1`;
+const pageDescription = `Discover ${
+  coinData.name
+} (${coinData.symbol?.toUpperCase()}) and learn why Cypherock X1 is the best secure hardware wallet. Eliminate seed phrase backups and store ${
+  coinData.name
+} with multi-layered security.`;
+const canonicalUrl = `https://www.cypherock.com/coin/${slug}`;
 ---
 
 <Layout
   seo={{
-    title,
-    description,
-    canonical
+    title: pageTitle,
+    description: pageDescription,
+    canonical: canonicalUrl
   }}
 >
-  <!-- 
-    hydrate only when needed—your <h1>, <h2>, etc.
-    will be in the SSR HTML. The only interactivity
-    (toggle “More/Less”) will hydrate on idle.
-  -->
-  <Coin data={coinData} client:idle />
-
+  <Coin slug={slug} coinData={coinData} client:idle />
   <BuyNow />
 </Layout>

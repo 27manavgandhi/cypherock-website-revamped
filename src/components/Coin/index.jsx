@@ -1,26 +1,34 @@
 // src/components/Coin/index.jsx
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react'; // Removed useEffect
 import { Helmet } from 'react-helmet';
 import millify from 'millify';
-import getCoinData from '@utils/getCoinData';
+// Removed getCoinData import
 import MuiAccordion from '@mui/material/Accordion';
 import MuiAccordionSummary from '@mui/material/AccordionSummary';
 import MuiAccordionDetails from '@mui/material/AccordionDetails';
 import Typography from '@mui/material/Typography';
 import { styled } from '@mui/material';
-import CircularProgress from '@mui/material/CircularProgress';
+// Removed CircularProgress import
 import CoinFaq from './coinFaq';
 
 // Styled Components for Accordion
+// Recommendation: Move these to a shared file (e.g., src/components/Coin/CoinAccordionStyles.js)
+// and import them here and in coinFaq.jsx to avoid duplication.
 const AccordionStyled = styled(MuiAccordion)({
   margin: '1.5rem 0rem',
   background: 'rgba(0,0,0,0)',
   color: '#FFFFFF',
   border: '1px solid rgba(0, 0, 0, 0.125)',
   boxShadow: 'none',
-  '&:not(:last-child)': { borderBottom: 0 },
-  '&:before': { display: 'none' },
-  '& .Mui-expanded': { margin: 'auto' }
+  '&:not(:last-child)': {
+    borderBottom: 0
+  },
+  '&:before': {
+    display: 'none'
+  },
+  '& .Mui-expanded': {
+    margin: 'auto'
+  }
 });
 
 const AccordionSummaryStyled = styled(MuiAccordionSummary)({
@@ -28,7 +36,9 @@ const AccordionSummaryStyled = styled(MuiAccordionSummary)({
   borderBottom: '1px solid rgba(0, 0, 0, 0.125)',
   marginBottom: -1,
   minHeight: 56,
-  '& .Mui-expanded': { minHeight: 56 },
+  '& .Mui-expanded': {
+    minHeight: 56
+  },
   '& .MuiAccordionSummary-content': {
     display: 'flex',
     justifyContent: 'space-between',
@@ -39,13 +49,23 @@ const AccordionSummaryStyled = styled(MuiAccordionSummary)({
 const AccordionDetailsStyled = styled(MuiAccordionDetails)({
   padding: '16px',
   borderBottom: '0.5px solid rgba(255,255,255,0.4)',
-  '& p': { marginBottom: '1rem', color: '#FFFFFF' },
-  '& a': { color: '#e0b36a', textDecoration: 'none' },
-  '& a:hover': { color: '#aa813e' },
-  '& ol, & ul': { listStyle: 'auto' }
+  '& p': {
+    marginBottom: '1rem',
+    color: '#FFFFFF'
+  },
+  '& a': {
+    color: '#e0b36a',
+    textDecoration: 'none'
+  },
+  '& a:hover': {
+    color: '#aa813e'
+  },
+  '& ol, & ul': {
+    listStyle: 'auto'
+  }
 });
 
-// Helper functions to format paragraphs
+// Helper functions to format paragraphs (keep as they are needed for rendering)
 const formatParagraph = (text, groupSize = 4) => {
   if (!text) return null;
   const sentences = [];
@@ -54,26 +74,34 @@ const formatParagraph = (text, groupSize = 4) => {
 
   for (let i = 0; i < text.length; i++) {
     const char = text[i];
-    if (char === '<') insideTag = true;
-    if (char === '>') insideTag = false;
+    if (char === '<') {
+      insideTag = true;
+    }
+    if (char === '>') {
+      insideTag = false;
+    }
     currentSentence += char;
-    if (!insideTag && /[.!?]/.test(char)) {
-      const nextChar = text[i + 1];
-      if (!nextChar || nextChar === ' ') {
-        sentences.push(currentSentence.trim());
-        currentSentence = '';
-        if (nextChar === ' ') i++;
+    if (!insideTag) {
+      if (char === '.' || char === '!' || char === '?') {
+        const nextChar = text[i + 1];
+        if (nextChar === ' ' || nextChar === undefined) {
+          sentences.push(currentSentence.trim());
+          currentSentence = '';
+          if (nextChar === ' ') {
+            i++;
+          }
+        }
       }
     }
   }
-  if (currentSentence.trim()) sentences.push(currentSentence.trim());
-
-  const grouped = [];
-  for (let i = 0; i < sentences.length; i += groupSize) {
-    grouped.push(sentences.slice(i, i + groupSize).join(' '));
+  if (currentSentence.trim()) {
+    sentences.push(currentSentence.trim());
   }
-
-  return grouped.map((para, idx) => (
+  const groupedSentences = [];
+  for (let i = 0; i < sentences.length; i += groupSize) {
+    groupedSentences.push(sentences.slice(i, i + groupSize).join(' '));
+  }
+  return groupedSentences.map((para, idx) => (
     <p
       key={idx}
       style={{ marginBottom: '1em', color: '#FFFFFF' }}
@@ -84,15 +112,15 @@ const formatParagraph = (text, groupSize = 4) => {
 
 const formatParagraphByLine = (text, linesPerGroup = 4) => {
   if (!text) return null;
-  const lines = text
+  const allLines = text
     .split('\n')
-    .map(l => l.trim())
-    .filter(l => l);
-  const grouped = [];
-  for (let i = 0; i < lines.length; i += linesPerGroup) {
-    grouped.push(lines.slice(i, i + linesPerGroup).join(' '));
+    .map(line => line.trim())
+    .filter(line => line !== '');
+  const groupedLines = [];
+  for (let i = 0; i < allLines.length; i += linesPerGroup) {
+    groupedLines.push(allLines.slice(i, i + linesPerGroup).join(' '));
   }
-  return grouped.map((para, idx) => (
+  return groupedLines.map((para, idx) => (
     <p
       key={idx}
       style={{ marginBottom: '1em', color: '#FFFFFF' }}
@@ -101,7 +129,7 @@ const formatParagraphByLine = (text, linesPerGroup = 4) => {
   ));
 };
 
-// [SEO ENHANCEMENT]: Helper to generate FAQ JSON-LD schema data
+// [SEO ENHANCEMENT]: Helper to generate FAQ JSON-LD schema data (keep as is)
 const createFaqSchema = faqs => {
   if (!faqs || faqs.length === 0) return null;
   const mainEntity = faqs
@@ -110,13 +138,17 @@ const createFaqSchema = faqs => {
       const plainAnswer =
         typeof f.answer === 'string'
           ? f.answer
-          : 'Visit our site for more details.';
+          : f.answer?.props?.children // Basic attempt to get text from <p> tag
+          ? typeof f.answer.props.children === 'string'
+            ? f.answer.props.children
+            : 'Visit our site for more details.'
+          : 'Visit our site for more details.'; // Fallback for complex JSX
       return {
         '@type': 'Question',
         name: f.question,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: plainAnswer
+          text: plainAnswer.replace(/<[^>]+>/g, '') // Strip HTML tags for schema text
         }
       };
     });
@@ -240,96 +272,18 @@ const features = [
   }
 ];
 
-const Coin = ({ slug }) => {
-  const [coinData, setCoinData] = useState(null);
-  const [isLoading, setLoading] = useState(true);
+// --- Component Definition ---
+// Accepts `slug` and `coinData` as props from Astro
+const Coin = ({ slug, coinData }) => {
+  // State only for UI interaction (description expansion)
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
-  const [description, setDescription] = useState('');
 
-  const allowedPlatforms = [
-    'binance-smart-chain',
-    'solana',
-    'arbitrum-one',
-    'litecoin',
-    'xrp',
-    'dash',
-    'polygon',
-    'optimism',
-    'tron',
-    'starknet',
-    'optimistic-ethereum',
-    'ethereum',
-    'polygon-pos',
-    'dogecoin',
-    'avalanche'
-  ];
-  const allowedNullCoins = [
-    'bitcoin',
-    'solana',
-    'ethereum',
-    'litecoin',
-    'dogecoin',
-    'dash',
-    'avalanche-2',
-    'avalanche',
-    'optimism',
-    'polygon',
-    'fantom'
-  ];
+  // Remove the useEffect hook for fetching data - data comes via props
 
-  useEffect(() => {
-    let isMounted = true;
-
-    const fetchCoinData = async () => {
-      try {
-        const res = await getCoinData(slug);
-        if (!isMounted) return;
-
-        const okPlatform =
-          res &&
-          (allowedPlatforms.includes(res.asset_platform_id) ||
-            (res.asset_platform_id === null &&
-              allowedNullCoins.includes(res.id)));
-
-        if (okPlatform) {
-          setCoinData(res);
-          setDescription(formatParagraph(res.description?.en || '', 4));
-        } else {
-          window.location.href = '/404';
-          return;
-        }
-      } catch (err) {
-        console.error(err);
-        if (isMounted) {
-          window.location.href = '/404';
-        }
-      } finally {
-        if (isMounted) setLoading(false);
-      }
-    };
-
-    fetchCoinData();
-    return () => {
-      isMounted = false;
-    };
-  }, [slug]);
-
-  if (isLoading) {
-    return (
-      <div
-        style={{
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          height: '100vh'
-        }}
-      >
-        <CircularProgress color="primary" />
-      </div>
-    );
-  }
-
+  // Basic check: If coinData is missing, render an error.
+  // This shouldn't happen if Astro's page logic is correct, but it's a safety net.
   if (!coinData) {
+    console.error('Coin component rendered without coinData prop.');
     return (
       <div
         style={{
@@ -337,16 +291,23 @@ const Coin = ({ slug }) => {
           justifyContent: 'center',
           alignItems: 'center',
           height: '100vh',
-          color: 'white'
+          color: 'white',
+          padding: '2rem',
+          textAlign: 'center'
         }}
       >
         <Typography variant="h5">
-          Error: Could not load data for {slug} or it's not a supported chain.
+          Error: Could not load data for this coin. It might be unsupported or
+          there was an issue fetching the information.
         </Typography>
       </div>
     );
   }
 
+  // Calculate description directly from the prop
+  const description = formatParagraph(coinData.description?.en || '', 4);
+
+  // Define coin-specific FAQs using the coinData prop
   const coinFaqs = [
     {
       question: `What is the best wallet for ${coinData.name}?`,
@@ -397,15 +358,21 @@ const Coin = ({ slug }) => {
     }
   ];
 
+  // [SEO ENHANCEMENT]: Generate FAQ structured data using the coinData prop
   const faqSchema = createFaqSchema(coinFaqs);
+
+  // [SEO ENHANCEMENT]: Dynamic meta description using the coinData prop
   const metaDescription = `Discover ${
     coinData.name
   } (${coinData.symbol?.toUpperCase()}) and learn why Cypherock X1 is the best secure hardware wallet. Eliminate seed phrase backups and store ${
     coinData.name
   } with multi-layered security.`;
 
+  // Render the component using the coinData prop
   return (
     <>
+      {/* SEO Meta Tags and FAQ Structured Data */}
+      {/* Data now comes directly from props, ensuring it's available for SSR/SSG */}
       <Helmet>
         <title>{`Best Wallet for ${coinData.name} | Cypherock X1`}</title>
         <meta name="description" content={metaDescription} />
@@ -417,7 +384,7 @@ const Coin = ({ slug }) => {
         )}
       </Helmet>
 
-      {/* Coin Hero Section */}
+      {/* Coin Hero Section - Uses coinData prop */}
       <div className="coin-hero__wrapper">
         <section className="coin-hero__section">
           <div className="coin-hero__body-container">
@@ -427,6 +394,7 @@ const Coin = ({ slug }) => {
                   <img alt={coinData.name} src={coinData.image.large} />
                 )}
               </div>
+              {/* Heading uses coinData prop */}
               <h1 className="coin-hero__title">
                 The Best Wallet for {coinData.name}
               </h1>
@@ -436,6 +404,7 @@ const Coin = ({ slug }) => {
                 className="coin-hero__desc"
                 style={{ color: '#FFFFFF', lineHeight: '1.6' }}
               >
+                {/* Using static text formatter, doesn't need coinData here directly */}
                 {formatParagraphByLine(
                   `
                   Cypherock X1 is the answer – Say goodbye to seed phrase vulnerabilities and embrace a cold storage solution that eliminates single points of failure.
@@ -445,7 +414,7 @@ const Coin = ({ slug }) => {
 
                   By decentralizing private keys and eliminating the need for seed phrase backups, Cypherock X1 offers a robust and user-friendly solution for long-term crypto storage.
                   `,
-                  5
+                  5 // Group by 5 lines for paragraphs
                 )}
               </div>
             </div>
@@ -460,6 +429,7 @@ const Coin = ({ slug }) => {
             </a>
           </div>
           <div className="coin-hero__logo-container--desktop">
+            {/* Image uses coinData prop */}
             {coinData.image?.large && (
               <img alt={coinData.name} src={coinData.image.large} />
             )}
@@ -467,13 +437,15 @@ const Coin = ({ slug }) => {
         </section>
       </div>
 
-      {/* Coin About Section */}
+      {/* Coin About Section - Uses coinData prop */}
       <div className="coin-about__wrapper">
         <section className="coin-about__section">
+          {/* Heading uses coinData prop */}
           <h2 className="coin-about__title" style={{ color: '#FFFFFF' }}>
             What is {coinData.name} ({coinData.symbol?.toUpperCase()})
           </h2>
           <div className="coin-about__content-container">
+            {/* Gecko Card uses coinData prop */}
             <div className="coin-about__gecko-card-container">
               <div className="coin-about__gecko-card-header">
                 {coinData.image?.large && (
@@ -503,13 +475,16 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-header-coin-details"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {coinData.market_data?.current_price?.usd?.toFixed(7) ||
-                      'N/A'}{' '}
+                    {coinData.market_data?.current_price?.usd
+                      ? coinData.market_data.current_price.usd.toFixed(7)
+                      : 'N/A'}{' '}
                     $ USD (
-                    {coinData.market_data?.price_change_24h_in_currency?.usd?.toFixed(
-                      5
-                    ) || 'N/A'}
-                    $)
+                    {coinData.market_data?.price_change_24h_in_currency?.usd
+                      ? `${coinData.market_data.price_change_24h_in_currency.usd.toFixed(
+                          5 // Adjusted precision for change
+                        )} $`
+                      : 'N/A'}
+                    )
                   </span>
                 </div>
               </div>
@@ -525,7 +500,8 @@ const Coin = ({ slug }) => {
                     className="coin-about__gecko-card-body-row-content"
                     style={{ color: '#FFFFFF' }}
                   >
-                    {coinData.market_cap_rank || 'N/A'}
+                    {coinData.market_cap_rank ?? 'N/A'}{' '}
+                    {/* Use nullish coalescing */}
                   </span>
                 </div>
                 <div className="coin-about__gecko-card-body-row">
@@ -574,6 +550,7 @@ const Coin = ({ slug }) => {
                 </p>
               </div>
             </div>
+            {/* Description uses the calculated 'description' variable */}
             <div
               className="coin-about__desc-container"
               style={{ position: 'relative', marginTop: '2rem' }}
@@ -583,18 +560,23 @@ const Coin = ({ slug }) => {
                   isDescriptionExpanded ? 'expanded' : 'collapsed'
                 }`}
                 style={{
-                  maxHeight: isDescriptionExpanded ? 'none' : '18em',
+                  maxHeight: isDescriptionExpanded ? 'none' : '18em', // Control height
                   overflow: 'hidden',
                   transition: 'max-height 0.5s ease',
                   lineHeight: '1.6',
-                  color: '#FFFFFF'
+                  color: '#FFFFFF' // Ensure text color
                 }}
               >
-                {description}
+                {description} {/* Render the formatted description */}
               </div>
+              {/* Expand/Collapse button logic remains the same, depends on original text length */}
               {(() => {
-                const plain = coinData.description?.en.replace(/<[^>]+>/g, '');
-                if (plain && plain.length > 500) {
+                const plainText = coinData.description?.en?.replace(
+                  /<[^>]+>/g,
+                  ''
+                );
+                if (plainText && plainText.length > 500) {
+                  // Example length threshold
                   return (
                     <button
                       onClick={() =>
@@ -610,10 +592,16 @@ const Coin = ({ slug }) => {
                         fontSize: '1rem',
                         fontWeight: 'bold',
                         position: 'absolute',
-                        bottom: '-1.5rem',
-                        right: '0'
+                        bottom: isDescriptionExpanded ? '-1.5rem' : '0', // Adjust position based on state
+                        right: '0',
+                        zIndex: 1 // Ensure button is clickable
                       }}
                       aria-expanded={isDescriptionExpanded}
+                      aria-label={
+                        isDescriptionExpanded
+                          ? 'Collapse description'
+                          : 'Expand description'
+                      }
                     >
                       {isDescriptionExpanded ? 'Less...' : 'More...'}
                     </button>
@@ -626,9 +614,10 @@ const Coin = ({ slug }) => {
         </section>
       </div>
 
-      {/* cySync Section */}
+      {/* cySync Section - Uses coinData prop */}
       <div className="coin-cysync__wrapper">
         <section className="coin-cysync__section">
+          {/* Heading uses coinData prop */}
           <h2 className="coin-cysync__title" style={{ color: '#FFFFFF' }}>
             Manage your {coinData.name} Using cySync Desktop
           </h2>
@@ -639,6 +628,7 @@ const Coin = ({ slug }) => {
             CySync App comes with your Cypherock X1 to help you seamlessly
             manage your crypto assets
           </p>
+          {/* Static images and button */}
           <img
             className="coin-cysync__cysync-app-img"
             alt="CySync App is supported on MacOS, Windows and Linux"
@@ -671,7 +661,7 @@ const Coin = ({ slug }) => {
         </section>
       </div>
 
-      {/* Why Cypherock X1 is Best Section */}
+      {/* Why Cypherock X1 is Best Section - Uses coinData prop */}
       <div className="coin-why-is-x1-best__wrapper">
         <section className="coin-why-is-x1-best__section">
           <img
@@ -679,6 +669,7 @@ const Coin = ({ slug }) => {
             alt="Rated 4.8/5 by Coinbureau"
             src="/assets/images/coin/coinbureau-badge.svg"
           />
+          {/* Heading uses coinData prop */}
           <h2
             className="coin-why-is-x1-best__heading"
             style={{ color: '#FFFFFF' }}
@@ -712,7 +703,7 @@ const Coin = ({ slug }) => {
         </section>
       </div>
 
-      {/* Features Section */}
+      {/* Features Section (Static - no changes needed) */}
       {features.map(({ title, desc, img }) => (
         <div className="coin-features__wrapper" key={title}>
           <section className="coin-features__section">
@@ -729,7 +720,7 @@ const Coin = ({ slug }) => {
         </div>
       ))}
 
-      {/* Coin FAQ Section */}
+      {/* Coin FAQ Section - Pass the generated coinFaqs */}
       <CoinFaq faqs={coinFaqs} />
     </>
   );
