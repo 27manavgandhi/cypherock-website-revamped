@@ -1,18 +1,41 @@
 ---
-// Old Design, need to be replaced
-import '@styles/coin/index.scss';
 import Layout from '@layouts/DefaultLayout.astro';
-
+import '@styles/coin/index.scss';
 import Coin from '@components/Coin';
 import BuyNow from '@components/Common/BuyNow/index.astro';
+import getCoinData from '@utils/getCoinData';
+
 const { slug } = Astro.params;
+let coinData = null;
+try {
+  coinData = await getCoinData(slug);
+} catch (e) {
+  // if coin not found or API error, render 404
+  throw Astro.redirect(404, '/404');
+}
+
+if (!coinData) {
+  throw Astro.redirect(404, '/404');
+}
+
+const title = `Best ${coinData.name} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank-Grade Security`;
+const description = `Secure your ${coinData.name.toUpperCase()} with Cypherock X1 – the first hardware wallet without seed phrase vulnerabilities. Enjoy decentralized key storage, bank-grade security, and easy management.`;
+const canonical = `https://www.cypherock.com/coin/${slug}`;
 ---
 
-<Layout seo={{
-  title: `Best ${(slug|| "Cryptocurrency").toUpperCase()} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank-Grade Security`,
-  description: `Secure your ${(slug|| "Cryptocurrencies").toUpperCase()} with Cypherock X1 – the first hardware wallet without seed phrase vulnerabilities. Enjoy decentralized key storage, bank-grade security, and easy management.`,
-  canonical: `https://www.cypherock.com/coin/${slug}`
-}}>
-  <Coin slug={slug} client:load />
+<Layout
+  seo={{
+    title,
+    description,
+    canonical
+  }}
+>
+  <!-- 
+    hydrate only when needed—your <h1>, <h2>, etc.
+    will be in the SSR HTML. The only interactivity
+    (toggle “More/Less”) will hydrate on idle.
+  -->
+  <Coin data={coinData} client:idle />
+
   <BuyNow />
 </Layout>
