@@ -7,6 +7,7 @@ import getCoinData from '@utils/getCoinData';
 
 const { slug } = Astro.params;
 
+/* Allow‑lists moved here so we can test before render */
 const allowedPlatforms = [
   'binance-smart-chain',
   'solana',
@@ -38,28 +39,28 @@ const allowedNullCoins = [
   'fantom'
 ];
 
-let coin;
-try {
-  coin = await getCoinData(slug);
-} catch {
-  coin = null;
-}
+/* ------------------------------------------------------------------ */
+/* 1. try to fetch the coin –  returns null on *any* problem          */
+/* ------------------------------------------------------------------ */
+const coin = await getCoinData(slug);
 
-const invalid =
+const unsupported =
   !coin ||
   !(
     allowedPlatforms.includes(coin.asset_platform_id) ||
     (coin.asset_platform_id === null && allowedNullCoins.includes(coin.id))
   );
 
-if (invalid) {
-  /* send the visitor to your standard 404 page */
-  return new Response(null, {
-    status: 302,
-    headers: { Location: '/404' }
-  });
+/* ------------------------------------------------------------------ */
+/* 2. if unsupported → serve Astro’s built‑in 404 (status 404)        */
+/* ------------------------------------------------------------------ */
+if (unsupported) {
+  throw Astro.redirect('/404', 301); // search‑engine friendly
 }
 
+/* ------------------------------------------------------------------ */
+/* 3. normal, happy path                                              */
+/* ------------------------------------------------------------------ */
 const title = `Best ${coin.name} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank‑Grade Security`;
 const description = `Secure your ${coin.name.toUpperCase()} with Cypherock X1 – the first hardware wallet without seed‑phrase vulnerabilities. Enjoy decentralised key storage, bank‑grade security, and easy management.`;
 const canonical = `https://www.cypherock.com/coin/${slug}`;

@@ -1,24 +1,23 @@
 import axios from 'axios';
 
 /**
- * Fetches detailed information about a specific cryptocurrency.
- * @param {string} coin - The unique identifier for the cryptocurrency (e.g., 'bitcoin').
- * @returns {Object} - The cryptocurrency data.
- * @throws Will throw an error if the API request fails.
+ * Return detailed data for a coin or `null` if the request fails / times out.
+ * Never throws – caller is responsible for handling `null`.
  */
-const getCoinData = async (coin = 'bitcoin') => {
+const getCoinData = async (coin = 'bitcoin', { timeout = 4000 } = {}) => {
   try {
     const res = await axios.get(
-      `https://api.coingecko.com/api/v3/coins/${coin}`
+      `https://api.coingecko.com/api/v3/coins/${coin}`,
+      { timeout }
     );
-    console.log(res.data);
+
+    /* Basic sanity‑check: real coins have id + symbol */
+    if (!res?.data?.id || !res?.data?.symbol) return null;
+
     return res.data;
   } catch (err) {
-    console.error(
-      `Error fetching data for ${coin}:`,
-      err.response?.data || err.message
-    );
-    throw err; // Propagate the error to be handled by the caller
+    console.error(`CoinGecko fetch failed for ${coin}:`, err.message);
+    return null;
   }
 };
 
