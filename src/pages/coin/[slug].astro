@@ -4,7 +4,7 @@ import Coin from '@components/Coin.jsx';
 
 const { slug } = Astro.params;
 
-/* Allow‑listed chains */
+/* ── allow‑listed chains ────────────────────────────────────────────── */
 const okPlatforms = [
   'binance-smart-chain',
   'solana',
@@ -36,25 +36,42 @@ const okNull = [
   'fantom'
 ];
 
-/* fetch BEFORE streaming any HTML */
+/* ── fetch BEFORE any HTML is streamed ─────────────────────────────── */
 const coin = await getCoinData(slug);
 
-if (
+const unsupported =
   !coin ||
   !(
     okPlatforms.includes(coin.asset_platform_id) ||
     (coin.asset_platform_id === null && okNull.includes(coin.id))
-  )
-) {
+  );
+
+if (unsupported) {
   throw Astro.redirect('/404', 301);
 }
+
+/* ── SEO meta — computed once, server‑side ─────────────────────────── */
+const title = `Best ${coin.name} Wallet – Cypherock X1 | No Seed‑Phrase Backup`;
+const description = `Secure your ${coin.name.toUpperCase()} with Cypherock X1 — the first hardware wallet without seed‑phrase vulnerabilities.`;
+const canonical = `https://www.cypherock.com/coin/${slug}`;
 ---
 
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;400;500;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body style="background:#111;margin:0;font-family:DM Sans,Arial,sans-serif">
-    <Coin coin={coin} client:only="react" />
+
+  <body style="background:#111;margin:0;font-family:'DM Sans',Arial,sans-serif">
+    <!--  FULL HTML rendered on the server; React hydrates on first viewport entry  -->
+    <Coin coin={coin} client:visible />
   </body>
 </html>
