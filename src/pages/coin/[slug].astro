@@ -1,10 +1,11 @@
 ---
 import getCoinData from '@utils/getCoinData';
 import Coin from '@components/Coin.jsx';
+import striptags from 'striptags'; /* ✅ npm/yarn package */
 
 const { slug } = Astro.params;
 
-/* ── allow‑listed chains ────────────────────────────────────────────── */
+/* allow‑listed chains ------------------------------------------------ */
 const okPlatforms = [
   'binance-smart-chain',
   'solana',
@@ -36,23 +37,25 @@ const okNull = [
   'fantom'
 ];
 
-/* ── fetch BEFORE any HTML is streamed ─────────────────────────────── */
+/* fetch before streaming any HTML ----------------------------------- */
 const coin = await getCoinData(slug);
 
-const unsupported =
+const invalid =
   !coin ||
   !(
     okPlatforms.includes(coin.asset_platform_id) ||
     (coin.asset_platform_id === null && okNull.includes(coin.id))
   );
 
-if (unsupported) {
+if (invalid) {
   throw Astro.redirect('/404', 301);
 }
 
-/* ── SEO meta — computed once, server‑side ─────────────────────────── */
+/* crawler‑friendly meta ---------------------------------------------- */
+const plainDesc = striptags(coin.description?.en ?? '').slice(0, 280);
 const title = `Best ${coin.name} Wallet – Cypherock X1 | No Seed‑Phrase Backup`;
-const description = `Secure your ${coin.name.toUpperCase()} with Cypherock X1 — the first hardware wallet without seed‑phrase vulnerabilities.`;
+const description =
+  plainDesc || `Secure your ${coin.name.toUpperCase()} with Cypherock X1.`;
 const canonical = `https://www.cypherock.com/coin/${slug}`;
 ---
 
@@ -65,13 +68,55 @@ const canonical = `https://www.cypherock.com/coin/${slug}`;
     <link rel="canonical" href={canonical} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap"
       rel="stylesheet"
     />
+    <style>
+      body {
+        margin: 0;
+        background: #111;
+        color: #fff;
+        font-family: 'DM Sans', Arial, sans-serif;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      h1 {
+        font-size: 2.25rem;
+        margin: 0 0 0.5rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+        margin: 2.5rem 0 0.75rem;
+      }
+      p,
+      li {
+        line-height: 1.55;
+      }
+    </style>
   </head>
 
-  <body style="background:#111;margin:0;font-family:'DM Sans',Arial,sans-serif">
-    <!--  FULL HTML rendered on the server; React hydrates on first viewport entry  -->
-    <Coin coin={coin} client:visible />
+  <body>
+    <div class="wrap">
+      <!-- SEO‑visible headings -->
+      <h1>The Best Wallet for {coin.name}</h1>
+
+      <p>{description}</p>
+
+      <h2>What is {coin.name} ({coin.symbol.toUpperCase()})?</h2>
+      <p>
+        Rank {coin.market_cap_rank ?? 'N/A'} | Price&nbsp;
+        {
+          coin.market_data?.current_price?.usd
+            ? `$${coin.market_data.current_price.usd}`
+            : 'N/A'
+        }
+      </p>
+    </div>
+
+    <!-- Interactive React island, hydrated only on the client -->
+    <Coin coin={coin} client:only="react" />
   </body>
 </html>
