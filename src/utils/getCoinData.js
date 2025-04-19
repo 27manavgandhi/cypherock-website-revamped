@@ -1,24 +1,14 @@
 import axios from 'axios';
 
-/**
- * Return detailed data for a coin or `null` if the request fails / times out.
- * Never throws – caller is responsible for handling `null`.
- */
-const getCoinData = async (coin = 'bitcoin', { timeout = 4000 } = {}) => {
+export default async function getCoinData(id, timeout = 4000) {
   try {
-    const res = await axios.get(
-      `https://api.coingecko.com/api/v3/coins/${coin}`,
+    const { data } = await axios.get(
+      `https://api.coingecko.com/api/v3/coins/${id}`,
       { timeout }
     );
-
-    /* Basic sanity‑check: real coins have id + symbol */
-    if (!res?.data?.id || !res?.data?.symbol) return null;
-
-    return res.data;
-  } catch (err) {
-    console.error(`CoinGecko fetch failed for ${coin}:`, err.message);
+    if (!data?.id || !data?.symbol) return null;
+    return data;
+  } catch {
     return null;
   }
-};
-
-export default getCoinData;
+}

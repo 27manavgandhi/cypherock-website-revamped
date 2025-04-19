@@ -1,14 +1,11 @@
 ---
-import '@styles/coin/index.scss';
-import Layout from '@layouts/DefaultLayout.astro';
-import BuyNow from '@components/Common/BuyNow/index.astro';
-import Coin from '@components/Coin';
 import getCoinData from '@utils/getCoinData';
+import Coin from '@components/Coin.jsx';
 
 const { slug } = Astro.params;
 
-/* Allow‑lists moved here so we can test before render */
-const allowedPlatforms = [
+/* Allow‑listed chains */
+const okPlatforms = [
   'binance-smart-chain',
   'solana',
   'arbitrum-one',
@@ -25,7 +22,7 @@ const allowedPlatforms = [
   'dogecoin',
   'avalanche'
 ];
-const allowedNullCoins = [
+const okNull = [
   'bitcoin',
   'solana',
   'ethereum',
@@ -39,34 +36,25 @@ const allowedNullCoins = [
   'fantom'
 ];
 
-/* ------------------------------------------------------------------ */
-/* 1. try to fetch the coin –  returns null on *any* problem          */
-/* ------------------------------------------------------------------ */
+/* fetch BEFORE streaming any HTML */
 const coin = await getCoinData(slug);
 
-const unsupported =
+if (
   !coin ||
   !(
-    allowedPlatforms.includes(coin.asset_platform_id) ||
-    (coin.asset_platform_id === null && allowedNullCoins.includes(coin.id))
-  );
-
-/* ------------------------------------------------------------------ */
-/* 2. if unsupported → serve Astro’s built‑in 404 (status 404)        */
-/* ------------------------------------------------------------------ */
-if (unsupported) {
-  throw Astro.redirect('/404', 301); // search‑engine friendly
+    okPlatforms.includes(coin.asset_platform_id) ||
+    (coin.asset_platform_id === null && okNull.includes(coin.id))
+  )
+) {
+  throw Astro.redirect('/404', 301);
 }
-
-/* ------------------------------------------------------------------ */
-/* 3. normal, happy path                                              */
-/* ------------------------------------------------------------------ */
-const title = `Best ${coin.name} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank‑Grade Security`;
-const description = `Secure your ${coin.name.toUpperCase()} with Cypherock X1 – the first hardware wallet without seed‑phrase vulnerabilities. Enjoy decentralised key storage, bank‑grade security, and easy management.`;
-const canonical = `https://www.cypherock.com/coin/${slug}`;
 ---
 
-<Layout seo={{ title, description, canonical }}>
-  <Coin coinData={coin} client:visible />
-  <BuyNow />
-</Layout>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+  </head>
+  <body style="background:#111;margin:0;font-family:DM Sans,Arial,sans-serif">
+    <Coin coin={coin} client:only="react" />
+  </body>
+</html>
