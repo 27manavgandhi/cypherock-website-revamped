@@ -130,9 +130,8 @@ export default function Coin({ coin }) {
                 style={{ color: '#fff', lineHeight: 1.6 }}
               >
                 {formatByLine(
-                  `Cypherock X1 removes seed‑phrase vulnerabilities by splitting your key across
-                   multiple tamper‑proof devices. Even if parts are lost, your ${coin.name} stays
-                   secure. Supports 9 000+ assets on every major chain.`,
+                  `Cypherock X1 is the answer – Say goodbye to seed phrase vulnerabilities and embrace a cold storage solution that eliminates single points of failure. Cypherock X1 enhances private key security by decentralizing it across multiple tamper resistant components – 4 X1 cards and 1 vault device., your ${coin.name} stays
+                   secure.To authorize a transaction, simply tap any one of the four X1 Cards on the X1 Vault device. This design ensures that even if one or two components are lost, your funds remain secure and accessible. Cypherock X1 supports over 9,000 digital assets across multiple networks. By decentralizing private keys and eliminating the need for seed phrase backups, Cypherock X1 offers a robust and user-friendly solution for long-term crypto storage.`,
                   4
                 )}
               </div>
@@ -307,6 +306,91 @@ export default function Coin({ coin }) {
           </div>
         </section>
       </div>
+
+      <div className="coin-cysync__wrapper">
+        <section className="coin-cysync__section">
+          <h2 className="coin-cysync__title" style={{ color: '#FFFFFF' }}>
+            Manage your {coin.name} Using cySync Desktop
+          </h2>
+          <p
+            className="coin-cysync__subtitle"
+            style={{ color: '#FFFFFF', lineHeight: '1.6' }}
+          >
+            CySync App comes with your Cypherock X1 to help you seamlessly
+            manage your crypto assets
+          </p>
+          <img
+            className="coin-cysync__cysync-app-img"
+            alt="CySync App is supported on MacOS, Windows and Linux"
+            src="/assets/images/portfolio-management/app.svg"
+          />
+          <img
+            className="coin-cysync_supports-img coin-cysync_supports-img--desktop"
+            alt="We support all major platforms"
+            src="/assets/images/get-started/supported-stripe.svg"
+          />
+          {/* <img
+            className="coin-cysync_supports-img coin-cysync_supports-img--tab"
+            alt="We support all major platforms"
+            src="/assets/images/coin/supports--tab.svg"
+          />
+          <img
+            className="coin-cysync_supports-img coin-cysync_supports-img--mobile"
+            alt="We support all major platforms"
+            src="/assets/images/coin/supports--mobile.svg" */}
+          {/* /> */}
+          <a
+            className="cy-btn cy-btn-secondary"
+            href="/get-started"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ marginTop: '1rem' }}
+          >
+            <span>Get Started</span>
+          </a>
+        </section>
+      </div>
+
+      <div className="coin-why-is-x1-best__wrapper">
+        <section className="coin-why-is-x1-best__section">
+          <img
+            className="coin-why-is-x1-best__coinbureau-badge"
+            alt="Rated 4.8/5 by Coinbureau"
+            src="/assets/images/coin/coinbureau-badge.svg"
+          />
+          <h2
+            className="coin-why-is-x1-best__heading"
+            style={{ color: '#FFFFFF' }}
+          >
+            Why Cypherock X1 is The Best {coin.name} Wallet?
+          </h2>
+          <p
+            className="coin-why-is-x1-best__detail"
+            style={{ color: '#FFFFFF', lineHeight: '1.6' }}
+          >
+            Cypherock X1 reigns supreme as the best cold wallet rated by{' '}
+            <a
+              href="https://www.coinbureau.com/review/cypherock-review/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Coin Bureau
+            </a>
+            , blending open-source reliability with top-tier security. Audited
+            by{' '}
+            <a
+              href="https://www.cypherock.com/keylabs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Keylabs
+            </a>
+            , the hardware security firm that has found vulnerabilities in
+            Ledger and Trezor.
+          </p>
+        </section>
+      </div>
+
       {features.map(f => (
         <div className="coin-features__wrapper" key={f.title}>
           <section className="coin-features__section">

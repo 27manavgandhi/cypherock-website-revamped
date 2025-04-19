@@ -41,7 +41,7 @@ const okNull = [
   'fantom'
 ];
 
-/* ---------- fetch before streaming ---------- */
+/* ---------- fetch BEFORE streaming ---------- */
 const coin = await getCoinData(slug);
 
 const unsupported =
@@ -51,11 +51,13 @@ const unsupported =
     (coin.asset_platform_id === null && okNull.includes(coin.id))
   );
 
+/* ---------- short‑circuit ---------- */
 if (unsupported) {
-  throw Astro.redirect('/404', 301);
+  /* This returns Astro's built‑in 404 page (works in dev & prod) */
+  return Astro.redirect('/404');
 }
 
-/* ---------- meta ---------- */
+/* ---------- meta tags ---------- */
 const raw = coin.description?.en ?? '';
 const plainDesc = striptags(raw).slice(0, 250);
 const title = `Best ${coin.name} Wallet – Cypherock X1 | No Seed‑Phrase Backup`;
