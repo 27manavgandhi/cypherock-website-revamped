@@ -1,104 +1,73 @@
 import React, { useState, useMemo } from 'react';
 import { Helmet } from 'react-helmet';
 import millify from 'millify';
-import Typography from '@mui/material/Typography';
-import MuiAccordion from '@mui/material/Accordion';
-import MuiAccordionSummary from '@mui/material/AccordionSummary';
-import MuiAccordionDetails from '@mui/material/AccordionDetails';
-import { styled } from '@mui/material';
 import CoinFaq from './coinFaq';
 
-/* ---------- styled FAQ accordions ---------- */
-const Acc = styled(MuiAccordion)({
-  margin: '1.5rem 0',
-  background: 'rgba(0,0,0,0)',
-  color: '#fff',
-  border: '1px solid rgba(0,0,0,0.125)',
-  boxShadow: 'none',
-  '&:before': { display: 'none' }
+const formatParagraph = (txt, group = 4) =>
+  !txt
+    ? null
+    : txt
+        .split(/(?<=[.!?])\s+/)
+        .reduce((acc, cur, i) => {
+          const idx = Math.floor(i / group);
+          acc[idx] = acc[idx] ? `${acc[idx]} ${cur}` : cur;
+          return acc;
+        }, [])
+        .map((p, i) => <p key={i} dangerouslySetInnerHTML={{ __html: p }} />);
+
+const formatByLine = (txt, grp = 4) =>
+  !txt
+    ? null
+    : txt
+        .split('\n')
+        .map(l => l.trim())
+        .filter(Boolean)
+        .reduce((acc, cur, i) => {
+          const idx = Math.floor(i / grp);
+          acc[idx] = acc[idx] ? `${acc[idx]} ${cur}` : cur;
+          return acc;
+        }, [])
+        .map((p, i) => <p key={i} dangerouslySetInnerHTML={{ __html: p }} />);
+
+const faqSchema = faqs => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer }
+  }))
 });
-const AccSum = styled(MuiAccordionSummary)({
-  background: 'rgba(0,0,0,0)',
-  borderBottom: '1px solid rgba(0,0,0,0.125)',
-  minHeight: 56,
-  '& .MuiAccordionSummary-content': {
-    display: 'flex',
-    justifyContent: 'space-between',
-    alignItems: 'center'
-  }
-});
-const AccDet = styled(MuiAccordionDetails)({
-  padding: 16,
-  borderBottom: '0.5px solid rgba(255,255,255,0.4)',
-  '& p': { marginBottom: '1rem', color: '#fff' }
-});
 
-/* ---------- helpers ---------- */
-const formatParagraph = (txt, group = 4) => {
-  if (!txt) return null;
-  const s = txt.split(/(?<=[.!?])\s+/);
-  const out = [];
-  for (let i = 0; i < s.length; i += group)
-    out.push(s.slice(i, i + group).join(' '));
-  return out.map((p, i) => (
-    <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
-  ));
-};
-
-const formatByLine = (txt, grp = 4) => {
-  if (!txt) return null;
-  const lines = txt
-    .split('\n')
-    .map(l => l.trim())
-    .filter(Boolean);
-  const out = [];
-  for (let i = 0; i < lines.length; i += grp)
-    out.push(lines.slice(i, i + grp).join(' '));
-  return out.map((p, i) => (
-    <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
-  ));
-};
-
-const faqSchema = faqs =>
-  faqs?.length
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: faqs.map(f => ({
-          '@type': 'Question',
-          name: f.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: typeof f.answer === 'string' ? f.answer : 'See details above'
-          }
-        }))
-      }
-    : null;
-
-/* ---------- static arrays ---------- */
+/* ------------ features w/ links ------------ */
 const features = [
   {
     title: "World's first hardware wallet without seed phrase backup",
     img: '/assets/images/coin/no-seed-phrase.svg',
-    desc: `Cypherock X1 eliminates seed‑phrase risks forever.`
+    link: 'https://www.cypherock.com/features/no-backup',
+    text: 'Cypherock X1 removes seed‑phrase risks entirely—no paper or metal backups needed.'
   },
   {
     title: "Cypherock X1 doesn't centralize your keys like other wallets",
     img: '/assets/images/coin/centralize.svg',
-    desc: `Your key is split across 5 tamper‑proof devices. Lose two – funds stay safe.`
+    link: 'https://www.cypherock.com/features/decentralised-security',
+    text: 'Your private key is split into 5 tamper‑proof parts—lose two and your funds are still safe.'
   },
   {
     title: 'Effortless Crypto Portfolio Management',
     img: '/assets/images/coin/portfolio-management.svg',
-    desc: `Manage 9 000+ assets in one dashboard with the cySync app.`
+    link: 'https://www.cypherock.com/portfolio-management',
+    text: 'Manage 9 000+ assets across multiple chains with the companion cySync app.'
   },
   {
     title: 'Bank‑Grade Security Features',
     img: '/assets/images/coin/security.svg',
-    desc: `EAL6+ secure elements, dual‑chip design, OLED & joystick for offline verification.`
+    link: 'https://www.cypherock.com/features/security',
+    text: 'Dual secure elements (EAL6+), OLED + joystick, and tamper‑proof NFC cards—true bank‑grade security.'
   }
 ];
 
+/* ============ component ============ */
 export default function Coin({ coin }) {
   const [expand, setExpand] = useState(false);
   const description = useMemo(
@@ -107,28 +76,38 @@ export default function Coin({ coin }) {
   );
 
   const faqs = [
-    { question: `Best wallet for ${coin.name}?`, answer: `Cypherock X1.` },
     {
-      question: 'Can I recover if I lose parts?',
-      answer: `Any X1 Vault plus one X1 Card restores your wallet.`
+      question: `What is the best wallet for ${coin.name}?`,
+      answer: `The best wallet for ${coin.name} is one that combines advanced security, ease of use, and support for multiple crypto assets. Cypherock X1 stands out by eliminating seed phrase backup requirements and decentralizing private keys for superior protection.`
     },
     {
-      question: 'Does Cypherock X1 support dApps?',
-      answer: `Yes, connect via WalletConnect for DeFi, NFTs, and more.`
+      question: `How can I securely store my ${coin.name}?`,
+      answer: `To securely store your ${coin.name}, consider using a hardware wallet like Cypherock X1. It splits your private key into five cryptographic parts across secure components, ensuring your funds stay safe even if you lose one, two, or even three parts.`
+    },
+    {
+      question: 'Can I manage multiple cryptocurrencies in one wallet?',
+      answer: `Yes, modern hardware wallets like Cypherock X1 support thousands of coins and tokens, including ${coin.name}. You can manage your entire crypto portfolio across multiple wallets and blockchains seamlessly.`
+    },
+    {
+      question: `How can I recover my ${coin.name} if I lose part of my wallet?`,
+      answer: `With Cypherock X1, your private key is split into 5 secure parts. As long as you have one X1 card and the X1 Vault device, you can recover your ${coin.name} even if other parts are lost.`
+    },
+    {
+      question:
+        'What security features should I look for in a hardware wallet?',
+      answer: `Look for tamper-proof smartcards, EAL6+ certification, offline verification, and decentralized key storage. Cypherock X1 offers all these features to ensure bank-grade security for your ${coin.name}.`
     }
   ];
-  const faqLD = faqSchema(faqs);
 
   return (
     <>
       <Helmet>
         <title>{`Best Wallet for ${coin.name} | Cypherock X1`}</title>
-        {faqLD && (
-          <script type="application/ld+json">{JSON.stringify(faqLD)}</script>
-        )}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }}
+        />
       </Helmet>
-
-      {/* ============ HERO ============ */}
       <div className="coin-hero__wrapper">
         <section className="coin-hero__section">
           <div className="coin-hero__body-container">
@@ -146,7 +125,10 @@ export default function Coin({ coin }) {
             </div>
 
             <div className="coin-hero__content-container">
-              <div className="coin-hero__desc">
+              <div
+                className="coin-hero__desc"
+                style={{ color: '#fff', lineHeight: 1.6 }}
+              >
                 {formatByLine(
                   `Cypherock X1 removes seed‑phrase vulnerabilities by splitting your key across
                    multiple tamper‑proof devices. Even if parts are lost, your ${coin.name} stays
@@ -176,7 +158,7 @@ export default function Coin({ coin }) {
         </section>
       </div>
 
-      {/* ============ ABOUT ============ */}
+      {/* -------- WHAT IS -------- */}
       <div className="coin-about__wrapper">
         <section className="coin-about__section">
           <h2 className="coin-about__title">
@@ -184,51 +166,96 @@ export default function Coin({ coin }) {
           </h2>
 
           <div className="coin-about__content-container">
-            <div className="coin-about__gecko-card-container">
-              <div className="coin-about__gecko-card-header">
+            {/* Gecko card styled like screenshot */}
+            <div
+              className="coin-about__gecko-card-container"
+              style={{
+                background: '#1c1c1c',
+                borderRadius: 12,
+                padding: 24,
+                boxShadow: '0 0 0 1px #242424',
+                maxWidth: 340,
+                width: '100%'
+              }}
+            >
+              <div
+                className="coin-about__gecko-card-header"
+                style={{ gap: 16 }}
+              >
                 {coin.image?.large && (
                   <img
                     src={coin.image.large}
                     alt=""
-                    className="coin-about__gecko-card-coin-logo"
+                    style={{ width: 64, height: 64 }}
                   />
                 )}
-                <div>
-                  <span className="coin-about__gecko-card-header-coin-title">
-                    {coin.name} ({coin.symbol.toUpperCase()})
-                  </span>
-                  <span className="coin-about__gecko-card-header-coin-details">
+                <div style={{ color: '#fff' }}>
+                  <div style={{ fontSize: 24, fontWeight: 600 }}>
+                    {coin.name}
+                  </div>
+                  <div style={{ fontSize: 24, fontWeight: 600 }}>
+                    ({coin.symbol.toUpperCase()})
+                  </div>
+                  <div style={{ fontSize: 18, marginTop: 12 }}>
                     {coin.market_data?.current_price?.usd
-                      ? `$${coin.market_data.current_price.usd.toFixed(7)}`
+                      ? coin.market_data.current_price.usd.toFixed(8)
                       : 'N/A'}
-                  </span>
+                    <br />$ USD
+                    <br />(
+                    {coin.market_data?.price_change_24h_in_currency?.usd
+                      ? `${coin.market_data.price_change_24h_in_currency.usd.toFixed(
+                          5
+                        )} $`
+                      : 'N/A'}
+                    )
+                  </div>
                 </div>
               </div>
 
-              <div className="coin-about__gecko-card-body">
-                <div>
-                  Rank&nbsp;<strong>{coin.market_cap_rank ?? 'N/A'}</strong>
-                </div>
-                <div>
-                  Market cap&nbsp;
-                  <strong>
-                    {coin.market_data?.market_cap?.usd
-                      ? `$${millify(coin.market_data.market_cap.usd)}`
-                      : 'N/A'}
-                  </strong>
-                </div>
-                <div>
-                  Volume&nbsp;
-                  <strong>
-                    {coin.market_data?.total_volume?.usd
-                      ? `$${millify(coin.market_data.total_volume.usd)}`
-                      : 'N/A'}
-                  </strong>
-                </div>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(3,1fr)',
+                  textAlign: 'center',
+                  borderTop: '1px solid #242424',
+                  borderLeft: '1px solid #242424'
+                }}
+              >
+                {[
+                  ['Rank', coin.market_cap_rank ?? 'N/A'],
+                  [
+                    'Market Cap',
+                    coin.market_data?.market_cap?.usd
+                      ? `$ ${millify(coin.market_data.market_cap.usd)}`
+                      : 'N/A'
+                  ],
+                  [
+                    'Volume (24h)',
+                    coin.market_data?.total_volume?.usd
+                      ? `$ ${millify(coin.market_data.total_volume.usd)}`
+                      : 'N/A'
+                  ]
+                ].map(([label, val]) => (
+                  <div
+                    key={label}
+                    style={{
+                      padding: '20px 4px',
+                      borderRight: '1px solid #242424',
+                      borderBottom: '1px solid #242424',
+                      color: '#fff'
+                    }}
+                  >
+                    <div style={{ fontSize: 18, opacity: 0.8 }}>{label}</div>
+                    <div style={{ fontSize: 24, fontWeight: 600 }}>{val}</div>
+                  </div>
+                ))}
               </div>
 
-              <div className="coin-about__gecko-card-footer">
-                Powered by&nbsp;
+              <div
+                className="coin-about__gecko-card-footer"
+                style={{ textAlign: 'center', marginTop: 12 }}
+              >
+                <span style={{ color: '#aaa' }}>Powered by </span>
                 <a
                   href="https://www.coingecko.com/"
                   target="_blank"
@@ -239,6 +266,7 @@ export default function Coin({ coin }) {
               </div>
             </div>
 
+            {/* description */}
             <div
               className="coin-about__desc-container"
               style={{ position: 'relative' }}
@@ -250,7 +278,9 @@ export default function Coin({ coin }) {
                 style={{
                   maxHeight: expand ? 'none' : '18em',
                   overflow: 'hidden',
-                  transition: 'max-height 0.5s ease'
+                  transition: 'max-height 0.5s ease',
+                  color: '#fff',
+                  lineHeight: 1.6
                 }}
               >
                 {description}
@@ -260,91 +290,23 @@ export default function Coin({ coin }) {
                 <button
                   onClick={() => setExpand(!expand)}
                   className="cy-btn cy-btn-secondary"
-                  style={{ position: 'absolute', bottom: -24, right: 0 }}
+                  style={{
+                    position: 'absolute',
+                    bottom: -20,
+                    right: 0,
+                    padding: '4px 8px',
+                    fontSize: '0.875rem',
+                    lineHeight: 1.2,
+                    minWidth: 'unset'
+                  }}
                 >
-                  {expand ? 'Less...' : 'More...'}
+                  {expand ? 'Less…' : 'More…'}
                 </button>
               )}
             </div>
           </div>
         </section>
       </div>
-
-      {/* ============ cySync banner ============ */}
-      <div className="coin-cysync__wrapper">
-        <section className="coin-cysync__section">
-          <h2 className="coin-cysync__title">
-            Manage your {coin.name} using cySync Desktop
-          </h2>
-          <p className="coin-cysync__subtitle">
-            The cySync app ships with every Cypherock X1 for seamless portfolio
-            management.
-          </p>
-          <img
-            className="coin-cysync__cysync-app-img"
-            src="/assets/images/coin/cysync-app-img.png"
-            alt="CySync app preview"
-          />
-          <img
-            className="coin-cysync_supports-img coin-cysync_supports-img--desktop"
-            src="/assets/images/coin/supports--desktop.svg"
-            alt=""
-          />
-          <img
-            className="coin-cysync_supports-img coin-cysync_supports-img--tab"
-            src="/assets/images/coin/supports--tab.svg"
-            alt=""
-          />
-          <img
-            className="coin-cysync_supports-img coin-cysync_supports-img--mobile"
-            src="/assets/images/coin/supports--mobile.svg"
-            alt=""
-          />
-          <a
-            className="cy-btn cy-btn-secondary"
-            href="/get-started"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>Get Started</span>
-          </a>
-        </section>
-      </div>
-
-      {/* ============ WHY BEST ============ */}
-      <div className="coin-why-is-x1-best__wrapper">
-        <section className="coin-why-is-x1-best__section">
-          <img
-            className="coin-why-is-x1-best__coinbureau-badge"
-            src="/assets/images/coin/coinbureau-badge.svg"
-            alt="Rated 4.8/5 by CoinBureau"
-          />
-          <h2 className="coin-why-is-x1-best__heading">
-            Why Cypherock X1 is the Best {coin.name} Wallet
-          </h2>
-          <p className="coin-why-is-x1-best__detail">
-            Rated the best cold wallet by&nbsp;
-            <a
-              href="https://www.coinbureau.com/review/cypherock-review/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Coin Bureau
-            </a>
-            &nbsp;and audited by&nbsp;
-            <a
-              href="https://www.cypherock.com/keylabs"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Keylabs
-            </a>
-            , the researchers who uncovered Ledger &amp; Trezor flaws.
-          </p>
-        </section>
-      </div>
-
-      {/* ============ FEATURES ============ */}
       {features.map(f => (
         <div className="coin-features__wrapper" key={f.title}>
           <section className="coin-features__section">
@@ -353,15 +315,33 @@ export default function Coin({ coin }) {
               src={f.img}
               alt={f.title}
             />
-            <div className="coin-features__content-container">
-              <h3 className="coin-features__title">{f.title}</h3>
-              <p className="coin-features__desc">{f.desc}</p>
+            <div
+              className="coin-features__content-container"
+              style={{ display: 'flex', flexDirection: 'column' }}
+            >
+              <h3 className="coin-features__title" style={{ color: '#fff' }}>
+                {f.title}
+              </h3>
+              <div className="coin-features__desc" style={{ color: '#fff' }}>
+                {f.text}
+              </div>
+              <div style={{ marginTop: 'auto', textAlign: 'right' }}>
+                <a
+                  href={f.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    color: '#ccc', // white‑grey tone
+                    textDecoration: 'none'
+                  }}
+                >
+                  Learn more…
+                </a>
+              </div>
             </div>
           </section>
         </div>
       ))}
-
-      {/* ============ FAQ ============ */}
       <CoinFaq faqs={faqs} />
     </>
   );
