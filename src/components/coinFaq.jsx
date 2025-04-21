@@ -1,4 +1,3 @@
-// coinFaq.jsx
 import React, { useState } from 'react';
 import MuiAccordion from '@mui/material/Accordion';
 import MuiAccordionSummary from '@mui/material/AccordionSummary';
@@ -60,7 +59,6 @@ const AccordionDetailsStyled = styled(MuiAccordionDetails)({
   }
 });
 
-// No Result Component (Optional)
 const NoResultComponent = () => {
   return (
     <div
@@ -74,7 +72,6 @@ const NoResultComponent = () => {
   );
 };
 
-// CoinFaq Component
 const CoinFaq = ({ faqs }) => {
   const [expanded, setExpanded] = useState(false);
 
@@ -90,10 +87,10 @@ const CoinFaq = ({ faqs }) => {
       <section
         className="coin-faq__section"
         style={{
-          maxWidth: '1200px', // Increased maxWidth
-          width: '100%', // Ensure it takes full width up to maxWidth
+          maxWidth: '1200px',
+          width: '100%',
           margin: '0 auto',
-          padding: '0 1rem' // Add horizontal padding
+          padding: '0 1rem'
         }}
       >
         <div
@@ -117,7 +114,7 @@ const CoinFaq = ({ faqs }) => {
                       square
                       expanded={expanded === `panel${index}`}
                       onChange={handleChange(`panel${index}`)}
-                      key={`coin-faq-${faq.question}-${index}`} // Ensure unique key
+                      key={`coin-faq-${faq.question}-${index}`}
                       aria-labelledby={`panel${index}-header`}
                       id={`panel${index}-content`}
                     >
@@ -128,7 +125,7 @@ const CoinFaq = ({ faqs }) => {
                         <Typography
                           variant="h5"
                           className="question-text content"
-                          component="h3" // Render FAQ question as h3
+                          component="h3"
                           style={{ color: '#FFFFFF' }}
                         >
                           {faq.question}

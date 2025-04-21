@@ -39,7 +39,6 @@ const faqSchema = faqs => ({
   }))
 });
 
-/* ------------ features w/ links ------------ */
 const features = [
   {
     title: "World's first hardware wallet without seed phrase backup",
@@ -67,7 +66,6 @@ const features = [
   }
 ];
 
-/* ============ component ============ */
 export default function Coin({ coin }) {
   const [expand, setExpand] = useState(false);
   const description = useMemo(
@@ -157,7 +155,6 @@ export default function Coin({ coin }) {
         </section>
       </div>
 
-      {/* -------- WHAT IS -------- */}
       <div className="coin-about__wrapper">
         <section className="coin-about__section">
           <h2 className="coin-about__title">
@@ -165,7 +162,6 @@ export default function Coin({ coin }) {
           </h2>
 
           <div className="coin-about__content-container">
-            {/* Gecko card styled like screenshot */}
             <div
               className="coin-about__gecko-card-container"
               style={{
@@ -265,7 +261,6 @@ export default function Coin({ coin }) {
               </div>
             </div>
 
-            {/* description */}
             <div
               className="coin-about__desc-container"
               style={{ position: 'relative' }}
@@ -332,7 +327,7 @@ export default function Coin({ coin }) {
           {/* <img
             className="coin-cysync_supports-img coin-cysync_supports-img--tab"
             alt="We support all major platforms"
-            src="/assets/images/coin/supports--tab.svg"
+            src="/assets/images/coin/supports--tab.svg" 
           />
           <img
             className="coin-cysync_supports-img coin-cysync_supports-img--mobile"
@@ -415,7 +410,7 @@ export default function Coin({ coin }) {
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{
-                    color: '#ccc', // white‑grey tone
+                    color: '#ccc',
                     textDecoration: 'none'
                   }}
                 >
