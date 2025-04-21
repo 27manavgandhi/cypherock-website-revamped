@@ -1,11 +1,17 @@
 <style>
-  .hero-cysync__wrapper {
-    padding-right: 32px;
+  .hero-cysync__desktop-image {
+    display: none;
   }
 
-  .hero-cysync__desktop-image {
-    display: block;
-    margin-right: 32px;
+  @media (min-width: 1024px) {
+    .hero-cysync__wrapper {
+      padding-right: 32px;
+    }
+
+    .hero-cysync__desktop-image {
+      display: block;
+      margin-right: 32px;
+    }
   }
 </style>
 
