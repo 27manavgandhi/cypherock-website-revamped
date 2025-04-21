@@ -1,18 +1,81 @@
 ---
-// Old Design, need to be replaced
 import '@styles/coin/index.scss';
-import Layout from '@layouts/DefaultLayout.astro';
 
-import Coin from '@components/Coin';
+import DefaultLayout from '@layouts/DefaultLayout.astro';
 import BuyNow from '@components/Common/BuyNow/index.astro';
+import Coin from '@components/Coin.jsx';
+import getCoinData from '@utils/getCoinData';
+import striptags from 'striptags';
+
 const { slug } = Astro.params;
+
+/* ---------- allow‑listed chains ---------- */
+const okPlatforms = [
+  'binance-smart-chain',
+  'solana',
+  'arbitrum-one',
+  'litecoin',
+  'xrp',
+  'dash',
+  'polygon',
+  'optimism',
+  'tron',
+  'starknet',
+  'optimistic-ethereum',
+  'ethereum',
+  'polygon-pos',
+  'dogecoin',
+  'avalanche'
+];
+const okNull = [
+  'bitcoin',
+  'solana',
+  'ethereum',
+  'litecoin',
+  'dogecoin',
+  'dash',
+  'avalanche-2',
+  'avalanche',
+  'optimism',
+  'polygon',
+  'fantom'
+];
+
+/* ---------- fetch BEFORE streaming ---------- */
+const coin = await getCoinData(slug);
+
+const unsupported =
+  !coin ||
+  !(
+    okPlatforms.includes(coin.asset_platform_id) ||
+    (coin.asset_platform_id === null && okNull.includes(coin.id))
+  );
+
+/* ---------- short‑circuit ---------- */
+if (unsupported) {
+  /* This returns Astro's built‑in 404 page (works in dev & prod) */
+  return Astro.redirect('/404');
+}
+
+/* ---------- meta tags ---------- */
+const raw = coin.description?.en ?? '';
+const plainDesc = striptags(raw).slice(0, 250);
+const title = `Best ${coin.name} Wallet – Cypherock X1 | No Seed‑Phrase Backup`;
+const description =
+  plainDesc || `Secure your ${coin.name.toUpperCase()} with Cypherock X1.`;
+const canonical = `https://www.cypherock.com/coin/${slug}`;
 ---
 
-<Layout seo={{
-  title: `Best ${(slug|| "Cryptocurrency").toUpperCase()} Hardware Wallet – Cypherock X1 | No Seed Phrase Backup & Bank-Grade Security`,
-  description: `Secure your ${(slug|| "Cryptocurrencies").toUpperCase()} with Cypherock X1 – the first hardware wallet without seed phrase vulnerabilities. Enjoy decentralized key storage, bank-grade security, and easy management.`,
-  canonical: `https://www.cypherock.com/coin/${slug}`
-}}>
-  <Coin slug={slug} client:load />
+<DefaultLayout seo={{ title, description, canonical }}>
+  <!-- invisible headings so crawlers always get them -->
+  <section style="position:absolute;left:-9999px" aria-hidden="true">
+    <h1>The Best Wallet for {coin.name}</h1>
+    <h2>What is {coin.name} ({coin.symbol.toUpperCase()})?</h2>
+  </section>
+
+  <!-- full interactive page, hydrated only in browser -->
+  <Coin coin={coin} client:only="react" />
+
+  <!-- call‑to‑action card at bottom -->
   <BuyNow />
-</Layout>
+</DefaultLayout>

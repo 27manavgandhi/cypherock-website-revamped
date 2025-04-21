@@ -1049,7 +1049,7 @@ export default function Tutorial() {
                 </p>
               </div>
               <img
-                src="/assets/images/get-started/cysync-about.png"
+                src="/assets/images/portfolio-management/app.svg"
                 alt="cysync screen"
               />
               <img
