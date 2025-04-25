@@ -1,8 +1,7 @@
 const testimonials = [
   {
     // tweetLink: 'https://twitter.com/thebitsian/status/1220673617693831168',
-    tweet: `PeterSchiff recently complained about losing his entire bitcoin life savings of $50 because he didn't backup his seed phrase.
-Our very own hardware wallet Cypherock helps you backup your seed phrase without a single point of failure.
+    tweet: `Peter Schiff recently lost his entire $50 Bitcoin stash by not backing up his seed phrase.Cypherock hardware wallet ensures secure seed phrase backups — no single point of failure.
 `,
     // tweet2: `Our very own hardware startup @CypherockWallet helps you backup your seed phrase without a single point of failure. `,
     customer: 'Varun Deshpande',
