@@ -100,6 +100,28 @@ if (seoFunc) {
       )
     }
 
+    <!-- JSON-LD Organization Schema for Cypherock (S.E.R.P) -->
+    <script type="application/ld+json">
+      {
+        JSON.stringify(
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'Cypherock',
+            url: 'https://www.cypherock.com',
+            logo: 'https://www.cypherock.com/assets/images/personalities/cypherock.png',
+            sameAs: [
+              'https://twitter.com/CypherockWallet',
+              'https://www.linkedin.com/company/cypherock',
+              'https://github.com/Cypherock'
+            ]
+          },
+          null,
+          2
+        );
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -155,15 +177,6 @@ if (seoFunc) {
         style="display:none;visibility:hidden"></iframe>
     </noscript>
     <!-- End Google Tag Manager (noscript) -->
-    <!-- <div class="announcement-banner__container">
-      <a
-        href="https://www.cypherock.com/products/cypherock-x1?wt_coupon=cypherock50"
-      >
-        Take control of your crypto! <strong>50%</strong> off on Cypherock X1 only
-        for this week. Code -
-        <strong>CYPHEROCK50</strong>.
-      </a>
-    </div> !-->
 
     <slot />
     <PurchaseNotification client:idle />

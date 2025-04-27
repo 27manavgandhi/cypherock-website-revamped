@@ -8,6 +8,25 @@ const appFeatures = [
 ];
 ---
 
+<style lang="postcss">
+  .cysync-hero__section-img {
+    @apply max-w-[min(100%,500px)] mb-[-10%];
+    transform: translateX(15px) !important;
+  }
+
+  @media (min-width: 768px) {
+    .cysync-hero__section-img {
+      transform: translateX(38px) !important;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .cysync-hero__section-img {
+      @apply max-w-[800px];
+    }
+  }
+</style>
+
 <div class="cysync-hero__section-wrapper">
   <section class="cysync-hero__section">
     <div class="cysync-hero__content-container">
@@ -18,7 +37,6 @@ const appFeatures = [
       <ul class="cysync-hero__app-features-list">
         {
           appFeatures.map(feature => (
-            // @ts-ignore
             <li key={feature}>
               <img src="/assets/images/cysync/check.png" alt="" /> {feature}
             </li>
@@ -29,6 +47,7 @@ const appFeatures = [
         <span>Get Started</span>
       </a>
     </div>
+
     <img
       src="/assets/images/portfolio-management/app.svg"
       alt=""

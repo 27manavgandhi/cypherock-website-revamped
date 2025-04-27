@@ -51,8 +51,11 @@
       }
 
       .buy-now__desktop-img {
-        @apply hidden absolute aspect-square max-w-[436px] object-contain right-0;
-        @apply lg:block lg:top-0 translate-y-[-3%];
+        // hidden on xs/sm, show from md (tablet) upward
+        @apply hidden md:block absolute aspect-square max-w-[436px] object-contain right-0;
+        // position tweaks at tablet (md) and above
+        @apply md:top-0 md:translate-y-[-3%];
+        // extra scaling on xl
         @apply xl:scale-110;
       }
 
@@ -60,7 +63,7 @@
       //   background-image: url("/assets/images/home/wallet-cards.png");
       //   background-position: center;
       //   background-size: cover;
-
+      //
       //   @apply absolute top-0 left-0 translate-x-[20%] z-0;
       //   @apply lg:w-[600px] lg:h-[600px] lg:translate-x-[93%];
       //   @apply xl:left-[inherit] xl:right-0 xl:translate-x-[20%];
