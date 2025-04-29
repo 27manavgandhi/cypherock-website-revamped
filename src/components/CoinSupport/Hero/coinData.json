@@ -382595,7 +382595,7 @@
     "market_cap": 22419737,
     "name": "Chain-key Bitcoin",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "mxzaz-hqaaa-aaaar-qaada-cai",
         "decimal_place": 8
       }
@@ -382616,7 +382616,7 @@
     "market_cap": 21238177,
     "name": "ORIGYN",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "lkwrt-vyaaa-aaaaq-aadhq-cai",
         "decimal_place": 8
       }
@@ -382637,7 +382637,7 @@
     "market_cap": 11867333,
     "name": "GOLDAO",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "tyyy3-4aaaa-aaaaq-aab7a-cai",
         "decimal_place": 8
       }
@@ -382658,7 +382658,7 @@
     "market_cap": 7753222,
     "name": "WaterNeuron",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "jcmow-hyaaa-aaaaq-aadlq-cai",
         "decimal_place": 8
       }
@@ -382679,7 +382679,7 @@
     "market_cap": 6462898,
     "name": "DecideAI",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "xsi2v-cyaaa-aaaaq-aabfq-cai",
         "decimal_place": 8
       }
@@ -382700,7 +382700,7 @@
     "market_cap": 5732919,
     "name": "Draggin Karma Points",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "zfcdd-tqaaa-aaaaq-aaaga-cai",
         "decimal_place": 8
       }
@@ -382721,7 +382721,7 @@
     "market_cap": 2093294,
     "name": "Chain-key Ethereum",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "ss2fx-dyaaa-aaaar-qacoq-cai",
         "decimal_place": 18
       }
@@ -382742,7 +382742,7 @@
     "market_cap": 1456315,
     "name": "ICPanda DAO",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "druyg-tyaaa-aaaaq-aactq-cai",
         "decimal_place": 8
       }
@@ -382763,7 +382763,7 @@
     "market_cap": 1379239,
     "name": "Chain-key USDC",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "xevnm-gaaaa-aaaar-qafnq-cai",
         "decimal_place": 6
       }
@@ -382784,7 +382784,7 @@
     "market_cap": 932140,
     "name": "Seers",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "rffwt-piaaa-aaaaq-aabqq-cai",
         "decimal_place": 8
       }
@@ -382805,7 +382805,7 @@
     "market_cap": 0,
     "name": "Alice",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "oj6if-riaaa-aaaaq-aaeha-cai",
         "decimal_place": 8
       }
@@ -382826,7 +382826,7 @@
     "market_cap": 0,
     "name": "ICLighthouse DAO",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "hhaaz-2aaaa-aaaaq-aacla-cai",
         "decimal_place": 8,
         "dashboard_route": "sns/hjcnr-bqaaa-aaaaq-aacka-cai"
@@ -382848,7 +382848,7 @@
     "market_cap": 0,
     "name": "ICPSwap Token",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "ca6gz-lqaaa-aaaaq-aacwa-cai",
         "decimal_place": 8
       }
@@ -382869,7 +382869,7 @@
     "market_cap": 0,
     "name": "OpenChat",
     "platforms": {
-      "internet communication platform": {
+      "internet computer protocol": {
         "contract_address": "2ouva-viaaa-aaaaq-aaamq-cai",
         "decimal_place": 8
       }
