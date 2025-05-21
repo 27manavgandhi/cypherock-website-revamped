@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { Helmet } from 'react-helmet';
-import millify from 'millify';
+import { millify } from 'millify';
 import CoinFaq from './coinFaq';
 
 const formatParagraph = (txt, group = 4) =>
@@ -327,7 +327,7 @@ export default function Coin({ coin }) {
           {/* <img
             className="coin-cysync_supports-img coin-cysync_supports-img--tab"
             alt="We support all major platforms"
-            src="/assets/images/coin/supports--tab.svg" 
+            src="/assets/images/coin/supports--tab.svg"
           />
           <img
             className="coin-cysync_supports-img coin-cysync_supports-img--mobile"
