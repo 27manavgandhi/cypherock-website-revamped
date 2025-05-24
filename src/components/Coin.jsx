@@ -42,25 +42,25 @@ const faqSchema = faqs => ({
 const features = [
   {
     title: "World's first hardware wallet without seed phrase backup",
-    img: '/assets/images/coin/no-seed-phrase.svg',
+    img: '/assets/images/coin/no-seed-phrase.webp',
     link: 'https://www.cypherock.com/features/no-backup',
     text: 'Cypherock X1 removes seed‑phrase risks entirely—no paper or metal backups needed.'
   },
   {
     title: "Cypherock X1 doesn't centralize your keys like other wallets",
-    img: '/assets/images/coin/centralize.svg',
+    img: '/assets/images/coin/centralize.webp',
     link: 'https://www.cypherock.com/features/decentralised-security',
     text: 'Your private key is split into 5 tamper‑proof parts—lose two and your funds are still safe.'
   },
   {
     title: 'Effortless Crypto Portfolio Management',
-    img: '/assets/images/coin/portfolio-management.svg',
+    img: '/assets/images/coin/portfolio-management.webp',
     link: 'https://www.cypherock.com/portfolio-management',
     text: 'Manage 9 000+ assets across multiple chains with the companion cySync app.'
   },
   {
     title: 'Bank‑Grade Security Features',
-    img: '/assets/images/coin/security.svg',
+    img: '/assets/images/coin/security.webp',
     link: 'https://www.cypherock.com/features/security',
     text: 'Dual secure elements (EAL6+), OLED + joystick, and tamper‑proof NFC cards—true bank‑grade security.'
   }
@@ -327,12 +327,12 @@ export default function Coin({ coin }) {
           {/* <img
             className="coin-cysync_supports-img coin-cysync_supports-img--tab"
             alt="We support all major platforms"
-            src="/assets/images/coin/supports--tab.svg"
+            src="/assets/images/coin/supports--tab.webp"
           />
           <img
             className="coin-cysync_supports-img coin-cysync_supports-img--mobile"
             alt="We support all major platforms"
-            src="/assets/images/coin/supports--mobile.svg" */}
+            src="/assets/images/coin/supports--mobile.webp" */}
           {/* /> */}
           <a
             className="cy-btn cy-btn-secondary"
@@ -351,7 +351,7 @@ export default function Coin({ coin }) {
           <img
             className="coin-why-is-x1-best__coinbureau-badge"
             alt="Rated 4.8/5 by Coinbureau"
-            src="/assets/images/coin/coinbureau-badge.svg"
+            src="/assets/images/coin/coinbureau-badge.webp"
           />
           <h2
             className="coin-why-is-x1-best__heading"

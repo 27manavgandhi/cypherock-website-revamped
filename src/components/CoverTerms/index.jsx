@@ -21,7 +21,7 @@ export default function TermsCover() {
                 </div>
                 <div className="terms-image">
                   <img
-                    src="/assets/old/privacy_background.png"
+                    src="/assets/old/privacy_background.webp"
                     alt="Privacy Background"
                   />
                 </div>

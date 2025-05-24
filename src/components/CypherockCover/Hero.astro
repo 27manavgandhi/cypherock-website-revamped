@@ -1,4 +1,6 @@
 ---
+// src/components/CypherockCover/Hero.astro
+// Original imports and code remain the same
 ---
 
 <section class="cover-hero__wrapper">
@@ -28,20 +30,28 @@
         </a>
       </div>
     </div>
-    <img
-      src="/assets/images/cypherock-cover/hero-img--desktop.svg"
-      alt=""
-      class="cover-hero__img--desktop"
-    />
-    <img
-      src="/assets/images/cypherock-cover/hero-img--tab.svg"
-      alt=""
-      class="cover-hero__img--tab"
-    />
-    <img
-      src="/assets/images/cypherock-cover/hero-img--mobile.svg"
-      alt=""
-      class="cover-hero__img--mobile"
-    />
+    <picture class="cover-hero__image">
+      <source
+        media="(min-width: 1024px)"
+        srcset="/assets/images/cypherock-cover/hero-img--desktop.svg"
+      />
+      <source
+        media="(min-width: 640px)"
+        srcset="/assets/images/cypherock-cover/hero-img--tab.svg"
+      />
+      <img
+        src="/assets/images/cypherock-cover/hero-img--mobile.svg"
+        alt="Cypherock Cover Hero Illustration"
+      />
+    </picture>
   </div>
 </section>
+
+<style lang="scss">
+  .cover-hero__image {
+    @apply absolute bottom-0 inset-x-0 w-full h-[331px] object-cover;
+    @apply sm:h-[410px];
+    @apply lg:static lg:w-[964px] lg:h-full lg:object-cover;
+    @apply lg:right-0 lg:top-0 lg:bottom-0;
+  }
+</style>
