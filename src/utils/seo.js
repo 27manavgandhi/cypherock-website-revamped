@@ -30,7 +30,6 @@ const constructWebsiteSeo = ({ title, description, image, canonical }) => {
       }
     };
     if (canonical) {
-      // Conditionally add canonical if provided
       baseSeo.canonical = canonical;
     }
     return addCommonParams(baseSeo);
