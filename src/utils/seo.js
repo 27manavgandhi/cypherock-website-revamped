@@ -16,25 +16,34 @@ const addCommonParams = params => {
  * @param params.title {string}
  * @param params.description {string}
  * @param params.image {string}
+ * @param params.canonical {string}
  */
-const constructWebsiteSeo = ({ title, description, image }) => {
-  return pathname =>
-    addCommonParams({
+const constructWebsiteSeo = ({ title, description, image, canonical }) => {
+  return pathname => {
+    const baseSeo = {
       title,
       description,
       openGraph: {
         type: 'website',
-        url: `${URL}${pathname}`,
+        url: `${URL}${pathname}`, // This sets the OG URL, which is good
         image: `${URL}${image ?? '/assets/old/logo_preview.jpeg'}`
       }
-    });
+    };
+    if (canonical) {
+      baseSeo.canonical = canonical;
+    }
+    return addCommonParams(baseSeo);
+  };
 };
 
 const seo = {
   home: constructWebsiteSeo({
-    title: 'Best Hardware Wallet To Store Your Crypto',
+    title:
+      "Cypherock - World's Safest Hardware Wallet & Cold Wallet For Storing Your Digital Assets",
     description:
-      "Welcome to Cypherock, where we are dedicated to building the world's safest hardware wallet to protect your crypto. Discover Cypherock X1 with cutting-edge technology and robust security features."
+      "Welcome to Cypherock, where we are dedicated to building the world's safest cold wallet to protect your crypto. Discover Cypherock X1 with cutting-edge technology and robust security features.",
+
+    canonical: `${URL}/`
   }),
 
   getStarted: constructWebsiteSeo({
@@ -114,7 +123,7 @@ const seo = {
 
   coinSupport: constructWebsiteSeo({
     title:
-      'Cypherock Wallet Coin Support - 18000+ Cryptocurrency tokens Compatibility',
+      'Cypherock Wallet Coin Support - 9000+ Cryptocurrency tokens Compatibility',
     description:
       'At Cypherock, we believe in inclusivity and security. Our hardware wallet supports over 3000 cryptocurrencies, allowing you to store and manage your diverse crypto portfolio. Learn more about our comprehensive coin support.'
   }),
