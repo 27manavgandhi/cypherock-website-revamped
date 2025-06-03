@@ -21,7 +21,7 @@ export default function CoverPrivacy() {
                 </div>
                 <div className="privacy-image">
                   <img
-                    src="/assets/old/privacy_background.png"
+                    src="/assets/old/privacy_background.webp"
                     alt="Privacy Background"
                   />
                 </div>

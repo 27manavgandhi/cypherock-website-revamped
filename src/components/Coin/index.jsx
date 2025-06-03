@@ -137,7 +137,7 @@ const features = [
         </div>
       </div>
     ),
-    img: '/assets/images/coin/no-seed-phrase.svg'
+    img: '/assets/images/coin/no-seed-phrase.webp'
   },
   {
     title: "Cypherock X1 doesn't centralize your keys like other wallets",
@@ -172,7 +172,7 @@ const features = [
         </div>
       </div>
     ),
-    img: '/assets/images/coin/seed-phrase-backup.svg'
+    img: '/assets/images/coin/seed-phrase-backup.webp'
   },
   {
     title: 'Effortless Crypto Portfolio Management',
@@ -194,7 +194,7 @@ const features = [
         </div>
       </div>
     ),
-    img: '/assets/images/coin/portfolio-management.svg'
+    img: '/assets/images/coin/portfolio-management.webp'
   },
   {
     title: 'Bank‑Grade Security Features',
@@ -207,7 +207,7 @@ const features = [
         </p>
       </div>
     ),
-    img: '/assets/images/coin/security.svg'
+    img: '/assets/images/coin/security.webp'
   },
   {
     title: 'Seamlessly Connect With dApps',
@@ -219,7 +219,7 @@ const features = [
         </p>
       </div>
     ),
-    img: '/assets/images/coin/dApps.svg'
+    img: '/assets/images/coin/dApps.webp'
   }
 ];
 
@@ -508,12 +508,12 @@ const Coin = ({ coinData }) => {
           {/* <img                  assets/images/get-started/supported-stripe.svg
             className="coin-cysync_supports-img coin-cysync_supports-img--tab"
             alt="Supported platforms"
-            src="/assets/images/coin/supports--tab.svg"
+            src="/assets/images/coin/supports--tab.webp"
           />
           <img
             className="coin-cysync_supports-img coin-cysync_supports-img--mobile"
             alt="Supported platforms"
-            src="/assets/images/coin/supports--mobile.svg"
+            src="/assets/images/coin/supports--mobile.webp"
           /> */}
           <a
             className="cy-btn cy-btn-secondary"
@@ -533,7 +533,7 @@ const Coin = ({ coinData }) => {
           <img
             className="coin-why-is-x1-best__coinbureau-badge"
             alt="Rated 4.8/5 by Coinbureau"
-            src="/assets/images/coin/coinbureau-badge.svg"
+            src="/assets/images/coin/coinbureau-badge.webp"
           />
           <h2
             className="coin-why-is-x1-best__heading"
