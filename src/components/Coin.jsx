@@ -90,7 +90,6 @@ export default function Coin({ coin }) {
     }
   ];
 
-  // FEATURES array must be inside the component to reference `coin.name`
   const features = [
     {
       title: `Bank Grade Security for Your ${coin.name} Wallet Seed Without Any Physical Backup`,
@@ -152,9 +151,7 @@ export default function Coin({ coin }) {
                   alt={`${coin.name} logo`}
                 />
               )}
-              <h1 className="coin-hero__title">
-                The Best Wallet for {coin.name}
-              </h1>
+              <h1 className="coin-hero__title">Best {coin.name} Wallet</h1>
             </div>
 
             <div className="coin-hero__content-container">
@@ -163,7 +160,13 @@ export default function Coin({ coin }) {
                 style={{ color: '#fff', lineHeight: 1.6 }}
               >
                 {formatByLine(
-                  `Cypherock X1 is the answer – Say goodbye to seed phrase vulnerabilities and embrace a cold storage solution that eliminates single points of failure. Cypherock X1 enhances private key security by decentralizing it across multiple tamper-resistant components – 4 X1 cards and 1 vault device. Your ${coin.name} stays secure. To authorize a transaction, simply tap any one of the four X1 Cards on the X1 Vault device. This design ensures that even if one or two components are lost, your funds remain secure and accessible. Cypherock X1 supports over 9,000 digital assets across multiple networks. By decentralizing private keys and eliminating the need for seed phrase backups, Cypherock X1 offers a robust and user-friendly solution for long-term crypto storage.`,
+                  `Looking for the best ${coin.name} wallet?
+
+Cypherock X1 is the answer - Say goodbye to loss of crypto and embrace a cold storage solution that eliminates single points of failure. It enhances your ${coin.name} wallet security by decentralizing it across multiple tamper-resistant components: four X1 Cards and one Vault device.
+
+To authorize a transaction, simply tap any one of the four X1 Cards on the X1 Vault device. This design ensures that your funds remain secure and accessible even if you lose up to three components. 
+
+Cypherock X1 offers a robust and user-friendly solution for long-term ${coin.name} storage with over 18,000 coins and token support across multiple networks.`,
                   4
                 )}
               </div>
@@ -189,155 +192,7 @@ export default function Coin({ coin }) {
         </section>
       </div>
 
-      {/* ======= “What is {token}?” Section ======= */}
-      <div className="coin-about__wrapper">
-        <section className="coin-about__section">
-          <h2 className="coin-about__title">
-            What is {coin.name} ({coin.symbol.toUpperCase()})
-          </h2>
-
-          <div className="coin-about__content-container">
-            <div
-              className="coin-about__gecko-card-container"
-              style={{
-                background: '#1c1c1c',
-                borderRadius: 12,
-                padding: 24,
-                boxShadow: '0 0 0 1px #242424',
-                maxWidth: 340,
-                width: '100%'
-              }}
-            >
-              <div
-                className="coin-about__gecko-card-header"
-                style={{ gap: 16 }}
-              >
-                {coin.image?.large && (
-                  <img
-                    src={coin.image.large}
-                    alt={`${coin.name} logo`}
-                    style={{ width: 64, height: 64 }}
-                  />
-                )}
-                <div style={{ color: '#fff' }}>
-                  <div style={{ fontSize: 24, fontWeight: 600 }}>
-                    {coin.name}
-                  </div>
-                  <div style={{ fontSize: 24, fontWeight: 600 }}>
-                    ({coin.symbol.toUpperCase()})
-                  </div>
-                  <div style={{ fontSize: 18, marginTop: 12 }}>
-                    {coin.market_data?.current_price?.usd
-                      ? coin.market_data.current_price.usd.toFixed(8)
-                      : 'N/A'}
-                    <br />$ USD
-                    <br />(
-                    {coin.market_data?.price_change_24h_in_currency?.usd
-                      ? `${coin.market_data.price_change_24h_in_currency.usd.toFixed(
-                          5
-                        )} $`
-                      : 'N/A'}
-                    )
-                  </div>
-                </div>
-              </div>
-
-              <div
-                style={{
-                  display: 'grid',
-                  gridTemplateColumns: 'repeat(3, 1fr)',
-                  textAlign: 'center',
-                  borderTop: '1px solid #242424',
-                  borderLeft: '1px solid #242424'
-                }}
-              >
-                {[
-                  ['Rank', coin.market_cap_rank ?? 'N/A'],
-                  [
-                    'Market Cap',
-                    coin.market_data?.market_cap?.usd
-                      ? `$ ${millify(coin.market_data.market_cap.usd)}`
-                      : 'N/A'
-                  ],
-                  [
-                    'Volume (24h)',
-                    coin.market_data?.total_volume?.usd
-                      ? `$ ${millify(coin.market_data.total_volume.usd)}`
-                      : 'N/A'
-                  ]
-                ].map(([label, val]) => (
-                  <div
-                    key={label}
-                    style={{
-                      padding: '20px 4px',
-                      borderRight: '1px solid #242424',
-                      borderBottom: '1px solid #242424',
-                      color: '#fff'
-                    }}
-                  >
-                    <div style={{ fontSize: 18, opacity: 0.8 }}>{label}</div>
-                    <div style={{ fontSize: 24, fontWeight: 600 }}>{val}</div>
-                  </div>
-                ))}
-              </div>
-
-              <div
-                className="coin-about__gecko-card-footer"
-                style={{ textAlign: 'center', marginTop: 12 }}
-              >
-                <span style={{ color: '#aaa' }}>Powered by </span>
-                <a
-                  href="https://www.coingecko.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  CoinGecko
-                </a>
-              </div>
-            </div>
-
-            <div
-              className="coin-about__desc-container"
-              style={{ position: 'relative' }}
-            >
-              <div
-                className={`coin-description ${
-                  expand ? 'expanded' : 'collapsed'
-                }`}
-                style={{
-                  maxHeight: expand ? 'none' : '18em',
-                  overflow: 'hidden',
-                  transition: 'max-height 0.5s ease',
-                  color: '#fff',
-                  lineHeight: 1.6
-                }}
-              >
-                {description}
-              </div>
-
-              {coin.description?.en.replace(/<[^>]+>/g, '').length > 500 && (
-                <button
-                  onClick={() => setExpand(!expand)}
-                  className="cy-btn cy-btn-secondary"
-                  style={{
-                    position: 'absolute',
-                    bottom: -20,
-                    right: 0,
-                    padding: '4px 8px',
-                    fontSize: '0.875rem',
-                    lineHeight: 1.2,
-                    minWidth: 'unset'
-                  }}
-                >
-                  {expand ? 'Less…' : 'More…'}
-                </button>
-              )}
-            </div>
-          </div>
-        </section>
-      </div>
-
-      {/* ======= “How to choose the best {token_name} wallet” Section ======= */}
+      {/* ======= “How to choose the best {coin.name} wallet” Section ======= */}
       <div
         className="coin-hero__wrapper"
         style={{
@@ -424,8 +279,8 @@ export default function Coin({ coin }) {
               </a>
               . They’re simple and beginner-friendly. But here’s the catch: the
               exchange holds your private keys. That means if the platform is
-              hacked or goes bankrupt, you could lose everything. You’re not
-              really in control; you’re trusting a third party.
+              hacked or goes bankrupt, you could lose all your {coin.name}.
+              You’re not really in control; you’re trusting a third party.
             </p>
           </div>
           <div style={{ marginBottom: '1.5rem' }}>
@@ -507,7 +362,7 @@ export default function Coin({ coin }) {
         </section>
       </div>
 
-      {/* ======= “Why Cypherock the best {token_name} wallet” (background: #1D1A18, padding: 32px) ======= */}
+      {/* ======= “Why Cypherock the best {coin.name} wallet” (background: #1D1A18, padding: 32px) ======= */}
       <div
         className="coin-about__wrapper"
         style={{
@@ -523,6 +378,21 @@ export default function Coin({ coin }) {
             display: 'block'
           }}
         >
+          {/* Centered & Enlarged Coin Bureau badge */}
+          <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
+            <img
+              src="/assets/images/coin/coinbureau-badge.webp"
+              alt="Rated 4.8/5 by Coin Bureau"
+              style={{
+                display: 'block',
+                margin: '0 auto',
+                maxWidth: '200px',
+                width: '100%',
+                height: 'auto'
+              }}
+            />
+          </div>
+
           <h2
             style={{
               color: '#FFFFFF',
@@ -587,26 +457,32 @@ export default function Coin({ coin }) {
               color: '#CCCCCC',
               fontSize: '1rem',
               lineHeight: '1.6',
-              marginBottom: '1.5rem'
+              marginBottom: '2rem'
             }}
           >
             If you want long-term {coin.name} wallet security, Cypherock offers
             a smart, simple solution. You don’t just store your {coin.name}. You
             protect it like a pro.!
           </p>
-          <a
-            href="https://www.cypherock.com/features#features__comparion-section"
-            className="cy-btn cy-btn-secondary"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              backgroundColor: 'transparent',
-              borderColor: '#E0B36A',
-              color: '#E0B36A'
-            }}
-          >
-            <span>See the Full Comparison</span>
-          </a>
+
+          {/* Centered “See the Full Comparison” button */}
+          <div style={{ textAlign: 'center' }}>
+            <a
+              href="https://www.cypherock.com/features#features__comparion-section"
+              className="cy-btn cy-btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'inline-block',
+                backgroundColor: 'transparent',
+                borderColor: '#E0B36A',
+                color: '#E0B36A',
+                marginTop: '2rem'
+              }}
+            >
+              <span>See the Full Comparison</span>
+            </a>
+          </div>
         </section>
       </div>
 
@@ -670,47 +546,6 @@ export default function Coin({ coin }) {
         </section>
       </div>
 
-      {/* ======= Why Cypherock X1 is The Best {token_name} Wallet? Section ======= */}
-      <div className="coin-why-is-x1-best__wrapper">
-        <section className="coin-why-is-x1-best__section">
-          <img
-            className="coin-why-is-x1-best__coinbureau-badge"
-            alt="Rated 4.8/5 by Coin Bureau"
-            src="/assets/images/coin/coinbureau-badge.webp"
-          />
-          <h2
-            className="coin-why-is-x1-best__heading"
-            style={{ color: '#FFFFFF' }}
-          >
-            Why Cypherock X1 is The Best {coin.name} Wallet?
-          </h2>
-          <p
-            className="coin-why-is-x1-best__detail"
-            style={{ color: '#FFFFFF', lineHeight: '1.6' }}
-          >
-            Cypherock X1 reigns supreme as the best cold wallet rated by{' '}
-            <a
-              href="https://www.coinbureau.com/review/cypherock-review/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Coin Bureau
-            </a>
-            , blending open-source reliability with top-tier security. Audited
-            by{' '}
-            <a
-              href="https://www.cypherock.com/keylabs"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Keylabs
-            </a>
-            , the hardware security firm that has found vulnerabilities in
-            Ledger and Trezor.
-          </p>
-        </section>
-      </div>
-
       {/* ======= Feature Sections ======= */}
       {features.map(f => {
         const isDappsCard = f.title === 'Seamlessly Connect With dApps';
@@ -733,23 +568,7 @@ export default function Coin({ coin }) {
                 <div className="coin-features__desc" style={{ color: '#fff' }}>
                   {f.text}
                 </div>
-
-                {isDappsCard ? (
-                  <div style={{ marginTop: 'auto', textAlign: 'center' }}>
-                    <a
-                      className="cy-btn cy-btn-secondary"
-                      href="/features"
-                      style={{
-                        backgroundColor: 'transparent',
-                        borderColor: '#E0B36A',
-                        color: '#E0B36A',
-                        marginTop: '1.5rem'
-                      }}
-                    >
-                      <span>See full list of features</span>
-                    </a>
-                  </div>
-                ) : (
+                {!isDappsCard && (
                   <div style={{ marginTop: 'auto', textAlign: 'right' }}>
                     <a
                       href={f.link}
@@ -769,6 +588,29 @@ export default function Coin({ coin }) {
           </div>
         );
       })}
+
+      {/* ======= New Section: Centered “See full list of features” Button ======= */}
+      <div
+        style={{
+          backgroundColor: '#0B0B0D', // matches the dark background above
+          padding: '2rem 1rem'
+        }}
+      >
+        <div style={{ textAlign: 'center' }}>
+          <a
+            className="cy-btn cy-btn-secondary"
+            href="/features"
+            style={{
+              display: 'inline-block',
+              backgroundColor: 'transparent',
+              borderColor: '#E0B36A',
+              color: '#E0B36A'
+            }}
+          >
+            <span>See full list of features</span>
+          </a>
+        </div>
+      </div>
 
       {/* ======= FAQ Section ======= */}
       <CoinFaq faqs={faqs} />
