@@ -628,7 +628,7 @@ export default function Coin({ coin }) {
           style={{
             fontFamily: 'DM Sans',
             fontWeight: 700,
-            fontSize: isMobile ? '1.75rem' : '2.25rem',
+            fontSize: '40px', // <-- MODIFIED FONT SIZE
             color: '#FFFFFF',
             marginBottom: isMobile ? '2.5rem' : '4rem'
           }}
@@ -672,7 +672,7 @@ export default function Coin({ coin }) {
                   alt={`Cypherock X1 feature illustration - Card ${j + 1}`} // More generic alt text
                   style={{
                     width: '100%',
-                    maxWidth: card.imgSrc.includes('coinbureau-badge')
+                    maxWidth: card.imgSrc.includes('coinbureau') // Check for coinbureau in general
                       ? '220px'
                       : '120px', // Adjust size for different images
                     height: 'auto',
@@ -756,7 +756,7 @@ export default function Coin({ coin }) {
             style={{
               fontFamily: 'DM Sans',
               fontWeight: 700,
-              fontSize: isMobile ? '2rem' : '3rem',
+              fontSize: '40px', // <-- MODIFIED FONT SIZE
               color: '#FFFFFF',
               marginBottom: '1.5rem'
             }}
