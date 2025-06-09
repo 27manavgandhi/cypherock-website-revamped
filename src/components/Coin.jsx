@@ -176,15 +176,15 @@ export default function Coin({ coin }) {
   const whyCypherockCardsData = [
     {
       text: `Cypherock X1 is the highest rated ${coin.name} hardware wallet by Coin Bureau, reimagining security with its revolutionary decentralized architecture that eliminates the fundamental vulnerabilities in traditional hardware wallets.`,
-      imgSrc: '/assets/images/coin/coinbureau.svg' // Original image for the first card
+      imgSrc: '/assets/images/coin/coinbureau.svg'
     },
     {
       text: "Using advanced Shamir's Secret Sharing cryptography, it splits your private keys across five secure hardware components - X1 Vault and four X1 Cards with bank-grade EAL6+ secure elements - ensuring no single point of failure exists.",
-      imgSrc: '/assets/images/coin/centralize.svg' // New image for the second card
+      imgSrc: '/assets/images/coin/centralize.svg'
     },
     {
       text: `This distributed security model provides 360° protection for your ${coin.name} against theft, loss, and physical attacks while completely eliminating the need for vulnerable seed phrase backups (you can always view seed phrases on the X1 vault device by tapping any X1 Card and entering your PIN). Even if you lose up to three components, your crypto remains fully accessible.`,
-      imgSrc: '/assets/images/coin/backup.png' // New image for the third card
+      imgSrc: '/assets/images/coin/backup.png'
     }
   ];
   // --- END MODIFIED SECTION DATA ---
@@ -210,7 +210,7 @@ export default function Coin({ coin }) {
           style={{
             fontFamily: 'DM Sans',
             fontWeight: 700,
-            fontSize: isMobile ? '2.5rem' : '3rem',
+            fontSize: isMobile ? '24px' : '34px', // MODIFIED
             lineHeight: '100%',
             textAlign: 'center',
             background:
@@ -450,7 +450,7 @@ export default function Coin({ coin }) {
             style={{
               fontFamily: 'DM Sans',
               fontWeight: 700,
-              fontSize: isMobile ? '32px' : '40px',
+              fontSize: isMobile ? '20px' : '40px', // MODIFIED
               lineHeight: '100%',
               textAlign: 'center',
               color: '#FFFFFF',
@@ -524,7 +524,7 @@ export default function Coin({ coin }) {
           style={{
             fontFamily: 'DM Sans',
             fontWeight: 700,
-            fontSize: isMobile ? '1.75rem' : '2.25rem',
+            fontSize: isMobile ? '20px' : '2.25rem', // MODIFIED
             lineHeight: '1.2',
             textAlign: 'center',
             color: '#FFFFFF',
@@ -574,7 +574,7 @@ export default function Coin({ coin }) {
                   style={{
                     fontFamily: 'DM Sans',
                     fontWeight: 700,
-                    fontSize: isMobile ? '1.25rem' : '1.75rem',
+                    fontSize: isMobile ? '20px' : '1.75rem', // MODIFIED
                     color: '#FFFFFF',
                     marginBottom: '12px'
                   }}
@@ -628,7 +628,7 @@ export default function Coin({ coin }) {
           style={{
             fontFamily: 'DM Sans',
             fontWeight: 700,
-            fontSize: '40px', // <-- MODIFIED FONT SIZE
+            fontSize: isMobile ? '20px' : '40px', // MODIFIED
             color: '#FFFFFF',
             marginBottom: isMobile ? '2.5rem' : '4rem'
           }}
@@ -659,35 +659,35 @@ export default function Coin({ coin }) {
             >
               <div
                 style={{
-                  backgroundColor: '#25211E', // Matching upper part of card background
+                  backgroundColor: '#25211E',
                   padding: '24px 16px 16px 16px',
                   display: 'flex',
                   justifyContent: 'center',
                   alignItems: 'center',
-                  minHeight: '150px' // Added to maintain some visual consistency if images vary in height
+                  minHeight: '150px'
                 }}
               >
                 <img
-                  src={card.imgSrc} // Use dynamic image source
-                  alt={`Cypherock X1 feature illustration - Card ${j + 1}`} // More generic alt text
+                  src={card.imgSrc}
+                  alt={`Cypherock X1 feature illustration - Card ${j + 1}`}
                   style={{
                     width: '100%',
-                    maxWidth: card.imgSrc.includes('coinbureau') // Check for coinbureau in general
+                    maxWidth: card.imgSrc.includes('coinbureau')
                       ? '220px'
-                      : '120px', // Adjust size for different images
+                      : '120px',
                     height: 'auto',
-                    maxHeight: '100px' // Ensure images don't get too tall
+                    maxHeight: '100px'
                   }}
                 />
               </div>
               <div
                 style={{
-                  backgroundColor: '#1D1914', // Matching lower part of card background
+                  backgroundColor: '#1D1914',
                   padding: '24px',
                   flexGrow: 1,
                   display: 'flex',
                   flexDirection: 'column',
-                  justifyContent: 'flex-start' // Changed to flex-start if text length varies
+                  justifyContent: 'flex-start'
                 }}
               >
                 <p
@@ -698,7 +698,7 @@ export default function Coin({ coin }) {
                     color: '#FFFFFF',
                     textAlign: 'center',
                     lineHeight: '1.6',
-                    margin: 0 // Remove default margin from p
+                    margin: 0
                   }}
                 >
                   {card.text}
@@ -756,7 +756,7 @@ export default function Coin({ coin }) {
             style={{
               fontFamily: 'DM Sans',
               fontWeight: 700,
-              fontSize: '40px', // <-- MODIFIED FONT SIZE
+              fontSize: isMobile ? '18px' : '40px', // MODIFIED
               color: '#FFFFFF',
               marginBottom: '1.5rem'
             }}
@@ -875,7 +875,7 @@ export default function Coin({ coin }) {
                 style={{
                   fontFamily: 'DM Sans',
                   fontWeight: 700,
-                  fontSize: isMobile ? '1.25rem' : '1.5rem',
+                  fontSize: isMobile ? '18px' : '1.5rem', // MODIFIED
                   color: '#FFFFFF',
                   marginBottom: '1rem'
                 }}
@@ -918,7 +918,7 @@ export default function Coin({ coin }) {
       {/* See Full List */}
       <div
         style={{
-          backgroundColor: 'rgb(34, 31, 27)', // This is #221F1B
+          backgroundColor: 'rgb(34, 31, 27)',
           padding: isMobile ? '2.5rem 1rem' : '3rem 1rem',
           textAlign: 'center'
         }}
