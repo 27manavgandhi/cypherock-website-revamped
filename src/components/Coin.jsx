@@ -941,7 +941,7 @@ export default function Coin({ coin }) {
                         fontFamily: 'DM Sans',
                         fontWeight: 400,
                         fontSize: isMobile ? '0.9rem' : '1rem',
-                        color: '#FFFFFF',
+                        color: '#8B8682',
                         textAlign: 'center',
                         lineHeight: '1.6',
                         margin: 0
