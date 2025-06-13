@@ -41,6 +41,15 @@ const faqSchema = faqs => ({
 });
 
 export default function Coin({ coin }) {
+  if (!coin || !coin.name || !coin.symbol) {
+    return <div>Loading coin data or coin data is incomplete...</div>;
+  }
+
+  // Normalize token name: always capitalize first letter, lowercase the rest
+  const rawName = coin.name.toLowerCase();
+  const tokenName = rawName.charAt(0).toUpperCase() + rawName.slice(1);
+  const tokenCode = coin.symbol.toUpperCase();
+
   const description = useMemo(
     () => formatParagraph(coin.description?.en || '', 4),
     [coin.description]
@@ -51,125 +60,119 @@ export default function Coin({ coin }) {
   const heroShouldStack = useMediaQuery('(max-width: 991px)');
   const isDesktop = !isMobile && !isTablet;
 
-  if (!coin || !coin.name || !coin.symbol) {
-    return <div>Loading coin data or coin data is incomplete...</div>;
-  }
-
   const faqs = [
     {
-      question: `What is ${coin.name}?`,
+      question: `What is ${tokenName}?`,
       answer: striptags(coin.description?.en || '')
     },
     {
-      question: `What is a ${coin.name} wallet?`,
-      answer: `A ${coin.name} wallet is a digital or physical tool that stores your public and private keys. These keys are needed to access and control your crypto assets. The wallet doesn't store the actual coins but lets you interact with the blockchain. It’s the gateway to sending, receiving, and safeguarding your ${coin.name}.`
+      question: `What is a ${tokenName} wallet?`,
+      answer: `A ${tokenName} wallet is a digital or physical tool that stores your public and private keys. These keys are needed to access and control your crypto assets. The wallet doesn't store the actual coins but lets you interact with the blockchain. It’s the gateway to sending, receiving, and safeguarding your ${tokenName}.`
     },
     {
-      question: `How to send ${coin.name} to another ${coin.name} wallet?`,
-      answer: `Open your ${
-        coin.name
-      } wallet and select “Send.” Paste or scan the recipient’s wallet address, enter the amount of ${coin.symbol.toUpperCase()}, and confirm the transaction. Once confirmed, the recipient sees the funds in their wallet.`
+      question: `How to send ${tokenCode} to another ${tokenName} wallet?`,
+      answer: `Open your ${tokenName} wallet and select “Send.” Paste or scan the recipient’s wallet address, enter the amount of ${tokenCode}, and confirm the transaction. Once confirmed, the recipient sees the funds in their wallet.`
     },
     {
-      question: `How to receive ${coin.name} in your ${coin.name} wallet?`,
-      answer: `Go to the “Receive” section in your ${coin.name} wallet. Copy your wallet address or use the QR code. Share it with the sender. After the transaction is broadcast and confirmed on the blockchain, your wallet shows the updated balance.`
+      question: `How to receive ${tokenCode} in your ${tokenName} wallet?`,
+      answer: `Go to the “Receive” section in your ${tokenName} wallet. Copy your wallet address or use the QR code. Share it with the sender. After the transaction is broadcast and confirmed on the blockchain, your wallet shows the updated balance of ${tokenCode}.`
     },
     {
-      question: `What is a ${coin.name} wallet address?`,
-      answer: `It’s a unique string of letters and numbers linked to your wallet’s public key. Others use this address to send you ${coin.name}. Think of it like your crypto account number; it tells the network where to send the funds, but it doesn’t give access to your private key.`
+      question: `What is a ${tokenName} wallet address?`,
+      answer: `It’s a unique string of letters and numbers linked to your wallet’s public key. Others use this address to send you ${tokenCode}. Think of it like your crypto account number; it tells the network where to send the funds, but it doesn’t give access to your private key.`
     },
     {
-      question: `How can I securely store my ${coin.name}?`,
-      answer: `To securely store your ${coin.name}, consider using a hardware wallet like Cypherock X1. It splits your private key into five cryptographic parts across secure components, ensuring your funds stay safe even if you lose one, two, or even three parts.`
+      question: `How can I securely store my ${tokenName}?`,
+      answer: `To securely store your ${tokenName}, consider using a hardware wallet like Cypherock X1. It splits your private key into five cryptographic parts across secure components, ensuring your funds stay safe even if you lose one, two, or even three parts.`
     },
     {
       question: 'Can I manage multiple cryptocurrencies in one wallet?',
-      answer: `Yes, modern hardware wallets like Cypherock X1 support thousands of coins and tokens, including ${coin.name}. You can manage your entire crypto portfolio across multiple wallets and blockchains seamlessly.`
+      answer: `Yes, modern hardware wallets like Cypherock X1 support thousands of coins and tokens, including ${tokenName}. You can manage your entire crypto portfolio across multiple wallets and blockchains seamlessly.`
     },
     {
-      question: `How can I recover ${coin.name} if I lose my wallet?`,
-      answer: `With Cypherock X1, your private key is split into five secure parts. As long as you have two parts of the hardware components (an X1 Card or the X1 Vault), you can recover your ${coin.name} even if the other three parts are lost.`
+      question: `How can I recover ${tokenName} if I lose my wallet?`,
+      answer: `With Cypherock X1, your private key is split into five secure parts. As long as you have two parts of the hardware components (an X1 Card or the X1 Vault), you can recover your ${tokenName} even if the other three parts are lost.`
     },
     {
       question:
         'What security features should I look for in a hardware wallet?',
-      answer: `Look for tamper-proof smartcards, EAL6+ certification, offline verification, and decentralized key storage. Cypherock X1 offers all of these, ensuring bank-grade security for your ${coin.name}.`
+      answer: `Look for tamper-proof smartcards, EAL6+ certification, offline verification, and decentralized key storage. Cypherock X1 offers all of these, ensuring bank-grade security for your ${tokenName}.`
     }
   ];
 
   const walletTypes = [
     {
       title: 'Centralized Exchange Solutions',
-      text: `These are wallets you get by default when using platforms like Binance or Coinbase. They’re simple and beginner-friendly. But here’s the catch: the exchange holds your private keys. That means if the platform is hacked or goes bankrupt, you could lose all your ${coin.name}. You’re not really in control; you’re trusting a third party.`,
+      text: `These are wallets you get by default when using platforms like Binance or Coinbase. They’re simple and beginner-friendly. But here’s the catch: the exchange holds your private keys. That means if the platform is hacked or goes bankrupt, you could lose all your ${tokenCode}. You’re not really in control; you’re trusting a third party.`,
       img: '/assets/images/coin/central.png'
     },
     {
       title: 'Software Wallet',
-      text: `A software wallet is an app on your phone or computer. You control your keys, which gives you more ownership of your ${coin.name}. These wallets are fast and convenient. But they’re also connected to the internet, which makes them vulnerable to hacking, viruses, or phishing attacks.`,
+      text: `A software wallet is an app on your phone or computer. You control your keys, which gives you more ownership of your ${tokenName}. These wallets are fast and convenient. But they’re also connected to the internet, which makes them vulnerable to hacking, viruses, or phishing attacks.`,
       img: '/assets/images/coin/software.png'
     },
     {
       title: 'Paper Storage',
-      text: `With a paper wallet, you print your private key and seed phrases on paper and keep it offline. It’s a low-cost, cold storage method. But paper can be damaged by water, fire, or even sunlight. If you lose or destroy it, your ${coin.name} is gone forever.`,
+      text: `With a paper wallet, you print your private key and seed phrases on paper and keep it offline. It’s a low-cost, cold storage method. But paper can be damaged by water, fire, or even sunlight. If you lose or destroy it, your ${tokenName} is gone forever.`,
       img: '/assets/images/coin/paper.png'
     },
     {
       title: 'Hardware Wallet',
-      text: `A hardware wallet is a physical device made just to store your crypto keys. It’s offline, so hackers can’t reach it. You sign transactions with the device, making it the safest choice for long-term holders. For example, the Cypherock X1 hardware wallet provides bank-grade security for your ${coin.name} wallet and seed phrase backup without any physical backup thanks to its decentralized architecture.`,
+      text: `A hardware wallet is a physical device made just to store your crypto keys. It’s offline, so hackers can’t reach it. You sign transactions with the device, making it the safest choice for long-term holders. For example, the Cypherock X1 hardware wallet provides bank-grade security for your ${tokenName} wallet and seed phrase backup without any physical backup thanks to its decentralized architecture.`,
       img: '/assets/images/coin/hardware.png'
     }
   ];
 
   const features = [
     {
-      title: `Bank Grade Security for Your ${coin.name} Wallet Seed Without Any Physical Backup`,
+      title: `Bank Grade Security for Your ${tokenName} Wallet Seed Without Any Physical Backup`,
       img: '/assets/images/coin/bank.png',
       link: 'https://www.cypherock.com/features/no-backup',
-      text: `Cypherock X1 eliminates seed phrase risks, waving goodbye to vulnerabilities and potential failures. No more metal backups or paper backups needed to secure your ${coin.name}—we’ve redesigned security for your peace of mind.`
+      text: `Cypherock X1 eliminates seed phrase risks, waving goodbye to vulnerabilities and potential failures. No more metal backups or paper backups needed to secure your ${tokenCode}—we’ve redesigned security for your peace of mind.`
     },
     {
-      title: `Cypherock Provides Decentralised Security for Your ${coin.name} Wallet Private Key`,
+      title: `Cypherock Provides Decentralised Security for Your ${tokenCode} Wallet Private Key`,
       img: '/assets/images/coin/image-support.png',
       link: 'https://www.cypherock.com/features/decentralised-security',
-      text: `Cypherock X1 hardware wallet decentralizes your ${coin.name} wallet private keys to give you 10× more security. Your private keys are split into five parts cryptographically and housed in five tamper-resistant hardware components—four X1 Cards and one X1 Vault. Losing one or two components doesn’t mean losing funds!`
+      text: `Cypherock X1 hardware wallet decentralizes your ${tokenCode} wallet private keys to give you 10× more security. Your private keys are split into five parts cryptographically and housed in five tamper-resistant hardware components—four X1 Cards and one X1 Vault. Losing one or two components doesn’t mean losing funds!`
     },
     {
       title: `Use Cypherock X1 as a Seed Phrase Backup for Other Wallets`,
       img: '/assets/images/coin/maze.png',
       link: 'https://www.cypherock.com/wallet-backup',
-      text: `You can import seed phrases from up to four wallets like MetaMask, Ledger, Trezor, and Trust Wallet into Cypherock X1. Use it as a secure seed phrase backup for your ${coin.name}. Sounds cool, right?`
+      text: `You can import seed phrases from up to four wallets like MetaMask, Ledger, Trezor, and Trust Wallet into Cypherock X1. Use it as a secure seed phrase backup for your ${tokenName}. Sounds cool, right?`
     },
     {
-      title: `Effortless ${coin.name} Portfolio Management with CySync Companion App`,
+      title: `Effortless ${tokenName} Portfolio Management with CySync Companion App`,
       img: '/assets/images/coin/portfolio.png',
       link: 'https://www.cypherock.com/portfolio-management',
-      text: `Simplify your ${coin.name} journey with our user-friendly app CySync. Cypherock X1 is designed for both beginners and experts. Manage your ${coin.name} and other cryptocurrencies securely, all in one place, without ever exposing your private keys.`
+      text: `Simplify your ${tokenName} journey with our user-friendly app CySync. Cypherock X1 is designed for both beginners and experts. Manage your ${tokenName} and other cryptocurrencies securely, all in one place, without ever exposing your private keys.`
     },
     {
-      title: `Plan your ${coin.name} Inheritance, PIN, and Estate Recovery`,
+      title: `Plan your ${tokenName} Inheritance, PIN, and Estate Recovery`,
       img: '/assets/images/coin/plan.png',
       link: 'https://www.cypherock.com/cypherock-cover',
-      text: `With Cypherock, you can plan your ${coin.name} inheritance and estate recovery to keep your assets safe and accessible to your heirs. Set up a secure PIN and a recovery plan that doesn’t rely on fragile paper or metal backups. Even if some hardware components get lost or damaged, your beneficiaries can still access your ${coin.name} smoothly and safely.`
+      text: `With Cypherock, you can plan your ${tokenName} inheritance and estate recovery to keep your assets safe and accessible to your heirs. Set up a secure PIN and a recovery plan that doesn’t rely on fragile paper or metal backups. Even if some hardware components get lost or damaged, your beneficiaries can still access your ${tokenName} smoothly and safely.`
     },
     {
       title: 'Seamlessly Connect With dApps',
       img: '/assets/images/coin/security.png',
       link: 'https://www.cypherock.com/features#walletconnect',
-      text: `Connect with your favorite DeFi dApps effortlessly. Cypherock X1 integrates flawlessly with WalletConnect, ensuring a smooth and secure ${coin.name} wallet experience every time.`
+      text: `Connect with your favorite DeFi dApps effortlessly. Cypherock X1 integrates flawlessly with WalletConnect, ensuring a smooth and secure ${tokenCode} wallet experience every time.`
     }
   ];
 
   const whyCypherockCardsData = [
     {
-      text: `Cypherock X1 is the highest rated ${coin.name} hardware wallet by Coin Bureau, reimagining security with its revolutionary decentralized architecture that eliminates the fundamental vulnerabilities in traditional hardware wallets.`,
+      text: `Cypherock X1 is the highest rated ${tokenName} hardware wallet by Coin Bureau, reimagining security with its revolutionary decentralized architecture that eliminates the fundamental vulnerabilities in traditional hardware wallets.`,
       imgSrc: '/assets/images/coin/coinbureau.svg'
     },
     {
-      text: "Using advanced Shamir's Secret Sharing cryptography, it splits your private keys across five secure hardware components - X1 Vault and four X1 Cards with bank-grade EAL6+ secure elements - ensuring no single point of failure exists.",
+      text: `Using advanced Shamir's Secret Sharing cryptography, it splits your private keys across five secure hardware components - X1 Vault and four X1 Cards with bank-grade EAL6+ secure elements - ensuring no single point of failure exists.`,
       imgSrc: '/assets/images/coin/centralize.png'
     },
     {
-      text: `This distributed security model provides 360° protection for your ${coin.name} against theft, loss, and physical attacks while completely eliminating the need for vulnerable seed phrase backups (you can always view seed phrases on the X1 vault device by tapping any X1 Card and entering your PIN). Even if you lose up to three components, your crypto remains fully accessible.`,
+      text: `This distributed security model provides 360° protection for your ${tokenCode} against theft, loss, and physical attacks while completely eliminating the need for vulnerable seed phrase backups (you can always view seed phrases on the X1 Vault device by tapping any X1 Card and entering your PIN). Even if you lose up to three components, your crypto remains fully accessible.`,
       imgSrc: '/assets/images/coin/backup.png'
     }
   ];
@@ -179,7 +182,6 @@ export default function Coin({ coin }) {
   const tableBorderColor = '#4A4540';
 
   const buttonTypography = {
-    // This is the base style for the button text (color, font, etc.)
     fontFamily: 'DM Sans',
     fontSize: '16px',
     fontStyle: 'normal',
@@ -221,7 +223,7 @@ export default function Coin({ coin }) {
           >
             <img
               src={coin.image.large}
-              alt={`${coin.name} logo`}
+              alt={`${tokenName} logo`}
               style={{
                 width: '48px',
                 height: '48px',
@@ -238,7 +240,7 @@ export default function Coin({ coin }) {
           }}
         >
           <div style={{ fontSize: 22, fontWeight: 600, lineHeight: '1.2' }}>
-            {coin.name} ({coin.symbol?.toUpperCase()})
+            {tokenName} ({tokenCode})
           </div>
           <div
             style={{
@@ -250,11 +252,11 @@ export default function Coin({ coin }) {
             {`${
               coin.market_data?.current_price?.usd?.toFixed(isMobile ? 4 : 8) ??
               'N/A'
-            } $ USD (${
+            } USD (${
               coin.market_data?.price_change_24h_in_currency?.usd?.toFixed(
                 isMobile ? 2 : 5
               ) ?? 'N/A'
-            } $)`}
+            } USD)`}
           </div>
         </div>
       </div>
@@ -332,8 +334,8 @@ export default function Coin({ coin }) {
     heroHorizontalPadding = '40px';
   }
 
-  const seamlessDappsFeatureIndex = features.findIndex(
-    f => f.title === 'Seamlessly Connect With dApps'
+  const seamlessDappsFeatureIndex = features.findIndex(f =>
+    f.title.includes('Connect With dApps')
   );
   let newSectionBackgroundColor = '#1a1919';
   if (seamlessDappsFeatureIndex !== -1) {
@@ -344,7 +346,7 @@ export default function Coin({ coin }) {
   return (
     <>
       <Helmet>
-        <title>{`Best Wallet for ${coin.name} | Cypherock X1`}</title>
+        <title>{`Best ${tokenName} wallet | Cypherock X1`}</title>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }}
@@ -381,7 +383,7 @@ export default function Coin({ coin }) {
               marginBottom: isMobile ? '32px' : '48px'
             }}
           >
-            Best {coin.name} Wallet
+            Best {tokenName} Wallet
           </h1>
           {heroShouldStack ? (
             <>
@@ -399,7 +401,7 @@ export default function Coin({ coin }) {
                     marginBottom: '16px'
                   }}
                 >
-                  Looking for the best {coin.name?.toLowerCase()} wallet?
+                  Looking for the best {tokenName.toLowerCase()} wallet?
                 </h2>
                 <div
                   style={{
@@ -414,7 +416,7 @@ export default function Coin({ coin }) {
                 >
                   Cypherock X1 is the answer – Say goodbye to loss of crypto and
                   embrace a cold storage solution that eliminates single points
-                  of failure. It enhances your {coin.name} wallet security by
+                  of failure. It enhances your {tokenName} wallet security by
                   decentralizing it across multiple tamper-resistant components:
                   four X1 Cards and one Vault device.
                   <br />
@@ -426,7 +428,7 @@ export default function Coin({ coin }) {
                   <br />
                   <br />
                   Cypherock X1 offers a robust and user-friendly solution for
-                  long-term {coin.name} storage with over 18,000 coins and token
+                  long-term {tokenName} storage with over 18,000 coins and token
                   support across multiple networks.
                 </div>
                 <a
@@ -472,7 +474,7 @@ export default function Coin({ coin }) {
                     marginBottom: '16px'
                   }}
                 >
-                  Looking for the best {coin.name?.toLowerCase()} wallet?
+                  Looking for the best {tokenName.toLowerCase()} wallet?
                 </h2>
                 <div
                   style={{
@@ -486,7 +488,7 @@ export default function Coin({ coin }) {
                 >
                   Cypherock X1 is the answer – Say goodbye to loss of crypto and
                   embrace a cold storage solution that eliminates single points
-                  of failure. It enhances your {coin.name} wallet security by
+                  of failure. It enhances your {tokenName} wallet security by
                   decentralizing it across multiple tamper-resistant components:
                   four X1 Cards and one Vault device.
                   <br />
@@ -498,7 +500,7 @@ export default function Coin({ coin }) {
                   <br />
                   <br />
                   Cypherock X1 offers a robust and user-friendly solution for
-                  long-term {coin.name} storage with over 18,000 coins and token
+                  long-term {tokenName} storage with over 18,000 coins and token
                   support across multiple networks.
                 </div>
                 <a
@@ -554,7 +556,7 @@ export default function Coin({ coin }) {
               marginBottom: isMobile ? '2rem' : isTablet ? '2.5rem' : '3rem'
             }}
           >
-            How to choose the <strong>best {coin.name} wallet</strong>?
+            How to choose the <strong>best {tokenName} wallet</strong>?
           </h2>
           {heroShouldStack ? (
             <>
@@ -575,7 +577,7 @@ export default function Coin({ coin }) {
                 >
                   <img
                     src="/assets/images/coin/how-to-choose.png"
-                    alt={`Guidance on choosing the best ${coin.name} wallet`}
+                    alt={`Guidance on choosing the best ${tokenName} wallet`}
                     style={{
                       maxWidth: isMobile ? '280px' : '320px',
                       width: '100%',
@@ -598,11 +600,11 @@ export default function Coin({ coin }) {
                     margin: isTablet ? '0 auto' : '0'
                   }}
                 >
-                  Choosing the best {coin.name} wallet comes down to how much
+                  Choosing the best {tokenName} wallet comes down to how much
                   control and security you want. Some wallets are easy to use
                   but leave your crypto exposed. Others give you full control
                   but require more effort. Let’s break down the types of{' '}
-                  {coin.name} wallets so you can find the one that fits your
+                  {tokenName} wallets so you can find the one that fits your
                   needs.
                 </p>
               </div>
@@ -627,11 +629,11 @@ export default function Coin({ coin }) {
                     color: '#8B8682'
                   }}
                 >
-                  Choosing the best {coin.name} wallet comes down to how much
+                  Choosing the best {tokenName} wallet comes down to how much
                   control and security you want. Some wallets are easy to use
                   but leave your crypto exposed. Others give you full control
                   but require more effort. Let’s break down the types of{' '}
-                  {coin.name} wallets so you can find the one that fits your
+                  {tokenName} wallets so you can find the one that fits your
                   needs.
                 </p>
               </div>
@@ -645,7 +647,7 @@ export default function Coin({ coin }) {
               >
                 <img
                   src="/assets/images/coin/how-to-choose.png"
-                  alt={`Guidance on choosing the best ${coin.name} wallet`}
+                  alt={`Guidance on choosing the best ${tokenName} wallet`}
                   style={{
                     maxWidth: '350px',
                     width: '100%',
@@ -687,7 +689,7 @@ export default function Coin({ coin }) {
               marginBottom: isMobile ? '2rem' : isTablet ? '2.5rem' : '3rem'
             }}
           >
-            Types of {coin.name} wallets
+            Types of {tokenName} wallets
           </h3>
           <div
             style={{
@@ -819,7 +821,7 @@ export default function Coin({ coin }) {
         </div>
       </div>
 
-      {/* Why Cypherock */}
+      {/* Why Cypherock Section */}
       <div
         style={{
           width: '100%',
@@ -846,7 +848,7 @@ export default function Coin({ coin }) {
               marginBottom: isMobile ? '2.5rem' : isTablet ? '3rem' : '4rem'
             }}
           >
-            Why is Cypherock the best {coin.name} wallet?
+            Why is Cypherock the best {tokenName} wallet?
           </h2>
           <div
             style={{
@@ -966,8 +968,8 @@ export default function Coin({ coin }) {
               textAlign: 'center'
             }}
           >
-            If you want long-term {coin.name} wallet security, Cypherock offers
-            a smart, simple solution. You don’t just store your {coin.name}. You
+            If you want long-term {tokenName} wallet security, Cypherock offers
+            a smart, simple solution. You don’t just store your {tokenName}. You
             protect it like a pro!
           </p>
           <div
@@ -996,6 +998,7 @@ export default function Coin({ coin }) {
       </div>
 
       {/* CySync Section */}
+      {/* CySync Section */}
       <div
         style={{
           width: '100%',
@@ -1008,9 +1011,9 @@ export default function Coin({ coin }) {
           style={{
             maxWidth: '1200px',
             margin: '0 auto',
-            textAlign: 'center',
             paddingLeft: isMobile ? '20px' : isTablet ? '40px' : '1rem',
-            paddingRight: isMobile ? '20px' : isTablet ? '40px' : '1rem'
+            paddingRight: isMobile ? '20px' : isTablet ? '40px' : '1rem',
+            textAlign: 'center'
           }}
         >
           <h2
@@ -1022,43 +1025,60 @@ export default function Coin({ coin }) {
               marginBottom: '1.5rem'
             }}
           >
-            Buy, Manage, Swap and Track Your {coin.name} Effortlessly
+            Buy, Manage, Swap and Track Your {tokenName} Effortlessly
           </h2>
-          <p
-            style={{
-              fontFamily: 'DM Sans',
-              fontWeight: 400,
-              fontSize: isMobile ? '1rem' : isTablet ? '1.05rem' : '1.125rem',
-              color: '#8B8682',
-              margin: `0 ${isDesktop ? '0' : 'auto'} 2.5rem ${
-                isDesktop ? '0' : 'auto'
-              }`,
-              paddingLeft: isDesktop ? '0' : undefined,
-              paddingRight: isDesktop ? '0' : undefined,
-              lineHeight: '1.6',
-              maxWidth: '900px',
-              textAlign: 'center'
-            }}
-          >
-            Managing your {coin.name} shouldn’t feel like a full-time job. With
-            Cypherock X1 and the CySync app, it’s simple.
-            <br />
-            <br />
-            CySync is the companion app that connects you with Cypherock X1. It
-            brings everything you need to one place, without putting your keys
-            at risk. You can check your balance, track transactions, and manage
-            your entire portfolio without exposing your private keys.
-            <br />
-            <br />
-            Users can also use it as a {coin.name} wallet tracker and stay
-            updated on their holdings in real time. CySync also works as a{' '}
-            {coin.symbol?.toUpperCase()} portfolio tracker to give a clear
-            picture of your assets across all supported wallets. Whether you’re
-            buying, holding, or trading {coin.name}, CySync gives you full
-            control. All your transactions can be verified offline using the X1
-            Vault device. That means your {coin.symbol?.toUpperCase()} stays
-            safe, no matter what.
-          </p>
+
+          {/* Centered body copy */}
+          <div style={{ maxWidth: '900px', margin: '0 auto 2.5rem' }}>
+            <p
+              style={{
+                fontFamily: 'DM Sans',
+                fontWeight: 400,
+                fontSize: isMobile ? '1rem' : isTablet ? '1.05rem' : '1.125rem',
+                color: '#8B8682',
+                lineHeight: '1.6',
+                margin: '0 0 1.5rem'
+              }}
+            >
+              Managing your {tokenName} shouldn’t feel like a full-time job.
+              With Cypherock X1 and the CySync app, it’s simple.
+            </p>
+            <p
+              style={{
+                fontFamily: 'DM Sans',
+                fontWeight: 400,
+                fontSize: isMobile ? '1rem' : isTablet ? '1.05rem' : '1.125rem',
+                color: '#8B8682',
+                lineHeight: '1.6',
+                margin: '0 0 1.5rem'
+              }}
+            >
+              CySync is the companion app that connects you with Cypherock X1.
+              It brings everything you need to one place, without putting your
+              keys at risk. You can check your balance, track transactions, and
+              manage your entire portfolio without exposing your private keys.
+            </p>
+            <p
+              style={{
+                fontFamily: 'DM Sans',
+                fontWeight: 400,
+                fontSize: isMobile ? '1rem' : isTablet ? '1.05rem' : '1.125rem',
+                color: '#8B8682',
+                lineHeight: '1.6',
+                margin: '0'
+              }}
+            >
+              Users can also use it as a {tokenName} wallet tracker and stay
+              updated on their holdings in real time. CySync also works as a{' '}
+              {tokenCode} portfolio tracker to give a clear picture of your
+              assets across all supported wallets. Whether you’re buying,
+              holding, or trading {tokenName}, CySync gives you full control.
+              All your transactions can be verified offline using the X1 Vault
+              device. That means your {tokenCode} stays safe, no matter what.
+            </p>
+          </div>
+
+          {/* App screenshots */}
           <img
             src="/assets/images/portfolio-management/app.svg"
             alt="CySync App interface"
@@ -1079,6 +1099,8 @@ export default function Coin({ coin }) {
               width: isMobile ? '90%' : isTablet ? '70%' : '600px'
             }}
           />
+
+          {/* Get Started button */}
           <div
             style={{
               display: 'inline-block',
@@ -1203,7 +1225,7 @@ export default function Coin({ coin }) {
                   >
                     {f.text}
                   </p>
-                  {f.title !== 'Seamlessly Connect With dApps' && (
+                  {f.link && (
                     <a
                       href={f.link}
                       target="_blank"
@@ -1236,27 +1258,24 @@ export default function Coin({ coin }) {
         );
       })}
 
-      {/* --- NEW SECTION for "See full list of features" button --- */}
+      {/* New Section for "See full list of features" button */}
       <div
         style={{
           width: '100%',
           backgroundColor: newSectionBackgroundColor,
           paddingTop: isMobile ? '2.5rem' : isTablet ? '3rem' : '4rem',
           paddingBottom: isMobile ? '2.5rem' : isTablet ? '3.5rem' : '5rem',
-          textAlign: 'center' // This will center the inline-block button container
+          textAlign: 'center'
         }}
       >
         <div
           style={{
-            // Inner container for max-width, not strictly needed if only a button
-            maxWidth: '1200px', // Keeps consistency with other sections' structure
+            maxWidth: '1200px',
             margin: '0 auto',
-            // Horizontal padding for this inner container can be minimal or match others if more content were added
             paddingLeft: isMobile ? '32px' : isTablet ? '40px' : '1rem',
             paddingRight: isMobile ? '32px' : isTablet ? '40px' : '1rem'
           }}
         >
-          {/* The button container div is inline-block, so parent's textAlign: 'center' will center it */}
           <div
             style={{
               display: 'inline-block',
@@ -1266,7 +1285,7 @@ export default function Coin({ coin }) {
             }}
           >
             <a
-              href="https://www.cypherock.com/features" // Corrected href
+              href="https://www.cypherock.com/features"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -1274,7 +1293,7 @@ export default function Coin({ coin }) {
                 padding: '11px 31px',
                 backgroundColor: newSectionBackgroundColor,
                 borderRadius: '7px',
-                ...buttonTypography // Spread the base button text styles
+                ...buttonTypography
               }}
             >
               See full list of features
@@ -1282,7 +1301,6 @@ export default function Coin({ coin }) {
           </div>
         </div>
       </div>
-      {/* --- END OF NEW SECTION --- */}
 
       <CoinFaq faqs={faqs} />
     </>
