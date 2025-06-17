@@ -21,7 +21,7 @@ const useMediaQuery = query => {
 const formatParagraph = (txt, group = 4) =>
   !txt
     ? null
-    : txt
+    : striptags(txt)
         .split(/(?<=[.!?])\s+/)
         .reduce((acc, cur, i) => {
           const idx = Math.floor(i / group);
@@ -57,9 +57,54 @@ export default function Coin({ coin }) {
 
   const isMobile = useMediaQuery('(max-width: 768px)');
   const isTablet = useMediaQuery('(min-width: 769px) and (max-width: 991px)');
-  const heroShouldStack = useMediaQuery('(max-width: 991px)');
+  const heroShouldStack = useMediaQuery('(max-width: 768px)');
   const isDesktop = !isMobile && !isTablet;
+  const whyCypherockShouldStack = useMediaQuery('(max-width: 991px)');
 
+  // --- Style definitions ---
+  const primaryGoldGradient =
+    'linear-gradient(90deg, #E9B873 0.19%, #FEDD8F 37.17%, #B78D51 100.19%)';
+  const borderGoldGradient =
+    'linear-gradient(90deg, #D8B871 0%, #F6E195 52%, #D8B871 100%)';
+  const tableBorderColor = '#4A4540';
+
+  const buttonTypography = {
+    fontFamily: 'DM Sans',
+    fontSize: '16px',
+    fontStyle: 'normal',
+    fontWeight: 700,
+    lineHeight: 'normal',
+    textDecoration: 'none'
+  };
+
+  const sectionContainerStyle = {
+    maxWidth: '1200px',
+    margin: '0 auto',
+    padding: isMobile ? '0 24px' : '0 40px'
+  };
+
+  const learnMoreStyle = {
+    display: 'inline-block',
+    marginTop: '1rem',
+    fontFamily: 'DM Sans',
+    fontWeight: 400,
+    color: 'rgb(233, 184, 115)',
+    textDecoration: 'none',
+    fontSize: isMobile ? '0.9rem' : isTablet ? '0.95rem' : '1rem'
+  };
+
+  // FIX 3: Style for the new inline links with a text gradient
+  const inlineLinkStyle = {
+    background: primaryGoldGradient,
+    WebkitBackgroundClip: 'text',
+    backgroundClip: 'text',
+    WebkitTextFillColor: 'transparent',
+    color: 'transparent',
+    textDecoration: 'none',
+    fontWeight: 600
+  };
+
+  // --- Data definitions ---
   const faqs = [
     {
       question: `What is ${tokenName}?`,
@@ -99,7 +144,6 @@ export default function Coin({ coin }) {
       answer: `Look for tamper-proof smartcards, EAL6+ certification, offline verification, and decentralized key storage. Cypherock X1 offers all of these, ensuring bank-grade security for your ${tokenName}.`
     }
   ];
-
   const walletTypes = [
     {
       title: 'Centralized Exchange Solutions',
@@ -122,7 +166,6 @@ export default function Coin({ coin }) {
       img: '/assets/images/coin/hardware.png'
     }
   ];
-
   const features = [
     {
       title: `Bank Grade Security for Your ${tokenName} Wallet Seed Without Any Physical Backup`,
@@ -161,10 +204,33 @@ export default function Coin({ coin }) {
       text: `Connect with your favorite DeFi dApps effortlessly. Cypherock X1 integrates flawlessly with WalletConnect, ensuring a smooth and secure ${tokenCode} wallet experience every time.`
     }
   ];
-
+  // FIX 3: Updated card text to include styled links
   const whyCypherockCardsData = [
     {
-      text: `Cypherock X1 is the highest rated ${tokenName} hardware wallet by Coin Bureau, reimagining security with its revolutionary decentralized architecture that eliminates the fundamental vulnerabilities in traditional hardware wallets.`,
+      text: (
+        <>
+          <a
+            href="https://www.cypherock.com/product/cypherock-x1"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={inlineLinkStyle}
+          >
+            Cypherock X1
+          </a>{' '}
+          is the highest rated {tokenName} hardware wallet by{' '}
+          <a
+            href="https://coinbureau.com/review/cypherock-review/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={inlineLinkStyle}
+          >
+            Coin Bureau
+          </a>
+          , reimagining security with its revolutionary decentralized
+          architecture that eliminates the fundamental vulnerabilities in
+          traditional hardware wallets.
+        </>
+      ),
       imgSrc: '/assets/images/coin/coinbureau.svg'
     },
     {
@@ -172,24 +238,27 @@ export default function Coin({ coin }) {
       imgSrc: '/assets/images/coin/centralize.png'
     },
     {
-      text: `This distributed security model provides 360° protection for your ${tokenCode} against theft, loss, and physical attacks while completely eliminating the need for vulnerable seed phrase backups (you can always view seed phrases on the X1 Vault device by tapping any X1 Card and entering your PIN). Even if you lose up to three components, your crypto remains fully accessible.`,
+      text: (
+        <>
+          This{' '}
+          <a
+            href="https://www.cypherock.com/how-it-works"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={inlineLinkStyle}
+          >
+            distributed security model
+          </a>{' '}
+          provides 360° protection for your {tokenCode} against theft, loss, and
+          physical attacks while completely eliminating the need for vulnerable
+          seed phrase backups (you can always view seed phrases on the X1 Vault
+          device by tapping any X1 Card and entering your PIN). Even if you lose
+          up to three components, your crypto remains fully accessible.
+        </>
+      ),
       imgSrc: '/assets/images/coin/backup.png'
     }
   ];
-
-  const primaryGoldGradient =
-    'linear-gradient(90deg, #E9B873 0.19%, #FEDD8F 37.17%, #B78D51 100.19%)';
-  const tableBorderColor = '#4A4540';
-
-  const buttonTypography = {
-    fontFamily: 'DM Sans',
-    fontSize: '16px',
-    fontStyle: 'normal',
-    fontWeight: 700,
-    lineHeight: 'normal',
-    color: '#E0B36A',
-    textDecoration: 'none'
-  };
 
   const renderCoinInfoCard = () => (
     <div
@@ -224,29 +293,27 @@ export default function Coin({ coin }) {
             <img
               src={coin.image.large}
               alt={`${tokenName} logo`}
-              style={{
-                width: '48px',
-                height: '48px',
-                objectFit: 'contain'
-              }}
+              style={{ width: '48px', height: '48px', objectFit: 'contain' }}
             />
           </div>
         )}
-        <div
-          style={{
-            color: '#fff',
-            textAlign: 'left',
-            flexGrow: 1
-          }}
-        >
-          <div style={{ fontSize: 22, fontWeight: 600, lineHeight: '1.2' }}>
+        <div style={{ textAlign: 'left', flexGrow: 1 }}>
+          <div
+            style={{
+              fontSize: 22,
+              fontWeight: 600,
+              lineHeight: '1.2',
+              color: 'rgba(139, 134, 127, 1)'
+            }}
+          >
             {tokenName} ({tokenCode})
           </div>
           <div
             style={{
               fontSize: 16,
               marginTop: '6px',
-              lineHeight: '1.3'
+              lineHeight: '1.3',
+              color: '#fff'
             }}
           >
             {`${
@@ -284,19 +351,23 @@ export default function Coin({ coin }) {
           <div
             key={label}
             style={{
-              backgroundColor: '#38342c',
+              // FIX 1: Background color updated as requested
+              backgroundColor: '#33312D',
               padding: '15px 4px',
               borderTop: `1px solid ${tableBorderColor}`,
               borderRight:
                 !isMobile && idx < arr.length - 1
                   ? `1px solid ${tableBorderColor}`
                   : undefined,
-              color: '#fff',
               textAlign: 'center'
             }}
           >
             <div
-              style={{ fontSize: 14, color: '#8B867F', marginBottom: '4px' }}
+              style={{
+                fontSize: 14,
+                color: '#8B867F',
+                marginBottom: '4px'
+              }}
             >
               {label}
             </div>
@@ -319,7 +390,11 @@ export default function Coin({ coin }) {
           href="https://www.coingecko.com/"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ color: '#fff', fontSize: '12px' }}
+          style={{
+            color: '#fff',
+            fontSize: '12px',
+            textDecoration: 'underline'
+          }}
         >
           CoinGecko
         </a>
@@ -327,21 +402,13 @@ export default function Coin({ coin }) {
     </div>
   );
 
-  let heroHorizontalPadding = '150px';
-  if (isMobile) {
-    heroHorizontalPadding = '32px';
-  } else if (isTablet) {
-    heroHorizontalPadding = '40px';
-  }
-
   const seamlessDappsFeatureIndex = features.findIndex(f =>
     f.title.includes('Connect With dApps')
   );
-  let newSectionBackgroundColor = '#1a1919';
-  if (seamlessDappsFeatureIndex !== -1) {
-    newSectionBackgroundColor =
-      seamlessDappsFeatureIndex % 2 === 0 ? '#1a1919' : '#221F1B';
-  }
+  const newSectionBackgroundColor =
+    seamlessDappsFeatureIndex !== -1 && seamlessDappsFeatureIndex % 2 === 0
+      ? '#1a1919'
+      : '#221F1B';
 
   return (
     <>
@@ -362,14 +429,7 @@ export default function Coin({ coin }) {
           paddingBottom: isMobile ? '60px' : '104px'
         }}
       >
-        <div
-          style={{
-            maxWidth: '1200px',
-            margin: '0 auto',
-            paddingLeft: heroHorizontalPadding,
-            paddingRight: heroHorizontalPadding
-          }}
-        >
+        <div style={sectionContainerStyle}>
           <h1
             style={{
               fontFamily: 'DM Sans',
@@ -411,7 +471,7 @@ export default function Coin({ coin }) {
                     lineHeight: isMobile ? '26px' : '28px',
                     color: '#8B8682',
                     marginBottom: '32px',
-                    textAlign: 'left'
+                    textAlign: isMobile ? 'center' : 'left'
                   }}
                 >
                   Cypherock X1 is the answer – Say goodbye to loss of crypto and
@@ -458,11 +518,7 @@ export default function Coin({ coin }) {
               }}
             >
               <div
-                style={{
-                  flex: '1 1 60%',
-                  width: '100%',
-                  textAlign: 'left'
-                }}
+                style={{ flex: '1 1 60%', width: '100%', textAlign: 'left' }}
               >
                 <h2
                   style={{
@@ -537,14 +593,7 @@ export default function Coin({ coin }) {
           paddingBottom: isMobile ? '3rem' : '4rem'
         }}
       >
-        <div
-          style={{
-            maxWidth: '1200px',
-            margin: '0 auto',
-            paddingLeft: isMobile ? '20px' : isTablet ? '40px' : '1rem',
-            paddingRight: isMobile ? '20px' : isTablet ? '40px' : '1rem'
-          }}
-        >
+        <div style={sectionContainerStyle}>
           <h2
             style={{
               fontFamily: 'DM Sans',
@@ -569,7 +618,7 @@ export default function Coin({ coin }) {
               >
                 <div
                   style={{
-                    backgroundColor: '#30241c',
+                    backgroundColor: 'rgba(40, 35, 28, 1)',
                     borderRadius: '8px',
                     padding: '20px',
                     display: 'inline-block'
@@ -670,14 +719,7 @@ export default function Coin({ coin }) {
           paddingBottom: isMobile ? '2rem' : isTablet ? '3rem' : '4rem'
         }}
       >
-        <div
-          style={{
-            maxWidth: '1200px',
-            margin: '0 auto',
-            paddingLeft: isMobile ? '32px' : isTablet ? '40px' : '1rem',
-            paddingRight: isMobile ? '32px' : isTablet ? '40px' : '1rem'
-          }}
-        >
+        <div style={sectionContainerStyle}>
           <h3
             style={{
               fontFamily: 'DM Sans',
@@ -719,13 +761,9 @@ export default function Coin({ coin }) {
                   style={{
                     flexShrink: 0,
                     width: heroShouldStack ? '100%' : '200px',
-                    height: heroShouldStack
-                      ? isMobile
-                        ? '180px'
-                        : '220px'
-                      : 'auto',
-                    alignSelf: heroShouldStack ? 'center' : 'stretch',
-                    padding: heroShouldStack ? '20px' : '0',
+                    height: 'auto',
+                    alignSelf: 'stretch',
+                    padding: 0,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center'
@@ -734,24 +772,28 @@ export default function Coin({ coin }) {
                   <img
                     src={w.img}
                     alt={w.title}
-                    style={{
-                      maxWidth: '100%',
-                      maxHeight: '100%',
-                      width: 'auto',
-                      height: 'auto',
-                      objectFit: 'contain',
-                      display: 'block'
-                    }}
+                    style={
+                      heroShouldStack
+                        ? {
+                            width: '100%',
+                            height: 'auto',
+                            display: 'block'
+                          }
+                        : {
+                            maxWidth: '100%',
+                            maxHeight: '100%',
+                            width: 'auto',
+                            height: 'auto',
+                            objectFit: 'contain',
+                            display: 'block'
+                          }
+                    }
                   />
                 </div>
                 <div
                   style={{
                     flex: 1,
-                    padding: isMobile
-                      ? '24px'
-                      : isTablet && heroShouldStack
-                      ? '28px'
-                      : '32px',
+                    padding: heroShouldStack ? '24px' : '32px',
                     textAlign: heroShouldStack ? 'center' : 'left',
                     display: 'flex',
                     flexDirection: 'column',
@@ -830,20 +872,12 @@ export default function Coin({ coin }) {
           paddingBottom: isMobile ? '3rem' : '4rem'
         }}
       >
-        <div
-          style={{
-            maxWidth: '1200px',
-            margin: '0 auto',
-            textAlign: 'center',
-            paddingLeft: isDesktop ? '1rem' : isTablet ? '40px' : '40px',
-            paddingRight: isDesktop ? '1rem' : isTablet ? '40px' : '40px'
-          }}
-        >
+        <div style={{ ...sectionContainerStyle, textAlign: 'center' }}>
           <h2
             style={{
               fontFamily: 'DM Sans',
               fontWeight: 700,
-              fontSize: isMobile ? '20px' : isTablet ? '30px' : '40px',
+              fontSize: isMobile ? '24px' : '34px',
               color: '#FFFFFF',
               marginBottom: isMobile ? '2.5rem' : isTablet ? '3rem' : '4rem'
             }}
@@ -853,52 +887,33 @@ export default function Coin({ coin }) {
           <div
             style={{
               display: 'flex',
-              flexDirection: heroShouldStack ? 'column' : 'row',
-              alignItems: heroShouldStack ? 'center' : 'stretch',
-              flexWrap: heroShouldStack ? 'nowrap' : 'wrap',
+              flexDirection: whyCypherockShouldStack ? 'column' : 'row',
+              alignItems: whyCypherockShouldStack ? 'center' : 'stretch',
+              flexWrap: 'wrap',
               justifyContent: 'center',
-              gap: isMobile ? '32px' : isTablet ? '32px' : '40px',
+              gap: '40px',
               marginBottom: isMobile ? '60px' : isTablet ? '70px' : '80px',
               width: '100%'
             }}
           >
             {whyCypherockCardsData.map((card, j) => {
-              const imageDynamicStyles = {
-                width: '100%',
-                height: 'auto',
+              const cardImageStyle = {
+                width: '250px',
+                height: '250px',
+                objectFit: 'contain',
                 display: 'block'
               };
-              if (card.imgSrc.includes('coinbureau.svg')) {
-                imageDynamicStyles.maxWidth = '220px';
-                imageDynamicStyles.maxHeight = '100px';
-              } else if (card.imgSrc.includes('centralize.png')) {
-                imageDynamicStyles.maxWidth = '160px';
-                imageDynamicStyles.maxHeight = '130px';
-              } else if (card.imgSrc.endsWith('.png')) {
-                imageDynamicStyles.maxWidth = '160px';
-                imageDynamicStyles.maxHeight = '130px';
-              } else {
-                imageDynamicStyles.maxWidth = '120px';
-                imageDynamicStyles.maxHeight = '100px';
-              }
+
               return (
                 <div
                   key={j}
                   style={{
                     borderRadius: 16,
                     overflow: 'hidden',
-                    width: heroShouldStack
+                    width: whyCypherockShouldStack
                       ? '100%'
-                      : isDesktop
-                      ? '300px'
-                      : 'calc(50% - 20px)',
-                    maxWidth: heroShouldStack
-                      ? isMobile
-                        ? '400px'
-                        : 'none'
-                      : isDesktop
-                      ? '300px'
-                      : 'none',
+                      : 'calc(33.333% - 27px)',
+                    maxWidth: whyCypherockShouldStack ? '600px' : 'none',
                     display: 'flex',
                     flexDirection: 'column',
                     boxShadow: '0 4px 12px rgba(0,0,0,0.1)',
@@ -908,22 +923,17 @@ export default function Coin({ coin }) {
                   <div
                     style={{
                       backgroundColor: '#25211E',
-                      paddingTop: '24px',
-                      paddingLeft: '16px',
-                      paddingRight: '16px',
-                      paddingBottom: card.imgSrc.endsWith('.png')
-                        ? '0px'
-                        : '16px',
+                      padding: '24px 16px 0 16px',
                       display: 'flex',
                       justifyContent: 'center',
-                      alignItems: 'flex-end',
-                      minHeight: '150px'
+                      alignItems: 'center',
+                      height: '280px'
                     }}
                   >
                     <img
                       src={card.imgSrc}
                       alt={`Cypherock X1 feature illustration - Card ${j + 1}`}
-                      style={imageDynamicStyles}
+                      style={cardImageStyle}
                     />
                   </div>
                   <div
@@ -961,10 +971,8 @@ export default function Coin({ coin }) {
               fontSize: isMobile ? '1rem' : isTablet ? '1.05rem' : '1.125rem',
               color: '#FFFFFF',
               lineHeight: '1.6',
-              maxWidth: isDesktop ? `calc(100% - ${156 * 2}px)` : '800px',
-              margin: isDesktop ? `0 156px 50px 156px` : `0 auto 50px auto`,
-              paddingLeft: isDesktop ? '0' : undefined,
-              paddingRight: isDesktop ? '0' : undefined,
+              maxWidth: '800px',
+              margin: '0 auto 50px auto',
               textAlign: 'center'
             }}
           >
@@ -976,9 +984,8 @@ export default function Coin({ coin }) {
             style={{
               display: 'inline-block',
               padding: '1px',
-              background: primaryGoldGradient,
-              borderRadius: '8px',
-              marginTop: isDesktop ? '0' : undefined
+              background: borderGoldGradient,
+              borderRadius: '8px'
             }}
           >
             <a
@@ -988,7 +995,9 @@ export default function Coin({ coin }) {
                 padding: '11px 31px',
                 backgroundColor: '#221F1B',
                 borderRadius: '7px',
-                ...buttonTypography
+                ...buttonTypography,
+                // FIX 2: Text color is solid, not gradient-filled
+                color: '#E0B36A'
               }}
             >
               See the full comparison
@@ -998,7 +1007,6 @@ export default function Coin({ coin }) {
       </div>
 
       {/* CySync Section */}
-      {/* CySync Section */}
       <div
         style={{
           width: '100%',
@@ -1007,15 +1015,7 @@ export default function Coin({ coin }) {
           paddingBottom: isMobile ? '3rem' : '4rem'
         }}
       >
-        <div
-          style={{
-            maxWidth: '1200px',
-            margin: '0 auto',
-            paddingLeft: isMobile ? '20px' : isTablet ? '40px' : '1rem',
-            paddingRight: isMobile ? '20px' : isTablet ? '40px' : '1rem',
-            textAlign: 'center'
-          }}
-        >
+        <div style={{ ...sectionContainerStyle, textAlign: 'center' }}>
           <h2
             style={{
               fontFamily: 'DM Sans',
@@ -1027,8 +1027,6 @@ export default function Coin({ coin }) {
           >
             Buy, Manage, Swap and Track Your {tokenName} Effortlessly
           </h2>
-
-          {/* Centered body copy */}
           <div style={{ maxWidth: '900px', margin: '0 auto 2.5rem' }}>
             <p
               style={{
@@ -1077,8 +1075,6 @@ export default function Coin({ coin }) {
               device. That means your {tokenCode} stays safe, no matter what.
             </p>
           </div>
-
-          {/* App screenshots */}
           <img
             src="/assets/images/portfolio-management/app.svg"
             alt="CySync App interface"
@@ -1099,13 +1095,11 @@ export default function Coin({ coin }) {
               width: isMobile ? '90%' : isTablet ? '70%' : '600px'
             }}
           />
-
-          {/* Get Started button */}
           <div
             style={{
               display: 'inline-block',
               padding: '1px',
-              background: primaryGoldGradient,
+              background: borderGoldGradient,
               borderRadius: '8px'
             }}
           >
@@ -1116,7 +1110,8 @@ export default function Coin({ coin }) {
                 padding: '11px 31px',
                 backgroundColor: '#25211E',
                 borderRadius: '7px',
-                ...buttonTypography
+                ...buttonTypography,
+                color: '#E0B36A'
               }}
             >
               Get Started
@@ -1126,137 +1121,107 @@ export default function Coin({ coin }) {
       </div>
 
       {/* Feature Tiles (alternating) */}
-      {features.map((f, i) => {
-        let featureTilePaddingHorizontal = '1rem';
-        if (isMobile) {
-          featureTilePaddingHorizontal = '32px';
-        } else if (isTablet) {
-          featureTilePaddingHorizontal = '40px';
-        }
-        return (
-          <div
-            key={f.title}
-            style={{
-              width: '100%',
-              backgroundColor: i % 2 === 0 ? '#1a1919' : '#221F1B',
-              paddingTop: isMobile ? '2rem' : isTablet ? '3rem' : '4rem',
-              paddingBottom: isMobile ? '2rem' : isTablet ? '3rem' : '4rem'
-            }}
-          >
-            <div
+      {features.map((f, i) => (
+        <div
+          key={f.title}
+          style={{
+            width: '100%',
+            backgroundColor: i % 2 === 0 ? '#1a1919' : '#221F1B',
+            paddingTop: isMobile ? '2rem' : isTablet ? '3rem' : '4rem',
+            paddingBottom: isMobile ? '2rem' : isTablet ? '3rem' : '4rem'
+          }}
+        >
+          <div style={sectionContainerStyle}>
+            <section
               style={{
-                maxWidth: '1200px',
-                margin: '0 auto',
-                paddingLeft: featureTilePaddingHorizontal,
-                paddingRight: featureTilePaddingHorizontal
+                display: 'flex',
+                flexDirection: heroShouldStack
+                  ? 'column'
+                  : i % 2 === 0
+                  ? 'row-reverse'
+                  : 'row',
+                alignItems: 'center',
+                gap: isMobile ? '1.5rem' : isTablet ? '2rem' : '2.5rem'
               }}
             >
-              <section
+              <div
                 style={{
+                  flex: heroShouldStack ? '0 0 auto' : '1 1 40%',
+                  maxWidth: heroShouldStack
+                    ? isMobile
+                      ? '300px'
+                      : '350px'
+                    : '450px',
+                  width: '100%',
                   display: 'flex',
-                  flexDirection: heroShouldStack
-                    ? 'column'
-                    : i % 2 === 0
-                    ? 'row-reverse'
-                    : 'row',
-                  alignItems: 'center',
-                  gap: isMobile ? '1.5rem' : isTablet ? '2rem' : '2.5rem'
+                  justifyContent: 'center',
+                  alignItems: 'center'
                 }}
               >
-                <div
+                <img
+                  src={f.img}
+                  alt={f.title}
                   style={{
-                    flex: heroShouldStack ? '0 0 auto' : '1 1 40%',
-                    maxWidth: heroShouldStack
-                      ? isMobile
-                        ? '300px'
-                        : '350px'
-                      : '450px',
+                    borderRadius: 8,
                     width: '100%',
-                    display: 'flex',
-                    justifyContent: 'center',
-                    alignItems: 'center'
+                    maxWidth: '100%',
+                    height: 'auto',
+                    display: 'block'
                   }}
-                >
-                  <img
-                    src={f.img}
-                    alt={f.title}
-                    style={{
-                      borderRadius: 8,
-                      width: '100%',
-                      maxWidth: '100%',
-                      height: 'auto',
-                      display: 'block'
-                    }}
-                  />
-                </div>
-                <div
+                />
+              </div>
+              <div
+                style={{
+                  flex: heroShouldStack ? '1 1 auto' : '1 1 60%',
+                  textAlign: heroShouldStack ? 'center' : 'left'
+                }}
+              >
+                <h3
                   style={{
-                    flex: heroShouldStack ? '1 1 auto' : '1 1 60%',
-                    textAlign: heroShouldStack ? 'center' : 'left'
+                    fontFamily: 'DM Sans',
+                    fontWeight: 700,
+                    fontSize: isMobile
+                      ? '18px'
+                      : isTablet
+                      ? '1.25rem'
+                      : '1.5rem',
+                    color: '#FFFFFF',
+                    marginBottom: '1rem'
                   }}
                 >
-                  <h3
-                    style={{
-                      fontFamily: 'DM Sans',
-                      fontWeight: 700,
-                      fontSize: isMobile
-                        ? '18px'
-                        : isTablet
-                        ? '1.25rem'
-                        : '1.5rem',
-                      color: '#FFFFFF',
-                      marginBottom: '1rem'
-                    }}
-                  >
-                    {f.title}
-                  </h3>
-                  <p
-                    style={{
-                      fontFamily: 'DM Sans',
-                      fontWeight: 400,
-                      fontSize: isMobile
-                        ? '0.9rem'
-                        : isTablet
-                        ? '0.95rem'
-                        : '1rem',
-                      color: '#8B8682',
-                      lineHeight: '1.6'
-                    }}
-                  >
-                    {f.text}
-                  </p>
-                  {f.link && (
+                  {f.title}
+                </h3>
+                <p
+                  style={{
+                    fontFamily: 'DM Sans',
+                    fontWeight: 400,
+                    fontSize: isMobile
+                      ? '0.9rem'
+                      : isTablet
+                      ? '0.95rem'
+                      : '1rem',
+                    color: '#8B8682',
+                    lineHeight: '1.6'
+                  }}
+                >
+                  {f.text}
+                </p>
+                {f.link &&
+                  !f.title.includes('Seamlessly Connect With dApps') && (
                     <a
                       href={f.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      style={{
-                        display: 'inline-block',
-                        marginTop: '1rem',
-                        fontFamily: 'DM Sans',
-                        fontWeight: 700,
-                        background: primaryGoldGradient,
-                        WebkitBackgroundClip: 'text',
-                        backgroundClip: 'text',
-                        WebkitTextFillColor: 'transparent',
-                        textFillColor: 'transparent',
-                        textDecoration: 'none',
-                        fontSize: isMobile
-                          ? '0.9rem'
-                          : isTablet
-                          ? '0.95rem'
-                          : '1rem'
-                      }}
+                      style={learnMoreStyle}
                     >
                       Learn more…
                     </a>
                   )}
-                </div>
-              </section>
-            </div>
+              </div>
+            </section>
           </div>
-        );
-      })}
+        </div>
+      ))}
 
       {/* New Section for "See full list of features" button */}
       <div
@@ -1268,19 +1233,12 @@ export default function Coin({ coin }) {
           textAlign: 'center'
         }}
       >
-        <div
-          style={{
-            maxWidth: '1200px',
-            margin: '0 auto',
-            paddingLeft: isMobile ? '32px' : isTablet ? '40px' : '1rem',
-            paddingRight: isMobile ? '32px' : isTablet ? '40px' : '1rem'
-          }}
-        >
+        <div style={sectionContainerStyle}>
           <div
             style={{
               display: 'inline-block',
               padding: '1px',
-              background: primaryGoldGradient,
+              background: borderGoldGradient,
               borderRadius: '8px'
             }}
           >
@@ -1293,7 +1251,8 @@ export default function Coin({ coin }) {
                 padding: '11px 31px',
                 backgroundColor: newSectionBackgroundColor,
                 borderRadius: '7px',
-                ...buttonTypography
+                ...buttonTypography,
+                color: '#E0B36A'
               }}
             >
               See full list of features
