@@ -49,11 +49,11 @@ const Hero = () => {
         {isInIndia ? (
           <div className="home-hero__made-in-india-container">
             <img
-              src="/assets/icons/made-in-india-lion.svg"
+              src="/assets/images/home/made-in-india-lion.png"
               alt="made in india lion"
             />
             <p>Proudly manufactured in India</p>
-            <img src="/assets/icons/indian-flag.svg" alt="indian flag" />
+            <img src="/assets/images/home/india-flag.png" alt="indian flag" />
           </div>
         ) : null}
       </section>

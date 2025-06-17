@@ -730,7 +730,7 @@ export default function Faq() {
             <div className="container-fluid" style={{ padding: '0' }}>
               <div className="faq-background__div">
                 <img
-                  src="/assets/old/faq-background.png"
+                  src="/assets/old/faq-background.webp"
                   alt="FAQ background"
                 />
               </div>
