@@ -64,7 +64,7 @@ const AccordionDetails = styled(MuiAccordionDetails)(() => ({
 }));
 
 const CHANNEL = 'latest';
-const CHANNEL_LINK = `https://updater.cypherock.com/cysync-desktop/${CHANNEL}.yml`;
+const CHANNEL_LINK = `https://cypherock-updater-v2.s3-accelerate.amazonaws.com/cysync-desktop/${CHANNEL}.yml`;
 
 const platformPrefix = {
   linux: 'linux-x86_64.AppImage',
@@ -734,7 +734,7 @@ export default function Tutorial() {
    * @returns {string}
    */
   const getDownloadLink = _platform => {
-    return `https://updater.cypherock.com/cysync-desktop/cypherock-cysync-${version}-${platformPrefix[_platform]}`;
+    return `https://cypherock-updater-v2.s3-accelerate.amazonaws.com/cysync-desktop/cypherock-cysync-${version}-${platformPrefix[_platform]}`;
   };
 
   /**
