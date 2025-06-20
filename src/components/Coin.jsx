@@ -447,9 +447,9 @@ export default function Coin({ coin }) {
           </h1>
           {heroShouldStack ? (
             <>
-              <div style={{ width: '100%', marginBottom: '32px' }}>
-                {renderCoinInfoCard()}
-              </div>
+              {/*<div style={{ width: '100%', marginBottom: '32px' }}>*/}
+              {/*  {renderCoinInfoCard()}*/}
+              {/*</div>*/}
               <div style={{ width: '100%', textAlign: 'center' }}>
                 <h2
                   style={{
@@ -518,7 +518,7 @@ export default function Coin({ coin }) {
               }}
             >
               <div
-                style={{ flex: '1 1 60%', width: '100%', textAlign: 'left' }}
+                style={{ flex: '1 1 100%', width: '100%', textAlign: 'left' }}
               >
                 <h2
                   style={{
@@ -575,9 +575,9 @@ export default function Coin({ coin }) {
                   Get your Cypherock X1
                 </a>
               </div>
-              <div style={{ flex: '1 1 40%', width: '100%' }}>
-                {renderCoinInfoCard()}
-              </div>
+              {/*<div style={{ flex: '1 1 40%', width: '100%' }}>*/}
+              {/*  {renderCoinInfoCard()}*/}
+              {/*</div>*/}
             </div>
           )}
         </div>
