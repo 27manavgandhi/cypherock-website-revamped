@@ -76,12 +76,7 @@
       position: relative;
 
       &::focus {
-        background: darken(
-          $color: (
-            #211c18
-          ),
-          $amount: 10
-        );
+        background: adjust-color(#211c18, $lightness: -10%);
       }
 
       &::after,

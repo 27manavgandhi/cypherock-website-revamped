@@ -920,7 +920,6 @@ export default function Tutorial() {
   }
 
   const handleChange = panel => (event, newExpanded) => {
-    console.log('changing');
     setExpanded(newExpanded ? panel : false);
   };
 

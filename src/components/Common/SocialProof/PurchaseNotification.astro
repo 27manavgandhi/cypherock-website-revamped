@@ -28,7 +28,7 @@ try {
   const response = await fetch(apiUrl);
   purchaserData = await response.json();
 } catch (error) {
-  console.error('Error fetching purchaser data:', error);
+  // console.error('Error fetching purchaser data:', error);
   purchaserData = [];
 }
 ---

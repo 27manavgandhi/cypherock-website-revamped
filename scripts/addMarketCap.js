@@ -48,12 +48,6 @@ const run = async () => {
     try {
       const marketCaps = await getMarketCaps(coins);
       newList.push(...marketCaps);
-      console.log({
-        len: newList.length,
-        i,
-        coins: coins.length,
-        res: marketCaps.length
-      });
       await sleep(4000);
       i += PER_PAGE;
     } catch (error) {

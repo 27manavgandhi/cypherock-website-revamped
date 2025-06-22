@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'preact/compat';
+import { useState, useEffect } from 'react';
 
 export default function useWindowSize() {
   const [windowSize, setWindowSize] = useState<{
