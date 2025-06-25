@@ -122,42 +122,17 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/features/best-practices
+            https://www.cypherock.com/wallet-backup/how-it-works
         </loc>
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/features/four-wallets
+            https://www.cypherock.com/wallet-backup
         </loc>
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/features
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/features/no-backup
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/features/open-source
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/features/portfolio
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/features/stress-free
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/features/vault
+            https://www.cypherock.com/coin/wallet/[slug]
         </loc>
     </url>
     <url>
@@ -327,16 +302,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/wallet-backup/how-it-works
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/wallet-backup
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/wallet-backup/features/best-practices
         </loc>
     </url>
@@ -373,6 +338,46 @@
     <url>
         <loc>
             https://www.cypherock.com/wallet-backup/features/vault
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/best-practices
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/four-wallets
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/no-backup
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/open-source
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/portfolio
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/stress-free
+        </loc>
+    </url>
+    <url>
+        <loc>
+            https://www.cypherock.com/features/vault
         </loc>
     </url>
     <url>
@@ -527,7 +532,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/1move token
+            https://www.cypherock.com/coin/1move-token
         </loc>
     </url>
     <url>
@@ -603,11 +608,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/4-next-unicorn
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/42-coin
         </loc>
     </url>
     <url>
@@ -697,11 +697,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/a-fund-baby
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/a-gently-used-2001-honda
         </loc>
     </url>
@@ -748,11 +743,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/aag-ventures
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/aardvark-2
         </loc>
     </url>
     <url>
@@ -928,11 +918,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/aave-enj
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/aave-eth-v1
         </loc>
     </url>
     <url>
@@ -1118,11 +1103,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/aave-v3-btc-b
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/aave-v3-cbeth
         </loc>
     </url>
     <url>
@@ -1427,11 +1407,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/accumulated-finance-staked-zeta
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/acent
         </loc>
     </url>
@@ -1622,11 +1597,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/aelf
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/aelin
         </loc>
     </url>
@@ -1638,11 +1608,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/aeron
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/aeternity
         </loc>
     </url>
     <url>
@@ -1722,22 +1687,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/agave-token
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/agent-doge-by-virtuals
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/agent-rogue
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/agentaigo
         </loc>
     </url>
     <url>
@@ -1852,11 +1802,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/agus
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ai-analysis-token
         </loc>
     </url>
@@ -1888,11 +1833,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ai-gcr
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ai-inu
         </loc>
     </url>
     <url>
@@ -2117,11 +2057,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/aipump
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/airbtc
         </loc>
     </url>
@@ -2202,22 +2137,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/aittcoin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/aiwarper-token
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/aiwithdaddyissues
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/aixbt
         </loc>
     </url>
     <url>
@@ -2433,11 +2358,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/aletheia
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/alexgo
         </loc>
     </url>
     <url>
@@ -2862,11 +2782,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/amo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/amond
         </loc>
     </url>
@@ -2918,11 +2833,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/anarchy
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/anchor-protocol
         </loc>
     </url>
     <url>
@@ -3047,11 +2957,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ankr-reward-bearing-ftm
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ankr-reward-earning-matic
         </loc>
     </url>
@@ -3133,11 +3038,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/any-inu
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/anyswap
         </loc>
     </url>
     <url>
@@ -3472,11 +3372,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/architex
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/archloot
         </loc>
     </url>
@@ -3502,11 +3397,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/areon-network
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ares-protocol
         </loc>
     </url>
@@ -3523,11 +3413,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/argo
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/argocoin
         </loc>
     </url>
     <url>
@@ -3588,11 +3473,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ark-fintech
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/arken-finance
         </loc>
     </url>
     <url>
@@ -3797,11 +3677,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/assetmantle
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/asterix
         </loc>
     </url>
@@ -3993,11 +3868,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/aura-on-sol
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/aurigami
         </loc>
     </url>
     <url>
@@ -4282,16 +4152,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/axelar-bridged-frax-ether
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/axelar-usdt
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/axelar
         </loc>
     </url>
@@ -4318,16 +4178,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/axl-inu
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/axlusdc
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/axlweth
         </loc>
     </url>
     <url>
@@ -5262,11 +5112,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/beethoven-x
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/befasterholdertoken
         </loc>
     </url>
@@ -5717,11 +5562,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/billion-dollar-cat-runes
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/billion-dollar-inu
         </loc>
     </url>
@@ -5842,11 +5682,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/binancecoin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/binancedog-2
         </loc>
     </url>
@@ -5928,11 +5763,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/bios-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/birb-2
         </loc>
     </url>
     <url>
@@ -6167,11 +5997,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/bitcoinz
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/bitcoiva
         </loc>
     </url>
@@ -6213,11 +6038,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/bitget-token
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/bitlocus
         </loc>
     </url>
     <url>
@@ -6292,11 +6112,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/bitsong
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/bitspawn
         </loc>
     </url>
@@ -6343,11 +6158,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/black-swan
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/blackcoin
         </loc>
     </url>
     <url>
@@ -7102,11 +6912,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/boo-mirrorworld
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/booh-world-sol
         </loc>
     </url>
@@ -7222,11 +7027,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/bora
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/bored
         </loc>
     </url>
@@ -7318,16 +7118,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/botxcoin
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/bouncebit-btc
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/bouncebit-usd
         </loc>
     </url>
     <url>
@@ -7542,11 +7332,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/bridged-curve-dao-token-stargate
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/bridged-maga-wormhole
         </loc>
     </url>
@@ -7577,16 +7362,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/bridged-usdt
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/bridged-wrapped-ether-stargate
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/bridged-wrapped-steth-axelar
         </loc>
     </url>
@@ -7603,11 +7378,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/brightpool-finance-brix
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/brish
         </loc>
     </url>
     <url>
@@ -7932,11 +7702,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/bullieverse
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/bullish
         </loc>
     </url>
@@ -8093,11 +7858,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/buu
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/buying
         </loc>
     </url>
     <url>
@@ -8307,11 +8067,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/canto
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/canwifhat
         </loc>
     </url>
@@ -8452,11 +8207,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/carv
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/cas9
         </loc>
     </url>
@@ -8473,11 +8223,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/cashcow
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/casinocoin
         </loc>
     </url>
     <url>
@@ -8812,11 +8557,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ceden
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ceek
         </loc>
     </url>
@@ -8992,11 +8732,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/chain4energy
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/chainback
         </loc>
     </url>
@@ -9018,11 +8753,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/chainflip
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/chainge-finance
         </loc>
     </url>
     <url>
@@ -9088,11 +8818,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/changex
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/channels
         </loc>
     </url>
     <url>
@@ -9442,11 +9167,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/chimaera
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/chinau
         </loc>
     </url>
@@ -9508,11 +9228,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/choise
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/chompcoin
         </loc>
     </url>
     <url>
@@ -9747,11 +9462,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/classic-usd
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/claude-2
         </loc>
     </url>
@@ -9853,11 +9563,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/clubmoon
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/clubrare-empower
         </loc>
     </url>
     <url>
@@ -10102,11 +9807,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/coinwind
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/coinxpad
         </loc>
     </url>
@@ -10168,11 +9868,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/colossuscoinxt
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/com-ordinals
         </loc>
     </url>
     <url>
@@ -10342,11 +10037,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/conun
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/convergence-finance
         </loc>
     </url>
@@ -10487,11 +10177,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/corgiai
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/corgicoin
         </loc>
     </url>
@@ -10532,11 +10217,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/corridor-finance
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/cortensor
         </loc>
     </url>
@@ -10563,11 +10243,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/cosmic-universe-magic-token
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/cosmos
         </loc>
     </url>
     <url>
@@ -10877,21 +10552,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/crosscurve-bridged-eth-fantom
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/crosscurve-btc
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/crosscurve-stable
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/crossfi
         </loc>
     </url>
@@ -10918,11 +10578,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/crow-computer
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/crow-with-knife
         </loc>
     </url>
     <url>
@@ -11108,11 +10763,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/crypto-raiders
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/crypto-royale
         </loc>
     </url>
     <url>
@@ -11402,11 +11052,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/curve-fi-usd-stablecoin-stargate
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/curve-fi-usdc-usdt
         </loc>
     </url>
@@ -11502,11 +11147,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/cyclone-protocol
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/cygnusdao
         </loc>
     </url>
@@ -11558,11 +11198,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/dacat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/dackieswap
         </loc>
     </url>
     <url>
@@ -11698,11 +11333,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/dap-the-dapper-dog
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/dapp
         </loc>
     </url>
     <url>
@@ -12042,11 +11672,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/decentralized-mining-exchange
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/decentralized-music-chain
         </loc>
     </url>
@@ -12217,17 +11842,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/defichain
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/deficonnect-v2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/defido
         </loc>
     </url>
     <url>
@@ -12313,11 +11928,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/degen-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/degen-base
         </loc>
     </url>
     <url>
@@ -12772,11 +12382,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/dhealth
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/dhedge-dao
         </loc>
     </url>
@@ -13102,11 +12707,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/dione
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/dirty-street-cats
         </loc>
     </url>
@@ -13292,11 +12892,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/dog-wif-nuchucks
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/dog-wif-pixels
         </loc>
     </url>
@@ -13318,11 +12913,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/dogai
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/dogami
         </loc>
     </url>
     <url>
@@ -13458,11 +13048,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/dogecast
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/dogechain
         </loc>
     </url>
     <url>
@@ -13747,11 +13332,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/dojo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/doki
         </loc>
     </url>
@@ -13927,11 +13507,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/doodoo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/doogle
         </loc>
     </url>
@@ -14053,11 +13628,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/douglas-adams
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/dovu-2
         </loc>
     </url>
     <url>
@@ -14323,11 +13893,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/dub-duck
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/dubbz
         </loc>
     </url>
     <url>
@@ -14607,11 +14172,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/early
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/earn-network-2
         </loc>
     </url>
@@ -14767,11 +14327,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/edge-video-ai
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/edge
         </loc>
     </url>
@@ -14828,11 +14383,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/effect-ai
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/effect-network
         </loc>
     </url>
     <url>
@@ -15107,11 +14657,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/eligma
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/elixir-deusd
         </loc>
     </url>
@@ -15203,11 +14748,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/elonia-trump
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/elonrwa
         </loc>
     </url>
     <url>
@@ -15323,11 +14863,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/enegra
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/energi
         </loc>
     </url>
     <url>
@@ -15687,11 +15222,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ethereum-classic
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ethereum-doge
         </loc>
     </url>
@@ -15788,11 +15318,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ethernity-chain
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ethernity-cloud
         </loc>
     </url>
     <url>
@@ -15942,11 +15467,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/everdome
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/evereth-2
         </loc>
     </url>
@@ -16028,16 +15548,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/evire
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/evmos
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/evoload
         </loc>
     </url>
     <url>
@@ -16138,11 +15648,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/exorde
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/exosama-network
         </loc>
     </url>
     <url>
@@ -16362,11 +15867,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/fantomstarter
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/fapcoin-2
         </loc>
     </url>
@@ -16463,11 +15963,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/faya
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/fbomb
         </loc>
     </url>
     <url>
@@ -16593,11 +16088,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ferret-ai
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ferro
         </loc>
     </url>
     <url>
@@ -17062,11 +16552,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/floppa-cat
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/florence-finance-medici
         </loc>
     </url>
@@ -17173,11 +16658,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/flux-frax
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/flux-point-studios-shards
         </loc>
     </url>
     <url>
@@ -17432,16 +16912,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/foxify
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/foxsy-ai
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/fractal
         </loc>
     </url>
@@ -17487,17 +16957,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/franklin-onchain-u-s-government-money-fund
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/franklin
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/frapped-usdt
         </loc>
     </url>
     <url>
@@ -17693,11 +17153,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/froggies-token-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/froggy-friends
         </loc>
     </url>
     <url>
@@ -18033,11 +17488,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/gala-film
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/gala-music
         </loc>
     </url>
     <url>
@@ -18417,36 +17867,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/geist-dai
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/geist-eth
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/geist-ftm
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/geist-fusdt
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/geist-usdc
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/geist-wbtc
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/geke
         </loc>
     </url>
@@ -18587,11 +18007,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/genius-x
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/genius
         </loc>
     </url>
@@ -18703,11 +18118,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/gho
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ghost-by-mcafee
         </loc>
     </url>
     <url>
@@ -18943,11 +18353,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/glub
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/gluteus-maximus-by-virtuals
         </loc>
     </url>
     <url>
@@ -19257,11 +18662,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/goldenboys
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/goldencat
         </loc>
     </url>
@@ -19452,11 +18852,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/goracle-network
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/gorilla-finance
         </loc>
     </url>
@@ -19572,11 +18967,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/grand-base
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/grape-2-2
         </loc>
     </url>
@@ -19628,11 +19018,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/green-bitcoin
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/green-life-energy
         </loc>
     </url>
     <url>
@@ -19697,11 +19082,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/grelf
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/griddy
         </loc>
     </url>
@@ -19713,11 +19093,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/griffain
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/grimoire-finance-token
         </loc>
     </url>
     <url>
@@ -19947,17 +19322,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/gull
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/gummy
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/gunstar-metaverse
         </loc>
     </url>
     <url>
@@ -20228,11 +19593,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/handle-fi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/handshake
         </loc>
     </url>
     <url>
@@ -20512,11 +19872,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/hector-dao
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/hedge-on-sol
         </loc>
     </url>
@@ -20543,11 +19898,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/hedgetrade
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/hedgy-the-hedgehog
         </loc>
     </url>
     <url>
@@ -20672,22 +20022,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/hera-finance
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/herbalist-token
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/herity-network
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/hermes-dao
         </loc>
     </url>
     <url>
@@ -20743,11 +20083,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/hex
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/heyanon
         </loc>
     </url>
     <url>
@@ -20877,11 +20212,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/hiveswap
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/hiveterminal
         </loc>
     </url>
@@ -20992,11 +20322,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/holoride
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/holotoken
         </loc>
     </url>
@@ -21038,11 +20363,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/honey-badger-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/honey
         </loc>
     </url>
     <url>
@@ -21532,11 +20852,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/iagon
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ibg-token
         </loc>
     </url>
@@ -21562,11 +20877,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/icecream
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/iceleia
         </loc>
     </url>
@@ -21583,11 +20893,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/icon-x-world
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/icosa
         </loc>
     </url>
     <url>
@@ -21702,11 +21007,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ignore-fud
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/iguverse-igu
         </loc>
     </url>
@@ -21803,11 +21103,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/imnotwrongimearly
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/imo
         </loc>
     </url>
     <url>
@@ -22037,11 +21332,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/injective-quants
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ink-finance
         </loc>
     </url>
@@ -22153,11 +21443,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/insurex
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/int-os
         </loc>
     </url>
     <url>
@@ -22317,21 +21602,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ionic-protocol
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ionic-tether-usd
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ionic-usd-coin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/iotex
         </loc>
     </url>
@@ -22388,11 +21658,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/iron-bank-euro
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/iron-bank
         </loc>
     </url>
     <url>
@@ -22472,11 +21737,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/itheum
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ito
         </loc>
     </url>
@@ -22513,11 +21773,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ix-token
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ixicash
         </loc>
     </url>
     <url>
@@ -22728,11 +21983,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/jeeter-on-solana
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/jefe
         </loc>
     </url>
     <url>
@@ -23362,11 +22612,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/kalijo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/kalmar
         </loc>
     </url>
@@ -23473,11 +22718,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/karatecat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/kardiachain
         </loc>
     </url>
     <url>
@@ -23712,11 +22952,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/kewl-exchange
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/keyboard-cat
         </loc>
     </url>
@@ -23803,11 +23038,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/killer-bean
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/kilopi-8ee65670-efa5-4414-b9b4-1a1240415d74
         </loc>
     </url>
     <url>
@@ -24177,11 +23407,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/koinos
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/koji
         </loc>
     </url>
@@ -24218,11 +23443,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/kolt
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/kolz
         </loc>
     </url>
     <url>
@@ -24402,27 +23622,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/kryptonite
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/kryza-network
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/kstarnft
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ktx-finance
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/kujira
         </loc>
     </url>
     <url>
@@ -24522,11 +23727,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/kylacoin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/kyotoswap
         </loc>
     </url>
@@ -24572,11 +23772,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/l3usd
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/l7dex
         </loc>
     </url>
@@ -24613,11 +23808,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/laika
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/laikachain
         </loc>
     </url>
     <url>
@@ -24868,11 +24058,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/layerzero-bridged-frax-solana
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/layerzero-usdc
         </loc>
     </url>
     <url>
@@ -25222,11 +24407,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/lfg
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/lfit
         </loc>
     </url>
@@ -25237,17 +24417,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/liberland-lld
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/libero-financial
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/libertai
         </loc>
     </url>
     <url>
@@ -25327,16 +24497,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/lif3-lshare
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/lif3
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/life-coin
         </loc>
     </url>
@@ -25377,17 +24537,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/lightlink
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/lightning-protocol
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/lightspeed
         </loc>
     </url>
     <url>
@@ -25463,11 +24613,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/limoverse
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/linda-2
         </loc>
     </url>
     <url>
@@ -25992,11 +25137,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/loomlay
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/loon-network
         </loc>
     </url>
@@ -26142,11 +25282,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/love-io
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/love-moli
         </loc>
     </url>
@@ -26227,11 +25362,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/lucha
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/luci
         </loc>
     </url>
@@ -26243,11 +25373,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/lucky-coin
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/lucky-dog
         </loc>
     </url>
     <url>
@@ -26367,22 +25492,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/lumoscoin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/lumox-studio
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/lumoz
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/luna-by-virtuals
         </loc>
     </url>
     <url>
@@ -26438,11 +25553,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/lunex
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/lunr-token
         </loc>
     </url>
     <url>
@@ -26508,11 +25618,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/lympo
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/lyncoin
         </loc>
     </url>
     <url>
@@ -26847,11 +25952,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/mai-fantom
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/mai-optimism
         </loc>
     </url>
@@ -27067,22 +26167,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/marcopolo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/marginswap
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/marhabadefi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/maricoin
         </loc>
     </url>
     <url>
@@ -27497,11 +26587,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/mcoin1
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/mcontent
         </loc>
     </url>
@@ -27683,11 +26768,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/melania-wif-hat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/meld-2
         </loc>
     </url>
     <url>
@@ -27942,16 +27022,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/merlin-chain
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/merlin-s-seal-btc
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/meromai
         </loc>
     </url>
@@ -28032,11 +27102,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/meta-pool
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/meta
         </loc>
     </url>
@@ -28048,11 +27113,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/metabusdcoin
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/metacade
         </loc>
     </url>
     <url>
@@ -28142,11 +27202,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/metal
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/metalcore
         </loc>
     </url>
@@ -28173,11 +27228,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/metamoon
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/metamui
         </loc>
     </url>
     <url>
@@ -28333,11 +27383,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/meter-governance-mapped-by-meter-io
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/meter
         </loc>
     </url>
     <url>
@@ -28742,11 +27787,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/minted
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/mintera
         </loc>
     </url>
@@ -28758,11 +27798,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/mintlayer
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/minto
         </loc>
     </url>
     <url>
@@ -28988,11 +28023,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/moe
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/moew
         </loc>
     </url>
     <url>
@@ -29227,11 +28257,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/monk-gg
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/monkas
         </loc>
     </url>
@@ -29427,11 +28452,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/moon
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/moonarch
         </loc>
     </url>
@@ -29442,17 +28462,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/moonbeam
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/mooncat-vault-nftx
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/moonedge
         </loc>
     </url>
     <url>
@@ -29527,11 +28537,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/moonsdust
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/moonstarter
         </loc>
     </url>
@@ -29558,11 +28563,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/moosecoin-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/moove-protocol
         </loc>
     </url>
     <url>
@@ -29907,11 +28907,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/multichain-bridged-usdc-fantom
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/multichain
         </loc>
     </url>
@@ -29943,11 +28938,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/mummat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/mummy-finance
         </loc>
     </url>
     <url>
@@ -30152,11 +29142,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/mynth
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/myra
         </loc>
     </url>
@@ -30292,11 +29277,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/nav-coin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/naval-ai
         </loc>
     </url>
@@ -30318,11 +29298,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ndx6900
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/near
         </loc>
     </url>
     <url>
@@ -30423,11 +29398,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/neocortexai-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/neon-exchange
         </loc>
     </url>
     <url>
@@ -30607,11 +29577,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/neutrino-system-base-token
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/neutrino
         </loc>
     </url>
@@ -30692,11 +29657,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/newscrypto-coin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/nexai
         </loc>
     </url>
@@ -30718,11 +29678,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/next-gen-pepe
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/nextype-finance
         </loc>
     </url>
     <url>
@@ -30913,11 +29868,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/nifty-league
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/night-crows
         </loc>
     </url>
     <url>
@@ -31118,11 +30068,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/nolimitcoin
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/nolus
         </loc>
     </url>
     <url>
@@ -31382,11 +30327,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/null-matrix
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/num-ars
         </loc>
     </url>
@@ -31542,22 +30482,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/oath
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/obema
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/obi-pnut-kenobi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/obortech
         </loc>
     </url>
     <url>
@@ -31612,17 +30542,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/och
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/octaplex-network
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/octaspace
         </loc>
     </url>
     <url>
@@ -31872,11 +30792,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/onbuff
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/onchain-ai
         </loc>
     </url>
@@ -31952,17 +30867,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/onedex
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/onemug
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/onering
         </loc>
     </url>
     <url>
@@ -32048,11 +30953,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/oort-digital
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/oort
         </loc>
     </url>
     <url>
@@ -32148,11 +31048,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/openserv
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/openswap-token
         </loc>
     </url>
     <url>
@@ -32417,11 +31312,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ordinals
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/ordinex
         </loc>
     </url>
@@ -32448,11 +31338,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/oreoswap
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/organic-bitcorn-runes
         </loc>
     </url>
     <url>
@@ -32597,11 +31482,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/overlay-protocol
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/overnight-dai
         </loc>
     </url>
@@ -32667,11 +31547,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/pacman
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/paco
         </loc>
     </url>
@@ -32692,17 +31567,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/paid-network
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/paidwork-worken
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/paint-swap
         </loc>
     </url>
     <url>
@@ -33817,11 +32682,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/persistence
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/peshi
         </loc>
     </url>
@@ -33983,11 +32843,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/pibble
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/picasso
         </loc>
     </url>
     <url>
@@ -34297,11 +33152,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/planet-mojo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/planet-sandbox
         </loc>
     </url>
@@ -34323,11 +33173,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/planktos
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/planq
         </loc>
     </url>
     <url>
@@ -34358,11 +33203,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/platypus-finance
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/play-2
         </loc>
     </url>
     <url>
@@ -34408,11 +33248,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/playfi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/playnity
         </loc>
     </url>
     <url>
@@ -34557,22 +33392,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/pocket-network
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/pocoland
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/podfast
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/pog-digital
         </loc>
     </url>
     <url>
@@ -34723,11 +33548,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/polly
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/polter-finance
         </loc>
     </url>
     <url>
@@ -35112,11 +33932,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/position-token
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/possum
         </loc>
     </url>
@@ -35228,11 +34043,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/prema
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/preme-token
         </loc>
     </url>
     <url>
@@ -35622,11 +34432,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/puff-the-dragon
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/puff
         </loc>
     </url>
@@ -35762,11 +34567,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/punk-2
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/punk-3
         </loc>
     </url>
@@ -35808,11 +34608,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/puppets-arts-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/pups-ordinals
         </loc>
     </url>
     <url>
@@ -35963,11 +34758,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/qrkita-token
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/qrolli
         </loc>
     </url>
     <url>
@@ -36307,11 +35097,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/raid-token
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/raider-aurum
         </loc>
     </url>
@@ -36348,11 +35133,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/rainbowtoken
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/raini-studios-token
         </loc>
     </url>
     <url>
@@ -36438,11 +35218,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ratwifhat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/raven-protocol
         </loc>
     </url>
     <url>
@@ -36628,11 +35403,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/reapchain
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/rebase-gg-irl
         </loc>
     </url>
     <url>
@@ -36842,11 +35612,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/rektcoin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/relation-native-token
         </loc>
     </url>
@@ -37018,11 +35783,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/resolv-wstusr
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/resource-protocol
         </loc>
     </url>
     <url>
@@ -37313,11 +36073,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ripple-usd
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ripple
         </loc>
     </url>
     <url>
@@ -37687,11 +36442,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/rss3
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/rubber-ducky-cult
         </loc>
     </url>
@@ -37747,11 +36497,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/rune-pups
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/runigun
         </loc>
     </url>
@@ -37782,17 +36527,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/rwa-inc
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/rxcgames
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/ryi-unity
         </loc>
     </url>
     <url>
@@ -37828,11 +36563,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/saad-boi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/saakuru-labs
         </loc>
     </url>
     <url>
@@ -37883,11 +36613,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/safe-anwang
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/safe-haven
         </loc>
     </url>
     <url>
@@ -38612,11 +37337,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/seamless-protocol
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/seamoon-protocol
         </loc>
     </url>
@@ -39172,11 +37892,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/shibapoconk
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/shibarium-name-service
         </loc>
     </url>
@@ -39497,11 +38212,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/siaprime-coin
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/sibert
         </loc>
     </url>
@@ -39553,11 +38263,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/signata
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/signum
         </loc>
     </url>
     <url>
@@ -39618,11 +38323,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/simbcoin-swap
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/simmi-token
         </loc>
     </url>
     <url>
@@ -40047,11 +38747,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/smooth-love-potion
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/smoothy
         </loc>
     </url>
@@ -40068,11 +38763,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/snail-trail
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/snailbrook
         </loc>
     </url>
     <url>
@@ -40468,11 +39158,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/solarba
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/solarcoin
         </loc>
     </url>
     <url>
@@ -40892,11 +39577,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/sommelier
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/somnium-space-cubes
         </loc>
     </url>
@@ -40913,11 +39593,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/sonic-inu
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/sonic-name-service
         </loc>
     </url>
     <url>
@@ -41222,16 +39897,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/spartacus
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/spartadex
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/spartan-protocol-token
         </loc>
     </url>
@@ -41403,11 +40068,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/spookyshiba-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/spookyswap
         </loc>
     </url>
     <url>
@@ -41622,11 +40282,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/stackos
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/stacktical
         </loc>
     </url>
@@ -41647,22 +40302,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/stader-sftmx
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/stader
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/stafi-staked-sol
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/stafi
         </loc>
     </url>
     <url>
@@ -41852,11 +40497,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/stargaze
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/starheroes
         </loc>
     </url>
@@ -42017,22 +40657,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/steam-exchange
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/steep-jubs
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/stella-fantasy-token
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/stellar
         </loc>
     </url>
     <url>
@@ -42102,11 +40732,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/stickbug
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/stima
         </loc>
     </url>
@@ -42172,11 +40797,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/storex
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/storj
         </loc>
     </url>
@@ -42203,11 +40823,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/stox
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/stp-network
         </loc>
     </url>
     <url>
@@ -42382,11 +40997,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/style-protocol-2
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/styro-steve
         </loc>
     </url>
@@ -42468,11 +41078,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/suku
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/sumer-money-sueth
         </loc>
     </url>
     <url>
@@ -42597,27 +41202,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/superrarebears-rare
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/superstate-short-duration-us-government-securities-fund-ustb
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/superstate-uscc
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/superwalk-walk
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/superwalk
         </loc>
     </url>
     <url>
@@ -42788,11 +41378,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/swing-bydney
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/swingby
         </loc>
     </url>
     <url>
@@ -42982,11 +41567,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/ta-da
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tabman
         </loc>
     </url>
@@ -43087,11 +41667,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/tanuki-wisdom-runes
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tao-bot
         </loc>
     </url>
@@ -43187,16 +41762,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/tarot-2
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/tarot
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tars-protocol
         </loc>
     </url>
@@ -43257,11 +41822,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/tcg-verse
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/te-food
         </loc>
     </url>
@@ -43318,11 +41878,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/teh-epik-duck
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/teh-fund
         </loc>
     </url>
     <url>
@@ -43857,11 +42412,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/the-open-network
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/the-order-of-the-golden-bull
         </loc>
     </url>
@@ -43972,11 +42522,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/the-ticker-is-elsa
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/the-ticker-is-eth
         </loc>
     </url>
@@ -43993,16 +42538,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/the-virtua-kolect
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/the-winkyverse
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/the-winners-circle
         </loc>
     </url>
     <url>
@@ -44257,11 +42792,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/tinhatcat
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tipcoin
         </loc>
     </url>
@@ -44497,22 +43027,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/tomb-shares
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/tomb
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tombili-the-fat-cat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/tombplus-tshare-plus
         </loc>
     </url>
     <url>
@@ -44557,11 +43072,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/toona
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tootcoin
         </loc>
     </url>
@@ -44578,11 +43088,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/top-jeet
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/top-network
         </loc>
     </url>
     <url>
@@ -44613,11 +43118,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/topshelf-finance
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/tor
         </loc>
     </url>
     <url>
@@ -44972,11 +43472,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/tron
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/tronclassic
         </loc>
     </url>
@@ -45233,11 +43728,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/tub
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/tubes
         </loc>
     </url>
     <url>
@@ -45762,11 +44252,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/unit0
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/unitrade
         </loc>
     </url>
@@ -45898,11 +44383,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/unvest
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/up
         </loc>
     </url>
     <url>
@@ -46117,16 +44597,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/usdtplus
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/usdv-2
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/usdx-money-staked-usdx
         </loc>
     </url>
@@ -46143,11 +44613,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/ushi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/usk
         </loc>
     </url>
     <url>
@@ -46197,11 +44662,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/uwon
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/uwu-lend
         </loc>
     </url>
@@ -46222,11 +44682,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/vabble
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/vader-protocol
         </loc>
     </url>
@@ -46238,11 +44693,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/vaiot
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/valentine-floki
         </loc>
     </url>
     <url>
@@ -46372,11 +44822,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/vedao
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/vee-finance
         </loc>
     </url>
@@ -46427,11 +44872,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/velo
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/veloce-vext
         </loc>
     </url>
@@ -46467,16 +44907,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/veno-bridged-ybusd
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/veno-yield-bearing-eth
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/vent-finance
         </loc>
     </url>
@@ -46488,11 +44918,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/vention
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/venture-mind-ai
         </loc>
     </url>
     <url>
@@ -46628,11 +45053,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/verox
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/versagames
         </loc>
     </url>
     <url>
@@ -47002,11 +45422,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/vndc
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/vnst-stablecoin
         </loc>
     </url>
@@ -47157,27 +45572,12 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/vvs-finance
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/vxdefi
         </loc>
     </url>
     <url>
         <loc>
             https://www.cypherock.com/coin/vyper-win
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/vyvo-smart-chain
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/vyvo-us-dollar
         </loc>
     </url>
     <url>
@@ -47467,11 +45867,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/waves-ducks
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/waves
         </loc>
     </url>
@@ -47487,17 +45882,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/wax
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/way-of-the-future
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/wazirx
         </loc>
     </url>
     <url>
@@ -47937,17 +46322,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/wigoswap
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/wiki-cat
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/wild-goat-coin-2
         </loc>
     </url>
     <url>
@@ -48352,11 +46727,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/wormhole-bridged-usdc-fantom
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/worms-among-us
         </loc>
     </url>
@@ -48462,11 +46832,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/wrapped-btt
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/wrapped-centrifuge
         </loc>
     </url>
@@ -48492,17 +46857,7 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/wrapped-elrond
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/wrapped-ethereum-sollet
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/wrapped-fantom
         </loc>
     </url>
     <url>
@@ -48557,11 +46912,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/wrapped-near
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/wrapped-newyorkcoin
         </loc>
     </url>
@@ -48573,11 +46923,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/wrapped-oeth
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/wrapped-one
         </loc>
     </url>
     <url>
@@ -48598,11 +46943,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/wrapped-quil
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/wrapped-rseth
         </loc>
     </url>
     <url>
@@ -48638,11 +46978,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/wrapped-tao
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/wrapped-telos
         </loc>
     </url>
     <url>
@@ -49412,11 +47747,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/yieldeth-sommelier
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/yieldfarming-index
         </loc>
     </url>
@@ -49478,11 +47808,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/yooshi
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/yoshi-exchange
         </loc>
     </url>
     <url>
@@ -49632,11 +47957,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/zaichxbt
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/zaiho
         </loc>
     </url>
@@ -49663,11 +47983,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/zambesigold
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/zano
         </loc>
     </url>
     <url>
@@ -49772,11 +48087,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/zeddex
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/zedxion-2
         </loc>
     </url>
@@ -49803,11 +48113,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/zegent-ai
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/zelcash
         </loc>
     </url>
     <url>
@@ -50007,11 +48312,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/zilliqa
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/zilpepe
         </loc>
     </url>
@@ -50038,11 +48338,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/zkcrypt-ai
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/zkera-finance
         </loc>
     </url>
     <url>
@@ -50127,11 +48422,6 @@
     </url>
     <url>
         <loc>
-            https://www.cypherock.com/coin/zookeeper
-        </loc>
-    </url>
-    <url>
-        <loc>
             https://www.cypherock.com/coin/zoomer-sol
         </loc>
     </url>
@@ -50183,11 +48473,6 @@
     <url>
         <loc>
             https://www.cypherock.com/coin/zyberswap
-        </loc>
-    </url>
-    <url>
-        <loc>
-            https://www.cypherock.com/coin/zygo-the-frog
         </loc>
     </url>
     <url>
