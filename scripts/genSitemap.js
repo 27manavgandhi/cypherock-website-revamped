@@ -51,7 +51,7 @@ async function generateSiteMap() {
             
             ${coinListData
               .map(coin => {
-                const link = `https://www.cypherock.com/coin/${coin.replace(
+                const link = `https://www.cypherock.com/coin/wallet/${coin.replace(
                   '.json',
                   ''
                 )}`;
