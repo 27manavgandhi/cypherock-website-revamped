@@ -943,8 +943,8 @@ export default function Tutorial() {
               </div>
               <div className="gs__hero-video-container">
                 <iframe
-                  src="https://www.youtube.com/embed/JZtqlnmZtVI?si=BPL_-JdUM8ucDkNZ"
-                  title="Cypherock X1 - Unboxing"
+                  src="https://www.youtube.com/embed/bY0THWqaJUA"
+                  title="Cypherock X1 World&#39;s Safest Hardware Wallet - Unboxing"
                   frameBorder="0"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
