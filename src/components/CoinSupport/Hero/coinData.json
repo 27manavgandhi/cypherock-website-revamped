@@ -282395,12 +282395,18 @@
     "symbol": "xld"
   },
   {
+    "description": {
+      "en": "The Stellar network is an open source, distributed, and community owned network used to facilitate cross-asset transfers of value. Stellar aims to help facilitate cross-asset transfer of value at a fraction of a penny while aiming to be an open financial system that gives people of all income levels access to low-cost financial services. Stellar can handle exchanges between fiat-based currencies and between cryptocurrencies. Stellar.org, the organization that supports Stellar, is centralized like XRP and meant to handle cross platform transactions and micro transactions like XRP. However, unlike Ripple, Stellar.org is non-profit and their platform itself is open source and decentralized."
+    },
     "id": "stellar",
     "is_custom_coin": true,
     "is_zero_value_coin": true,
-    "market_cap": 0,
+    "isParentCoin": true,
+    "last_updated_at": "2025-07-17T08:31:03.147Z",
+    "market_cap": 14477478839,
     "name": "Stellar",
     "platforms": {
+      "Stellar": {},
       "binance": {
         "contract_address": "0x43c934a845205f0b514417d757d7235b8f53f1b9",
         "decimal_place": 18
@@ -383336,24 +383342,5 @@
       }
     },
     "symbol": "exe"
-  },
-  {
-    "description": {
-      "en": "The Stellar network is an open source, distributed, and community owned network used to facilitate cross-asset transfers of value. Stellar aims to help facilitate cross-asset transfer of value at a fraction of a penny while aiming to be an open financial system that gives people of all income levels access to low-cost financial services. Stellar can handle exchanges between fiat-based currencies and between cryptocurrencies. Stellar.org, the organization that supports Stellar, is centralized like XRP and meant to handle cross platform transactions and micro transactions like XRP. However, unlike Ripple, Stellar.org is non-profit and their platform itself is open source and decentralized."
-    },
-    "id": "stellar",
-    "image": {
-      "thumb": "https://coin-images.coingecko.com/coins/images/100/thumb/fmpFRHHQ_400x400.jpg?1735231350",
-      "small": "https://coin-images.coingecko.com/coins/images/100/small/fmpFRHHQ_400x400.jpg?1735231350",
-      "large": "https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350"
-    },
-    "last_updated_at": "2025-07-17T08:31:03.147Z",
-    "market_cap": 14477478839,
-    "name": "Stellar",
-    "isParentCoin": true,
-    "platforms": {
-      "Stellar": {}
-    },
-    "symbol": "xlm"
   }
 ]
