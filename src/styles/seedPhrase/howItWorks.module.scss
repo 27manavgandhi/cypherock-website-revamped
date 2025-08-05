@@ -3,52 +3,83 @@
 @layer components {
   .seed-phrase-how-it-works-heading__wrapper {
     @apply bg-cyBackground-dark2;
+    
     .seed-phrase-how-it-works-heading__container {
       @apply cy-section-container p-8 flex-center flex-col;
-      @apply md:py-[64px];
-      @apply lg:py-[104px];
+      @apply md:py-16;
+      @apply lg:py-24;
     }
   }
 
   .seed-phrase-how-it-works-heading__title {
-    @apply text-gradient-silver text-[40px] mr-0 text-center mb-20 font-bold;
-    @apply md:text-[56px] md:mb-16;
-    @apply lg:text-6xl;
+    @apply text-gradient-silver mr-0 text-center font-bold;
+    font-size: 40px;
+    margin-bottom: 1.5rem;
+    
+    @media (min-width: 768px) {
+      font-size: 56px;
+      margin-bottom: 1rem;
+    }
+    
+    @media (min-width: 1024px) {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+    }
   }
 
   .seed-phrase-how-it-works-heading__cards-wrapper {
-    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px];
+    @apply flex flex-col justify-between items-stretch text-cyTextLight;
+    margin-bottom: 72px;
     @apply lg:flex-row;
   }
 
   .seed-phrase-how-it-works-heading__end-heading {
-    @apply text-cyTextLight text-[32px] text-center pt-4 font-bold leading-[1.1];
-    @apply md:text-[60px] md:pt-28;
+    @apply text-cyTextLight text-center pt-8 font-bold;
+    font-size: 32px;
+    line-height: 1.1;
+    
+    @media (min-width: 768px) {
+      font-size: 60px;
+      padding-top: 8rem;
+    }
   }
 }
 
 @layer components {
   .seed-phrase-how-it-works-heading-card__container {
-    @apply bg-[#21201C] flex-1 px-6 py-8 rounded-sm mb-2;
+    background-color: #21201C;
+    @apply flex-1 px-6 py-8 rounded-sm mb-2;
     @apply md:px-8 md:py-8;
     @apply lg:mr-2;
+    
     &:last-child {
       @apply mr-0;
     }
   }
 
   .seed-phrase-how-it-works-heading-card__image {
-    @apply mr-0 w-[72px] h-auto mb-6;
-    @apply md:mb-12;
+    @apply mr-0 h-auto mb-8;
+    width: 72px;
+    @apply md:mb-16;
   }
 
   .seed-phrase-how-it-works-heading-card__text-container {
   }
 
   .seed-phrase-how-it-works-heading-card__heading-text {
-    @apply text-[20px] font-normal text-[#A6B9AC];
-    @apply md:text-[24px];
-    @apply lg:text-[28px];
+    @apply font-normal mb-4;
+    font-size: 20px;
+    color: #A6B9AC;
+    @apply md:mb-6;
+    @apply lg:mb-8;
+    
+    @media (min-width: 768px) {
+      font-size: 24px;
+    }
+    
+    @media (min-width: 1024px) {
+      font-size: 28px;
+    }
   }
 
   .seed-phrase-how-it-works-heading-card__heading-underline {
@@ -57,13 +88,14 @@
       #d1555b -0.24%,
       rgba(209, 85, 91, 0) 101.19%
     );
-
-    @apply w-[120px] h-[4px];
+    width: 120px;
+    height: 4px;
+    @apply mb-6;
   }
 
   .seed-phrase-how-it-works-heading-card__description {
     color: #a9a39a;
-    @apply mb-8;
+    @apply mb-10;
   }
 
   .seed-phrase-how-it-works-heading-card__action-container {
@@ -82,80 +114,161 @@
 @layer components {
   .seed-phrase-how-it-works-keyframes__wrapper {
     @apply bg-cyBackground-dark2 text-cyTextLight;
-    @apply px-[32px] py-[104px];
+    padding: 104px 32px;
     @apply sm:px-10;
-    @apply md:px-[40px];
-    @apply lg:px-[156px];
+    @apply md:px-10;
+    
+    @media (min-width: 1024px) {
+      padding-left: 156px;
+      padding-right: 156px;
+    }
   }
 
   .seed-phrase-how-it-works-keyframes__container {
     @apply cy-section-container bg-cyBackground-dark2 text-cyTextLight;
 
     .seed-phrase-how-it-works-keyframes-first-item__container {
-      @apply flex-center flex-col mb-[104px];
-      @apply sm:mb-[160px];
+      @apply flex-center flex-col;
+      margin-bottom: 104px;
+      
+      @media (min-width: 640px) {
+        margin-bottom: 160px;
+      }
 
       .seed-phrase-how-it-works-keyframes-first-item__img {
-        @apply mb-8 w-full h-auto;
-        @apply sm:mb-20;
-        @apply md:w-[272px] lg:h-auto;
+        @apply mb-10 w-full h-auto;
+        @apply sm:mb-24;
+        
+        @media (min-width: 768px) {
+          width: 180px;
+          max-width: 180px;
+        }
+        
+        @media (min-width: 1024px) {
+          width: 272px;
+          max-width: none;
+        }
       }
 
       .seed-phrase-how-it-works-keyframes-first-item__title {
-        @apply text-gradient-silver text-[40px] text-center font-bold;
-        @apply sm:text-6xl sm:pb-4;
+        @apply text-gradient-silver text-center font-bold;
+        font-size: 40px;
+        margin-bottom: 1.5rem;
+        line-height: 1.1;
+        
+        @media (min-width: 640px) {
+          font-size: 4rem;
+          margin-bottom: 1.5rem;
+          line-height: 1.1;
+        }
+        
+        @media (min-width: 1024px) {
+          margin-bottom: 1.5rem;
+          line-height: 1.1;
+        }
       }
     }
 
     .seed-phrase-how-it-works-keyframes-item__container {
-      @apply flex-center flex-col mb-[104px];
-      @apply sm:mb-[160px];
+      @apply flex-center flex-col;
+      margin-bottom: 104px;
+      
+      @media (min-width: 640px) {
+        margin-bottom: 160px;
+      }
+      
       @apply lg:flex-row;
 
       .seed-phrase-how-it-works-keyframes-item__img {
-        @apply mb-8 w-full h-auto;
-        @apply sm:mb-20;
-        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-auto;
+        @apply mb-10 w-full h-auto;
+        @apply sm:mb-24;
+        
+        @media (min-width: 768px) {
+          width: 180px;
+          max-width: 180px;
+        }
+        
+        @media (min-width: 1024px) {
+          margin-bottom: 0;
+          margin-right: 10rem;
+          width: 272px;
+          max-width: none;
+        }
       }
 
       .seed-phrase-how-it-works-keyframes-item__content {
-        @apply lg:flex lg:flex-col lg:w-[595px];
+        @apply lg:flex lg:flex-col;
+        
+        @media (min-width: 1024px) {
+          width: 595px;
+        }
 
         .seed-phrase-how-it-works-keyframes-item__title {
-          @apply text-gradient-silver text-[40px] text-center font-bold mb-6;
-          @apply sm:text-6xl sm:mb-2;
-          @apply lg:text-left;
+          @apply text-gradient-silver text-center font-bold;
+          font-size: 40px;
+          margin-bottom: 1.5rem;
+          line-height: 1.1;
+          
+          @media (min-width: 640px) {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+          }
+          
+          @media (min-width: 1024px) {
+            text-align: left;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+          }
         }
 
         .seed-phrase-how-it-works-keyframes-item__description {
-          @apply text-cyTextPara text-xl text-center;
-          @apply sm:text-[28px];
-          @apply lg:text-left;
+          @apply text-cyTextPara text-center mb-6;
+          font-size: 1.25rem;
+          
+          @media (min-width: 640px) {
+            font-size: 28px;
+            margin-bottom: 2rem;
+          }
+          
+          @media (min-width: 1024px) {
+            text-align: left;
+            margin-bottom: 2rem;
+          }
         }
 
         .seed-phrase-how-it-works-keyframes-item__list {
-          @apply text-gradient-silver text-xl;
-          @apply sm:text-4xl;
-          @apply lg:text-left;
-
+          @apply text-gradient-silver;
+          font-size: 1.25rem;
           list-style: none;
+          
+          @media (min-width: 640px) {
+            font-size: 2.25rem;
+          }
+          
+          @media (min-width: 1024px) {
+            text-align: left;
+          }
 
           li {
             @apply flex items-center font-bold;
-            @apply mb-[25px];
+            margin-bottom: 30px;
 
             &:before {
               display: block;
               flex-shrink: 0;
               margin-right: 24px;
               vertical-align: middle;
-              background: url('/assets/icons/check-list.png') no-repeat left
-                center;
+              background: url('/assets/icons/check-list.png') no-repeat left center;
               background-size: contain;
               content: '';
-
-              @apply w-[24px] h-[24px];
-              @apply sm:w-[32px] sm:h-[32px];
+              width: 24px;
+              height: 24px;
+              
+              @media (min-width: 640px) {
+                width: 32px;
+                height: 32px;
+              }
             }
           }
         }

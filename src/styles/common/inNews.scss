@@ -26,48 +26,59 @@
         @apply gap-[16px];
 
         .in-news-by__icons-item {
-          @apply h-[20px];       
-          @apply lg:h-[32px];      
+          @apply h-[26px];       // Slightly increased from 20px
+          @apply lg:h-[40px];    // Moderately increased from 32px
 
           img {
             @apply h-full w-auto;
           }
 
+          // Mobile: Show only first 2 logos
           &:nth-child(3),
+          &:nth-child(4),
           &:nth-child(5) {
             @apply hidden;
           }
 
           &:nth-child(1),
-          &:nth-child(2),
-          &:nth-child(4) {
-            @apply h-[24px];
+          &:nth-child(2) {
+            @apply h-[28px];
           }
 
-           &:nth-child(2) img {
+          &:nth-child(2) img {
             transform: translateY(2px);
           }
 
-           @media (min-width: 768px) {
-             &:nth-child(3),
+          // Tablet and up: Show all logos
+          @media (min-width: 768px) {
+            &:nth-child(3),
+            &:nth-child(4),
             &:nth-child(5) {
               @apply inline-block;
             }
 
-             &:nth-child(1),
+            &:nth-child(1),
             &:nth-child(2),
-            &:nth-child(4) {
-              @apply h-[20px];
+            &:nth-child(3),
+            &:nth-child(4),
+            &:nth-child(5) {
+              @apply h-[26px];
             }
 
-             &:nth-child(5) img {
-              transform: translateY(-5px);
+            &:nth-child(5) img {
+              transform: translateY(-3px);
             }
           }
 
-           @media (min-width: 1024px) {
+          @media (min-width: 1024px) {
+            &:nth-child(1),
+            &:nth-child(2),
+            &:nth-child(4) {
+              @apply h-[42px];   // Moderately increased for desktop
+            }
+
             &:nth-child(5) {
-              @apply h-[24px];    
+              @apply h-[32px];   // Slightly increased from 24px
             }
           }
         }

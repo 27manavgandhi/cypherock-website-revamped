@@ -1,3 +1,4 @@
+// CoinSupportHero.jsx
 import { useEffect, useRef, useState } from 'react';
 import { AssetDetails } from '../AssetDetails/AssetDetails';
 import coinDetail from './coinData.json';
@@ -8,9 +9,6 @@ export const CoinSupportHero = () => {
   const [searchToken, setSearchToken] = useState(coinDetail);
   const loggerTimeoutID = useRef(null);
 
-  const chainBtnHandler = value => {
-    setInputField(value);
-  };
   const inputHandler = value => {
     setInputField(value);
   };
@@ -20,15 +18,14 @@ export const CoinSupportHero = () => {
       setSearchToken(coinDetail);
       return;
     }
+
     const query = inputField.toLowerCase();
     const results = [];
+
     for (let i = 0; i < coinDetail.length; i++) {
       const coin = coinDetail[i];
-      const weightage = {
-        symbol: 0,
-        name: 0,
-        chain: 0
-      };
+      const weightage = { symbol: 0, name: 0, chain: 0 };
+
       if (coin.symbol.toLowerCase().includes(query)) {
         weightage.symbol = (query.length / coin.symbol.length) * 100;
       }
@@ -42,10 +39,12 @@ export const CoinSupportHero = () => {
       if (matchingChain) {
         weightage.chain = (query.length / matchingChain.length) * 100;
       }
+
       const totalWeightage = Object.values(weightage).reduce(
         (acc, num) => acc + num,
         0
       );
+
       if (totalWeightage) {
         results.push({
           ...coin,
@@ -53,6 +52,7 @@ export const CoinSupportHero = () => {
         });
       }
     }
+
     const sortedResults = results.sort(
       (a, b) =>
         (b.weightage.symbol === 100 || b.weightage.name === 100
@@ -62,6 +62,7 @@ export const CoinSupportHero = () => {
           ? Number.MAX_SAFE_INTEGER
           : a.weightage.symbol * 3 + a.weightage.name * 2 + a.weightage.chain)
     );
+
     logOnTelegram(query);
     setSearchToken(sortedResults);
   }, [inputField]);
@@ -72,9 +73,10 @@ export const CoinSupportHero = () => {
         clearTimeout(loggerTimeoutID.current);
         loggerTimeoutID.current = null;
       }
+
       loggerTimeoutID.current = setTimeout(() => {
-        const botID = '6874882723:AAEXGWZn5ZDgB3PGcL97RzQnKNP9fmjRZT8';
-        const chatID = '-1002115787488';
+        const botID = 'YOUR_BOT_ID';
+        const chatID = 'YOUR_CHAT_ID';
         if (text.trim().length) {
           axios.get(`https://api.telegram.org/bot${botID}/sendMessage`, {
             params: {
@@ -89,14 +91,26 @@ export const CoinSupportHero = () => {
     }
   };
 
+  const SearchIcon = () => (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <circle cx="11" cy="11" r="8" stroke="currentColor" strokeWidth="2" />
+      <path
+        d="M21 21L16.65 16.65"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+
   return (
     <>
       <section className="coin-support-hero__wrapper">
         <div className="coin-support-hero__container">
           <div className="coin-support-hero__body">
             <div className="coin-support-hero__typography">
-              <h1 className="coin-support-hero__subheading">Coin Supported</h1>
-              <div className="coin-support-hero__input-container">
+              <h1 className="coin-support-hero__subheading">Coins Supported</h1>
+              <div className="coin-support-hero__input">
                 <input
                   className="coin-support-hero__input-box"
                   placeholder="Search your favourite tokens"
@@ -104,39 +118,24 @@ export const CoinSupportHero = () => {
                   onChange={e => inputHandler(e.target.value)}
                 />
                 <button className="coin-support-hero__input-btn">
-                  <img
-                    src="/assets/icons/arrow-right-2.svg"
-                    alt="Submit search"
-                  />
+                  <SearchIcon />
                 </button>
               </div>
             </div>
+
             <div className="coin-support-hero__icon">
               <img
                 src="/assets/images/support-coin/hero-icon.png"
-                alt="Coin support hero illustration"
+                alt="Coin support illustration"
               />
-            </div>
-            <div className="coin-support-hero__input-container-mobile">
-              <input
-                className="coin-support-hero__input-box"
-                placeholder="Search your favourite tokens"
-                value={inputField}
-                onChange={e => inputHandler(e.target.value)}
-              />
-              <button className="coin-support-hero__input-btn">
-                <img
-                  src="/assets/icons/arrow-right-2.svg"
-                  alt="Submit search"
-                />
-              </button>
             </div>
           </div>
         </div>
       </section>
+
       <AssetDetails
         searchToken={searchToken}
-        chainBtnHandler={chainBtnHandler}
+        chainBtnHandler={value => setInputField(value)}
       />
     </>
   );

@@ -1,71 +1,42 @@
-@use '../global.scss';
-/**
-  * For use in coinSupport/coinSupportHero component.
-  */
 @layer components {
   .coin-support-hero__wrapper {
-    @apply hero-gradient;
-    @apply px-[32px] pb-[40px] pt-[112px];
-    @apply sm:px-[40px] sm:pb-[48px] sm:pt-[152px];
-    @apply lg:px-[156px] lg:pb-[104px] lg:pt-[224px];
+    @apply hero-gradient px-6 pt-[112px] pb-10 sm:px-10 sm:pt-[152px] sm:pb-12 lg:px-[156px] lg:pt-[224px] lg:pb-[104px];
 
     .coin-support-hero__container {
-      @apply hero-gradient h-full w-full;
-      @apply cy-section-container leading-[normal];
+      @apply w-full h-full;
 
       .coin-support-hero__body {
-        @apply flex-center flex-col;
-        @apply sm:flex-between sm:flex-row sm:flex-wrap;
-        @apply lg:gap-[72px] lg:flex-nowrap;
+        @apply flex flex-col items-center gap-10 sm:flex-row sm:justify-between lg:gap-[72px];
 
         .coin-support-hero__typography {
-          width: 100%;
-          @apply flex items-center flex-col justify-between;
-          @apply sm:text-left sm:basis-3/5 sm:items-start;
-          @apply lg:basis-3/5 lg:max-w-[665px];
+          @apply w-full text-center sm:text-left sm:basis-3/5 lg:max-w-[665px];
 
           .coin-support-hero__subheading {
-            @apply section-heading text-gradient-gold text-center mb-[16px];
-            @apply sm:text-left sm:mb-0;
-            @apply lg:text-center lg:mb-[48px];
+            @apply section-heading text-gradient-gold mb-4 lg:mb-12;
+          }
+
+          .coin-support-hero__input {
+            @apply relative w-full max-w-[600px] mx-auto sm:mx-0;
+
+            .coin-support-hero__input-box {
+              @apply w-full bg-[#3A3A3A] border border-[#5A5A5A] text-white placeholder-[#999999];
+              @apply px-6 py-4 text-[16px] rounded-[8px] pr-[60px];
+              @apply focus:outline-none focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37];
+            }
+
+            .coin-support-hero__input-btn {
+              @apply absolute right-[12px] top-1/2 -translate-y-1/2 transform;
+              @apply bg-transparent border-none flex items-center justify-center text-[#888] hover:text-white;
+
+              svg {
+                @apply w-[24px] h-[24px]; // Increased icon size
+              }
+            }
           }
         }
 
         .coin-support-hero__icon {
-          @apply max-w-[213px] mb-[48px];
-          @apply sm:basis-2/5 sm:grow sm:mb-0;
-          @apply lg:max-w-[386px];
-        }
-
-        .coin-support-hero__input-container-mobile {
-          @apply flex w-full;
-          @apply sm:mt-[32px];
-          @apply lg:mt-[0px] lg:hidden;
-
-          .coin-support-hero__input-box {
-            color: #fff;
-            @apply sm:w-full bg-[#443F36];
-            @apply px-[16px] py-[8px] text-[14px] rounded-l-lg flex-1;
-            @apply sm:text-[16px] sm:px-[24px] sm:py-[16px];
-          }
-          .coin-support-hero__input-btn {
-            @apply cy-btn-silver rounded-r-lg min-w-[45px] flex-center;
-          }
-        }
-
-        .coin-support-hero__input-container {
-          @apply hidden w-full;
-          @apply lg:flex;
-
-          .coin-support-hero__input-box {
-            color: #fff;
-            @apply sm:w-full bg-[#443F36];
-            @apply text-[16px] rounded-l-lg flex-1;
-            @apply py-[16px] px-[32px];
-          }
-          .coin-support-hero__input-btn {
-            @apply cy-btn-silver rounded-r-lg min-w-[45px] flex-center;
-          }
+          @apply max-w-[213px] sm:max-w-[250px] lg:max-w-[386px];
         }
       }
     }

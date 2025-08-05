@@ -1,0 +1,42 @@
+---
+const { src = '/assets/videos/intro.mp4' } = Astro.props;
+---
+
+<section class="video-wrapper">
+  <video
+    class="responsive-video"
+    src={src}
+    autoplay
+    loop
+    muted
+    playsinline
+    controls></video>
+</section>
+
+<style>
+  .video-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+    width: 100%;
+  }
+
+  .responsive-video {
+    width: 100%;
+    height: auto;
+    max-width: none; /* remove max-width restriction */
+    border-radius: 0;
+    object-fit: cover;
+  }
+
+  /* Optional: Add some radius and padding only on mobile */
+  @media (max-width: 768px) {
+    .video-wrapper {
+      padding: 1rem;
+    }
+
+    .responsive-video {
+      border-radius: 12px;
+    }
+  }
+</style>

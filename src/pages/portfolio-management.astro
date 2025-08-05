@@ -19,7 +19,8 @@ import HowItWorks from '@components/PortfolioManagement/HowItWorks/index.astro';
 import WalletsSupported from '@components/PortfolioManagement/WalletsSupported/index.astro';
 import OpenSource from '@components/PortfolioManagement/OpenSource/index.astro';
 import WalletTransactions from '@components/PortfolioManagement/WalletTransactions/index.astro';
-// import WalletTransaction from '@components/Common/WalletTransaction/index.astro';
+import WalletTransactionsMobile from '@components/PortfolioManagement/WalletTransactionsMobile/index.astro';
+//import WalletTransaction from '@components/Common/WalletTransaction/index.astro';
 import Stripe from '@components/Common/Stripe/index.astro';
 
 const usecases = [
@@ -80,10 +81,10 @@ const icons = [
     <WalletTransactions />
   </div>
 
-  <!-- Mobile version: Show when viewport is less than 745px skipped for v2 rn -->
-  <!-- <div class="mobile-wallet-transaction">
-    <WalletTransaction />
-  </div> -->
+  <!-- Mobile version: Show when viewport is less than 745px -->
+  <div class="mobile-wallet-transaction">
+    <WalletTransactionsMobile />
+  </div>
 
   <Testimonial id="second-carousel" testimonials={testimonials2} />
   <BuyNow />
@@ -106,7 +107,7 @@ const icons = [
     display: none;
   }
 
-  @media (max-width: 744px) {
+  @media (max-width: 1023px) {
     .desktop-download {
       display: none;
     }

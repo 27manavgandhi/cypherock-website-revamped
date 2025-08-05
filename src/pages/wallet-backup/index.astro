@@ -10,6 +10,9 @@ import Layout from '@layouts/DefaultLayout.astro';
 import Hero from '@components/SeedPhrase/Hero.astro';
 import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
 import Testimonial from '@components/Common/Testimonial/index.astro';
+import ResponsiveVideo from '@components/SeedPhrase/ResponsiveVideo.astro';
+import Comparison from '@components/SeedPhrase/Comparison.astro';
+import ComparisonMain from '@components/Common/SeedPhrase/index.astro';
 import Security from '@components/SeedPhrase/Security/index.astro';
 import NotWithUs from '@components/SeedPhrase/NotWithUs/index.astro';
 import HowItWorks from '@components/SeedPhrase/HowItWorks/index.astro';
@@ -40,6 +43,9 @@ const usecases = [
   <InNews />
   <SecurityAudit />
   <Testimonial id="first-carousel" testimonials={testimonials1} />
+  <ResponsiveVideo />
+  <ComparisonMain />
+  <Comparison />
   <Security />
   <NotWithUs />
   <HowItWorks />

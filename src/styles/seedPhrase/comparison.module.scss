@@ -1,8 +1,6 @@
 @use '../global.scss';
 
-/**
-  * For use in SeedPhrase/Comparison/index.astro component.
-  */
+
 @layer components {
   .comparison-banner__wrapper {
     @apply flex flex-col justify-center items-center bg-[#120F0C] p-[32px] gap-[40px];

@@ -1,0 +1,114 @@
+@use '../global.scss';
+
+@layer components {
+  .wallet-transactions-mobile__wrapper {
+    @apply bg-[#231e1a] p-[40px_20px] min-h-screen flex items-center justify-center;
+
+    @media (min-width: 768px) {
+      @apply p-[80px_40px];
+    }
+
+    .wallet-transactions-mobile__container {
+      @apply max-w-[1200px] w-full flex flex-col items-center gap-[40px] text-center;
+
+      @media (min-width: 768px) {
+        @apply gap-[50px];
+      }
+
+      @media (min-width: 1024px) {
+        @apply gap-[60px];
+      }
+    }
+
+    .wallet-transactions-mobile__phone-mockup {
+      @apply flex justify-center order-1;
+    }
+
+    .wallet-transactions-mobile__content {
+      @apply flex flex-col gap-[32px] order-2;
+
+      @media (min-width: 768px) {
+        @apply max-w-[600px];
+      }
+    }
+
+    .wallet-transactions-mobile__phone-image {
+      @apply w-[250px] max-w-full drop-shadow-[0_20px_40px_rgba(0,0,0,0.3)];
+
+      @media (min-width: 480px) {
+        @apply w-[280px];
+      }
+
+      @media (min-width: 768px) {
+        @apply w-[300px];
+      }
+
+      @media (min-width: 1024px) {
+        @apply w-[350px];
+      }
+    }
+
+    .wallet-transactions-mobile__title {
+      @apply text-[24px] font-[700] leading-[1.2] text-white m-0;
+
+      @media (min-width: 480px) {
+        @apply text-[28px];
+      }
+
+      @media (min-width: 768px) {
+        @apply text-[32px] leading-[1.1];
+      }
+
+      @media (min-width: 1024px) {
+        @apply text-[36px];
+      }
+
+      @media (min-width: 1200px) {
+        @apply text-[42px];
+      }
+    }
+
+    .wallet-transactions-mobile__title--mobile {
+      display: block;
+
+      @media (min-width: 768px) {
+        display: none;
+      }
+    }
+
+    .wallet-transactions-mobile__title--tablet {
+      @apply hidden;
+
+      background: linear-gradient(135deg, #ffffff 0%, #c0c0c0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+
+      @media (min-width: 768px) {
+        @apply block;
+      }
+    }
+
+    .wallet-transactions-mobile__btn-container {
+      @apply flex justify-center;
+    }
+
+    .wallet-transactions-mobile__btn {
+      @apply inline-flex items-center justify-center font-semibold text-[16px] sm:text-[18px] px-[24px] py-[12px] sm:px-[28px] sm:py-[14px] lg:px-[32px] lg:py-[16px];
+
+      border-radius: 4px;
+      border: 1px solid #D8B871;
+      background: var(--New-Primary-Gradient, linear-gradient(90deg, #E9B873 0.19%, #FEDD8F 37.17%, #B78D51 100.19%));
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(255, 215, 0, 0.2);
+      }
+    }
+  }
+}

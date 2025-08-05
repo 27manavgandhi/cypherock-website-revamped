@@ -1,26 +1,34 @@
 ---
+import '@styles/portfolioManagement/walletransactionmobile.scss';
 ---
 
-<section class="portfolio-wallet-transactions__wrapper">
-  <div class="portfolio-wallet-transactions__container">
-    <h1 class="portfolio-wallet-transactions__title-mobile">
-      Manage your portfolio and sync accounts securely with the cySync mobile
-      app
-    </h1>
-
-    <h1 class="portfolio-wallet-transactions__title">
-      <span class="portfolio-wallet-transactions__title-highlight"
-        >Manage your portfolio and sync accounts securely with the cySync mobile
-        app</span
+<section class="wallet-transactions-mobile__wrapper">
+  <div class="wallet-transactions-mobile__container">
+    <div class="wallet-transactions-mobile__phone-mockup">
+      <img
+        src="/assets/images/portfolio-management/Phone.png"
+        alt="cySync mobile app portfolio interface"
+        class="wallet-transactions-mobile__phone-image"
+      />
+    </div>
+    <div class="wallet-transactions-mobile__content">
+      <!-- Mobile title (shown on mobile only) -->
+      <h1
+        class="wallet-transactions-mobile__title wallet-transactions-mobile__title--mobile"
       >
-    </h1>
-    <div class="portfolio-wallet-transactions__btn-container">
-      <a
-        class="cy-btn cy-btn-secondary portfolio-wallet-transactions__btn"
-        href="/"
+        Manage your portfolio and sync accounts securely with the cySync mobile
+        app
+      </h1>
+      <!-- Tablet title (shown on tablet only) -->
+      <h1
+        class="wallet-transactions-mobile__title wallet-transactions-mobile__title--tablet"
       >
-        Learn More</a
-      >
+        Manage your portfolio and sync accounts securely with the cySync mobile
+        app
+      </h1>
+      <div class="wallet-transactions-mobile__btn-container">
+        <a href="/" class="wallet-transactions-mobile__btn"> Learn More</a>
+      </div>
     </div>
   </div>
 </section>

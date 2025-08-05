@@ -49,10 +49,12 @@
       }
 
       .hero-safest-web3-card__image {
-        @apply absolute left-1/2 w-[130%] max-w-[500px] translate-x-[-50%];
-        @apply sm:max-w-[700px] sm:translate-y-[5%];
-        @apply lg:w-[unset] lg:max-w-[600px] lg:translate-x-[-45%] lg:translate-y-[-5%];
-        @apply xl:max-w-[700px] xl:translate-x-[-50%] xl:translate-y-[-10%];
+        // Updated positioning to match Figma design - device positioned to the left
+        @apply absolute bottom-0 left-0 w-[120%] max-w-[450px];
+        @apply translate-x-[-10%] translate-y-[10%];
+        @apply sm:max-w-[600px] sm:translate-x-[-15%] sm:translate-y-[5%];
+        @apply lg:w-[140%] lg:max-w-[500px] lg:translate-x-[-20%] lg:translate-y-[15%];
+        @apply xl:max-w-[550px] xl:translate-x-[-25%] xl:translate-y-[10%];
       }
     }
 

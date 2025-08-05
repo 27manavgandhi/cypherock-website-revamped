@@ -660,7 +660,7 @@ const originalFaqs = [
   }
 ];
 
-const NoResultComponent = ({ search }) => {
+/*const NoResultComponent = ({ search }) => {
   return (
     <div className="faq-no-result__container">
       <Typography
@@ -692,9 +692,9 @@ const NoResultComponent = ({ search }) => {
       </div>
     </div>
   );
-};
+};*/
 
-export default function Faq() {
+/*export default function Faq() {
   const [search, setSearch] = React.useState('');
 
   const [faqs, setFaqs] = React.useState([
@@ -821,6 +821,157 @@ export default function Faq() {
                   </Grid>
                   <Grid item sm={1} />
                 </Grid>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}*/
+
+const NoResultComponent = ({ search }) => {
+  return (
+    <div className="faq-no-result__container">
+      <div className="faq-no-result__text">
+        Have a question that has not been answered? Write to us at{' '}
+        <a
+          href={`mailto:support@cypherock.com?subject=${encodeURIComponent(
+            search
+          )}`}
+          className="faq-no-result__link"
+        >
+          support@cypherock.com
+        </a>
+      </div>
+
+      <div className="faq-no-result__btn-container">
+        <a
+          className="faq-no-result__btn"
+          href={`mailto:support@cypherock.com?subject=${encodeURIComponent(
+            search
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Write to Us
+        </a>
+      </div>
+    </div>
+  );
+};
+
+export default function Faq() {
+  const [search, setSearch] = React.useState('');
+  const [faqs, setFaqs] = React.useState([
+    ...originalFaqs,
+    ...FAQCoverLandingPage,
+    ...EstateRecoveryFaqData,
+    ...PinRecoveryFaqData,
+    ...PlanPurchaseFaqData
+  ]);
+  const [expandedItems, setExpandedItems] = React.useState({});
+
+  const toggleExpanded = index => {
+    setExpandedItems(prev => ({
+      ...prev,
+      [index]: !prev[index]
+    }));
+  };
+
+  React.useEffect(() => {
+    const queryResult = originalFaqs.filter(faq => {
+      const ques = faq.question.toUpperCase();
+      if (ques.includes(search.toUpperCase())) {
+        return faq;
+      }
+    });
+
+    setFaqs([...queryResult]);
+    setExpandedItems({}); // Reset expanded items when search changes
+  }, [search]);
+
+  return (
+    <div className="total-container">
+      <div className="faq-frame">
+        <div className="faq-contents">
+          <div className="faq-frame__container-div">
+            <div className="container-fluid" style={{ padding: '0' }}>
+              <div className="faq-background__div">
+                <img
+                  src="/assets/old/faq-background.webp"
+                  alt="FAQ background"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="faq-background__contents">
+          <div className="faq-background__container-div">
+            <div className="faq-background">
+              <div className="container-fluid faq-background__container faq-fix-padding">
+                <div className="faq-heading">
+                  <h1 className="faq-heading__text">
+                    Frequently asked questions:
+                  </h1>
+                </div>
+                <div className="faq-subtitle">
+                  Everything you need to know about Cypherock X1 Vault,
+                  Cypherock X1 Cards, CySync App or anything else
+                </div>
+
+                <div className="faq-input__div">
+                  <div className="faq-input-container">
+                    <input
+                      className="faq-input"
+                      placeholder="What are you looking for?"
+                      value={search}
+                      onChange={event => setSearch(event.target.value)}
+                    />
+                    <svg
+                      className="faq-search-icon"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div className="faq-questions-container">
+                  {faqs.map((faq, index) => {
+                    if (!faq.answer) return null;
+
+                    const isExpanded = expandedItems[index];
+
+                    return (
+                      <div key={`faq-${index}`} className="faq-question-item">
+                        <div
+                          className="faq-question-header"
+                          onClick={() => toggleExpanded(index)}
+                        >
+                          <h3 className="faq-question-text">{faq.question}</h3>
+                          <div
+                            className={`faq-expand-icon ${
+                              isExpanded ? 'expanded' : ''
+                            }`}
+                          />
+                        </div>
+                        <div
+                          className={`faq-answer ${
+                            isExpanded ? 'expanded' : ''
+                          }`}
+                        >
+                          <div className="faq-answer-content">{faq.answer}</div>
+                        </div>
+                      </div>
+                    );
+                  })}
+
+                  {faqs.length === 0 && <NoResultComponent search={search} />}
+                </div>
               </div>
             </div>
           </div>

@@ -419,7 +419,6 @@ export default function Coin({ coin }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }}
         />
       </Helmet>
-
       {/* Top About Section */}
       <div
         style={{
@@ -582,7 +581,6 @@ export default function Coin({ coin }) {
           )}
         </div>
       </div>
-
       {/* “How to choose…” Section */}
       <div
         style={{
@@ -709,9 +707,8 @@ export default function Coin({ coin }) {
           )}
         </div>
       </div>
-
       {/* Types of Wallets */}
-      <div
+      {/*  <div
         style={{
           width: '100%',
           backgroundColor: '#161211',
@@ -861,8 +858,174 @@ export default function Coin({ coin }) {
             </a>
           </div>
         </div>
+      </div> */}
+      // Find this section in your code (around line 600-700) and replace it:
+      {/* Types of Wallets */}
+      <div
+        style={{
+          width: '100%',
+          backgroundColor: '#161211',
+          paddingTop: isMobile ? '2rem' : isTablet ? '3rem' : '4rem',
+          paddingBottom: isMobile ? '2rem' : isTablet ? '3rem' : '4rem'
+        }}
+      >
+        <div style={sectionContainerStyle}>
+          <h3
+            style={{
+              fontFamily: 'DM Sans',
+              fontWeight: 700,
+              fontSize: isMobile ? '20px' : isTablet ? '2rem' : '2.25rem',
+              lineHeight: '1.2',
+              textAlign: 'center',
+              color: '#FFFFFF',
+              marginBottom: isMobile ? '2rem' : isTablet ? '2.5rem' : '3rem'
+            }}
+          >
+            Types of {tokenName} wallets
+          </h3>
+          <div
+            style={{
+              maxWidth: '960px',
+              margin: '0 auto',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: isMobile ? '24px' : isTablet ? '28px' : '32px'
+            }}
+          >
+            {walletTypes.map((w, i) => (
+              <div
+                key={w.title}
+                style={{
+                  display: 'flex',
+                  flexDirection: heroShouldStack
+                    ? 'column'
+                    : i % 2 === 0
+                    ? 'row'
+                    : 'row-reverse',
+                  backgroundColor: '#201B19',
+                  borderRadius: '16px',
+                  overflow: 'hidden'
+                }}
+              >
+                <div
+                  style={{
+                    flexShrink: 0,
+                    width: heroShouldStack ? '100%' : '200px',
+                    height: 'auto',
+                    alignSelf: 'stretch',
+                    // REMOVED padding: 0, - this was causing margins
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    // ADD these new styles to remove margins and round corners:
+                    padding: 0,
+                    margin: 0,
+                    borderRadius: heroShouldStack
+                      ? '16px 16px 0 0' // Only top corners rounded on mobile
+                      : i % 2 === 0
+                      ? '16px 0 0 16px' // Left corners rounded for even items
+                      : '0 16px 16px 0' // Right corners rounded for odd items
+                  }}
+                >
+                  <img
+                    src={w.img}
+                    alt={w.title}
+                    style={
+                      heroShouldStack
+                        ? {
+                            width: '100%',
+                            height: 'auto',
+                            display: 'block',
+                            // ADD these for mobile:
+                            borderRadius: '16px 16px 0 0',
+                            objectFit: 'cover'
+                          }
+                        : {
+                            width: '100%',
+                            height: '100%',
+                            objectFit: 'cover', // Changed from 'contain' to 'cover'
+                            display: 'block',
+                            // ADD border radius for desktop:
+                            borderRadius:
+                              i % 2 === 0
+                                ? '16px 0 0 16px' // Left corners for even items
+                                : '0 16px 16px 0' // Right corners for odd items
+                          }
+                    }
+                  />
+                </div>
+                <div
+                  style={{
+                    flex: 1,
+                    padding: heroShouldStack ? '24px' : '32px',
+                    textAlign: heroShouldStack ? 'center' : 'left',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    justifyContent: 'center'
+                  }}
+                >
+                  <h4
+                    style={{
+                      fontFamily: 'DM Sans',
+                      fontWeight: 700,
+                      fontSize: isMobile
+                        ? '20px'
+                        : isTablet
+                        ? '1.5rem'
+                        : '1.75rem',
+                      color: '#FFFFFF',
+                      marginBottom: '12px'
+                    }}
+                  >
+                    {w.title}
+                  </h4>
+                  <p
+                    style={{
+                      fontFamily: 'DM Sans',
+                      fontWeight: 400,
+                      fontSize: isMobile
+                        ? '1rem'
+                        : isTablet
+                        ? '1.05rem'
+                        : '1.125rem',
+                      color: '#8B8682',
+                      lineHeight: '1.6',
+                      maxWidth: heroShouldStack && isTablet ? '80%' : 'none',
+                      margin: heroShouldStack && isTablet ? '0 auto' : '0'
+                    }}
+                  >
+                    {w.text}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div
+            style={{
+              textAlign: 'center',
+              marginTop: isMobile ? 40 : isTablet ? 50 : 60
+            }}
+          >
+            <a
+              href="https://www.cypherock.com/product/cypherock-x1"
+              style={{
+                display: 'inline-block',
+                padding: '12px 24px',
+                background: primaryGoldGradient,
+                borderRadius: '8px',
+                fontFamily: 'DM Sans',
+                fontWeight: 700,
+                color: '#000',
+                textDecoration: 'none',
+                fontSize: '16px',
+                lineHeight: 'normal'
+              }}
+            >
+              Explore Plans
+            </a>
+          </div>
+        </div>
       </div>
-
       {/* Why Cypherock Section */}
       <div
         style={{
@@ -1005,7 +1168,6 @@ export default function Coin({ coin }) {
           </div>
         </div>
       </div>
-
       {/* CySync Section */}
       <div
         style={{
@@ -1119,7 +1281,6 @@ export default function Coin({ coin }) {
           </div>
         </div>
       </div>
-
       {/* Feature Tiles (alternating) */}
       {features.map((f, i) => (
         <div
@@ -1222,7 +1383,6 @@ export default function Coin({ coin }) {
           </div>
         </div>
       ))}
-
       {/* New Section for "See full list of features" button */}
       <div
         style={{
@@ -1260,7 +1420,6 @@ export default function Coin({ coin }) {
           </div>
         </div>
       </div>
-
       <CoinFaq faqs={faqs} />
     </>
   );

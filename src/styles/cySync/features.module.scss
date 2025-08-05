@@ -7,7 +7,7 @@
     .cysync-features__feature-container {
       @apply cy-section-container;
       @apply flex flex-col items-center justify-center gap-[24px];
-      @apply lg:flex-row;
+      @apply lg:flex-row lg:gap-[48px];
 
       .cysync-features__feature-content-container {
         @apply flex flex-col items-center;
