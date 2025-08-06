@@ -25,3 +25,4 @@ pnpm-debug.log*
 # intellij files
 .idea
 .astro
+.vercel
