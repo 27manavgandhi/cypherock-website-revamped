@@ -1,0 +1,81 @@
+@use '../global.scss';
+
+/**
+  * For use in Common/BackedBy/index.astro component.
+  */
+@layer components {
+  .backed-by__wrapper {
+    background: #141414;
+    @apply text-cyTextLight;
+    @apply py-[104px] px-[32px];
+    @apply sm:py-[66px] sm:px-[40px];
+    @apply lg:py-[66px] lg:px-[156px];
+
+    .backed-by__container {
+      @apply cy-section-container;
+
+      .backed-by__title {
+        @apply text-center mb-20 hidden;
+        @apply text-gradient-gold text-4xl;
+        @apply sm:block;
+      }
+
+      .backed-by__title-mobile {
+        @apply text-[20px] text-cyTextLight text-center mb-20;
+        @apply sm:hidden;
+      }
+
+      .backed-by__icons-container {
+        @apply flex-between mb-10;
+        @apply flex-col;
+        @apply md:flex-row md:flex-wrap md:gap-[16px] md:mb-20;
+        @apply lg:mb-[104px];
+
+        .backed-by__icons-item {
+          @apply h-[42px] w-auto mb-10;
+          @apply md:h-[35px] md:mb-0 lg:mr-4 xl:h-[42px];
+
+          &:last-child {
+            @apply mb-0;
+          }
+        }
+      }
+
+      .backed-by__divider {
+        @apply h-[3px] bg-[#383329] m-auto mb-[40px] w-full;
+        @apply sm:mb-[80px] sm:w-[298px];
+        @apply lg:mb-[104px];
+      }
+
+      .backed-by__images-container {
+        @apply grid grid-cols-2 gap-6 justify-items-center mb-[40px];
+        @apply sm:grid-cols-3 sm:gap-8 sm:mb-20;
+        @apply md:grid-cols-4 md:gap-10 md:mb-[60px];
+        @apply lg:grid-cols-5 lg:gap-[40px] lg:mb-[104px];
+
+        .backed-by__image-item {
+          @apply flex flex-col items-center text-center;
+          margin: 0; 
+
+          .backed-by__image-item-img {
+            image-orientation: none;
+            @apply w-[100px] h-[100px] mb-2;
+          }
+
+          .backed-by__image-item-text {
+            @apply font-medium text-base;
+          }
+
+          .backed-by__image-item-subtext {
+            @apply text-[12px] text-[#B0AEA7] mt-2;
+          }
+        }
+      }
+
+      .backed-by__many-text {
+        @apply text-center;
+        @apply mt-6;
+      }
+    }
+  }
+}

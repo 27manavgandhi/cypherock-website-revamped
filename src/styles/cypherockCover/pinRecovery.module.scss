@@ -1,0 +1,47 @@
+@layer components {
+  .cover-pin-recovery__wrapper {
+    @apply bg-[#000] p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cover-pin-recovery__container {
+      @apply cy-section-container leading-normal;
+      @apply flex flex-col items-center gap-[56px];
+
+      .cover-pin-recovery__title {
+        @apply text-cyTextLight text-center text-[20px] font-[700] mb-[16px];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px];
+
+        span {
+          @apply text-gradient-gold;
+        }
+      }
+
+      .cover-pin-recovery__subtitle {
+        @apply text-cyTextPara text-center text-[18px] font-[400];
+        @apply sm:text-[24px];
+
+        span {
+          @apply text-cyTextLight;
+        }
+      }
+
+      .cover-pin-recovery__thumbnail--mobile {
+        @apply w-full;
+        @apply sm:hidden;
+      }
+
+      .cover-pin-recovery__thumbnail--tab {
+        @apply hidden w-full;
+        @apply sm:block;
+        @apply lg:hidden;
+      }
+
+      .cover-pin-recovery__thumbnail--desktop {
+        @apply hidden w-full;
+        @apply lg:block;
+      }
+    }
+  }
+}

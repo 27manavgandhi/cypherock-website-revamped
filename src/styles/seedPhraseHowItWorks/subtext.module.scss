@@ -1,0 +1,33 @@
+@use '../global.scss';
+
+@layer components {
+  .seed-phrase-hiw-subtext__wrapper {
+    @apply bg-cyBackground-dark;
+
+    @apply px-8 py-16;
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+    .seed-phrase-hiw-subtext__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+
+      .seed-phrase-hiw-subtext__text-container {
+        @apply text-center z-10 relative;
+        @apply mb-[60px];
+        @apply md:mb-[104px];
+
+        .seed-phrase-hiw-subtext__title {
+          @apply text-gradient-gold font-bold;
+          @apply text-h2 mb-6;
+        }
+
+        .seed-phrase-hiw-subtext__subtitle {
+          @apply text-h3 text-[#d3d1db];
+        }
+      }
+
+      .seed-phrase-hiw-subtext__image {
+        @apply w-full h-auto max-w-[548px] mx-auto;
+      }
+    }
+  }
+}

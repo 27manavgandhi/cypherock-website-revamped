@@ -1,0 +1,39 @@
+---
+import '@styles/common/buyNow.scss';
+
+export interface Props {
+  background?: string;
+}
+
+const { background } = Astro.props;
+---
+
+<div class="buy-now__wrapper" style={{ background }}>
+  <div class="buy-now__container">
+    <div class="buy-now__content-container">
+      <div class="buy-now__text-container">
+        <h5 class="buy-now__text-title">Buy the best hardware wallet today</h5>
+      </div>
+      <div class="buy-now__action-container">
+        <a
+          class="cy-btn cy-btn-primary"
+          href="https://www.cypherock.com/product/cypherock-x1"
+        >
+          <span>Get Your Cypherock X1</span>
+        </a>
+        <a
+          class="cy-btn cy-btn-secondary"
+          href="https://t.me/cypherock"
+          target="_blank"
+        >
+          <span>Join Community</span>
+        </a>
+      </div>
+    </div>
+    <img
+      class="buy-now__desktop-img"
+      src="/assets/images/home/buy-now-card.webp"
+      alt="Cypherock Card"
+    />
+  </div>
+</div>

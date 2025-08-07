@@ -1,0 +1,74 @@
+---
+import '@styles/oldDesign/app.css';
+import allSeo from '@utils/seo';
+import DefaultLayout from '@layouts/DefaultLayout.astro';
+import NewsletterSubscriptionBox from '@components/Common/NewsletterSubscriptionBox';
+
+export interface Props {
+  frontmatter: {
+    date: string;
+    title: string;
+    heroImage: string;
+    creatorImg: string;
+    creator: string;
+    noSubscriptionBox?: boolean;
+  };
+}
+
+const { frontmatter: meta, url } = Astro.props;
+---
+
+<DefaultLayout seo={allSeo.newsletter(meta, url)} oldSupport={true}>
+  <div class="blog-main">
+    <div class={'blog-heading-root'}></div>
+    <div class="blog__container-div">
+      <h1 class="blog-heading__text">{meta.title}</h1>
+      <div class="blog__meta-details-container">
+        {
+          meta.creatorImg && (
+            <img
+              src={meta.creatorImg}
+              variant="avatar"
+              class="avatar_image"
+              alt={meta.creator}
+            />
+          )
+        }
+        <div class="blog__meta-text-details-container">
+          {
+            meta.creator && meta.creatorLink && (
+              <span class="blog__author-name">
+                <a href={meta.creatorLink} target="_blank">
+                  {meta.creator}
+                </a>
+              </span>
+            )
+          }
+          {
+            meta.creator && !meta.creatorLink && (
+              <span class="blog__author-name">{meta.creator}</span>
+            )
+          }
+          <div class="blog__date-read-container">
+            <span>{meta.date}</span>
+            <span class="bullet"></span>
+            <span>{meta.readTime} min read</span>
+            <span class="bullet"></span>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid"></div>
+      <div>
+        <img class="blog__hero-image" alt={meta.title} src={meta.heroImage} />
+      </div>
+
+      <div class={'blog-content'}>
+        <div>
+          <div class="blog__container">
+            <div class="md-blog"><slot /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DefaultLayout>

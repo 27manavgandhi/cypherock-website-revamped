@@ -1,0 +1,30 @@
+@use '../global.scss';
+
+@layer components {
+    .airgapped__section-wrapper {
+        @apply bg-center bg-cover bg-no-repeat bg-[url(/assets/images/seed-phrase/air-gapped-bg-sm-scr.png)];
+        @apply pt-[64px];
+        @apply md:pt-[156px];
+        @apply lg:bg-[url(/assets/images/seed-phrase/air-gapped-bg-desktop.png)];
+        @apply lg:py-0;
+
+        .airgapped__text-container {
+            @apply bg-[linear-gradient(180deg,rgba(0,0,0,0.00)_0%,#000_48.96%)];
+            @apply lg:bg-[linear-gradient(90deg,rgba(0,0,0,0.00)_0%,#000_92.27%)];
+            @apply text-center p-[32px] pt-[50px];
+            @apply sm:px-[40px] sm:pt-[162px] sm:pb-[80px];
+            @apply lg:py-[162px] lg:px-[156px] lg:text-left lg:ml-[50%];
+
+            .airgapped__title {
+                @apply text-[28px] text-gradient-gold mb-2 font-bold;
+                @apply md:text-[40px];
+                @apply lg:text-[48px];
+            }
+
+            .airgapped__description {
+                @apply text-[20px] text-[#CCC4BE];
+                @apply md:text-[28px];
+            }
+        }
+    }
+}

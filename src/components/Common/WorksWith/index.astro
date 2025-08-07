@@ -1,0 +1,40 @@
+---
+import '@styles/common/worksWith.scss';
+
+const icons = [
+  {
+    image: '/assets/icons/logos/ledger.svg',
+    name: 'Ledger'
+  },
+  {
+    image: '/assets/icons/logos/trezor.svg',
+    name: 'Trezor'
+  },
+  {
+    image: '/assets/icons/logos/trust-wallet.svg',
+    name: 'Trust Wallet'
+  },
+  {
+    image: '/assets/icons/logos/metamask.svg',
+    name: 'MetaMask'
+  }
+];
+---
+
+<section class="works-with__wrapper">
+  <div class="works-with__container">
+    <h4 class="works-with__title">Works like a charm with</h4>
+    <div class="works-with__icons-container">
+      {
+        icons.map(elem => (
+          <img
+            src={elem.image}
+            alt={elem.name}
+            class="works-with__icons-item"
+          />
+        ))
+      }
+    </div>
+    <div class="works-with__title">and others...</div>
+  </div>
+</section>

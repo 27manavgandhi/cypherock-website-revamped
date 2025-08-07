@@ -1,0 +1,49 @@
+@use '../global.scss';
+
+/**
+  * For use in About/hero.astro component.
+  */
+@layer components {
+  .about-hero__wrapper {
+    @apply bg-[#1C1A19];
+    @apply px-8 pt-[94px];
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:pb-[156px] lg:pt-[120px];
+
+    .about-hero__container {
+      @apply cy-section-container overflow-hidden leading-[normal];
+      @apply flex justify-end items-start flex-col text-cyTextLight;
+      @apply lg:flex-row lg:items-center lg:gap-[104px] lg:mt-[122px];     
+
+      .about-hero__title {
+        @apply text-gradient-silver text-center section-heading w-full;
+        @apply mb-4 mt-2;
+        @apply mt-[24px];
+        @apply lg:mt-0 lg:text-left;
+      }
+
+      .about-hero__subtitle {
+        @apply text-[20px] text-center w-full text-cyTextPara mb-[32px];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px] lg:text-left;
+      }
+
+      .about-hero__content-description--desktop {
+        @apply hidden text-cyTextPara text-[20px];
+        @apply lg:block;
+      }
+
+      .about-hero__content-description--mobile {
+        @apply text-cyTextPara text-[16px] text-center mb-12;
+        @apply sm:text-[18px] sm:text-left;
+        @apply lg:hidden;
+      }
+
+      .about-hero__content-img {
+        @apply -mt-[56px] max-w-[485px] mx-auto;
+        @apply sm:-mt-[80px];
+        @apply lg:max-w-[411px] lg:mt-0;
+      }
+    }
+  }
+}

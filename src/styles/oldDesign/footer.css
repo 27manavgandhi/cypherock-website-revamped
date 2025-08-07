@@ -1,0 +1,137 @@
+.page-footer {
+  background: #ffffff;
+  width: 100%;
+}
+
+.black__content__footer {
+  padding-top: 50px;
+}
+
+.footer__contents {
+  background: linear-gradient(176deg, #f7f8f7 70%, #ffffff calc(70% + 2px));
+}
+
+.footer-div {
+  margin-top: 50px;
+}
+
+.share-options {
+  margin-top: 50px;
+  justify-content: space-between;
+  display: flex;
+  width: 65%;
+  margin-bottom: 10px;
+}
+
+.share-button {
+  background: transparent;
+  border: 0;
+  outline: none !important;
+  cursor: pointer;
+}
+
+.copyright-section {
+  margin-top: 45px;
+}
+
+.copyright-div {
+  border-top: 1px solid #d2d2d2;
+  height: 90px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.copyright__info {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 19px;
+  text-align: center;
+
+  color: #37383a;
+}
+
+.footer-list__heading {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.05em;
+  color: #081320;
+}
+
+.footer-list {
+  margin-top: 10px;
+  list-style-type: none;
+  padding-inline-start: 0;
+}
+
+.footer-list__item {
+  margin-top: 10px;
+}
+
+.footer-list__item-label {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 19px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  color: #5a5a5c;
+}
+
+.footer-list__item-label:hover {
+  text-decoration: none;
+}
+
+@media (max-width: 810px) {
+  .footer-div {
+    margin-top: 25px;
+  }
+
+  .share-options {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 450px) {
+  .footer-div {
+    padding: 0px 0px;
+    width: 100%;
+  }
+
+  .footer-div > div > img {
+    padding-left: 10px;
+    width: 200px;
+  }
+
+  .share-options {
+    margin: 30px 0px 10px;
+  }
+
+  .copyright-section {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 0;
+  }
+
+  .black__footer__contents > div > .row {
+    padding: 0px 20px;
+  }
+
+  .black__copyright-div {
+    width: 100%;
+  }
+
+  .black__content__footer {
+    padding: 60px 20px 0px;
+  }
+  .copyright-div {
+    width: 100%;
+  }
+}

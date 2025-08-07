@@ -1,0 +1,192 @@
+---
+import '@styles/common/socialProof.scss';
+
+interface Props {
+  displayDuration?: number;
+}
+
+const { displayDuration = 5000 } = Astro.props;
+
+const x1Templates = [
+  'has purchased a Cypherock X1 cold wallet!',
+  'has chosen Cypherock X1 to secure their NFTs and crypto!',
+  'just bought the safest hardware wallet - Cypherock X1!'
+];
+
+const coverTemplates = [
+  'subscribed to Cypherock Cover for 2 years!',
+  'subscribed to Cypherock Cover (Inheritance plan)!'
+];
+
+const desktopIntervals = [4, 10, 15, 20];
+
+let purchaserData = [];
+try {
+  // Use Astro.site if defined; otherwise, fallback to localhost.
+  const siteUrl = Astro.site || 'https://www.cypherock.com';
+  const apiUrl = new URL('/api/purchasers.json', siteUrl).href;
+  const response = await fetch(apiUrl);
+  purchaserData = await response.json();
+} catch (error) {
+  // console.error('Error fetching purchaser data:', error);
+  purchaserData = [];
+}
+---
+
+<div id="purchase-notification" class="purchase-notification">
+  <div class="image_container">
+    <img
+      id="product-image"
+      src="/assets/images/home/buy-now-card.webp"
+      alt="Cypherock X1"
+    />
+  </div>
+  <div class="text-container">
+    <p class="notification-message"></p>
+  </div>
+</div>
+
+<script
+  define:vars={{
+    displayDuration,
+    x1Templates,
+    coverTemplates,
+    desktopIntervals,
+    purchaserData
+  }}
+>
+  let desktopIntervalIndex = 0;
+  const notificationDiv = document.getElementById('purchase-notification');
+  const messageElement = notificationDiv.querySelector('.notification-message');
+  const productImage = document.getElementById('product-image');
+  const recentPurchasers = purchaserData;
+
+  //(Fisher-Yates)
+  function shuffleArray(array) {
+    const arr = array.slice();
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+  async function getNotificationSequence() {
+    let sequence = sessionStorage.getItem('notificationSequence');
+    let index = sessionStorage.getItem('notificationIndex');
+    let ratioCounter = sessionStorage.getItem('ratioCounter');
+
+    if (!sequence || index === null || ratioCounter === null) {
+      const shuffled = shuffleArray(recentPurchasers);
+      sessionStorage.setItem('notificationSequence', JSON.stringify(shuffled));
+      sessionStorage.setItem('notificationIndex', '0');
+      sessionStorage.setItem('ratioCounter', '0');
+      return { sequence: shuffled, index: 0, ratioCounter: 0 };
+    } else {
+      return {
+        sequence: JSON.parse(sequence),
+        index: parseInt(index, 10),
+        ratioCounter: parseInt(ratioCounter, 10)
+      };
+    }
+  }
+  async function getNextNotification() {
+    const { sequence, index, ratioCounter } = await getNotificationSequence();
+    if (!sequence.length) {
+      return { message: '', productType: 'x1' };
+    }
+    if (index >= sequence.length) {
+      const newSequence = shuffleArray(recentPurchasers);
+      sessionStorage.setItem(
+        'notificationSequence',
+        JSON.stringify(newSequence)
+      );
+      sessionStorage.setItem('notificationIndex', '0');
+      return getNextNotification();
+    }
+
+    const purchaser = sequence[index];
+    let finalMessage = '';
+    let productType = 'x1';
+
+    if (ratioCounter % 6 === 5) {
+      const randomCover =
+        coverTemplates[Math.floor(Math.random() * coverTemplates.length)];
+      finalMessage = `${purchaser.name} from ${purchaser.location} ${randomCover}`;
+      productType = 'cover';
+    } else {
+      const randomX1 =
+        x1Templates[Math.floor(Math.random() * x1Templates.length)];
+      finalMessage = `${purchaser.name} from ${purchaser.location} ${randomX1}`;
+    }
+
+    sessionStorage.setItem('notificationIndex', (index + 1).toString());
+    sessionStorage.setItem('ratioCounter', (ratioCounter + 1).toString());
+
+    return { message: finalMessage, productType };
+  }
+
+  function linkifyProducts(text) {
+    text = text.replace(
+      /(Cypherock X1)([!.,?])?/gi,
+      '<a class="cypherock-link" href="https://www.cypherock.com/product/cypherock-x1" target="_blank" rel="noopener noreferrer" style="text-decoration: underline !important; border-bottom: 1px solid #221b17 !important;">$1</a>$2'
+    );
+    text = text.replace(/(Cypherock Cover)([!.,?])?/gi, (match, p1, p2) => {
+      return (
+        '<a class="cypherock-link cypherock-cover-link" href="https://www.cypherock.com/product/cypherock-cover" target="_blank" rel="noopener noreferrer" style="text-decoration: underline !important; border-bottom: 1px solid #221b17 !important;">' +
+        p1 +
+        '</a>' +
+        (p2 || '')
+      );
+    });
+    return text;
+  }
+
+  // Show a single notification. If no message is produced, skip.
+  async function showNotification() {
+    try {
+      const { message, productType } = await getNextNotification();
+      if (!message) return;
+      messageElement.innerHTML = linkifyProducts(message);
+      setTimeout(() => {
+        const links = messageElement.querySelectorAll('a');
+        links.forEach(link => {
+          link.style.textDecoration = 'underline';
+          link.style.borderBottom = '1px solid #221b17';
+        });
+      }, 10);
+
+      if (productType === 'cover') {
+        productImage.src = '/assets/images/home/cover.png';
+        productImage.alt = 'Cypherock Cover';
+      } else {
+        productImage.src = '/assets/images/home/buy-now-card.webp';
+        productImage.alt = 'Cypherock X1';
+      }
+
+      notificationDiv.classList.add('show');
+      setTimeout(() => {
+        notificationDiv.classList.remove('show');
+      }, displayDuration);
+    } catch (error) {
+      console.error('Error showing notification:', error);
+    }
+  }
+
+  // Schedule notifications recursively. Only start if data exists.
+  function scheduleNotification() {
+    if (recentPurchasers.length === 0) {
+      console.warn(
+        'No purchaser data available. Notifications will not be scheduled.'
+      );
+      return;
+    }
+    showNotification();
+    const delay = desktopIntervals[desktopIntervalIndex] * 1000;
+    desktopIntervalIndex = (desktopIntervalIndex + 1) % desktopIntervals.length;
+    setTimeout(scheduleNotification, delay);
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    scheduleNotification();
+  });
+</script>

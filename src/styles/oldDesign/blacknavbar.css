@@ -1,0 +1,60 @@
+.white_bg {
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 1);
+  margin-top: 0px !important;
+}
+
+.black-navbar__heading {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  color: #101010;
+}
+
+.black-navbar__button {
+  border: 2px solid #e0b36a;
+  box-sizing: border-box;
+  border-radius: 50px;
+  background: transparent;
+  outline: none !important;
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 19px;
+  letter-spacing: 0.05em;
+  color: #101010;
+  padding: 17px 23px 17px 23px;
+  transition: all 0.3s ease;
+}
+
+.black-navbar__button:hover {
+  border: 2px solid #e0b36a;
+  background: #e0b36a;
+  color: #232222;
+}
+
+.black-dropdown {
+  background: #fbfcfd !important;
+}
+
+.black-navbar-list__item-label {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  color: #101010;
+}
+
+.navbar-list-light {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgb(0, 0, 0, 0.6);
+}

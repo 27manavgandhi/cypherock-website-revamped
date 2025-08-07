@@ -1,0 +1,340 @@
+.main-comparison__wrapper {
+  background: #120f0c;
+  padding: 40px 32px;
+}
+
+.main-comparison__title {
+  background: linear-gradient(
+    90deg,
+    #a2adb3 1.67%,
+    #f3f1f2 35.99%,
+    #bcc3c9 66.2%,
+    #dcdfe4 100%
+  );
+  background-clip: text;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main-comparison__content-container--mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-header {
+  border-bottom: 0.5px solid #aaa;
+  background: #11100f;
+  display: flex;
+  gap: 8px;
+  padding: 16px 8px;
+}
+
+.main-comparision__feature-card-header > span:first-child {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 100%;
+}
+
+.main-comparision__feature-card-header > span:last-child {
+  color: #aaa;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li {
+  display: flex;
+  gap: 4px;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li
+  div {
+  background: #171614;
+  border-bottom: 0.5px solid #aaa;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li
+  div:last-child {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li
+  img {
+  height: 10px;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li
+  div:first-child {
+  color: #aaaaaa;
+  flex-grow: 1;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li
+  div:last-child {
+  color: #8b8682;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 8px 10px;
+  width: 90px;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li:first-child
+  div {
+  background: #212121;
+}
+
+.main-comparison__content-container--mobile
+  .main-comparision__feature-card-list
+  li:first-child
+  div:first-child
+  span {
+  background: linear-gradient(
+    90deg,
+    #e9b873 0.19%,
+    #fedd8f 37.17%,
+    #b78d51 100.19%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main-comparison__content-container--desktop {
+  display: none;
+}
+
+.main-comparison__content-container--desktop table {
+  width: 100%;
+}
+
+.main-comparison__content-container--desktop table tr {
+  display: grid;
+  grid-template-columns: 144px repeat(5, 1fr);
+}
+
+.main-comparison__content-container--desktop table tr > * {
+  border: none;
+  padding: 0 4px;
+}
+
+.main-comparison__content-container--desktop table tr td img {
+  height: 16px;
+}
+
+.main-comparison__content-container--desktop table tr:first-child span {
+  align-items: center;
+  display: flex;
+  color: #aaaaaa;
+  font-size: 16px;
+  font-weight: 400;
+  height: 120px;
+  justify-content: center;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr:not(:first-child)
+  > td:not(:first-child)
+  > div {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr:first-child
+  > th:nth-child(2)
+  span {
+  background: linear-gradient(
+    90deg,
+    #e9b873 0.19%,
+    #fedd8f 37.17%,
+    #b78d51 100.19%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main-comparison__content-container--desktop table tr > *:nth-child(1) {
+  background: #11100f;
+}
+
+.main-comparison__content-container--desktop table tr > *:nth-child(2) {
+  background: #212121;
+}
+
+.main-comparison__content-container--desktop table tr > *:nth-child(3) {
+  background: #171614;
+}
+
+.main-comparison__content-container--desktop table tr > *:nth-child(4) {
+  background: #0f0e0d;
+}
+
+.main-comparison__content-container--desktop table tr > *:nth-child(5) {
+  background: #000;
+}
+
+.main-comparison__content-container--desktop table tr > *:nth-child(6) {
+  background: #000;
+}
+
+.main-comparison__content-container--desktop table tr > * > div {
+  padding: 16px 10px;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr:not(:last-child)
+  > *
+  > div {
+  border-bottom: 1px solid #aaa;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr:not(:first-child)
+  > td:first-child
+  > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 10px;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr
+  td:first-child
+  span:first-child {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 125%;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr
+  td:first-child
+  span:last-child {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.main-comparison__content-container--desktop
+  table
+  tr
+  > td:not(:first-child)
+  span {
+  align-items: center;
+  color: #8b8682;
+  display: flex;
+  font-size: 14px;
+  font-weight: 400;
+  justify-content: center;
+  text-align: center;
+}
+
+@media only screen and (min-width: 550px) {
+  .main-comparison__wrapper {
+    padding: 64px 40px;
+  }
+
+  .main-comparison__title {
+    font-size: 50px;
+    margin-bottom: 40px;
+  }
+}
+
+@media only screen and (min-width: 784px) {
+  .main-comparison__content-container--mobile {
+    display: none;
+  }
+
+  .main-comparison__content-container--desktop {
+    display: flex;
+  }
+}
+
+@media only screen and (min-width: 1370px) {
+  .main-comparison__wrapper {
+    padding: 104px 156px;
+  }
+
+  .main-comparison__title {
+    font-size: 60px;
+    margin-bottom: 104px;
+  }
+
+  .main-comparison__content-container--desktop table tr {
+    grid-template-columns: auto repeat(5, 180px);
+  }
+
+  .main-comparison__content-container--desktop table tr > * {
+    padding: 0 10px;
+  }
+
+  .main-comparison__content-container--desktop table tr:first-child span {
+    font-weight: 700;
+    font-size: 20px;
+    height: 160px;
+    line-height: 140%;
+  }
+
+  .main-comparison__content-container--desktop
+    table
+    tr:not(:first-child)
+    > td:first-child
+    > div {
+    align-items: center;
+    flex-direction: row;
+    gap: 16px;
+    padding: 16px 10px;
+  }
+
+  .main-comparison__content-container--desktop table tr > *:nth-child(1) span {
+    font-size: 20px;
+  }
+
+  .main-comparison__content-container--desktop
+    table
+    tr
+    > td:not(:first-child)
+    span {
+    font-size: 16px;
+  }
+}

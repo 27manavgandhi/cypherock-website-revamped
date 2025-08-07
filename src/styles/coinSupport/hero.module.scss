@@ -1,0 +1,44 @@
+@layer components {
+  .coin-support-hero__wrapper {
+    @apply hero-gradient px-6 pt-[112px] pb-10 sm:px-10 sm:pt-[152px] sm:pb-12 lg:px-[156px] lg:pt-[224px] lg:pb-[104px];
+
+    .coin-support-hero__container {
+      @apply w-full h-full;
+
+      .coin-support-hero__body {
+        @apply flex flex-col items-center gap-10 sm:flex-row sm:justify-between lg:gap-[72px];
+
+        .coin-support-hero__typography {
+          @apply w-full text-center sm:text-left sm:basis-3/5 lg:max-w-[665px];
+
+          .coin-support-hero__subheading {
+            @apply section-heading text-gradient-gold mb-4 lg:mb-12;
+          }
+
+          .coin-support-hero__input {
+            @apply relative w-full max-w-[600px] mx-auto sm:mx-0;
+
+            .coin-support-hero__input-box {
+              @apply w-full bg-[#3A3A3A] border border-[#5A5A5A] text-white placeholder-[#999999];
+              @apply px-6 py-4 text-[16px] rounded-[8px] pr-[60px];
+              @apply focus:outline-none focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37];
+            }
+
+            .coin-support-hero__input-btn {
+              @apply absolute right-[12px] top-1/2 -translate-y-1/2 transform;
+              @apply bg-transparent border-none flex items-center justify-center text-[#888] hover:text-white;
+
+              svg {
+                @apply w-[24px] h-[24px]; // Increased icon size
+              }
+            }
+          }
+        }
+
+        .coin-support-hero__icon {
+          @apply max-w-[213px] sm:max-w-[250px] lg:max-w-[386px];
+        }
+      }
+    }
+  }
+}

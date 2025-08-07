@@ -1,0 +1,128 @@
+---
+const links = [
+  {
+    title: 'Product',
+    links: [
+      {
+        link: 'https://www.cypherock.com/product/cypherock-x1#wallet',
+        name: 'Product'
+      },
+      {
+        link: '/security',
+        name: 'Security'
+      },
+      {
+        link: '/how-it-works',
+        name: 'How it works'
+      },
+      {
+        link: '/features',
+        name: 'Features'
+      },
+      {
+        link: '/cysync',
+        name: 'CySync'
+      },
+      {
+        link: '/coin-support',
+        name: 'Coin Support'
+      },
+      {
+        link: '/cobranding',
+        name: 'Partnership'
+      }
+    ]
+  },
+  {
+    title: 'Information',
+    links: [
+      {
+        link: '/cypherock-cover',
+        name: 'Inheritance'
+      },
+
+      {
+        link: '/get-started',
+        name: 'Get Started'
+      },
+      {
+        link: '/faq',
+        name: 'FAQs'
+      },
+      {
+        link: 'https://www.cypherock.com/affiliate',
+        name: 'Affiliate',
+        external: true
+      },
+      {
+        link: '/blogs',
+        name: 'Blogs'
+      },
+      {
+        link: '/newsletters',
+        name: 'Newsletters'
+      },
+      {
+        link: 'https://cypherock.canny.io/',
+        name: 'Roadmap',
+        external: true
+      }
+    ]
+  },
+  {
+    title: 'Company',
+    isFlat: true,
+    links: [
+      {
+        link: '/about',
+        name: 'About us'
+      },
+      {
+        link: 'https://angel.co/company/cypherock-wallet',
+        external: true,
+        name: 'Careers'
+      },
+      {
+        link: '/bug-bounty',
+        name: 'Bug bounty'
+      },
+      {
+        link: '/wallet-backup',
+        name: 'Wallet backup'
+      },
+      {
+        link: '/resellers',
+        name: 'Resellers'
+      },
+      {
+        link: '/portfolio-management',
+        name: 'Portfolio management'
+      }
+    ]
+  }
+];
+---
+
+{
+  links.map(elem => (
+    <div
+      class={`footer-links__item ${
+        elem.isFlat ? 'footer-links__item-flat' : ''
+      }`}
+    >
+      <div class={`footer-links__item-content`}>
+        {elem.links.map(e => {
+          if (e.external) {
+            return (
+              <a href={e.link} target="_blank">
+                {e.name}
+              </a>
+            );
+          }
+
+          return <a href={e.link}>{e.name}</a>;
+        })}
+      </div>
+    </div>
+  ))
+}

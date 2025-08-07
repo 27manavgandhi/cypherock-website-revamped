@@ -1,0 +1,38 @@
+@use '../global.scss';
+
+@layer components {
+  .social-banner__wrapper {
+    background: linear-gradient(103deg, #211C18 0%, #211A16 59.37%, #252219 100%);
+    overflow: hidden;
+    @apply px-[32px];
+    @apply sm:px-[40px];
+    @apply lg:px-[156px];
+  }
+
+  .social-banner__container {
+    @apply flex flex-col gap-[32px] text-center py-[32px] justify-center;
+    @apply md:flex-row md:gap-[64px] md:text-left md:py-[80px] md:items-center;
+    @apply lg:gap-[104px];
+
+    .social-banner__image {
+
+    }
+
+    .social-banner__content-container {
+        .cy-btn-silver {
+          @apply px-[32px] py-[12px] font-[600];
+        }
+
+        .social-banner__text_title {
+            @apply text-[40px] font-bold text-cyTextLight;
+            @apply md:text-[48px];
+        }
+
+        .social-banner__text_description {
+            @apply text-[24px] text-[#8B8682] mb-[40px];
+            @apply md:text-[28px];
+            @apply lg:mb-[48px];
+        }
+    }
+  }
+}

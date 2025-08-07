@@ -1,0 +1,39 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+  alt: string;
+  color: 'green1' | 'green2' | 'purple1' | 'purple2';
+  link?: string;
+}
+
+const { title, image, alt, color, link } = Astro.props;
+---
+
+<section
+  class:list={[
+    'hero-features-subsidiary-card__wrapper',
+    `hero-features-subsidiary-card__wrapper-${color}`
+  ]}
+>
+  {
+    link && (
+      <a
+        href={link}
+        class="hero-features-subsidiary-card__container"
+        target="_blank"
+      >
+        <img class="hero-features-subsidiary-card__img" src={image} alt={alt} />
+        <h5 class="hero-features-subsidiary-card__title">{title}</h5>
+      </a>
+    )
+  }
+  {
+    !link && (
+      <div class="hero-features-subsidiary-card__container">
+        <img class="hero-features-subsidiary-card__img" src={image} alt={alt} />
+        <h5 class="hero-features-subsidiary-card__title">{title}</h5>
+      </div>
+    )
+  }
+</section>

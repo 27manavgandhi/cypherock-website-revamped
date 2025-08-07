@@ -1,0 +1,15 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/cobranding/index.scss';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/Cobranding/Hero.astro';
+import Features from '@components/Cobranding/Features.astro';
+import BecomeAffiliate from '@components/Cobranding/BecomeAffiliate.astro';
+---
+
+<Layout seo={allSeo.cobranding}>
+  <Hero />
+  <Features />
+  <BecomeAffiliate />
+</Layout>

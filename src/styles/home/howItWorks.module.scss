@@ -1,0 +1,176 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/HowItWorks/Heading.astro component.
+  */
+@layer components {
+  .hero-how-it-works-heading__wrapper {
+    @apply bg-cyBackground-dark2;
+    .hero-how-it-works-heading__container {
+      @apply cy-section-container p-8 flex-center flex-col;
+      @apply sm:px-0;
+      @apply md:py-[64px];
+      @apply lg:py-[104px];
+    }
+  }
+
+  .hero-how-it-works-heading__title {
+    @apply text-gradient-silver text-[40px] mr-0 text-center mb-20 font-bold;
+    @apply md:text-[56px] md:mb-16;
+    @apply lg:text-6xl;
+  }
+
+  .hero-how-it-works-heading__cards-wrapper {
+    @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px] gap-[8px];
+    @apply md:flex-row;
+  }
+
+  .hero-how-it-works-heading__end-heading-container {
+    @apply text-cyTextLight text-center pt-4 leading-[1.1];
+    @apply md:pt-28;
+
+    .hero-how-it-works-heading__end-heading {
+      @apply text-[32px] font-bold;
+      @apply sm:text-[60px];
+
+      .text-gradient-gold:last-child {
+        @apply font-bold;
+      }
+    }
+  }
+}
+
+@layer components {
+  .hero-how-it-works-heading-card__container {
+    @apply bg-[#21201C] flex-1 px-6 py-8 rounded-sm;
+    @apply md:px-8 md:py-8;
+  }
+
+  .hero-how-it-works-heading-card__image {
+    @apply mr-0 w-[72px] h-auto mb-6;
+    @apply md:mb-12;
+  }
+
+  .hero-how-it-works-heading-card__text-container {
+  }
+
+  .hero-how-it-works-heading-card__heading-text {
+    @apply text-[20px] font-normal text-[#A6B9AC];
+    @apply md:text-[24px];
+    @apply lg:text-[28px];
+  }
+
+  .hero-how-it-works-heading-card__heading-underline {
+    background: linear-gradient(
+      90deg,
+      #d1555b -0.24%,
+      rgba(209, 85, 91, 0) 101.19%
+    );
+
+    @apply w-[120px] h-[4px];
+  }
+
+  .hero-how-it-works-heading-card__description {
+    color: #a9a39a;
+    @apply mb-8;
+  }
+
+  .hero-how-it-works-heading-card__action-container {
+    @apply flex justify-end;
+  }
+
+  .hero-how-it-works-heading-card__action-btn {
+    @apply underline;
+  }
+
+  .hero-how-it-works-heading__action {
+    @apply flex-center;
+  }
+}
+
+@layer components {
+  .hero-how-it-works-keyframes__wrapper {
+    @apply bg-cyBackground-dark2 text-cyTextLight;
+    /* Outer padding reduced further */
+    @apply px-[24px] py-[80px];
+    @apply sm:px-[32px];
+    @apply lg:px-[120px];
+  }
+
+  .hero-how-it-works-keyframes__container {
+    @apply cy-section-container bg-cyBackground-dark2 text-cyTextLight;
+
+    .hero-how-it-works-keyframes-first-item__container {
+      @apply flex-center flex-col mb-[60px]; 
+      @apply sm:mb-[70px];               
+
+      .hero-how-it-works-keyframes-first-item__img {
+        @apply mb-8 w-[276px] h-auto;
+        @apply sm:mb-20;
+      }
+
+      .hero-how-it-works-keyframes-first-item__title {
+        @apply text-gradient-silver text-[40px] text-center font-bold;
+        @apply sm:text-6xl sm:pb-2;          
+      }
+    }
+
+    .hero-how-it-works-keyframes-item__container {
+      @apply flex-center flex-col mb-[104px];
+      @apply sm:mb-[160px];
+      @apply lg:flex-row;
+
+      .hero-how-it-works-keyframes-item__img {
+        @apply mb-8 w-full h-auto;
+        @apply sm:mb-20;
+        @apply lg:mb-0 lg:mr-40 lg:w-[272px] lg:h-auto;
+      }
+
+      .hero-how-it-works-keyframes-item__content {
+        @apply lg:flex lg:flex-col lg:w-[595px];
+
+        .hero-how-it-works-keyframes-item__title {
+          @apply text-gradient-silver text-[40px] text-center font-bold;
+          @apply sm:text-6xl sm:pb-4;
+          @apply lg:text-left;
+        }
+
+        .hero-how-it-works-keyframes-item__description {
+          @apply text-[#EEE8DB] text-xl text-center;
+          @apply sm:text-[28px];
+          @apply lg:text-left;
+        }
+
+        .hero-how-it-works-keyframes-item__list {
+          @apply text-gradient-silver text-xl;
+          @apply sm:text-4xl;
+          @apply lg:text-left;
+
+          list-style: none;
+
+          li {
+            @apply flex items-center;
+            @apply mb-[25px];
+
+            &:before {
+              display: block;
+              flex-shrink: 0;
+              margin-right: 24px;
+              vertical-align: middle;
+              background: url('/assets/icons/check-list.png') no-repeat left center;
+              background-size: contain;
+              content: '';
+
+              @apply w-[24px] h-[24px];
+              @apply sm:w-[32px] sm:h-[32px];
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .hero-how-it-works-keyframes__action {
+    @apply flex-center w-full;
+  }
+}

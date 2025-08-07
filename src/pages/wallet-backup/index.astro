@@ -1,0 +1,60 @@
+---
+import '@styles/seedPhrase/index.scss';
+import {
+  testimonials1,
+  testimonials2,
+  testimonials3
+} from '@content/testimonials';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/SeedPhrase/Hero.astro';
+import SecurityAudit from '@components/Common/SecurityAudit/index.astro';
+import Testimonial from '@components/Common/Testimonial/index.astro';
+import ResponsiveVideo from '@components/SeedPhrase/ResponsiveVideo.astro';
+import Comparison from '@components/SeedPhrase/Comparison.astro';
+import ComparisonMain from '@components/Common/SeedPhrase/index.astro';
+import Security from '@components/SeedPhrase/Security/index.astro';
+import NotWithUs from '@components/SeedPhrase/NotWithUs/index.astro';
+import HowItWorks from '@components/SeedPhrase/HowItWorks/index.astro';
+import Features from '@components/SeedPhrase/Features/index.astro';
+import SafestWeb3 from '@components/SeedPhrase/SafestWeb3/index.astro';
+import WalletTransactions from '@components/SeedPhrase/WalletTransactions/index.astro';
+import AirGapped from '@components/SeedPhrase/AirGapped/index.astro';
+import WorksWith from '@components/Common/WorksWith/index.astro';
+import BuyNowBackup from '@components/Common/BuyNowBackup/index.astro';
+import InNews from '@components/Common/InNews/index.astro';
+import Banner from '@components/Home/Banner.astro';
+import Comparison from '@components/SeedPhrase/Comparison.astro';
+
+const usecases = [
+  {
+    name: 'Hardware Wallet',
+    link: '/'
+  },
+  {
+    name: 'Portfolio Management',
+    link: '/portfolio-management'
+  }
+];
+---
+
+<Layout usecases={usecases} hideOtherLinks={true}>
+  <Hero />
+  <InNews />
+  <SecurityAudit />
+  <Testimonial id="first-carousel" testimonials={testimonials1} />
+  <ResponsiveVideo />
+  <ComparisonMain />
+  <Comparison />
+  <Security />
+  <NotWithUs />
+  <HowItWorks />
+  <Testimonial id="second-carousel" testimonials={testimonials2} />
+  <AirGapped />
+  <Features />
+  <Testimonial id="third-carousel" testimonials={testimonials3} />
+  <SafestWeb3 />
+  <Comparison />
+  <WalletTransactions />
+  <BuyNowBackup />
+</Layout>

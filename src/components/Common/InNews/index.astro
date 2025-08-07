@@ -1,0 +1,51 @@
+---
+import '@styles/common/inNews.scss';
+
+const icons = [
+  {
+    image: '/assets/icons/logos/coindesk.svg',
+    name: 'CoinDesk',
+    link: 'https://www.coindesk.com/markets/2019/04/01/consensys-picks-latest-blockchain-startups-for-accelerator-program/'
+  },
+  {
+    image: '/assets/icons/logos/entrepreneur.svg',
+    name: 'Entrepreneur',
+    link: 'https://www.entrepreneur.com/en-in/news-and-trends/cypherock-raises-1million-to-build-mpc-based-hardware/440209'
+  },
+  {
+    image: '/assets/icons/logos/decrypt.svg',
+    name: 'Decrypt',
+    link: 'https://decrypt.co/117692/hardware-wallet-startup-cypherock-raises-1m-to-help-users-skip-seed-phrases'
+  },
+  {
+    image: '/assets/icons/logos/yahoo-news.svg',
+    name: 'Yahoo News',
+    link: 'https://www.yahoo.com/now/hardware-wallet-startup-cypherock-raises-195132046.html'
+  },
+  {
+    image: '/assets/icons/logos/bitcoin_white.svg',
+    name: 'Bitcoin News',
+    link: 'https://bitcoin.org/en/wallets/hardware/?platform=hardware&step=5'
+  }
+];
+---
+
+<section class="in-news-by__wrapper">
+  <div class="in-news-by__container">
+    <h4 class="in-news-by__title">Cypherock in the news</h4>
+    <div class="in-news-by__icons-container">
+      {
+        icons.map(elem => (
+          <a
+            class="in-news-by__icons-item"
+            href={elem.link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src={elem.image} alt={elem.name} />
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

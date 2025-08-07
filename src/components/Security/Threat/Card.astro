@@ -1,0 +1,79 @@
+---
+export interface Props {
+  title: string;
+  titleIcon: string;
+  titleIconAlt: string;
+  icon: string;
+  alt: string;
+  mainDescription?: string;
+  mainDescriptionList?: string;
+  subDescription1: string;
+  subDescription2: string;
+  alternate: boolean;
+}
+
+const {
+  title,
+  titleIcon,
+  titleIconAlt,
+  icon,
+  alt,
+  mainDescription,
+  mainDescriptionList,
+  subDescription1,
+  subDescription2,
+  alternate
+} = Astro.props;
+---
+
+<section
+  class:list={[
+    'security-threat-card__wrapper',
+    { 'security-threat-card__wrapper-alternate': alternate }
+  ]}
+>
+  <div class="security-threat-card__container">
+    <div class="security-threat-card__heading-container">
+      <img
+        class="security-threat-card__heading-icon"
+        src={titleIcon}
+        alt={titleIconAlt}
+      />
+      <h3 class="security-threat-card__heading">{title}</h3>
+    </div>
+
+    <div class="security-threat-card__image-container">
+      <img src={icon} alt={alt} class="security-threat-card__image" />
+      {
+        mainDescription && (
+          <p class="security-threat-card__image-description">
+            {mainDescription}
+          </p>
+        )
+      }
+      {
+        mainDescriptionList && (
+          <div class="security-threat-card__image-description-list">
+            {mainDescriptionList.map(elem => (
+              <div class="security-threat-card__image-description-list-item">
+                <img
+                  class="security-threat-card__image-description-list-icon"
+                  src={elem.icon}
+                  alt={elem.alt}
+                />
+                <p class="security-threat-card__image-description-list-text">
+                  {elem.title}
+                </p>
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </div>
+
+    <div class="security-threat-card__description">
+      <p>{subDescription1}</p>
+      {subDescription2 && <p>{subDescription2}</p>}
+    </div>
+  </div>
+</section>

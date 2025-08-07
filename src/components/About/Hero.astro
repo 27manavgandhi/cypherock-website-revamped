@@ -1,0 +1,79 @@
+---
+---
+
+<section class="about-hero__wrapper">
+  <div class="about-hero__container">
+    <div>
+      <h1 class="about-hero__title">Enabling you to become your own Bank</h1>
+      <h2 class="about-hero__subtitle">
+        Personal data will be personal wealth.
+      </h2>
+      <p class="about-hero__content-description--desktop">
+        The current issues with key management pose massive barriers to the
+        adoption of decentralized technologies. We believe digital assets will
+        have exponentially more value in the future and that will just not be
+        limited to Cryptocurrency. Our mission is to empower the people to be
+        self-sovereign and to have the same peace of mind and control with their
+        crypto and personal data that they have with their savings in the bank
+        vaults.
+      </p>
+      <div class="about-hero__content-text-container">
+        <p class="about-hero__content-description--mobile">
+          The current issues with key management pose massive barriers to the
+          adoption of decentralized technologies. We believe digital assets will
+          have exponentially more value in the future and that will just not be
+          limited to Cryptocurrency. Our mission is to empower the people to be
+          self-sovereign and to have the same peace of mind and control with
+          their crypto and personal data that they have with their savings in
+          the bank vaults.
+        </p>
+      </div>
+    </div>
+    <img
+      class="about-hero__content-img"
+      src="/assets/images/about/wallet-new-desktop.webp"
+      alt="X1 Vault"
+    />
+  </div>
+</section>
+
+<style>
+  .about-hero__content-description--mobile {
+    display: none;
+  }
+
+  .about-hero__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .about-hero__content-img {
+    max-width: 50%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  @media (max-width: 768px) {
+    .about-hero__container {
+      flex-direction: column-reverse;
+      text-align: center;
+    }
+
+    /* Swap copies */
+    .about-hero__content-description--desktop {
+      display: none;
+    }
+    .about-hero__content-description--mobile {
+      display: block;
+    }
+
+    .about-hero__content-img {
+      width: 100%;
+      max-width: 100%;
+      margin: 1rem 0;
+      object-fit: contain;
+    }
+  }
+</style>

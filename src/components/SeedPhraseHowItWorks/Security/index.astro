@@ -1,0 +1,58 @@
+---
+import Card from './Card.astro';
+---
+
+<section class="seed-phrase-hiw-security__wrapper">
+  <div class="seed-phrase-hiw-security__container">
+    <h2 class="seed-phrase-hiw-security__title">
+      Be it Software or Hardware Wallets, most aren't secure enough for your
+      Crypto.
+    </h2>
+
+    <div class="seed-phrase-hiw-security__cards-container">
+      <Card
+        icon="/assets/images/how-it-works/software-wallets.png"
+        alt="Software Wallets"
+        title="Software Wallets"
+        description="Your keys are stored on an internet-connected device that are open to remote attacks."
+        link={{
+          icon: '/assets/icons/logos/cnbc.svg',
+          alt: 'CNBC News',
+          title: 'Solana attack targets thousands of wallets',
+          link: 'https://www.cnbc.com/2022/08/03/hackers-attack-solana-crypto-stealing-millions.html'
+        }}
+      />
+
+      <Card
+        icon="/assets/images/how-it-works/hardware-wallets.png"
+        alt="Hardware Wallets"
+        title="Hardware Wallets"
+        description="Your keys are stored on an offline device but are still open to physical attacks"
+        link={{
+          icon: '/assets/icons/logos/coin-telegraph.jpg',
+          alt: 'Coin Telegraph',
+          title:
+            '<strong>Trezor</strong> Wallets Can Be Hacked, Kraken Reveals',
+          link: 'https://cointelegraph.com/news/trezor-wallets-can-be-hacked-kraken-reveals'
+        }}
+      />
+    </div>
+
+    <div class="seed-phrase-hiw-security__more-container">
+      <div class="seed-phrase-hiw-security__more-title-container">
+        <img
+          class="seed-phrase-hiw-security__more-title-icon"
+          src="/assets/icons/eye.svg"
+          alt="Eye"
+        />
+        <h5 class="seed-phrase-hiw-security__more-title">
+          And all of them, expose your Crypto on a piece of paper!
+        </h5>
+      </div>
+      <p class="seed-phrase-hiw-security__more-description">
+        Through seed phrases or wallet backups, your keys are exposed to loss or
+        theft even if your wallet is secure.
+      </p>
+    </div>
+  </div>
+</section>

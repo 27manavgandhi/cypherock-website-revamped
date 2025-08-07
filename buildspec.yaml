@@ -1,0 +1,24 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - apt-get install gcc make -y
+  build:
+    commands:
+      - npm install -g yarn
+      - yarn install
+      - yarn build
+      - rm -rf node_modules
+      - yarn install --production
+artifacts:
+  files:
+    - 'dist/**/*'
+    - 'node_modules/**/*'
+    - 'package.json'
+    - 'server.js'
+    - 'redirects.js'
+    - 'tempRedirects.js'
+    - 'underscoreRedirects.js'

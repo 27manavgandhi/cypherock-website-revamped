@@ -1,0 +1,40 @@
+@use '../global.scss';
+
+/**
+  * For use in Features/Hero.astro component.
+  */
+@layer components {
+  .features-hero__wrapper {
+    @apply bg-[#111111] px-8 py-[94px] pt-[130px] relative overflow-hidden min-h-[600px];
+    @apply sm:px-10 sm:pt-[210px];
+    @apply lg:px-[156px] lg:pb-[104px] lg:pt-[192px];
+
+    .features-hero__container {
+      @apply cy-section-container relative z-[1] max-w-[1200px] leading-[normal];
+      @apply lg:flex lg:gap-[18px];
+
+      .features-hero__text-container {
+        @apply flex-center flex-col;
+      }
+
+      .features-hero__title {
+        @apply text-cyTextLight text-center section-heading;
+        @apply lg:mb-[24px] lg:text-left;
+      }
+
+      .features-hero__subtitle {
+        @apply text-[#8B8682] text-center font-normal text-[18px];
+        @apply sm:text-[24px] sm:mb-[58px];
+        @apply lg:text-left;
+      }
+    }
+
+    .features-hero__image {
+      @apply w-[374px] object-contain mx-auto scale-[1.5] mt-[-20%] translate-y-[40%];
+      @apply sm:translate-y-0 sm:mt-0 sm:max-w-[622px];
+      @apply md:my-[5%];
+      @apply lg:m-[unset] lg:translate-x-[15%] lg:translate-y-[-12%];
+      @apply xl:w-[unset] xl:max-w-[500px] xl:max-h-[500px] xl:static xl:translate-x-0 xl:scale-[1.25] xl:translate-y-[-8%];
+    }
+  }
+}

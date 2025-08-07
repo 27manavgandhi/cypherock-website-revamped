@@ -1,0 +1,19 @@
+---
+import '@styles/cySync/index.scss';
+import allSeo from '@utils/seo';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/CySync/Hero.astro';
+import CoinSupported from '@components/CySync/CoinSupported.astro';
+import MultipleWallets from '@components/CySync/MultipleWallets.astro';
+import Features from '@components/CySync/Features.astro';
+import BuyNow from '@components/Common/BuyNow/index.astro';
+---
+
+<Layout seo={allSeo.cySync}>
+  <Hero />
+  <CoinSupported />
+  <MultipleWallets />
+  <Features />
+  <BuyNow background="#120E0A" />
+</Layout>

@@ -1,0 +1,147 @@
+@use '../global.scss';
+
+@layer components {
+  .seed-phrase-not-with-us-heading__wrapper {
+    @apply bg-[#231E1A];
+    .seed-phrase-not-with-us-heading__container {
+      @apply cy-section-container pt-8 flex-center flex-col py-0 pt-[64px];
+      @apply md:pt-[104px];
+    }
+  }
+
+  .seed-phrase-not-with-us-heading__title {
+    @apply text-gradient-gold text-[40px] m-0 text-center font-bold;
+    @apply md:text-[60px];
+  }
+
+  // .seed-phrase-not-with-us-heading__cards-wrapper {
+  //   @apply flex flex-col justify-between items-stretch text-cyTextLight mb-[72px];
+  //   @apply lg:flex-row;
+  // }
+
+  // .seed-phrase-not-with-us-heading__end-heading {
+  //   @apply text-cyTextLight text-[33px] text-center pt-4 font-bold;
+  //   @apply md:text-6xl md:pt-28;
+  // }
+}
+
+@layer components {
+  .seed-phrase-not-with-us-heading-card__container {
+    @apply bg-[#21201C] flex-1 px-6 py-8 rounded-sm mb-2;
+    @apply md:px-8 md:py-8;
+    @apply lg:mr-2;
+    &:last-child {
+      @apply mr-0;
+    }
+  }
+
+  .seed-phrase-not-with-us-heading-card__image {
+    @apply mr-0 w-[72px] h-auto mb-6;
+    @apply md:mb-12;
+  }
+
+  .seed-phrase-not-with-us-heading-card__text-container {
+  }
+
+  .seed-phrase-not-with-us-heading-card__heading-text {
+    @apply text-[20px] font-normal text-[#A6B9AC];
+    @apply md:text-[24px];
+    @apply lg:text-[28px];
+  }
+
+  .seed-phrase-not-with-us-heading-card__heading-underline {
+    background: linear-gradient(
+      90deg,
+      #d1555b -0.24%,
+      rgba(209, 85, 91, 0) 101.19%
+    );
+
+    @apply w-[120px] h-[4px];
+  }
+
+  .seed-phrase-not-with-us-heading-card__description {
+    color: #a9a39a;
+    @apply mb-8;
+  }
+
+  .seed-phrase-not-with-us-heading-card__action-container {
+    @apply flex justify-end;
+  }
+
+  .seed-phrase-not-with-us-heading-card__action-btn {
+    @apply underline;
+  }
+
+  .seed-phrase-not-with-us-heading__action {
+    @apply flex-center;
+  }
+}
+
+@layer components {
+  .seed-phrase-not-with-us-keyframes__wrapper {
+    @apply bg-[#231E1A] text-cyTextLight;
+    @apply px-[32px] py-[64px];
+    @apply md:px-[40px] md:py-[104px];
+    @apply lg:px-[156px];
+  }
+
+  .seed-phrase-not-with-us-keyframes__container {
+    @apply cy-section-container bg-[#231E1A] text-cyTextLight;
+
+    .seed-phrase-not-with-us-keyframes-first-item__container {
+      @apply flex-center flex-col lg:flex-row mb-[36px];
+      @apply sm:mb-[160px];
+
+      .seed-phrase-not-with-us-keyframes-first-item__img {
+        @apply mb-8 w-full h-auto;
+        @apply sm:mb-20;
+        @apply lg:w-[272px] lg:h-auto;
+      }
+
+      .seed-phrase-not-with-us-keyframes-first-item__title {
+        @apply text-gradient-silver text-[40px] text-center font-bold;
+        @apply sm:text-6xl sm:pb-4;
+      }
+    }
+
+    .seed-phrase-not-with-us-keyframes-item__container {
+      @apply flex-center flex-col lg:flex-row mb-[104px] last:mb-0;
+      @apply sm:mb-[64px] sm:last:mb-0;
+      @apply lg:flex-row;
+      // @apply outline outline-offset-2 outline-1;
+
+      .seed-phrase-not-with-us-keyframes-item__img {
+        @apply mb-8 w-full h-auto;
+        @apply sm:mb-20;
+        @apply lg:mb-0 lg:w-[500px] lg:h-auto;
+        // @apply outline outline-offset-2 outline-1;
+      }
+      // .seed-phrase-not-with-us-keyframes-item__img:nth-child(2n+1) {
+      //   @apply lg:mb-0 lg:w-[700px] lg:h-auto;
+      // }
+
+      .seed-phrase-not-with-us-keyframes-item__content {
+        @apply lg:flex lg:flex-col lg:w-[500px];
+        // @apply outline outline-offset-2 outline-1;
+
+        .seed-phrase-not-with-us-keyframes-item__title {
+          @apply text-gradient-silver text-[40px] text-center font-bold;
+          @apply sm:text-6xl sm:pb-4;
+          @apply lg:text-left;
+        }
+
+        .seed-phrase-not-with-us-keyframes-item__description {
+          @apply text-[#EEE8DB] text-[28px] text-center;
+          @apply lg:text-left sm:text-[46px] sm:leading-[60px];
+        }
+      }
+    }
+    .seed-phrase-not-with-us-keyframes-item__container_reverse {
+      @apply lg:flex-row-reverse;
+    }
+  }
+
+  .seed-phrase-not-with-us-keyframes__action {
+    @apply flex-center w-full;
+  }
+}

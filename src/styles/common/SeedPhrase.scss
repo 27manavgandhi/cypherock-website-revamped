@@ -1,0 +1,195 @@
+// Import global styles
+@use '../global.scss';
+
+.comparisonn-banner__wrapper {
+  background: #000000;
+  min-height: 400px;
+  padding: 32px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  // Tablet breakpoint
+  @media (min-width: 768px) {
+    padding: 48px 32px;
+    min-height: 450px;
+  }
+  
+  // Desktop breakpoint
+  @media (min-width: 1024px) {
+    padding: 80px 60px;
+    min-height: 500px;
+  }
+  
+  @media (min-width: 1280px) {
+    padding: 100px 80px;
+  }
+}
+
+.comparisonn-banner__container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  
+  // Tablet
+  @media (min-width: 768px) {
+    gap: 48px;
+    max-width: 900px;
+  }
+  
+  // Desktop
+  @media (min-width: 1024px) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    max-width: 1200px;
+  }
+  
+  @media (min-width: 1280px) {
+    gap: 120px;
+    max-width: 1400px;
+  }
+}
+
+.comparisonn-banner__img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  
+  // Desktop - align image to left
+  @media (min-width: 1024px) {
+    flex: 1;
+    justify-content: flex-start;
+    max-width: 500px;
+  }
+  
+  @media (min-width: 1280px) {
+    max-width: 600px;
+  }
+}
+
+.comparionn-banner__img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-width: 280px;
+  
+  // Tablet
+  @media (min-width: 768px) {
+    max-width: 350px;
+  }
+  
+  // Desktop
+  @media (min-width: 1024px) {
+    max-width: 420px;
+  }
+  
+  @media (min-width: 1280px) {
+    max-width: 500px;
+  }
+}
+
+.comparisonn-banner__content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  
+  // Tablet
+  @media (min-width: 768px) {
+    max-width: 600px;
+  }
+  
+  // Desktop - align content to left (as shown in wireframe)
+  @media (min-width: 1024px) {
+    flex: 1;
+    align-items: flex-start;
+    text-align: left;
+    max-width: 600px;
+  }
+}
+
+.comparisonn-banner__title {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 32px;
+  
+  // Tablet
+  @media (min-width: 768px) {
+    font-size: 32px;
+    margin-bottom: 40px;
+    line-height: 1.25;
+  }
+  
+  // Desktop
+  @media (min-width: 1024px) {
+    font-size: 40px;
+    margin-bottom: 48px;
+    line-height: 1.2;
+  }
+  
+  @media (min-width: 1280px) {
+    font-size: 48px;
+    line-height: 1.15;
+  }
+}
+
+.comparionn-banner__cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #D4AF37;
+  background: transparent;
+  color: #D4AF37;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  
+  &:hover {
+    background: #D4AF37;
+    color: #000000;
+    transform: translateY(-2px);
+  }
+  
+  // Tablet
+  @media (min-width: 768px) {
+    padding: 18px 40px;
+    font-size: 18px;
+  }
+  
+  // Desktop
+  @media (min-width: 1024px) {
+    padding: 20px 48px;
+    font-size: 18px;
+  }
+  
+  span {
+    color: inherit;
+    font-weight: inherit;
+  }
+  
+  // Override existing button styles
+  &.cy-btn,
+  &.cy-btn-secondary {
+    border: 2px solid #D4AF37 !important;
+    background: transparent !important;
+    color: #D4AF37 !important;
+    
+    &:hover {
+      background: #D4AF37 !important;
+      color: #000000 !important;
+    }
+  }
+}

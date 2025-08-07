@@ -1,0 +1,83 @@
+@use '../global.scss';
+
+@layer components {
+  .portfolio-mng-open-source__wrapper {
+    background: linear-gradient(
+      102.78deg,
+      #211c18 0%,
+      #211a16 59.38%,
+      #252219 100%
+    );
+    @apply p-[32px] gap-[40px];
+    @apply sm:py-[48px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .portfolio-mng-open-source__content {
+      @apply flex flex-col flex-center gap-[40px] items-stretch leading-[normal];
+
+      @apply sm:max-w-[625px];
+      @apply lg:flex-row lg:justify-between;
+      @apply lg:max-w-[1200px] lg:mx-[auto];
+
+      .portfolio-mng-open-source__opener {
+        @apply flex flex-col;
+        @apply gap-[40px];
+        @apply lg:max-w-[662px];
+
+        .portfolio-mng-open-source__opener_title {
+          @apply text-gradient-silver text-[26px] font-bold text-center;
+          @apply sm:text-left sm:text-[40px];
+          @apply lg:text-[50px];
+        }
+
+        .portfolio-mng-open-source__opener_desc {
+          @apply relative;
+          @apply text-[18px] text-[#8B8682] py-[8px] pl-[24px];
+          @apply sm:text-[24px];
+          @apply xl:w-max;
+
+          &::before {
+            content: '';
+            @apply w-[5px] h-full;
+            @apply absolute left-0 top-0;
+            background: linear-gradient(
+              180deg,
+              #e9b873 0%,
+              #fedd8f 36.98%,
+              #b78d51 100%
+            );
+          }
+        }
+
+        .portfolio-mng-open-source__action_btn {
+          @apply self-start;
+          @apply hidden;
+          @apply lg:inline;
+        }
+      }
+
+      .portfolio-mng-open-source__assets {
+        @apply flex flex-col flex-1 gap-[48px];
+        @apply sm:flex-row sm:justify-between;
+        @apply lg:flex-col lg:gap-[120px] lg:flex-initial;
+
+        .portfolio-mng-open-source__asset {
+          @apply flex flex-col gap-[8px];
+
+          .portfolio-mng-open-source__asset_count {
+            @apply text-gradient-gold text-[60px] font-[700] leading-[1];
+          }
+          .portfolio-mng-open-source__asset_name {
+            @apply text-[18px] text-[#8B8682];
+            @apply sm:text-[24px];
+          }
+        }
+      }
+      .portfolio-mng-open-source__action_btn {
+        @apply self-center;
+        @apply lg:hidden;
+        @apply sm:self-start;
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/CySync/index.astro component.
+  */
+@layer components {
+  .download-cysync__wrapper {
+    background: linear-gradient(103deg, #211C18 0%, #211A16 59.37%, #252219 100%);
+
+    .download-cysync__container {
+      @apply flex flex-col flex-center;
+      @apply px-[32px] py-[64px] gap-[16px];
+      @apply sm:px-[40px] sm:py-[104px] sm:gap-[64px];
+      @apply xl:px-[156px];
+
+      .download-cysync__title {
+        @apply text-gradient-silver;
+        @apply text-[48px] font-bold text-center;
+      }
+      .download-cysync__content {
+        @apply flex flex-col flex-center gap-[64px];
+
+        .download-cysync__image {
+          box-shadow: 0px 0px 15px #0005;
+          @apply rounded-md overflow-hidden;
+          @apply max-w-[800px];
+        }
+
+        /* New store-links container */
+        .download-cysync__store-links {
+          @apply flex flex-row justify-center items-center gap-[24px];
+          
+          .download-cysync__store-badge {
+            /* You can tweak these to fit your design */
+            @apply h-[50px] w-auto;
+          }
+        }
+      }
+    }
+  }
+}

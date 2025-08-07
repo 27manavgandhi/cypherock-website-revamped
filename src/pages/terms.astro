@@ -1,0 +1,12 @@
+---
+// Old Design, need to be replaced
+import allSeo from '@utils/seo';
+import '@styles/oldDesign/app.css';
+import Layout from '@layouts/DefaultLayout.astro';
+
+import Terms from '@components/Terms';
+---
+
+<Layout seo={allSeo.termsOfService} oldSupport={true}>
+  <Terms />
+</Layout>

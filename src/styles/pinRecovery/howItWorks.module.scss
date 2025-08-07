@@ -1,0 +1,136 @@
+@layer components {
+  .pin-recovery-hiw__wrapper {
+    @apply bg-[linear-gradient(90deg,#211C18_0%,#1B1714_100%)] py-[40px] px-[32px];
+    @apply sm:py-[64px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .pin-recovery-hiw__container {
+      @apply cy-section-container leading-[normal];
+
+      .pin-recovery-hiw__title {
+        @apply text-gradient-gold text-center text-[20px] font-[700] pb-[16px] mb-[32px];
+        @apply sm:text-[34px] sm:mb-[40px];
+        @apply lg:text-left lg:text-[40px] lg:border-b-2 border-solid border-b-[#2C2520];
+      }
+
+      .cy-btn {
+        @apply block w-full;
+        @apply sm:w-fit sm:mx-auto;
+        @apply mt-[40px] sm:mt-[64px] lg:mt-[80px];
+      }
+    }
+  }
+
+  .pin-recovery-hiw__steps-container {
+    @apply flex flex-col gap-[24px] mb-[80px];
+    @apply sm:hidden;
+
+    .pin-recovery-hiw__step {
+      @apply flex flex-col gap-[24px] items-center;
+
+      .pin-recovery-hiw__step-thumbnail {
+        @apply w-[260px] h-[455px];
+      }
+
+      .pin-recovery-hiw__step-content-container {
+        @apply flex flex-col gap-[16px] items-center;
+
+        .pin-recovery-hiw__step-index {
+          @apply w-[40px] h-[40px] flex items-center justify-center;
+          @apply bg-[#33312D] rounded-full text-cyTextLight text-[20px] font-[400];
+        }
+
+        .pin-recovery-hiw__step-text-container {
+          @apply flex flex-col gap-[16px] pb-[8px] border-b border-solid border-b-[#2C2520] text-center;
+
+          .pin-recovery-hiw__step-title {
+            @apply text-cyTextLight text-[16px] font-[400];
+          }
+
+          .pin-recovery-hiw__step-desc {
+            @apply text-cyTextPara text-[14px] font-[400];
+          }
+        }
+      }
+    }
+  }
+
+  .pin-recovery-hiw__steps-container--sm {
+    @apply hidden gap-[40px];
+    @apply sm:flex;
+    @apply lg:hidden;
+
+    .pin-recovery-hiw__steps {
+      @apply flex flex-col gap-[24px];
+
+      .pin-recovery-hiw__step {
+        @apply flex flex-row items-center gap-[32px];
+
+        .pin-recovery-hiw__step-index {
+          @apply min-w-[40px] h-[40px] relative flex items-center justify-center transition-transform;
+          @apply bg-[#33312D] rounded-full text-cyTextLight text-[20px] font-[400];
+
+          .pin-recovery-hiw__active-step-border {
+            @apply absolute top-0 right-0;
+          }
+        }
+
+        .pin-recovery-hiw__step-text-container {
+          @apply flex flex-col pb-[8px] text-left border-b border-solid border-b-[#2C2520];
+
+          .pin-recovery-hiw__step-title-bar {
+            @apply flex items-center justify-between;
+            @apply text-cyTextPara text-[16px] font-[400] transition-colors;
+          }
+
+          .pin-recovery-hiw__step-desc {
+            @apply text-cyTextLight text-[16px] font-[400] overflow-hidden;
+          }
+        }
+      }
+    }
+
+    .pin-recovery-hiw__step-thumbnail {
+      @apply w-[260px] h-[422px] shrink-0;
+    }
+  }
+
+  .pin-recovery-hiw__steps-container--lg {
+    @apply hidden items-center gap-[104px] mb-[80px];
+    @apply lg:flex;
+
+    .pin-recovery-hiw__steps {
+      @apply flex flex-col gap-[32px];
+
+      .pin-recovery-hiw__step {
+        @apply flex items-center gap-[32px];
+
+        .pin-recovery-hiw__step-index {
+          @apply min-w-[40px] h-[40px] relative flex items-center justify-center transition-transform;
+          @apply bg-[#33312D] rounded-full text-cyTextLight text-[20px] font-[400];
+
+          .pin-recovery-hiw__active-step-border {
+            @apply absolute top-0 right-0;
+          }
+        }
+
+        .pin-recovery-hiw__step-text-container {
+          @apply flex flex-col pb-[8px] text-left border-b border-solid border-b-[#2C2520];
+
+          .pin-recovery-hiw__step-title-bar {
+            @apply flex items-center justify-between;
+            @apply text-cyTextPara text-[20px] font-[400] transition-colors;
+          }
+
+          .pin-recovery-hiw__step-desc {
+            @apply text-cyTextLight text-[16px] font-[400] overflow-hidden;
+          }
+        }
+      }
+    }
+
+    .pin-recovery-hiw__step-thumbnail {
+      @apply w-[350px] h-[421px] shrink-0;
+    }
+  }
+}

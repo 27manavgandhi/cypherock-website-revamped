@@ -1,0 +1,19 @@
+---
+import '@styles/oldDesign/app.css'; // Consider replacing this with the new design
+import allSeo from '@utils/seo';
+import Layout from '@layouts/DefaultLayout.astro';
+import Blogs from '@components/Blogs';
+
+// Fetching all markdown (or MDX) files in the current directory
+const posts = (await Astro.glob('./*.md?(x)'))
+  .map(elem => ({
+    frontmatter: elem.frontmatter,
+    url: elem.url
+  }))
+  .filter(post => !post.frontmatter.hideListing) // Filter out hidden posts here
+  .sort((a, b) => new Date(b.frontmatter.date) - new Date(a.frontmatter.date)); // Sort descending
+---
+
+<Layout seo={allSeo.blogHome}>
+  <Blogs client:load posts={posts} />
+</Layout>

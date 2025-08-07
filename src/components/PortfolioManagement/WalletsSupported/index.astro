@@ -1,0 +1,50 @@
+---
+const icons = [
+  {
+    image: '/assets/images/portfolio-management/ledger.svg',
+    name: 'Ledger'
+  },
+  {
+    image: '/assets/images/portfolio-management/metamask.svg',
+    name: 'MetaMask'
+  },
+  {
+    image: '/assets/images/portfolio-management/trezor.svg',
+    name: 'Trezor'
+  },
+  {
+    image: '/assets/images/portfolio-management/trust.svg',
+    name: 'Trust Wallet'
+  }
+];
+---
+
+<section class="portfolio-mng-wallets-supported__wrapper">
+  <div class="portfolio-mng-wallets-supported__container">
+    <div class="portfolio-mng-wallets-supported__icons">
+      {
+        icons.map(elem => (
+          <img
+            src={elem.image}
+            alt={elem.name}
+            class="portfolio-mng-wallets-supported__icon"
+          />
+        ))
+      }
+    </div>
+    <div>
+      <h3 class="portfolio-mng-wallets-supported__title">
+        Supports every BIP39 compatible wallet
+      </h3>
+      <div class="portfolio-mng-wallets-supported__subtitle">
+        From Ledger & Trezor to Metamask and Trust wallet
+      </div>
+    </div>
+    <button
+      class="cy-btn cy-btn-secondary portfolio-mng-wallets-supported__action_btn"
+      onclick="openVideoPopup('https:\/\/www.youtube.com/embed/JuSkEkaB5WI');"
+    >
+      <span>Watch Demo</span>
+    </button>
+  </div>
+</section>

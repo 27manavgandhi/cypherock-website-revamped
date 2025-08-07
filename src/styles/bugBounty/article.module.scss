@@ -1,0 +1,38 @@
+@layer components {
+  .bug-bounty-article__wrapper {
+    @apply py-[104px] px-[32px] hero-gradient;
+
+    .bug-bounty-article__container {
+      @apply cy-section-container;
+
+      .bug-bounty-article__body {
+        @apply text-[#fff];
+
+        .bug-bounty-article__heading {
+          @apply text-[40px] font-bold mt-[40px];
+          @apply sm:text-[48px];
+        }
+
+        .bug-bounty-article__ordered-list {
+          @apply text-[20px] mt-[40px] list-decimal;
+          @apply ml-[32px] sm:text-[24px];
+
+          .bug-bounty-article__ordered-list-item {
+          }
+        }
+        .bug-bounty-article__unordered-list {
+          @apply text-[20px] mt-[40px] list-disc;
+          @apply ml-[32px];
+          @apply sm:text-[24px];
+
+          .bug-bounty-article__unordered-list-item {
+          }
+        }
+        .bug-bounty-article__paragraph {
+          @apply text-[20px] mt-[40px];
+          @apply sm:text-[24px];
+        }
+      }
+    }
+  }
+}

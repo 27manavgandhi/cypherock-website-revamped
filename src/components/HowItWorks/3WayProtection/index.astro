@@ -1,0 +1,43 @@
+---
+import Card from './Card.astro';
+---
+
+<section class="hiw-three-wp__wrapper">
+  <div class="hiw-three-wp__container">
+    <h2 class="hiw-three-wp__title">Cypherock X1 protects you in 3 ways</h2>
+
+    <div class="hiw-three-wp__cards-container">
+      <Card
+        image="/assets/images/how-it-works/decentralized.webp"
+        title="Decentralized keys"
+        alt="Decentralized"
+        description="Cypherock X1 splits your keys into 5 Cryptographic parts, such that you need any 2 but at least 2 parts to make a transaction."
+      />
+      <Card
+        image="/assets/images/how-it-works/multi-hardware.webp"
+        title="Multi hardware"
+        alt="Multi hardware"
+        description="The 5 parts are stored on 5 tamper-proof hardware that can be further protected by a PIN. Hardware that is used in the banking industry for making your credit cards. We as a company never have control over these 5 parts."
+      />
+      <Card
+        image="/assets/images/how-it-works/distributed.webp"
+        title="Distributed locations"
+        alt="Distributed"
+        description="Each of the 5 hardware can be stored in different locations by you. That makes it nearly impossible for a thief or natural disaster to cause you to lose more than one hardware at a time."
+      />
+    </div>
+
+    <div class="hiw-three-wp__action-container">
+      <p class="hiw-three-wp__action-text">
+        Check out our Security page for an in-depth explanation of our security
+        model.
+      </p>
+      <a
+        class="cy-btn cy-btn-secondary hiw-three-wp__action-btn"
+        href="/security"
+      >
+        <span>Review our Security</span>
+      </a>
+    </div>
+  </div>
+</section>

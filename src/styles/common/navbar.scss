@@ -1,0 +1,167 @@
+@use '../global.scss';
+
+@layer components {
+  .nav-wrapper {
+    // @extend .hero-gradient;
+    @apply flex justify-center items-center w-full text-cyTextLight-30;
+    @apply absolute top-0 right-1/2 translate-x-1/2 z-10;
+    // Only when there is an announcement banner
+    // @apply pt-[50px];
+    // @apply sm:pt-[20px];
+
+    a {
+      color: inherit;
+      @apply no-underline;
+      &:hover {
+        color: inherit;
+        @apply no-underline;
+      }
+    }
+  }
+
+  .nav-container {
+    @apply flex items-center w-full z-10 relative;
+    @apply md:px-12 sm:px-10 px-6 py-6 lg:pt-10 pt-8 px-6;
+  }
+
+  ul {
+    @apply mb-0;
+  }
+
+  .nav-item {
+    @apply flex items-center mr-8 relative;
+    @apply cursor-pointer;
+    a {
+      @apply text-cyTextLight no-underline whitespace-nowrap;
+    }
+    @apply xl:mr-[30px];
+
+    label {
+      @apply lg:mb-0;
+    }
+  }
+
+  .nav-item:last-child {
+    @apply mr-0;
+    a {
+      @apply text-cyTextLight no-underline;
+    }
+  }
+
+  #usecase-btn {
+    @apply flex gap-[18px] flex-center;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .nav-item__dropdown {
+    position: absolute;
+    top: 32px;
+    @apply min-w-[250px] max-w-[400px];
+    background: linear-gradient(
+      102.78deg,
+      #211c18 0%,
+      #211a16 59.38%,
+      #252219 100%
+    );
+    box-shadow: 8px 8px 32px 0px #000000;
+    border-radius: 8px;
+    @apply text-cyTextLight no-underline;
+    padding: 16px 0;
+    display: none;
+    flex-direction: column;
+
+    a {
+      padding: 16px 32px;
+      position: relative;
+
+      &::focus {
+        background: adjust-color(#211c18, $lightness: -10%);
+      }
+
+      &::after,
+      &:first-child::before {
+        position: absolute;
+        left: 0;
+        content: '';
+        width: 100%;
+        height: 1px;
+        background: #2f2c26;
+      }
+
+      &:first-child::before {
+        top: 0;
+      }
+      &::after {
+        bottom: 0;
+      }
+    }
+  }
+
+  .nav-overlay-bg {
+    @apply absolute w-screen h-screen inset-0 flex z-10;
+    transition: opacity 0.5s;
+    background: rgba(33, 33, 33, 0.85);
+    opacity: 85%;
+  }
+
+  .nav-overlay-container {
+    @apply absolute w-screen h-screen inset-0 flex justify-end z-20;
+
+    .nav-overlay-content {
+      @apply w-fit h-fit md:min-w-[500px] min-w-full bg-cyBackground-dark;
+      @apply py-9;
+    }
+
+    .nav-overlay-header {
+      @apply flex-between mb-9 mx-10;
+    }
+
+    .nav-overlay-dropdown {
+      @apply flex flex-center justify-between w-full;
+      @apply px-[48px] py-4 hover:bg-cyNeutral-60;
+      @apply cursor-pointer;
+      user-select: none;
+    }
+
+    #overlay-dropdown-checkbox + label > img {
+      transition: transform 300ms ease;
+      transform-origin: center center;
+    }
+    #overlay-dropdown-checkbox:checked + label > img {
+      transform: rotateZ(180deg);
+    }
+
+    .nav-overlay-link,
+    .nav-overlay-sublink {
+      @apply w-full hover:bg-cyNeutral-60;
+      user-select: none;
+
+      a {
+        color: inherit;
+        @apply w-full inline-block px-[48px] py-4;
+      }
+    }
+
+    .nav-overlay-sublink {
+      @apply bg-[#1E1A15];
+      a {
+        @apply pl-[71px];
+      }
+    }
+
+    .navbar-overlay-btn {
+      @apply mx-10;
+    }
+
+    &.nav-overlay-animate-in {
+      animation-name: fadeInDown;
+      animation-duration: 0.3s;
+    }
+
+    &.nav-overlay-animate-out {
+      animation-name: fadeOutUp;
+      animation-duration: 0.3s;
+    }
+  }
+}

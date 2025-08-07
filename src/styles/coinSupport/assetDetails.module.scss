@@ -1,0 +1,147 @@
+@layer components {
+  .coin-support-asset-details__wrapper {
+    background-color: #fff;
+    @apply py-[24px] px-[32px];
+    @apply sm:py-[64px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .coin-support-asset-details__container {
+      @apply cy-section-container leading-[normal];
+
+      .coin-support-asset-details__body {
+        .coin-support-assets__nav {
+          @apply hero-gradient;
+          @apply grid grid-cols-2 gap-[8px];
+          @apply border-b border-solid border-[#dadada];
+          @apply font-bold text-[16px];
+          @apply py-[16px] px-[8px];
+          @apply sm:grid-cols-5 sm:text-[18px] sm:py-[24px] sm:px-[16px] sm:gap-[16px];
+          @apply lg:text-[20px] lg:px-[24px];
+
+          .coin-support-assets__nav-coin-icon-conatiner {
+            @apply flex flex-row items-center gap-[16px];
+
+            div {
+              @apply text-gradient-gold;
+            }
+          }
+
+          .coin-support-assets__nav-name {
+            @apply text-gradient-gold;
+            @apply hidden;
+            @apply sm:block sm:col-start-2 sm:col-end-4;
+          }
+
+          .coin-support-assets__nav-chain {
+            @apply text-gradient-gold text-right cursor-pointer;
+            @apply sm:col-start-4 sm:col-end-6;
+            @apply lg:text-left;
+          }
+        }
+
+        .coin-support-assets__coins-list-container {
+          @apply px-[8px] py-[16px];
+          @apply sm:p-0 sm:pb-[56px];
+          @apply lg:pb-[88px];
+
+          .coin-support__assets {
+            @apply grid grid-cols-2 grid-rows-1 items-center gap-[8px];
+            @apply font-bold text-[#000];
+            @apply border-b border-solid border-[#dadada];
+            @apply py-[16px];
+            @apply sm:grid-cols-5 sm:py-[24px] sm:px-[16px] sm:gap-[16px];
+            @apply lg:px-[24px];
+
+            .coin-support__assets-icon-symbol-conatiner {
+              @apply hidden;
+              @apply flex-row items-center gap-[16px] text-[16px];
+              @apply sm:flex sm:text-[16px];
+              @apply lg:gap-[56px] lg:text-[18px];
+
+              img {
+                @apply w-[30px] h-[30px];
+                @apply sm:w-[40px] sm:h-[40px];
+              }
+            }
+
+            .coin-support__assets-icon-symbol-name-container-mobile {
+              @apply sm:hidden;
+
+              .coin-support__assets-icon-symbol-conatiner {
+                @apply flex gap-[16px];
+
+                div {
+                  @apply flex flex-col;
+
+                  span:first-child {
+                    @apply text-[14px];
+                  }
+
+                  span:last-child {
+                    @apply text-[12px] font-[400];
+                  }
+                }
+              }
+            }
+
+            .coin-support__assets-coin-name {
+              @apply hidden break-all text-[12px];
+              @apply sm:block sm:font-[400] sm:text-[16px] sm:leading-normal sm:col-start-2 sm:col-end-4;
+            }
+
+            .coin-support__chains-container {
+              @apply flex flex-wrap gap-[4px] text-[#575757] text-[14px] justify-end;
+              @apply sm:text-[16px] sm:col-start-4 sm:col-end-6;
+              @apply lg:justify-start;
+
+              & > * {
+                @apply flex;
+              }
+
+              button {
+                @apply capitalize;
+              }
+            }
+
+            .coin-support__assets-coin-btn {
+              color: #575757;
+              @apply text-left font-medium underline;
+              @apply lg:pr-[0] decoration-[1.5px];
+            }
+
+            &:nth-child(odd) {
+              @apply sm:bg-[#FAFAFA];
+            }
+
+            &:nth-child(even) {
+              @apply sm:bg-[#fff];
+            }
+          }
+        }
+      }
+    }
+
+    .pagination__wrapper {
+      @apply lg:px-[156px];
+
+      .pagination__body {
+        @apply flex flex-row justify-center;
+        @apply items-center gap-x-[25px];
+        @apply sm:gap-x-[36px];
+
+        .pagination-icon {
+          button {
+            @apply flex;
+          }
+        }
+        .pagination-number {
+          @apply text-[16px];
+        }
+        .pagination-number-active {
+          @apply text-[16px] bg-[#000] text-[#fff];
+          @apply rounded py-[5px] px-[10px];
+        }
+      }
+    }
+  }
+}

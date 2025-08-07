@@ -1,0 +1,297 @@
+<!-- src/components/CypherockCover/Hero.astro -->
+<section class="cover-hero__wrapper">
+  <div class="cover-hero__container">
+    <div class="cover-hero__content">
+      <h1 class="cover-hero__title">
+        Secure Your Crypto<br class="sm:hidden" /> Legacy for Generations
+      </h1>
+      <p class="cover-hero__subtitle">
+        Cypherock Cover is the World's safest non-custodial & non-KYC recovery
+        service for your Crypto
+      </p>
+      <div class="cover-hero__buttons">
+        <a
+          class="cy-btn cy-btn-primary"
+          href="https://www.cypherock.com/product/cypherock-cover"
+          target="_blank"
+        >
+          <span>Explore Plans</span>
+        </a>
+        <a
+          class="cy-btn cy-btn-secondary"
+          href="https://calendly.com/cypherock/cypherock-cover"
+          target="_blank"
+        >
+          <span>Let's Talk</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <picture class="cover-hero__image">
+    <source
+      media="(min-width: 1024px)"
+      srcset="/assets/images/cypherock-cover/hero-img--desktop.svg"
+    />
+    <source
+      media="(min-width: 640px)"
+      srcset="/assets/images/cypherock-cover/hero-img--tab.svg"
+    />
+    <img
+      src="/assets/images/cypherock-cover/hero-img--mobile.svg"
+      alt="Cypherock Cover Hero Image"
+    />
+  </picture>
+</section>
+
+<style lang="scss">
+  .cover-hero__wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(90deg, #211c18 0%, #1b1714 100%);
+
+    /* Mobile */
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    min-height: 500px; /* Ensure minimum height */
+
+    /* Tablet */
+    @media (min-width: 640px) {
+      height: 572px;
+      padding-bottom: 40px;
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      padding: 35px 0 104px 0;
+      gap: 104px;
+      height: auto;
+      min-height: 700px; /* Ensure proper height for content */
+    }
+  }
+
+  /* Content Container - Main wrapper for content */
+  .cover-hero__container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px; /* Constrain max width */
+    margin: 0 auto; /* Center the container */
+
+    /* Mobile */
+    display: flex;
+    padding: 80px 32px 0 32px; /* Add top padding to create space from header */
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    flex: 1;
+
+    /* Tablet */
+    @media (min-width: 640px) {
+      padding: 80px 40px 0 40px;
+      gap: 40px;
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      display: flex;
+      padding: 120px 60px 0 60px; /* Increased top padding for desktop */
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 64px;
+      flex: 1 0 0;
+    }
+  }
+
+  .cover-hero__content {
+    width: 100%;
+    text-align: center;
+
+    /* Mobile & Tablet - center aligned */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (min-width: 1024px) {
+      max-width: 600px;
+      text-align: left;
+      align-items: flex-start; /* Left align for desktop */
+    }
+  }
+
+  .cover-hero__title {
+    font-weight: 700;
+    background: linear-gradient(
+      90deg,
+      #e9b873 0.19%,
+      #fedd8f 37.17%,
+      #b78d51 100.19%
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+
+    /* Mobile */
+    font-size: 2rem; /* Slightly larger */
+
+    /* Tablet */
+    @media (min-width: 640px) {
+      font-size: 2.5rem;
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      font-size: 3.5rem; /* Larger for desktop */
+      margin-bottom: 2rem;
+    }
+  }
+
+  .cover-hero__subtitle {
+    color: #d1d5db;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+    max-width: 500px; /* Constrain width for readability */
+
+    /* Mobile */
+    font-size: 1.125rem;
+
+    /* Tablet */
+    @media (min-width: 640px) {
+      font-size: 1.25rem;
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      font-size: 1.375rem;
+      margin-bottom: 3rem;
+    }
+  }
+
+  .cover-hero__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 400px; /* Constrain button container width */
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+      gap: 1.5rem;
+      width: auto;
+      max-width: none;
+    }
+  }
+
+  /* Background image positioning */
+  .cover-hero__image {
+    position: absolute;
+    z-index: 1; /* Behind content but above background */
+    pointer-events: none; /* Prevent interaction */
+
+    /* Mobile */
+    width: 497px;
+    height: 331px;
+    right: -69px;
+    bottom: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: radial-gradient(
+        68.42% 68.38% at 50% 68.36%,
+        rgba(32, 27, 23, 0) 25.48%,
+        #201b17 93%
+      );
+    }
+
+    /* Tablet */
+    @media (min-width: 640px) {
+      width: 746px;
+      height: 497.333px;
+      left: -1px;
+      bottom: -95.333px;
+      right: auto;
+
+      img {
+        background: radial-gradient(
+          68.42% 68.38% at 50% 68.36%,
+          rgba(32, 27, 23, 0.25) 25.48%,
+          #201b17 93%
+        );
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      width: 964.5px;
+      height: 643px;
+      right: -0.219px;
+      bottom: 0; /* Align to bottom instead of auto */
+      left: auto;
+
+      img {
+        background: none;
+      }
+    }
+  }
+
+  .cy-btn {
+    padding: 16px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: 2px solid;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+
+    /* Mobile & Tablet - full width */
+    width: 100%;
+
+    /* Desktop - auto width */
+    @media (min-width: 1024px) {
+      width: auto;
+      min-width: 180px; /* Slightly wider for better proportions */
+    }
+  }
+
+  .cy-btn-primary {
+    background-color: #facc15;
+    color: #000000;
+    border-color: #facc15;
+
+    &:hover {
+      background-color: #fde047;
+      border-color: #fde047;
+      transform: translateY(-2px);
+    }
+  }
+
+  .cy-btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+
+    &:hover {
+      background-color: #ffffff;
+      color: #000000;
+      transform: translateY(-2px);
+    }
+  }
+
+  /* Hide break on small screens */
+  .sm\:hidden {
+    @media (max-width: 639px) {
+      display: none;
+    }
+  }
+</style>

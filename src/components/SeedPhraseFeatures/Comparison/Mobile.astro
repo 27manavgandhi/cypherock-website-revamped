@@ -1,0 +1,111 @@
+---
+export interface Props {
+  comparison: {
+    parameter: string;
+    cypherock: boolean;
+    cryptosteel: boolean;
+    paper: boolean;
+    drive: boolean;
+  };
+}
+
+const { comparison } = Astro.props;
+---
+
+<div class="seed-phrase-features-comparison__mobile-wrapper">
+  {
+    comparison.map((elem, index) => {
+      return (
+        <div class="seed-phrase-features-comparison__mobile-card">
+          <div class="seed-phrase-features-comparison__mobile-card-title">
+            <strong>{index + 1}.</strong>
+            {elem.parameter}
+          </div>
+          <div
+            class:list={[
+              'seed-phrase-features-comparison__mobile-card-row',
+              'seed-phrase-features-comparison__mobile-card-row-1',
+              'seed-phrase-features-comparison__mobile-card-row-active'
+            ]}
+          >
+            <p class="seed-phrase-features-comparison__mobile-card-row-text">
+              Cypherock X1
+            </p>
+            <p class="seed-phrase-features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.cypherock
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
+                }
+                alt={elem.cypherock ? 'Checkmark' : 'Cross'}
+              />
+            </p>
+          </div>
+
+          <div
+            class:list={[
+              'seed-phrase-features-comparison__mobile-card-row',
+              'seed-phrase-features-comparison__mobile-card-row-2'
+            ]}
+          >
+            <p class="seed-phrase-features-comparison__mobile-card-row-text">
+              Cryptosteel
+            </p>
+            <p class="seed-phrase-features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.cryptosteel
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
+                }
+                alt={elem.cryptosteel ? 'Checkmark' : 'Cross'}
+              />
+            </p>
+          </div>
+
+          <div
+            class:list={[
+              'seed-phrase-features-comparison__mobile-card-row',
+              'seed-phrase-features-comparison__mobile-card-row-3'
+            ]}
+          >
+            <p class="seed-phrase-features-comparison__mobile-card-row-text">
+              Paper
+            </p>
+            <p class="seed-phrase-features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.paper
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
+                }
+                alt={elem.paper ? 'Checkmark' : 'Cross'}
+              />
+            </p>
+          </div>
+          <div
+            class:list={[
+              'seed-phrase-features-comparison__mobile-card-row',
+              'seed-phrase-features-comparison__mobile-card-row-3'
+            ]}
+          >
+            <p class="seed-phrase-features-comparison__mobile-card-row-text">
+              Google drive
+            </p>
+            <p class="seed-phrase-features-comparison__mobile-card-row-icon">
+              <img
+                src={
+                  elem.drive
+                    ? '/assets/icons/check.svg'
+                    : '/assets/icons/cross.svg'
+                }
+                alt={elem.drive ? 'Checkmark' : 'Cross'}
+              />
+            </p>
+          </div>
+        </div>
+      );
+    })
+  }
+</div>

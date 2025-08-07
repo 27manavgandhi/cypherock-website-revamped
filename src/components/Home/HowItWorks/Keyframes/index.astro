@@ -1,0 +1,81 @@
+---
+import Content from './Content.astro';
+---
+
+<div class="hero-how-it-works-keyframes__wrapper">
+  <div class="hero-how-it-works-keyframes__container">
+    <!-- <Content
+      alt="Your Crypto Private Key"
+      image="/assets/images/home/hiw-1.png"
+      isFirst={true}
+    >
+      <Fragment slot="title">Your Crypto Private Key</Fragment>
+    </Content>  -->
+
+    <Content
+      alt="Splitting the Key"
+      image="/assets/images/home/hiw-2.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Splitting the Private Key</Fragment>
+      <Fragment slot="description">
+        Your Crypto private key is cryptographically split into 5 parts using
+        Shamir's Secret Sharing.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Storing the Key"
+      image="/assets/images/home/hiw-3.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Storing Key Shards</Fragment>
+      <Fragment slot="description">
+        Each part is securely stored across your X1 Vault and four X1 Cards that
+        only you control.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Distributing the Key"
+      image="/assets/images/home/hiw-4.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Distributed for Maximum Security</Fragment>
+      <Fragment slot="description">
+        You can store these cards in separate locations, eliminating any single
+        point of failure.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Making Transactions"
+      image="/assets/images/home/hiw-5.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Effortless Transactions</Fragment>
+      <Fragment slot="description">
+        To make a crypto transaction, simply tap any one of your four X1 Cards
+        on the X1 Vault.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Checkmark"
+      image="/assets/images/home/hiw-6.png"
+      isFirst={false}
+    >
+      <Fragment slot="list">
+        <li>No Seed phrase backups.</li>
+        <li>No single point of failure.</li>
+        <li>Just pure peace of mind.</li>
+      </Fragment>
+    </Content>
+
+    <div class="hero-how-it-works-keyframes__action">
+      <a class="cy-btn cy-btn-secondary" href="/how-it-works">
+        <span>See how it works in detail</span>
+      </a>
+    </div>
+  </div>
+</div>

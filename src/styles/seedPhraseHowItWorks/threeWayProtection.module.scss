@@ -1,0 +1,75 @@
+@use '../global.scss';
+
+@layer components {
+  .seed-phrase-hiw-three-wp__wrapper {
+    @apply bg-cyBackground-dark;
+    @apply px-8 py-[104px];
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .seed-phrase-hiw-three-wp__container {
+      @apply cy-section-container flex-center flex-col relative overflow-hidden;
+
+      .seed-phrase-hiw-three-wp__title {
+        @apply text-gradient-silver font-bold text-center;
+        @apply text-[48px] mb-[82px];
+        @apply md:text-[60px];
+      }
+
+      .seed-phrase-hiw-three-wp__cards-container {
+        @apply mb-20;
+        @apply lg:flex lg:items-stretch lg:justify-center;
+
+        .seed-phrase-hiw-three-wp-card__container {
+          @apply bg-[#161616] rounded-lg mb-16;
+          @apply sm:p-8;
+          @apply lg:w-full lg:mb-0 lg:mr-6;
+
+          &:last-child {
+            @apply mb-0;
+            @apply lg:mr-0;
+          }
+
+          .seed-phrase-hiw-three-wp-card__image-container {
+            @apply bg-[#2E2E2E] w-full h-auto mb-12 flex-center rounded-[22px];
+            @apply px-4 py-4;
+            @apply lg:h-[227px] lg:w-auto;
+            @apply lg:px-6 lg:py-4;
+
+            .seed-phrase-hiw-three-wp-card__image {
+              @apply w-full h-auto max-w-[284px];
+            }
+          }
+
+          .seed-phrase-hiw-three-wp-card__content {
+            @apply px-4 pb-4;
+            @apply md:px-0 md:pb-0;
+
+            .seed-phrase-hiw-three-wp-card__title {
+              @apply text-gradient-silver font-bold;
+              @apply text-[28px] mb-6;
+            }
+
+            .seed-phrase-hiw-three-wp-card__description {
+              @apply text-[#DBD6D1];
+              @apply text-[20px];
+            }
+          }
+        }
+      }
+
+      .seed-phrase-hiw-three-wp__action-container {
+        @apply flex-center flex-col;
+
+        .seed-phrase-hiw-three-wp__action-text {
+          @apply text-[#D3D1DB] text-[20px] mb-10 text-center;
+        }
+
+        .seed-phrase-hiw-three-wp__action-btn {
+          @apply w-full;
+          @apply sm:w-[inherit];
+        }
+      }
+    }
+  }
+}

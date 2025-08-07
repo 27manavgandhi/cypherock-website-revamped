@@ -1,0 +1,80 @@
+@use '../global.scss';
+/**
+  * For use in coinSupport/newToken component.
+  */
+@layer components {
+  .coin-support-new-token__container {
+    @apply flex justify-center;
+    @apply py-[48px] px-[32px];
+    @apply sm:px-[40px];
+    @apply hero-gradient;
+
+    .coin-support-new-token__body {
+      @apply text-center grow-[0.3];
+
+      .coin-support-new-token__heading {
+        @apply text-gradient-silver;
+        @apply text-[20px] font-[700];
+        @apply sm:text-[34px];
+        @apply lg:text-[40px];
+      }
+
+      .coin-support-new-token__input-container {
+        @apply mt-[32px];
+        @apply sm:mt-[64px];
+
+        .coin-support-new-token__input {
+          @apply text-left;
+
+          .coin-support-new-token__input-heading {
+            @apply text-[14px] text-[#8B8682];
+            @apply sm:text-[16px];
+          }
+
+          .coin-support-new-token__input-body {
+            @apply flex flex-col gap-[16px] mt-[16px];
+            @apply sm:flex-row;
+
+            .coin-support-new-token__input {
+              @apply bg-[#38342D] text-[#fff] text-[14px];
+              @apply px-[24px] py-[12px] rounded;
+              @apply sm:text-[16px];
+            }
+          }
+
+          .coin-support-add-token__btn-container {
+            @apply flex items-center gap-x-[10px] mt-[16px];
+
+            .coin-support-add-token__btn {
+              width: 30px;
+              height: 30px;
+              @apply text-[24px] font-bold border-[3px] rounded-[50%];
+              @apply leading-none text-gradient-gold  cy-btn-secondary;
+            }
+
+            .coin-support-new-token__span {
+              @apply text-[#fff] text-[14px];
+              @apply sm:text-[16px];
+            }
+          }
+        }
+
+        .coin-support-new-token__section-two {
+          @apply mt-[64px];
+        }
+
+        .coin-support-new-token__submit-container {
+          @apply text-center mt-[32px] sm:mt-[64px];
+
+          button {
+            @apply rounded px-[32px] py-[16px];
+          }
+        }
+      }
+    }
+
+    ::placeholder {
+      @apply text-[#8B8682];
+    }
+  }
+}

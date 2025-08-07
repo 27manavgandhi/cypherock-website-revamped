@@ -1,0 +1,121 @@
+---
+export interface Props {
+  comparison: {
+    parameter: string;
+    cryptosteel: boolean;
+    paper: boolean;
+    drive: boolean;
+  };
+}
+
+const { comparison } = Astro.props;
+---
+
+<div class="seed-phrase-features-comparison__desktop-wrapper">
+  <table class="seed-phrase-features-comparison__desktop-table">
+    <tr class="seed-phrase-features-comparison__desktop-table-heading-row">
+      <th
+        class:list={[
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-1'
+        ]}
+      >
+        <p
+          class="seed-phrase-features-comparison__desktop-table-row-item-content"
+        >
+        </p>
+      </th>
+      <th
+        class:list={[
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-2'
+        ]}
+      >
+        <p
+          class="seed-phrase-features-comparison__desktop-table-row-item-content"
+        >
+          <span
+            class="seed-phrase-features-comparison__desktop-table-heading-row-item-active"
+            >Cypherock X1</span
+          >
+        </p>
+      </th>
+      <th
+        class:list={[
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-3'
+        ]}
+      >
+        <p
+          class="seed-phrase-features-comparison__desktop-table-row-item-content"
+        >
+          Cryptosteel
+        </p>
+      </th>
+      <th
+        class:list={[
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-4'
+        ]}
+      >
+        <p
+          class="seed-phrase-features-comparison__desktop-table-row-item-content"
+        >
+          Paper
+        </p>
+      </th>
+      <th
+        class:list={[
+          'seed-phrase-features-comparison__desktop-table-heading-row-item',
+          'seed-phrase-features-comparison__desktop-table-row-item-5'
+        ]}
+      >
+        <p
+          class="seed-phrase-features-comparison__desktop-table-row-item-content"
+        >
+          Google drive
+        </p>
+      </th>
+    </tr>
+    {
+      comparison.map((elem, index) => {
+        return (
+          <tr class="seed-phrase-features-comparison__desktop-table-row">
+            <td class="seed-phrase-features-comparison__desktop-table-row-item seed-phrase-features-comparison__desktop-table-row-item-1">
+              <strong>{index + 1}.</strong>
+              {elem.parameter}
+            </td>
+
+            {['cypherock', 'cryptosteel', 'paper', 'drive'].map(
+              (key, index) => {
+                return (
+                  <td
+                    class:list={[
+                      'seed-phrase-features-comparison__desktop-table-row-item',
+                      `seed-phrase-features-comparison__desktop-table-row-item-${
+                        index + 2
+                      }`
+                    ]}
+                  >
+                    <p class="seed-phrase-features-comparison__desktop-table-row-item-content">
+                      <img
+                        src={
+                          elem[key]
+                            ? '/assets/icons/check.svg'
+                            : '/assets/icons/cross.svg'
+                        }
+                        alt={elem[key] ? 'Checkmark' : 'Cross'}
+                      />
+                    </p>
+                  </td>
+                );
+              }
+            )}
+          </tr>
+        );
+      })
+    }
+
+
+  </table>
+</div>

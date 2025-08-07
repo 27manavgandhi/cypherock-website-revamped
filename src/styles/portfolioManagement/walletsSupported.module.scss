@@ -1,0 +1,35 @@
+@use '../global.scss';
+
+@layer components {
+  .portfolio-mng-wallets-supported__wrapper {
+    background: linear-gradient(89.76deg, #16120f 0.23%, #1f1915 99.82%);
+
+    .portfolio-mng-wallets-supported__container {
+      @apply flex flex-col flex-center text-center leading-[normal];
+      @apply p-[32px] gap-[48px];
+      @apply sm:py-[48px] sm:px-[40px] sm:gap-[56px];
+      @apply lg:py-[104px] lg:px-[156px];
+      
+      .portfolio-mng-wallets-supported__icons {
+        @apply flex flex-row flex-center justify-between w-full;
+        @apply py-0 px-[24px];
+        @apply sm:py-[32px] sm:gap-[68px] sm:w-fit;
+
+        .portfolio-mng-wallets-supported__icon {
+          @apply h-[48px] w-[auto];
+          @apply sm:h-[80px];
+        }
+      }
+      .portfolio-mng-wallets-supported__title {
+        @apply text-gradient-gold text-[26px] font-bold mb-[10px];
+        @apply sm:text-[40px];
+        @apply lg:text-[50px];
+      }
+      .portfolio-mng-wallets-supported__subtitle {
+        @apply text-[#8B8682] font-[700] text-[18px];
+        @apply sm:text-[24px];
+        @apply lg:text-[30px];
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+@layer components {
+  .cover-estate-recovery__wrapper {
+    @apply bg-[#221B17] py-[32px];
+    @apply sm:py-[64px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .cover-estate-recovery__container {
+      @apply cy-section-container leading-normal;
+      @apply flex flex-col items-center gap-[56px];
+
+      .cover-estate-recovery__content-container {
+        @apply px-[32px];
+        @apply sm:px-0;
+
+        .cover-estate-recovery__title {
+          @apply text-cyTextLight text-center text-[20px] font-[700] mb-[16px];
+          @apply sm:text-[34px];
+          @apply lg:text-[40px];
+
+          span {
+            @apply text-gradient-gold;
+          }
+        }
+
+        .cover-estate-recovery__subtitle {
+          @apply text-cyTextPara text-center text-[18px] font-[400];
+          @apply sm:text-[24px];
+        }
+      }
+
+      .cover-estate-recovery__thumbnail--mobile {
+        @apply w-full;
+        @apply sm:hidden;
+      }
+
+      .cover-estate-recovery__thumbnail--tab {
+        @apply hidden w-full;
+        @apply sm:block;
+        @apply lg:hidden;
+      }
+
+      .cover-estate-recovery__thumbnail--desktop {
+        @apply hidden w-full;
+        @apply lg:block;
+      }
+    }
+  }
+}

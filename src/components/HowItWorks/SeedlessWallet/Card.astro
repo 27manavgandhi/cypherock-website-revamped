@@ -1,0 +1,57 @@
+---
+export interface Props {
+  index: number;
+  title: string;
+  image: string;
+  mobileImage?: string;
+  alt: string;
+  description: string;
+  actionText: string;
+  actionLink: string;
+}
+
+const {
+  index,
+  title,
+  image,
+  description,
+  link,
+  alt,
+  actionText,
+  actionLink,
+  mobileImage
+} = Astro.props;
+---
+
+<div class="hiw-seedless-card__container">
+  <h4 class="hiw-seedless-card__index">
+    {index}
+  </h4>
+
+  <div class="hiw-seedless-card__content">
+    <h4 class="hiw-seedless-card__index">
+      {index}
+    </h4>
+    <h4 class="hiw-seedless-card__title">
+      {title}
+    </h4>
+    <p class="hiw-seedless-card__description" set:html={description}></p>
+
+    {
+      actionText && (
+        <a class="hiw-seedless-card__action-link" href={actionLink}>
+          {actionText}
+        </a>
+      )
+    }
+  </div>
+
+  <div class="hiw-seedless-card__image-container">
+    <img class="hiw-seedless-card__image--lg-scr" src={image} alt={alt} />
+    <img
+      class="hiw-seedless-card__image--sm-scr"
+      src={mobileImage || image}
+      alt={alt}
+    />
+  </div>
+</div>

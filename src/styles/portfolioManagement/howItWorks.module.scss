@@ -1,0 +1,43 @@
+@use '../global.scss';
+
+@layer components {
+  .portfolio-mng-how-it-works__wrapper {
+    @apply bg-[#231e1a] p-[32px];
+    @apply sm:py-[48px] sm:px-[40px];
+    @apply lg:py-[104px] lg:px-[156px];
+
+    .portfolio-mng-how-it-works__container {
+      @apply cy-section-container flex flex-col flex-center gap-[64px] leading-[normal];
+      @apply sm:gap-[104px];
+
+      .portfolio-mng-how-it-works__title {
+        @apply p-[10px] text-gradient-gold text-[26px] font-[700] text-center;
+        @apply sm:text-[40px];
+        @apply lg:text-[50px];
+      }
+
+      .portfolio-mng-how-it-works__steps {
+        @apply flex flex-col flex-center gap-[64px];
+        @apply sm:gap-[88px];
+
+        .portfolio-mng-how-it-works__step {
+          @apply flex flex-col flex-center;
+
+          .portfolio-mng-how-it-works__number {
+            @apply text-gradient-gold text-[48px] font-[700] text-center mb-[32px];
+          }
+
+          .portfolio-mng-how-it-works__caption {
+            @apply text-gradient-silver text-[20px] font-[700] text-center mb-[32px];
+            @apply sm:text-[34px] sm:mb-[48px];
+            @apply lg:text-[40px];
+          }
+
+          video {
+            @apply lg:max-w-[min(100%,1152px)];
+          }
+        }
+      }
+    }
+  }
+}

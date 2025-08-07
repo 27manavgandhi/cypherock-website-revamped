@@ -1,0 +1,78 @@
+{
+  "name": "@example/basics",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--max-old-space-size=8192 astro dev --host",
+    "start": "node server.js",
+    "build": "cross-env NODE_OPTIONS=--max-old-space-size=8192 astro build",
+    "preview": "cross-env NODE_OPTIONS=--max-old-space-size=8192 astro preview",
+    "astro": "astro",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint .",
+    "pretty": "prettier --write 'src/**/*.{ts,tsx,js,jsx,json,html,css,astro}'",
+    "pretty:check": "prettier --check 'src/**/*.{ts,tsx,js,jsx,json,html,css,astro}'",
+    "prepare": "husky install"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^0.12.1",
+    "@astrojs/node": "^2.0.2",
+    "@astrojs/preact": "^1.1.1",
+    "@astrojs/react": "^1.2.1",
+    "@astrojs/sitemap": "^1.0.0",
+    "@astrojs/tailwind": "^2.0.2",
+    "@emotion/react": "^11.10.4",
+    "@emotion/styled": "^11.10.4",
+    "@mui/icons-material": "5.10.9",
+    "@mui/material": "5.10.11",
+    "@mui/styles": "5.10.10",
+    "animate.css": "^4.1.1",
+    "astro": "^1.4.2",
+    "axios": "^1.1.3",
+    "canvas-confetti": "^1.9.3",
+    "clsx": "^2.1.1",
+    "express": "^4.18.2",
+    "globby": "^13.1.2",
+    "js-yaml": "^4.1.0",
+    "millify": "^5.0.1",
+    "path-to-regexp": "2.4.0",
+    "preact": "^10.6.5",
+    "react": "^18.2.0",
+    "react-circular-progressbar": "^2.1.0",
+    "react-dom": "^18.2.0",
+    "react-helmet": "^6.1.0",
+    "react-markdown": "^8.0.4",
+    "rebass": "^4.0.7",
+    "striptags": "^3.2.0",
+    "tailwindcss": "^3.0.24",
+    "xml-formatter": "^2.6.1"
+  },
+  "devDependencies": {
+    "@cypherock/coins": "^0.3.0",
+    "@types/geoip-lite": "^1.4.4",
+    "@types/react": "^18.0.23",
+    "@typescript-eslint/parser": "^5.38.1",
+    "cross-env": "^10.0.0",
+    "eslint": "^8.24.0",
+    "eslint-config-prettier": "^8.5.0",
+    "eslint-plugin-astro": "^0.19.0",
+    "eslint-plugin-jsx-a11y": "^6.6.1",
+    "eslint-plugin-mdx": "^2.1.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "husky": "^8.0.1",
+    "lint-staged": "^13.0.3",
+    "prettier": "^2.7.1",
+    "prettier-plugin-astro": "^0.5.5",
+    "sass": "^1.55.0"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,astro}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md}": [
+      "prettier --write"
+    ]
+  }
+}

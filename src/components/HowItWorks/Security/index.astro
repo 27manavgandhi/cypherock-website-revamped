@@ -1,0 +1,58 @@
+---
+import Card from './Card.astro';
+---
+
+<section class="hiw-security__wrapper">
+  <div class="hiw-security__container">
+    <h2 class="hiw-security__title">
+      Be it Software or Hardware Wallets, most aren't secure enough for your
+      Crypto.
+    </h2>
+
+    <div class="hiw-security__cards-container">
+      <Card
+        icon="/assets/images/how-it-works/software-wallets.png"
+        alt="Software Wallets"
+        title="Software Wallets"
+        description="Your keys are stored on an internet-connected device that are open to remote attacks."
+        link={{
+          icon: '/assets/icons/logos/cnbc.svg',
+          alt: 'CNBC',
+          title: 'Solana attack targets <strong>thousands</strong> of wallet',
+          link: 'https://www.cnbc.com/2022/08/03/hackers-attack-solana-crypto-stealing-millions.html'
+        }}
+      />
+
+      <Card
+        icon="/assets/images/how-it-works/hardware-wallets.png"
+        alt="Hardware Wallets"
+        title="Hardware Wallets"
+        description="Your keys are stored on an offline device but are still open to physical attacks"
+        link={{
+          icon: '/assets/icons/logos/tech-crunch.svg',
+          alt: 'Tech Crunch',
+          title:
+            'A <strong>15 years old</strong> hacked <strong>Ledger</strong> wallet',
+          link: 'https://techcrunch.com/2018/03/21/a-15-year-old-hacked-the-secure-ledger-crypto-wallet'
+        }}
+      />
+    </div>
+
+    <div class="hiw-security__more-container">
+      <div class="hiw-security__more-title-container">
+        <img
+          class="hiw-security__more-title-icon"
+          src="/assets/icons/eye.svg"
+          alt="Eye"
+        />
+        <h5 class="hiw-security__more-title">
+          And all of them, expose your Crypto on a piece of paper!
+        </h5>
+      </div>
+      <p class="hiw-security__more-description">
+        Through seed phrases or wallet backups, your keys are exposed to loss or
+        theft even if your wallet is secure.
+      </p>
+    </div>
+  </div>
+</section>

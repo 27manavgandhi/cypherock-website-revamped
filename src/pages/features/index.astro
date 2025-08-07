@@ -1,0 +1,19 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/features/index.scss';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/Features/Hero.astro';
+import Comparison from '@components/Features/Comparison/index.astro';
+import Features from '@components/Features/Features/index.astro';
+import HowItWorks from '@components/Features/HowItWorks.astro';
+import BuyNow from '@components/Common/BuyNow/index.astro';
+---
+
+<Layout seo={allSeo.features}>
+  <Hero />
+  <Comparison />
+  <Features />
+  <HowItWorks />
+  <BuyNow />
+</Layout>

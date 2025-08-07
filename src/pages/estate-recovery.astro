@@ -1,0 +1,25 @@
+---
+import allSeo from '@utils/seo';
+import '@styles/estateRecovery/index.scss';
+
+import { testimonials1 } from '@content/testimonials';
+
+import Layout from '@layouts/DefaultLayout.astro';
+import Hero from '@components/EstateRecovery/Hero.astro';
+import ProblemStatement from '@components/EstateRecovery/ProblemStatement.astro';
+import Solutions from '@components/EstateRecovery/Solutions.astro';
+import Testimonial from '@components/Common/Testimonial/index.astro';
+import SafeGuard from '@components/EstateRecovery/SafeGuard.astro';
+import { FAQ } from '@components/Common/FAQ';
+import { HowItWorks } from '@components/EstateRecovery/HowItWorks';
+---
+
+<Layout seo={allSeo.estateRecovery}>
+  <Hero />
+  <ProblemStatement />
+  <Solutions />
+  <HowItWorks client:visible />
+  <Testimonial id="pin-recovery-testimonial" testimonials={testimonials1} />
+  <SafeGuard />
+  <FAQ client:visible page="estateRecovery" />
+</Layout>

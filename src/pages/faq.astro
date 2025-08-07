@@ -1,0 +1,12 @@
+---
+// Old Design, need to be replaced
+import '@styles/oldDesign/app.css';
+import allSeo from '@utils/seo';
+import Layout from '@layouts/DefaultLayout.astro';
+
+import Faq from '@components/Faq';
+---
+
+<Layout seo={allSeo.faq} oldSupport={true}>
+  <Faq client:load />
+</Layout>

@@ -1,0 +1,353 @@
+---
+import '@styles/common/navbar.scss';
+
+const links = [
+  {
+    name: 'Product',
+    link: 'https://www.cypherock.com/product/cypherock-x1#wallet'
+  },
+  {
+    name: 'How it Works',
+    link: '/how-it-works'
+  },
+  {
+    name: 'Inheritance',
+    link: '/cypherock-cover'
+  },
+  {
+    name: 'Docs',
+    link: 'https://docs.cypherock.com',
+    external: true
+  },
+  {
+    name: 'FAQs',
+    link: '/faq'
+  },
+  {
+    name: 'Is my Crypto Secure?',
+    link: 'https://quiz.cypherock.com/',
+    external: true
+  }
+];
+
+const {
+  hideOtherLinks,
+  usecases = [
+    {
+      name: 'Wallet Backup',
+      link: '/wallet-backup'
+    },
+    {
+      name: 'Portfolio Management',
+      link: '/portfolio-management'
+    }
+  ]
+} = Astro.props;
+---
+
+<script>
+  const url = new URL(window.location.href);
+  const couponCode =
+    url.searchParams.get('wt_coupon') ||
+    localStorage.getItem('wt_coupon') ||
+    '';
+  if (couponCode) {
+    localStorage.setItem('wt_coupon', couponCode);
+    // const buyNowLinks =  document.getElementsByClassName('buy-now-url')
+    const buyNowLinks = document.querySelectorAll(
+      'a[href^="https://www.cypherock.com/product/cypherock-x1"]'
+    );
+    for (let x of buyNowLinks) {
+      const tag = x.href.indexOf('#');
+      x.href = `${x.href.slice(
+        0,
+        tag === -1 ? x.href.length : tag
+      )}?wt_coupon=${couponCode}${tag != -1 ? x.href.slice(tag) : ''}`;
+    }
+  }
+</script>
+
+<nav class="nav-wrapper">
+  <div class="nav-container">
+    <a href="/" tabindex="0">
+      <img
+        src="/assets/icons/logo_full.svg"
+        alt="Cypherock logo"
+        class="navbar-logo"
+      />
+    </a>
+
+    <div class="flex-center flex-1 xl:flex hidden">
+      <ul
+        class={`flex-1 flex ${
+          hideOtherLinks ? 'justify-end' : 'justify-center'
+        } relative mx-10`}
+      >
+        <li class={'nav-item'} id="usecase-dropdown-container">
+          <input
+            class="hidden"
+            type="checkbox"
+            id="usecase-dropdown-checkbox"
+          />
+          <label
+            for="usecase-dropdown-checkbox"
+            id="usecase-btn"
+            aria-describedby="tooltip"
+            tabindex="0"
+          >
+            Other&nbsp;Use&nbsp;Cases
+            <img src="/assets/icons/down-chevron.svg" />
+          </label>
+          <div
+            id="usecases"
+            class="nav-item__dropdown"
+            style={hideOtherLinks
+              ? { right: '-8px', left: 'auto' }
+              : { left: '0', right: 'auto' }}
+          >
+            {
+              usecases.map(usecase => (
+                <a
+                  key={usecase.link}
+                  href={usecase.link}
+                  tabindex="0"
+                  target="_blank"
+                >
+                  {usecase.name}
+                </a>
+              ))
+            }
+          </div>
+        </li>
+        {
+          !hideOtherLinks &&
+            links.map((elem, index) => (
+              <li
+                class={
+                  /*index === links.length - 1 ? "nav-item-last" : */ 'nav-item'
+                }
+              >
+                <a
+                  tabindex="0"
+                  href={elem.link}
+                  target={elem.external ? '_blank' : ''}
+                >
+                  {elem.name}
+                </a>
+              </li>
+            ))
+        }
+      </ul>
+    </div>
+
+    <div class="flex-center flex-1 xl:flex-initial justify-end">
+      <a
+        tabindex="0"
+        class="cy-btn cy-btn-primary cy-btn-small xl:block hidden buy-now-url"
+        href={`https://www.cypherock.com/product/cypherock-x1`}
+      >
+        <span>Buy Now</span>
+      </a>
+
+      <a
+        class="cy-btn cy-btn-primary cy-btn-small xl:hidden md:block hidden mr-4 buy-now-url"
+        href={`https://www.cypherock.com/product/cypherock-x1`}
+      >
+        <span>Buy Now</span>
+      </a>
+
+      <img
+        src="/assets/icons/hamburger.svg"
+        alt="Hamburger Icon"
+        class="cursor-pointer xl:hidden block"
+        id="nav-ham"
+      />
+    </div>
+
+    <div
+      class="nav-overlay-bg xl:hidden hidden animate__animated"
+      id="nav-overlay-bg"
+    >
+    </div>
+    <div
+      class="nav-overlay-container xl:hidden hidden animate__animated"
+      id="nav-overlay-container"
+    >
+      <div class="nav-overlay-content">
+        <div class="nav-overlay-header">
+          <a href="/">
+            <img
+              src="/assets/icons/logo.svg"
+              alt="Cypherock logo"
+              class="navbar-overlay-logo"
+            />
+          </a>
+
+          <img
+            src="/assets/icons/close.svg"
+            alt="Close Icon"
+            class="cursor-pointer xl:hidden block"
+            id="nav-close"
+          />
+        </div>
+
+        <ul class="mb-5">
+          <li class="flex-col">
+            <input
+              class="hidden"
+              type="checkbox"
+              id="overlay-dropdown-checkbox"
+              checked
+            />
+            <label class="nav-overlay-dropdown" for="overlay-dropdown-checkbox">
+              <span>Other Use Cases</span>
+              <img src="/assets/icons/down-chevron.svg" />
+            </label>
+            <ul id="overlay-dropdown">
+              {
+                usecases.map(usecase => (
+                  <li class="nav-overlay-sublink">
+                    <a href={usecase.link} target="_blank">
+                      {usecase.name}
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </li>
+          {
+            !hideOtherLinks &&
+              links.map(elem => (
+                <li class="nav-overlay-link">
+                  <a href={elem.link} target={elem.external ? '_blank' : ''}>
+                    {elem.name}
+                  </a>
+                </li>
+              ))
+          }
+        </ul>
+
+        <a
+          class="cy-btn cy-btn-primary cy-btn-small navbar-overlay-btn buy-now-url"
+          href={`https://www.cypherock.com/product/cypherock-x1`}
+        >
+          <span>Buy Now</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const overlayDropdown = document.querySelector('#overlay-dropdown');
+  const overlayDropdownCheckbox = document.querySelector(
+    '#overlay-dropdown-checkbox'
+  );
+
+  overlayDropdownCheckbox.addEventListener('change', event => {
+    if (overlayDropdownCheckbox.checked) {
+      overlayDropdown.style.display = 'initial';
+    } else {
+      overlayDropdown.style.display = 'none';
+    }
+  });
+</script>
+
+<script>
+  const usecaseDropdownCheckbox = document.getElementById(
+    'usecase-dropdown-checkbox'
+  );
+  const usecaseDropdownContainer = document.querySelector(
+    '#usecase-dropdown-container'
+  );
+  const usecases = document.querySelector('#usecases');
+  const usecasesBtn = document.querySelector('#usecase-btn');
+
+  function handleDropdownCheckboxChange(event) {
+    event.preventDefault();
+    event.stopPropagation();
+    if (usecaseDropdownCheckbox.checked) {
+      usecases.style.display = 'flex';
+      usecases.children[0].focus();
+    } else {
+      usecases.style.display = 'none';
+    }
+  }
+
+  function handleDocumentClick(event) {
+    if (
+      usecaseDropdownCheckbox.checked &&
+      !usecases.contains(event.target) &&
+      !usecasesBtn.contains(event.target) &&
+      !usecaseDropdownCheckbox.contains(event.target)
+    ) {
+      usecaseDropdownCheckbox.click();
+    }
+  }
+
+  usecaseDropdownCheckbox.addEventListener(
+    'change',
+    handleDropdownCheckboxChange
+  );
+  document.addEventListener('click', handleDocumentClick);
+</script>
+
+<script>
+  let isOpen = false;
+
+  const openBtn = document.getElementById('nav-ham');
+  const closeBtn = document.getElementById('nav-close');
+
+  function applyNavChange() {
+    const overlayBg = document.getElementById('nav-overlay-bg');
+    const overlayContainer = document.getElementById('nav-overlay-container');
+    const bodyTags = document.getElementsByTagName('body');
+    let body;
+
+    if (bodyTags && bodyTags.length > 0) {
+      body = bodyTags[0];
+    }
+
+    if (isOpen) {
+      overlayBg.classList.remove('hidden');
+      overlayBg.classList.remove('nav-overlay-animate-out');
+
+      overlayBg.classList.add('flex');
+      overlayBg.classList.add('nav-overlay-animate-in');
+
+      overlayContainer.classList.remove('hidden');
+      overlayContainer.classList.remove('nav-overlay-animate-out');
+
+      overlayContainer.classList.add('flex');
+      overlayContainer.classList.add('nav-overlay-animate-in');
+
+      body.classList.add('noscroll');
+    } else {
+      body.classList.remove('noscroll');
+
+      overlayBg.classList.remove('nav-overlay-animate-in');
+      overlayBg.classList.add('nav-overlay-animate-out');
+
+      overlayContainer.classList.remove('nav-overlay-animate-in');
+      overlayContainer.classList.add('nav-overlay-animate-out');
+
+      setTimeout(() => {
+        overlayBg.classList.remove('flex');
+        overlayBg.classList.add('hidden');
+
+        overlayContainer.classList.remove('flex');
+        overlayContainer.classList.add('hidden');
+      }, 200);
+    }
+  }
+
+  openBtn.onclick = () => {
+    isOpen = true;
+    applyNavChange();
+  };
+
+  closeBtn.onclick = () => {
+    isOpen = false;
+    applyNavChange();
+  };
+</script>

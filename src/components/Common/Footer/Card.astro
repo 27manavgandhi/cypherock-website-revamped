@@ -1,0 +1,101 @@
+import SocialIcons from './SocialIcons.astro';
+
+<div class="footer-card__container">
+  <h5 class="footer-card__title">JOIN THE SECURITY BRIEFING</h5>
+
+  <form class="footer-card-input__container" id="footer-card-form">
+    <input
+      class="footer-card-input__box"
+      placeholder="Email address"
+      id="footer-card-email"
+      type="email"
+      required
+    />
+    <button
+      class="footer-card-input__btn"
+      type="submit"
+      id="footer-card-submit"
+    >
+      <div class="spin hidden" id="footer-card-submit-loader"></div>
+      <img
+        src="/assets/icons/arrow-right-2.svg"
+        id="footer-card-submit-img"
+        alt="Submit arrow"
+      />
+    </button>
+  </form>
+
+  <div class="footer-card__description">
+    Up your security with the help of our weekly privacy and security news from
+    Cypherock experts.
+  </div>
+
+  <SocialIcons />
+</div>
+
+<script>
+  const form = document.getElementById('footer-card-form');
+  const btn = document.getElementById('footer-card-submit');
+  const input = document.getElementById('footer-card-email');
+  const loader = document.getElementById('footer-card-submit-loader');
+  const img = document.getElementById('footer-card-submit-img');
+
+  let isLoading = false;
+
+  function showLoading() {
+    if (isLoading) {
+      img.className = img.className + ' hidden';
+      loader.className = loader.className.replaceAll('hidden', '');
+      btn.disabled = true;
+    } else {
+      loader.className = loader.className + ' hidden';
+      img.className = img.className.replaceAll('hidden', '');
+      btn.disabled = false;
+    }
+  }
+
+  async function onSubmit(e) {
+    e.preventDefault();
+
+    if (isLoading) return;
+    isLoading = true;
+    showLoading();
+
+    try {
+      const email = input.value;
+      const data = { email: email };
+
+      let response = await fetch('https://quiz.cypherock.com/contact-list', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json;charset=utf-8'
+        },
+        body: JSON.stringify(data)
+      });
+
+      if (response.ok) {
+        input.value = '';
+        window.showSnackbar(
+          'Successfully Subscribed. Thanks for Subscribing :)',
+          'success'
+        );
+      } else {
+        window.showSnackbar(
+          'Some Error Occured. Please Try Again Later :(',
+          'error'
+        );
+      }
+    } catch (error) {
+      console.error(error);
+      window.showSnackbar(
+        'Some Error Occured. Please Try Again Later :(',
+        'error'
+      );
+    } finally {
+      isLoading = false;
+      showLoading();
+    }
+  }
+
+  form.addEventListener('submit', onSubmit);
+</script>

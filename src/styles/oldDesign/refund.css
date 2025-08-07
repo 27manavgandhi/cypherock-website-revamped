@@ -1,0 +1,309 @@
+/* Refund Frame */
+.refund-frame {
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+.refund-frame__container-div {
+  width: 1351px;
+  overflow-x: hidden;
+}
+
+/* Frame  1*/
+.refund-frame__1 {
+  background: #090101;
+  display: flex;
+  justify-content: center;
+}
+
+.refund-heading__div {
+  display: flex;
+  justify-content: center;
+  margin-top: 120px;
+}
+
+.refund-heading {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 45px;
+  line-height: 54px;
+  /* identical to box height */
+
+  letter-spacing: 0.1em;
+
+  color: #f3f8ff;
+  text-align: center;
+}
+
+.refund-info__div {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  padding-bottom: 75px;
+}
+
+.refund-info {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 22px;
+  /* identical to box height */
+
+  color: #e0b36a;
+}
+
+.dotted-horizontal {
+  position: absolute;
+  margin-top: -195px;
+}
+
+/* Frame 2 */
+.refund-frame__2 {
+  background: linear-gradient(180deg, #fbfbfb 0%, #faffff 100%);
+  display: flex;
+  justify-content: center;
+}
+
+.refund_2__container-div {
+  width: 1351px;
+  overflow-x: hidden;
+}
+
+.refund-frame__continer-2 {
+  padding-top: 93px;
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 90px;
+}
+
+.refund-row {
+  display: flex;
+  justify-content: center;
+}
+
+.refund-item {
+  display: flow-root;
+  justify-content: center;
+  width: 37%;
+}
+
+.refund-option__heading {
+  display: flex;
+  justify-content: flex-start;
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+  color: #e0b36a;
+}
+
+.refund-option {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 30px;
+  /* or 187% */
+  margin-top: 10px;
+  color: #525151;
+}
+
+.refund-condition {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  /* identical to box height */
+  margin-top: 11px;
+  color: #525151;
+}
+
+.refund-condition__info {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 19px;
+  margin-top: 34px;
+  color: #797979;
+}
+
+/* Frame 3*/
+.refund-frame__3 {
+  background: #fcffff;
+  display: flex;
+  justify-content: center;
+}
+
+.refund-3__container-div {
+  width: 1351px;
+  overflow-x: hidden;
+}
+
+.refund-frame__container-3 {
+  padding-bottom: 69px;
+}
+
+.refund-option__sub-info {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 30px;
+  /* or 187% */
+  margin-top: 21px;
+  color: #525151;
+}
+
+/* Frame 4 */
+.refund-frame__4 {
+  background: linear-gradient(180deg, #fcffff 0%, #faffff 100%);
+  display: flex;
+  justify-content: center;
+}
+
+.refund-4__container-div {
+  width: 1351px;
+  overflow-x: hidden;
+}
+
+.refund-frame__container-4 {
+  padding-bottom: 49px;
+}
+
+/* Frame 5 */
+.refund-frame__5 {
+  background: #fcffff;
+  display: flex;
+  justify-content: center;
+}
+
+.refund-5__container-div {
+  width: 1351px;
+  overflow-x: hidden;
+}
+
+.refund-frame__container-5 {
+  padding-top: 30px;
+  padding-bottom: 72px;
+}
+
+.options {
+  margin-top: 18px;
+}
+
+.option {
+  font-family: 'Lato', sans-serif;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 30px;
+  /* identical to box height, or 187% */
+  margin-top: 4px;
+  color: #e0b36a;
+}
+
+/* Frame 6 */
+.refund-frame__6 {
+  background: linear-gradient(180deg, #faffff 0%, #faffff 100%);
+  display: flex;
+  justify-content: center;
+}
+
+.refund-6__container-div {
+  width: 1351px;
+  overflow-x: hidden;
+}
+
+.refund-frame__container-6 {
+  padding-top: 10px;
+  padding-bottom: 190px;
+}
+
+.refund-logo__div {
+  margin-left: -24px;
+}
+
+@media only screen and (max-width: 600px) {
+  .refund-heading__div {
+    margin-top: 30px;
+    font-size: 20px;
+  }
+  .refund-heading {
+    font-size: 24px;
+    font-weight: 900;
+  }
+  .refund-info {
+    font-size: 18px;
+    text-align: center;
+    padding: 0px 20px;
+  }
+  .dotted-horizontal {
+    margin-left: -60px;
+    width: 40%;
+  }
+  .refund-row {
+    padding: 0px 15px;
+    margin: 15px 0px !important;
+  }
+
+  .refund-item {
+    width: 100%;
+  }
+
+  .refund-option__heading {
+    font-size: 18px;
+    font-weight: 900;
+  }
+
+  .refund-logo__div {
+    height: 50px;
+    width: 50px;
+    margin-left: -16px;
+  }
+  .refund-logo__div > svg {
+    font-size: 50px !important;
+  }
+
+  .option {
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .refund-frame__continer-2 {
+    padding: 30px 10px;
+  }
+
+  .refund-condition__info {
+    font-size: 14px;
+    margin-top: 15px;
+  }
+  .refund-option {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .refund-option__sub-info {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .refund-condition {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .refund-frame__container-6 {
+    padding: 20px 15px;
+  }
+
+  .refund-frame__container-5,
+  .refund-frame__container-4,
+  .refund-frame__container-3 {
+    padding-bottom: 0px;
+  }
+}

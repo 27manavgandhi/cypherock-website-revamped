@@ -1,0 +1,50 @@
+@use '../global.scss';
+
+/**
+  * For use in Common/Stripe/index.astro component.
+  */
+@layer components {
+  .stripe__wrapper {
+    background: #27221d;
+
+    .stripe__container {
+      @apply flex flex-col items-stretch max-w-[1200px] mx-auto;
+      @apply gap-[32px] p-[32px];
+      @apply md:gap-[48px] md:px-[40px] md:py-[64px];
+      @apply lg:px-[100px];   
+      .stripe__title {
+        @apply text-center font-medium;
+        @apply text-[20px] text-[#8B8682];
+      }
+
+      .stripe__icons-container {
+        @apply flex flex-between gap-[16px];
+
+        .stripe__icons-item {
+          @apply h-[24px];     
+          @apply lg:h-[23px];
+
+          img {
+            @apply h-full w-auto;
+          }
+
+          &:nth-child(n+4) {
+            @apply hidden;
+          }
+
+          @media (min-width: 768px) {
+            &:nth-child(n+4) {
+              @apply inline-block;
+            }
+          }
+
+          @media (min-width: 1024px) {
+            &:nth-child(4) img {
+              transform: translateY(-3px);
+            }
+          }
+        }
+      }
+    }
+  }
+}

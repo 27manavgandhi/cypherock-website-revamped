@@ -1,0 +1,32 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/Coins/index.astro component.
+  */
+@layer components {
+  .hero-coins__wrapper {
+    background: linear-gradient(287.5deg, #1b1b1c 51.76%, #0d0d12 70.4%);
+    @apply relative overflow-hidden;
+    @apply px-12 py-[82px];
+    @apply sm:px-10 sm:py-[192px];
+    .hero-coins__container {
+      @apply cy-section-container;
+      .hero-coins__title {
+        @apply text-gradient-gold text-center relative z-10 py-2 font-bold mb-6;
+        @apply text-[40px];
+        @apply sm:text-6xl sm:mb-10;
+      }
+
+      .hero-coins__action-container {
+        @apply flex flex-center relative z-10;
+      }
+
+      .hero-coins__bg {
+        background: url('/assets/images/home/coin-bg.png');
+        background-position: center;
+        background-size: cover;
+        @apply absolute z-0 w-full h-full top-0 left-0;
+      }
+    }
+  }
+}

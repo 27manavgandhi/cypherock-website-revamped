@@ -1,0 +1,40 @@
+@use '../global.scss';
+
+/**
+  * For use in Security/Wallet component.
+  */
+@layer components {
+  .security-wallet__wrapper {
+    @apply bg-cyBackground-light;
+    @apply px-8 py-10;
+    @apply sm:px-10;
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .security-wallet__container {
+      @apply cy-section-container text-cyTextLight bg-[#272626] rounded-lg w-full;
+      @apply py-16 px-10;
+      @apply lg:p-16 lg:flex-between;
+
+      .security-wallet__image {
+        @apply w-full h-auto mb-[64px] max-w-[220px] mx-auto;
+        @apply sm:mb-[78px];
+        @apply lg:mb-0 lg:mx-0 lg:mr-[78px];
+      }
+
+      .security-wallet__text-container {
+        @apply lg:w-full;
+
+        .security-wallet__title {
+          @apply text-gradient-gold font-bold;
+          @apply text-[32px] mb-10;
+          @apply sm:text-[40px];
+        }
+        .security-wallet__description {
+          @apply text-cyTextLight;
+          @apply text-[20px];
+          @apply sm:text-[28px];
+        }
+      }
+    }
+  }
+}

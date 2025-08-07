@@ -1,0 +1,33 @@
+@use '../global.scss';
+
+/**
+  * For use in Features/HowItWorks component.
+  */
+@layer components {
+  .features-hiw__wrapper {
+    @apply hero-gradient text-center leading-[normal];
+
+    @apply px-8 py-16;
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+    .features-hiw__container {
+      @apply cy-section-container;
+      @apply flex-col;
+
+      .features-hiw__title {
+        @apply text-gradient-silver section-heading;
+        @apply mb-16;
+        @apply sm:mb-[104px];
+      }
+
+      .features-hiw__action-container {
+        @apply flex-center w-full;
+
+        .features-hiw__action-btn {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
+      }
+    }
+  }
+}

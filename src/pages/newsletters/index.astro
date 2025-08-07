@@ -1,0 +1,19 @@
+---
+// Old Design, need to be replaced
+import '@styles/oldDesign/app.css';
+import allSeo from '@utils/seo';
+import Layout from '@layouts/DefaultLayout.astro';
+
+import Newsletters from '@components/Newsletters';
+
+const posts = (await Astro.glob('./*.md')).map(elem => {
+  return {
+    frontmatter: elem.frontmatter,
+    url: elem.url
+  };
+});
+---
+
+<Layout seo={allSeo.newsletterHome} oldSupport={true} withMargins={true}>
+  <Newsletters client:load posts={posts} />
+</Layout>

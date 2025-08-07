@@ -1,0 +1,38 @@
+@use '../global.scss';
+
+/**
+  * For use in HowItWorks/Subtext.astro component.
+  */
+@layer components {
+  .hiw-subtext__wrapper {
+    @apply bg-cyBackground-dark;
+
+    @apply px-[32px] py-[64px];
+    @apply sm:px-[40px] sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+
+    .hiw-subtext__container {
+      @apply cy-section-container leading-[normal] flex-center flex-col relative overflow-hidden;
+
+      .hiw-subtext__text-container {
+        @apply text-center z-10 relative;
+        @apply mb-[60px];
+        @apply sm:mb-[80px];
+        @apply lg:mb-[104px];
+
+        .hiw-subtext__title {
+          @apply text-gradient-silver section-heading mb-[24px];
+        }
+
+        .hiw-subtext__subtitle {
+          @apply text-[18px] text-[#8B8682];
+          @apply sm:text-[24px];
+        }
+      }
+
+      .hiw-subtext__image {
+        @apply w-full h-auto max-w-[548px] mx-auto;
+      }
+    }
+  }
+}

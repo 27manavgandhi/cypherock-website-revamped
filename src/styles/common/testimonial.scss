@@ -1,0 +1,237 @@
+@use '../global.scss';
+
+@layer components {
+  .carousel__wrapper {
+    display: table;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+  }
+
+  .carousel__container {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+  }
+
+  .carousel {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height: 540px;
+
+    @media (max-width: 640px) {
+      height: 400px;
+    }
+
+    @media (min-width: 1024px) {
+      height: 350px;
+    }
+  }
+
+  .carousel__item {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 80%;
+    height: 100%;
+    max-width: 960px;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s, opacity 0.5s;
+    z-index: 1;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1; // Ensure full opacity
+  }
+
+  .carousel__item.static {
+    transition: none;
+    opacity: 0;
+  }
+
+  /* Combined .carousel__item--right styles */
+  .carousel__item--right {
+    opacity: 0.7;
+    transform: translateX(60%);
+  }
+
+  /* Combined .carousel__item--left styles */
+  .carousel__item--left {
+    opacity: 0;
+    transform: translateX(-160%);
+  }
+
+  .carousel__item--center {
+    box-shadow: 0px 0px 8px #000;
+    z-index: 10;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; // Add transition for smooth effect
+
+    &:hover {
+      transform: translateX(-50%) scale(1.05); // Slightly enlarge the card
+      box-shadow: 0px 0px 16px rgba(0, 0, 0, 0.5); // Replaced golden shadow with semi-transparent black
+      cursor: pointer; // Change cursor to pointer on hover
+    }
+  }
+
+  .carousel__item--out {
+    transition: opacity 1s;
+    opacity: 0;
+
+    &.carousel__item--left {
+      transform: translateX(-160%);
+    }
+
+    &.carousel__item--right {
+      transform: translateX(60%);
+    }
+  }
+
+  .carousel__arrow {
+    display: table-cell;
+    vertical-align: middle;
+    position: absolute;
+    top: 0;
+    width: 40px;
+    height: 100%;
+    cursor: pointer;
+
+    &:focus {
+      outline: 2px solid #CBB582; // Enhances accessibility for keyboard users
+    }
+  }
+
+  .carousel__bubble-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+
+    .carousel__bubble {
+      cursor: pointer;
+      width: 8px;
+      height: 8px;
+      margin-right: 11px;
+      border-radius: 50%;
+      background-color: #433E32;
+      transition: background-color 0.3s;
+
+      @media (max-width: 640px) {
+        width: 12px;
+        height: 12px;
+        margin-right: 16px;
+      }
+
+      &:hover,
+      &:focus {
+        background-color: #CBB582; // Improves accessibility
+      }
+
+      &.carousel__bubble-active {
+        background-color: #CBB582;
+      }
+    }
+  }
+
+  .carousel__item--left .hero-testimonial__container,
+  .carousel__item--right .hero-testimonial__container {
+    background: var(--hero-gradient, linear-gradient(90deg, rgba(29, 27, 21, 0.45) 0%, #1d1b15 37.5%));
+    cursor: pointer;
+  }
+
+  .hero-testimonial__container {
+    width: 100%;
+    background: var(--hero-gradient, linear-gradient(90deg, rgba(29, 27, 21, 0.45) 0%, #1d1b15 37.5%)); // Fallback gradient
+    color: var(--cyTextLight, #ffffff); // Fallback to white text
+    padding: 1.5rem 2rem;
+    border-radius: 0.5rem;
+    margin: 0 0.5rem;
+  }
+
+  .hero-testimonial__title-wrapper {
+    display: flex;
+    width: 100%;
+    margin-bottom: 2rem;
+    align-items: center;
+  }
+
+  .hero-testimonial__title-image {
+    margin-right: 2rem;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover; // Ensures images are properly contained
+  }
+
+  .hero-testimonial__title-twitter-icon {
+    margin-left: auto;
+    width: 42px;
+    height: 42px;
+    display: none;
+
+    @media (min-width: 640px) {
+      display: block;
+    }
+
+    &:focus {
+      outline: 2px solid #CBB582; // Enhances accessibility
+    }
+  }
+
+  .hero-testimonial__title-twitter-icon-mobile-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 29px;
+
+    @media (min-width: 640px) {
+      display: none;
+    }
+
+    .hero-testimonial__title-twitter-icon {
+      display: block;
+    }
+  }
+
+  .hero-testimonial__title-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: inherit; // Ensure inherited color
+  }
+
+  .hero-testimonial__title-heading,
+  .hero-testimonial__title-subheading,
+  .hero-testimonial__content1,
+  .hero-testimonial__content2 {
+    color: inherit; // Ensure they inherit the parent color 
+  }
+
+  .hero-testimonial__title-heading {
+    word-break: break-word;
+    text-align: left;
+    font-size: 1.25rem; // Equivalent to text-xl 
+    font-weight: bold;
+  }
+
+  .hero-testimonial__title-subheading {
+    text-align: left;
+    color: #8B8982;
+    font-size: 1rem;
+  }
+
+  .hero-testimonial__content1,
+  .hero-testimonial__content2 {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .hero-testimonial__content2 {
+    margin-bottom: 0;
+  }
+}

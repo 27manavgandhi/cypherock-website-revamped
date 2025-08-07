@@ -1,0 +1,37 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+  link?: string;
+}
+
+const { title, image, link } = Astro.props;
+---
+
+{
+  link && (
+    <a
+      href={link}
+      style={`background-image: url("${image}")`}
+      class="hero-features-core-card__container"
+      target="_blank"
+    >
+      <div class="hero-features-core-card__text-container">
+        <h4 class="hero-features-core-card__title">{title}</h4>
+      </div>
+    </a>
+  )
+}
+
+{
+  !link && (
+    <section
+      style={`background-image: url("${image}")`}
+      class="hero-features-core-card__container"
+    >
+      <div class="hero-features-core-card__text-container">
+        <h4 class="hero-features-core-card__title">{title}</h4>
+      </div>
+    </section>
+  )
+}

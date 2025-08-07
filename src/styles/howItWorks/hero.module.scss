@@ -1,0 +1,63 @@
+@use '../global.scss';
+
+/**
+  * For use in HowItWorks/hero.astro component.
+  */
+@layer components {
+  .hiw-hero__wrapper {
+    background: linear-gradient(180deg, #111111 0%, #282424 100%);
+    background-image: url('/assets/images/how-it-works/bg.png');
+    background-size: cover;
+    background-position: center;
+
+    @apply px-[32px] pt-[78px];
+    @apply sm:px-[40px] sm:pt-[112px];
+    @apply lg:px-[156px] lg:pt-[88px];
+
+    .hiw-hero__container {
+      @apply cy-section-container relative overflow-hidden leading-[normal];
+      @apply flex-center flex-col pt-[8px];
+      @apply sm:pt-[24px] sm:pb-[218px];
+      @apply lg:max-w-[700px] lg:mr-auto lg:ml-0 lg:py-0 lg:min-h-screen;
+
+      .hiw-hero__title {
+        @apply text-center section-heading;
+        @apply flex flex-col mb-[24px];
+        @apply sm:mb-[86px];
+        @apply lg:pt-20 lg:text-left;
+      }
+
+      .hiw-hero__title-highlight {
+        @apply text-gradient-gold;
+      }
+
+      .hiw-hero__title-nohighlight {
+        @apply text-cyTextLight;
+      }
+
+      .hiw-hero__btn-container {
+        @apply w-full flex-center mb-[115px];
+        @apply sm:mb-[104px];
+        @apply lg:justify-start;
+
+        a,
+        button {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .hiw-hero__wrapper {
+      background-image: url('/assets/images/how-it-works/bg-tab.png');
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hiw-hero__wrapper {
+      background-image: url('/assets/images/how-it-works/bg-mobile.png');
+    }
+  }
+}

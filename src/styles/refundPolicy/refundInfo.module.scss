@@ -1,0 +1,42 @@
+@use '../global.scss';
+
+/**
+  * For use in refund-policy/refundInfo.astro component.
+  */
+@layer components {
+  .refund-policy-info__wrapper {
+    @apply bg-[#fff] py-[64px] px-[32px];
+    @apply sm:py-[104px] sm:px-[40px];
+
+    .refund-policy-info__container {
+      @apply cy-section-container;
+
+      .refund-policy-info__body {
+        .refund-policy-info__heading {
+          @apply text-[#2F3436] text-[28px] font-bold;
+          @apply mt-[28px] flex flex-row gap-x-[16px];
+          @apply lg:text-[48px] items-center;
+          span {
+            img {
+              @apply min-w-[32px] h-[32px];
+              @apply lg:min-w-[50px] lg:h-[50px];
+            }
+          }
+        }
+
+        .refund-policy-info__info-text {
+          @apply text-[#727476] text-[20px] font-normal;
+          @apply mt-[28px] lg:text-[28px];
+        }
+        .refund-policy-info__dark-text {
+          @apply text-[#404547] text-[20px] font-normal;
+          @apply mt-[28px] lg:text-[28px];
+        }
+      }
+    }
+
+    i {
+      @apply break-all;
+    }
+  }
+}

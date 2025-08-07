@@ -1,0 +1,190 @@
+@use '../global.scss';
+
+/**
+  * For use in Home/Features/index.astro component.
+  */
+@layer components {
+  .hero-features__wrapper {
+    background: linear-gradient(90deg, #16120f 0.23%, #1f1915 99.82%);
+    @apply px-8 py-16;
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px] lg:py-[104px];
+    .hero-features__container {
+      @apply cy-section-container;
+
+      .hero-features__text-container {
+        @apply mb-20 text-center leading-[1.2];
+
+        .hero-features__silver-title-container {
+          @apply text-gradient-silver text-[32px];
+          @apply sm:text-[40px];
+        }
+
+        .hero-features__title-bold-silver {
+          @apply font-bold;
+          @apply text-[40px];
+          @apply sm:text-[48px];
+        }
+
+        .hero-features__title {
+          @apply text-gradient-gold font-bold;
+          @apply text-[40px];
+          @apply sm:text-[48px];
+        }
+
+        .hero-features__subtitle {
+          @apply text-[#968F8C];
+          @apply text-[20px];
+          @apply sm:text-[32px];
+        }
+      }
+
+      .hero-features__cards-container {
+        @apply flex flex-col gap-4 mb-[104px];
+        @apply sm:mb-[160px];
+
+        .hero-features__card:nth-child(even) {
+          .hero-features__card-img {
+            @apply order-first;
+            @apply md:order-last;
+            @apply xl:order-[unset];
+          }
+        }
+
+        .hero-features__card:nth-child(odd) {
+          .hero-features__card-img {
+            @apply order-first;
+            @apply xl:order-[unset];
+          }
+        }
+
+        .hero-features__cards-row {
+          @apply flex flex-col gap-4;
+          @apply xl:flex-row;
+
+          .hero-features__card {
+            border: 1px solid #443830;
+            @apply p-4 bg-[#211B17] rounded-[16px] h-[unset] max-h-[unset] flex gap-[32px];
+            @apply md:grid md:grid-cols-2 md:h-[200px] md:max-h-[200px];
+            @apply xl:flex xl:h-[unset] xl:max-h-[unset];
+            @apply transition-all duration-500 hover:border-[#8c7a56] hover:scale-[1.025] hover:shadow-[0px_5px_8px_#0008];
+
+            .hero-features__card-title {
+              @apply font-bold text-[28px] text-cyTextLight text-center max-h-[unset];
+              @apply md:text-[30px] md:text-left md:max-h-[calc(200px-32px)];
+              @apply xl:h-[unset] xl:max-h-[unset] xl:p-4;
+            }
+
+            .hero-features__card-img {
+              @apply object-contain h-[200px] justify-self-auto max-h-[unset];
+              @apply md:max-h-[calc(200px-32px)] md:justify-self-end;
+              @apply xl:h-[unset] xl:max-h-[unset];
+            }
+          }
+
+          .hero-features__card-dir-row {
+            @apply flex-col;
+            @apply md:flex-row;
+          }
+
+          .hero-features__card-dir-col {
+            @apply flex-col;
+            @apply md:flex-row;
+            @apply xl:flex-col;
+          }
+
+          .hero-features__card-smaller {
+            @apply flex-1;
+            @apply xl:basis-[40%];
+          }
+
+          .hero-features__card-larger {
+            @apply flex-1;
+            @apply xl:basis-[60%];
+          }
+
+          .hero-features__card-full {
+            @apply flex-1;
+
+            .hero-features__card-img {
+              @apply order-first;
+              @apply md:mr-auto md:order-last;
+              @apply xl:mr-[unset] xl:order-[unset];
+              @apply xl:h-[unset] xl:max-h-[211px];
+            }
+
+            .hero-features__card-title {
+              @apply flex items-end;
+              @apply sm:items-start;
+              @apply md:justify-center;
+              @apply xl:items-end;
+            }
+          }
+        }
+      }
+
+      .hero-features__action {
+        @apply flex-center;
+        @apply w-full;
+
+        a,
+        btn {
+          @apply w-full;
+          @apply sm:w-fit;
+        }
+      }
+
+      .hero-features__subsidiary-cards-container {
+        @apply hidden;
+        @apply sm:flex flex-wrap mb-20;
+
+        .hero-features-subsidiary-card__wrapper-green1 {
+          .hero-features-subsidiary-card__container {
+            background: linear-gradient(148.42deg, #1d4a2c 0%, #2c1836 100%);
+          }
+        }
+
+        .hero-features-subsidiary-card__wrapper-green2 {
+          .hero-features-subsidiary-card__container {
+            background: linear-gradient(150.01deg, #072b01 0%, #3f2e04 97.76%);
+          }
+        }
+
+        .hero-features-subsidiary-card__wrapper-purple1 {
+          .hero-features-subsidiary-card__container {
+            background: linear-gradient(149.48deg, #480f28 0%, #182439 98.49%);
+          }
+        }
+
+        .hero-features-subsidiary-card__wrapper-purple2 {
+          .hero-features-subsidiary-card__container {
+            background: linear-gradient(148.42deg, #0f0a42 0%, #3e1508 100%);
+          }
+        }
+
+        .hero-features-subsidiary-card__wrapper {
+          @apply pr-4 pb-4 basis-1/2;
+          @apply xl:basis-1/4;
+
+          &:last-child {
+            @apply pr-0;
+          }
+
+          .hero-features-subsidiary-card__container {
+            @apply flex-between flex-col rounded-lg w-full h-full;
+            @apply p-8;
+
+            .hero-features-subsidiary-card__img {
+              @apply mb-[70px];
+            }
+
+            .hero-features-subsidiary-card__title {
+              @apply text-cyTextLight font-bold;
+              @apply text-[22px];
+            }
+          }
+        }
+      }
+    }
+  }
+}

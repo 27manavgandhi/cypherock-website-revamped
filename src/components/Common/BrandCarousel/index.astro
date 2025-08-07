@@ -1,0 +1,63 @@
+---
+import './brandCarousel.scss';
+
+const icons = [
+  {
+    image: '/assets/icons/wallet-logos/ledger.svg',
+    name: 'ledger'
+  },
+  {
+    image: '/assets/icons/wallet-logos/trezor.svg',
+    name: 'trezor'
+  },
+  {
+    image: '/assets/icons/wallet-logos/metamask.svg',
+    name: 'metamask'
+  },
+  {
+    image: '/assets/icons/wallet-logos/coinbase.svg',
+    name: 'coinbase'
+  },
+  {
+    image: '/assets/icons/wallet-logos/exodus.svg',
+    name: 'exodus'
+  },
+  {
+    image: '/assets/icons/wallet-logos/trust.svg',
+    name: 'trust'
+  },
+  {
+    image: '/assets/icons/wallet-logos/safepal.svg',
+    name: 'safepal'
+  }
+];
+---
+
+<section class="brand-carousel__wrapper">
+  <div class="brand-carousel__container">
+    <div class="brand-carousel__items__wrapper">
+      <div class="brand-carousel__items slide_animation">
+        {
+          icons.map(elem => (
+            <img
+              src={elem.image}
+              alt={elem.name}
+              class="brand-carousel__item"
+            />
+          ))
+        }
+      </div>
+      <div class="brand-carousel__items slide_animation">
+        {
+          icons.map(elem => (
+            <img
+              src={elem.image}
+              alt={elem.name}
+              class="brand-carousel__item"
+            />
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>

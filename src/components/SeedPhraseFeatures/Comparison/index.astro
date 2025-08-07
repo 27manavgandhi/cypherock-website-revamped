@@ -1,0 +1,58 @@
+---
+import Mobile from './Mobile.astro';
+import Desktop from './Desktop.astro';
+
+const comparison = [
+  {
+    parameter: 'Protects against theft',
+    cypherock: true,
+    cryptosteel: false,
+    paper: false,
+    drive: false
+  },
+  {
+    parameter: 'Protects against natural disasters',
+    cypherock: true,
+    cryptosteel: true,
+    paper: false,
+    drive: false
+  },
+  {
+    parameter: 'Allows storage of multiple seed phrases',
+    cypherock: true,
+    cryptosteel: false,
+    paper: true,
+    drive: true
+  },
+  {
+    parameter: 'Protects against online attacks',
+    cypherock: true,
+    cryptosteel: true,
+    paper: true,
+    drive: false
+  },
+  {
+    parameter: 'Inheritance of your Crypto assets',
+    cypherock: true,
+    cryptosteel: false,
+    paper: false,
+    drive: false
+  },
+  {
+    parameter: 'Allows doing Crypto transaction in emergency',
+    cypherock: true,
+    cryptosteel: false,
+    paper: false,
+    drive: false
+  }
+];
+---
+
+<section class="seed-phrase-features-comparison__wrapper">
+  <div class="seed-phrase-features-comparison__container">
+    <h2 class="seed-phrase-features-comparison__title">How do we compare?</h2>
+
+    <Mobile comparison={comparison} />
+    <Desktop comparison={comparison} />
+  </div>
+</section>

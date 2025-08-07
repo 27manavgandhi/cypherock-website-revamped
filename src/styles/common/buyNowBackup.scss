@@ -1,0 +1,80 @@
+@use '../global.scss';
+
+/**
+  * For use in Common/BuyNowBackup/index.astro component.
+  */
+@layer components {
+  .buy-now-backup__wrapper {
+    @apply bg-[#000000] flex-center text-cyTextLight;
+    @apply px-8 py-16;
+    @apply sm:px-10 sm:py-[104px];
+    @apply lg:px-[156px];
+
+    .buy-now-backup__container {
+      @apply cy-section-container bg-[#1D1915] py-[60px] px-6 rounded-lg w-full relative overflow-hidden flex justify-center;
+      @apply sm:text-center sm:py-[106px] sm:px-8;
+      @apply lg:text-left lg:px-[0] lg:pl-[72px] lg:justify-start;
+
+      .buy-now-backup__content-container {
+        @apply xl:max-w-[60%];
+
+        .buy-now-backup__text-container {
+          @apply mb-[30px] relative z-10;
+  
+          .buy-now-backup__text-title {
+            @apply font-medium mb-[4px] text-[33px] text-center;
+            @apply sm:text-[40px];
+            @apply lg:text-[39px] lg:text-left;
+          }
+          .buy-now-backup__text-subtitle {
+            @apply text-[20px] text-[#8b8682] text-center;
+            @apply sm:text-[28px];
+            @apply lg:text-left;
+          }
+        }
+  
+        .buy-now-backup__action-container {
+          @apply flex-center relative z-10;
+          @apply flex-col;
+          @apply sm:flex-row;
+          @apply lg:justify-start;
+  
+          a,
+          btn {
+            @apply w-full mb-6;
+            @apply sm:w-[inherit] sm:mb-0 sm:mr-6;
+  
+            &:last-child {
+              @apply mb-0 sm:mr-0;
+            }
+          }
+        }
+      }
+
+      .buy-now-backup__desktop-img {
+        @apply hidden absolute aspect-square max-w-[436px] object-contain right-0;
+        @apply lg:block lg:top-0 lg:translate-y-[-2%];
+        @apply xl:scale-[1.2] xl:translate-y-[3%];
+      }
+
+      // .buy-now-backup__desktop-image {
+      //   background-image: url("/assets/images/home/wallet-cards.webp");
+      //   background-position: center;
+      //   background-size: cover;
+
+      //   @apply absolute top-0 left-0 translate-x-[20%] z-0;
+      //   @apply lg:w-[600px] lg:h-[600px] lg:translate-x-[93%];
+      //   @apply xl:left-[inherit] xl:right-0 xl:translate-x-[20%];
+      //   @apply 2xl:left-[inherit] 2xl:right-0 2xl:translate-x-[20%];
+      // }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .buy-now-backup__wrapper {
+      .buy-now-backup__container {
+        @apply hero-gradient;
+      }
+    }
+  }
+}

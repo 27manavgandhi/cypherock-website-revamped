@@ -1,0 +1,33 @@
+---
+export interface Props {
+  isFirst?: boolean;
+  image: string;
+  alt?: string;
+  reverse?: boolean;
+}
+
+const { alt, image, isFirst, reverse = false } = Astro.props;
+
+const baseClassName = `seed-phrase-not-with-us-keyframes${
+  isFirst ? '-first' : ''
+}-item`;
+const reverseClassName = reverse ? `${baseClassName}__container_reverse` : '';
+---
+
+<div class={`${baseClassName}__container ${reverseClassName}`}>
+  <img alt={alt} src={image} class={`${baseClassName}__img`} />
+
+  <div class={`${baseClassName}__content`}>
+    <h5 class={`${baseClassName}__title`}>
+      <slot name="title" />
+    </h5>
+
+    <div class={`${baseClassName}__description`}>
+      <slot name="description" />
+    </div>
+
+    <ul class={`${baseClassName}__list`}>
+      <slot name="list" />
+    </ul>
+  </div>
+</div>

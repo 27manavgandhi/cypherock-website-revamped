@@ -1,0 +1,76 @@
+---
+---
+
+<section class="estate-recovery-solutions__wrapper">
+  <div class="estate-recovery-solutions__container">
+    <h3 class="estate-recovery-solutions__title">
+      Ensure secure estate recovery while being always in control
+    </h3>
+    <div class="estate-recovery-solutions__cards-container"></div>
+  </div>
+</section>
+
+<script>
+  const solutions = [
+    {
+      title: 'Non-KYC & Non-Custodial',
+      subtitle:
+        'Estate Recovery does not require any KYC & does not involve any transfer of Crypto.',
+      thumbnail: '/assets/images/estate-recovery/solution-1.svg'
+    },
+    {
+      title: 'Compatible with all BIP39 Wallets',
+      subtitle:
+        'No need to transfer your coins from your existing wallets. Simply import the seed phrases of your Crypto wallets and setup the estate recovery for them. It even works for coins & tokens that Cypherock wallet itself may not support yet.',
+      thumbnail: '/assets/images/estate-recovery/solution-2.svg'
+    },
+    {
+      title: 'Seed Phrase is always in your Control',
+      subtitle:
+        'The seed phrase remains secure within your Cypherock X1 and never leaves the secure hardware environment ensuring self-sovereignty.',
+      thumbnail: '/assets/images/estate-recovery/solution-3.svg'
+    },
+    {
+      title: 'Globally Available & Decoupled from Legal Requirements',
+      subtitle:
+        'Estate Recovery operates independently of legal custody requirements ensuring maximum privacy for your Crypto.',
+      thumbnail: '/assets/images/estate-recovery/solution-4.svg'
+    },
+    {
+      title: 'Hardware backed Security',
+      subtitle:
+        "Only your X1 card that you give to your nominee can recover the assets, neither the company nor any other Cypherock wallet user. Your X1 cards have EAL 6+ secure element, the same secure chip as that of your bank's credit card.",
+      thumbnail: '/assets/images/estate-recovery/solution-5.svg'
+    },
+    {
+      title: 'Flexible Recovery',
+      subtitle:
+        'Any one of your four X1 cards can be used to recover the assets. Even if you replace your product while being subscribed to Estate Recovery, you can recover it on your new X1 cards as long as the wallet is same.',
+      thumbnail: '/assets/images/estate-recovery/estate.png'
+    }
+  ];
+
+  const solutionsContainer = document.querySelector(
+    '.estate-recovery-solutions__cards-container'
+  );
+
+  if (solutionsContainer) {
+    solutions.forEach(solution => {
+      solutionsContainer.innerHTML += `
+       <div class="estate-recovery-solutions__card">
+        <div class="estate-recovery-solutions__card-thumbnail-container">
+          <img class="estate-recovery-solutions__card-thumbnail" src=${solution.thumbnail} alt="" />  
+        </div>
+        <div class="estate-recovery-solutions__card-content-container">
+          <h4 class="estate-recovery-solutions__card-title">
+          ${solution.title}
+          </h4>
+          <p class="estate-recovery-solutions__card-subtitle">
+          ${solution.subtitle}
+          </p>
+        </div>
+      </div>
+      `;
+    });
+  }
+</script>

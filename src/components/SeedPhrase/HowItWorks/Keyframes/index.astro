@@ -1,0 +1,79 @@
+---
+import Content from './Content.astro';
+---
+
+<div class="seed-phrase-how-it-works-keyframes__wrapper">
+  <div class="seed-phrase-how-it-works-keyframes__container">
+    <Content
+      alt="Your Crypto seed phrase"
+      image="/assets/images/home/hiw-1.png"
+      isFirst={true}
+    >
+      <Fragment slot="title">Your Crypto seed phrase</Fragment>
+    </Content>
+
+    <Content
+      alt="Splitting the seed phrase"
+      image="/assets/images/home/hiw-2.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Splitting&nbsp;the seed&nbsp;phrase</Fragment>
+      <Fragment slot="description">
+        Your Crypto seed phrase is cryptographically split into 5 parts using
+        Shamir's Secret Sharing.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Storing the Key"
+      image="/assets/images/home/hiw-3.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Storing it</Fragment>
+      <Fragment slot="description">
+        Each part is uniquely stored on the X1 Vault and the 4 X1 Cards.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Distributing the Key"
+      image="/assets/images/home/hiw-4.webp"
+      isFirst={false}
+    >
+      <Fragment slot="title">Distributing it</Fragment>
+      <Fragment slot="description">
+        Which you distribute into geographically different locations.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Making Transactions"
+      image="/assets/images/seed-phrase/Artwork.png"
+      isFirst={false}
+    >
+      <Fragment slot="title">Recover back your seed phrase</Fragment>
+      <Fragment slot="description">
+        To recover back your seed phrase, just fetch and tap any 1 out of the 4
+        cards on the X1 Vault.
+      </Fragment>
+    </Content>
+
+    <Content
+      alt="Checkmark"
+      image="/assets/images/home/hiw-6.png"
+      isFirst={false}
+    >
+      <Fragment slot="list">
+        <li>No exposed seed phrase.</li>
+        <li>No Single point of failure.</li>
+        <li>Just pure peace of mind.</li>
+      </Fragment>
+    </Content>
+
+    <div class="seed-phrase-how-it-works-keyframes__action">
+      <a class="cy-btn cy-btn-secondary" href="/wallet-backup/how-it-works">
+        <span>See how it works in detail</span>
+      </a>
+    </div>
+  </div>
+</div>

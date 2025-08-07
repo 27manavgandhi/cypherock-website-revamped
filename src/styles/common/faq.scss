@@ -1,0 +1,20 @@
+@use '../global.scss';
+
+// For use in Common/FAQ.jsx component.
+
+.common-faq__wrapper {
+  @apply bg-[#150F0D] text-cyTextLight py-[104px] px-[20px] sm:px-[40px] md:px-[80px] lg:px-[156px];
+
+  .common-faq__section-container {
+    @apply cy-section-container;
+
+    .common-faq__title {
+      @apply text-[30px] font-[700] text-gradient-silver pb-[16px] mb-[40px];
+      @apply border-b-2 border-solid border-[#2c2520];
+    }
+
+    .common-faq__container {
+      @apply grid grid-cols-1 md:grid-cols-1 gap-4;
+    }
+  }
+}

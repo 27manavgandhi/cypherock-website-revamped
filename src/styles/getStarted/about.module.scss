@@ -1,0 +1,43 @@
+.gs__cysync-about-wrapper {
+  @apply bg-[#000] px-[156px] py-[104px];
+  @apply text-center;
+
+  .gs__cysync-about-container {
+    @apply cy-section-container;
+    @apply flex flex-col items-center gap-[80px];
+
+    .gs__cysync-about-title {
+      @apply text-[60px] font-[500] text-gradient-silver mb-[29px];
+    }
+
+    .gs__cysync-about-subtitle {
+      @apply text-[24px] text-cyTextLight max-w-[776px];
+    }
+
+    img {
+      @apply max-w-[670px] mx-auto;
+    }
+
+    .gs__cysync-about-supported-img {
+      @apply max-w-[763px];
+    }
+
+    .gs__cysync-sys-req-container {
+      @apply flex justify-between gap-[40px] w-full;
+      @apply py-[24px] px-[40px] bg-[#131212] rounded-[8px];
+      @apply text-[20px] text-[#8B8682] text-left;
+
+      .gs__cysync-sys-req-title {
+        @apply text-[#CCC4BE] mb-[16px];
+      }
+
+      ul {
+        @apply list-disc pl-[28px];
+      }
+
+      a {
+        @apply text-gradient-gold underline;
+      }
+    }
+  }
+}

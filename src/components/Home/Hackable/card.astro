@@ -1,0 +1,36 @@
+---
+export interface Props {
+  title: string;
+  image: string;
+  description: string;
+  link: string;
+  actionText: string;
+  alt: string;
+}
+
+const { title, image, description, link, actionText, alt } = Astro.props;
+---
+
+<div class="hero-hackable-card__container">
+  <div class="hero-hackable-card__heading-wrapper">
+    <div class="hero-hackable-card__heading-image-wrapper">
+      <a href={link} target="_blank">
+        <img class="hero-hackable-card__heading-image" src={image} alt={alt} />
+      </a>
+    </div>
+    <div class="hero-hackable-card__heading-text-container">
+      <a href={link} target="_blank">
+        <h2 class="hero-hackable-card__heading-text" set:html={title}></h2>
+      </a>
+      <div class="hero-hackable-card__heading-underline"></div>
+    </div>
+  </div>
+
+  <div class="hero-hackable-card__description">{description}</div>
+
+  <div class="hero-hackable-card__action-container">
+    <a class="hero-hackable-card__action-btn" href={link} target="_blank">
+      {actionText}
+    </a>
+  </div>
+</div>

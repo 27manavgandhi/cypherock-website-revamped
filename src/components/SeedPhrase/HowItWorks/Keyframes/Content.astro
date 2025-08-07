@@ -1,0 +1,31 @@
+---
+export interface Props {
+  isFirst?: boolean;
+  image: string;
+  alt?: string;
+}
+
+const { alt, image, isFirst } = Astro.props;
+
+const baseClassName = `seed-phrase-how-it-works-keyframes${
+  isFirst ? '-first' : ''
+}-item`;
+---
+
+<div class={`${baseClassName}__container`}>
+  <img alt={alt} src={image} class={`${baseClassName}__img`} />
+
+  <div class={`${baseClassName}__content`}>
+    <h5 class={`${baseClassName}__title`}>
+      <slot name="title" />
+    </h5>
+
+    <div class={`${baseClassName}__description`}>
+      <slot name="description" />
+    </div>
+
+    <ul class={`${baseClassName}__list`}>
+      <slot name="list" />
+    </ul>
+  </div>
+</div>
